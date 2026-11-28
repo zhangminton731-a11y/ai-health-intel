@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2026-11-28
+# Scientific Information Brief · 2026-11-29
 
-> Daily status: **complete_with_warning** · sources 26/26 · items 450
+> Daily status: **complete_with_warning** · sources 26/26 · items 449
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -8,7 +8,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 No items.
 
-## Scan · 17
+## Scan · 16
 
 ### [Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.](https://doi.org/10.1016/s0140-6736(26)01483-2)
 
@@ -73,14 +73,6 @@ The U.S. Food and Drug Administration today approved the first medicine for trea
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04754-3`
 
 Measles outbreaks have surged globally, challenging surveillance and control efforts. In South Africa, the 2024−2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission and evolution remains difficult at scale, particularly in settings with limited access to care, diagnostic testing and sequencing capacity. Wastewater can enable population-scale virus surveillance, but low MeV concentrations limit detection sensitivity and sequencing quality. Here we show that overcoming these technical challenges enables integrated wastewater and clinical genomic surveillance that expands the coverage and resolution of MeV monitoring. We developed a virus concentration and whole-genome sequencing (WGS) workflow and applied it to 4,502 wastewater samples collected across all nine provinces of South Africa during the 2024−2025 outbreak. Wastewater MeV genotype prevalence tracked clinical estimates, and phylogenetic analyses combining wastewater and clinical sequences revealed geographically structured transmission and previously undetected inter-provincial spread. WGS recovered transmission links not captured by the field standard approach, which targets a 450-nucleotide region of the nucleoprotein gene (N450), highlighting the importance of WGS to accurately characterize transmission dynamics. Our study provides a cost-effective and scalable genomic surveillance approach to support measles control and elimination. Whole-genome sequencing and phylogenetic analyses of wastewater and surveillance samples during the 2024−2025 measles outbreak in South Africa reveal previously undetected inter-provincial spread and transmission links, suggesting that wastewater-integrated whole-genome surveillance can improve measles monitoring and control efforts.
-
-### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
-
-- Source: `fda_press` · published `2026-11-18` · freshness `fresh`
-- Reading value: `74` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
-
-FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
 ### [Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).](https://doi.org/10.1016/s0140-6736(26)01605-3)
 
@@ -2170,88 +2162,96 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 ### [Abridge Announcements during HLTH Emphasize Growing Healthcare Trend](https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/)
 
-- Source: `medcity_news` · published `2026-11-18` · freshness `fresh`
-- Reading value: `21` · status: `scored`
+- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/`
 
 <p><a href="https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/"><img width="600" height="337" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-600x337.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-600x337.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-768x432.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962.jpg 788w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>News emerging during the annual HLTH conference, including ones from Abridge, reflects the growing use of AI in clinical practice, emphasizing the need to bring clinical information into the workflows providers already use.</p> <p>The post <a href="https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/">Abridge Announcements during HLTH Emphasize Growing Healthcare Trend</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Designer mucin-responsive nanomedicine for enhanced solid tumour penetration and therapy](https://www.nature.com/articles/s41551-026-01843-z)
 
-- Source: `nature_biomedical_engineering` · published `2026-11-18` · freshness `fresh`
-- Reading value: `66` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01843-z`
+- Source: `nature_biomedical_engineering` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01843-z`
 
-While nanomedicines hold great promise for solid tumour therapy, their penetration and access to tumour cells is limited by large glycosylated proteins called mucins that are enriched in the tumour microenvironment. Here we show that mucins induce the disassembly of self-assembled mPEG–polyester micellar nanoparticles into smaller unimers. Leveraging this finding, we designed a mucin-responsive, paclitaxel-conjugated nanomedicine (mrPNM) whose unimers are capable of escaping the mucin-binding barrier. Following intravenous injection, this designer mucin-responsive nanomedicine exhibited markedly deeper penetration than the mucin-nonresponsive nanomedicine and albumin, resulting in 3.9- and 1.5-fold increases in tumour cell delivery, respectively, in a pancreatic mouse tumour model. The mrPNMs also achieved superior tumour growth inhibition compared to both the mucin-nonresponsive nanomedicine and Abraxane, the FDA-approved nanoparticle albumin-bound paclitaxel, in three solid tumour models. The mucin-responsive nanomedicine platform could provide a general strategy for improving the treatment of solid tumours. Tumour-associated mucins induce the disassembly of a designer PEGylated paclitaxel-conjugated nanomedicine into small unimers that escape the mucin-binding barrier, enhancing tumour penetration and therapeutic efficacy in mouse models of solid tumours.
+No summary supplied by the source.
 
 ### [Effect of intrapartum hyoscine butylbromide and sodium bicarbonate on spontaneous vaginal birth in nulliparous women after induction of labour (SAINT): multicentre randomised placebo controlled factorial trial.](https://doi.org/10.1136/bmj-2026-101069)
 
-- Source: `bmj_abstracts` · published `2026-11-18` · freshness `fresh`
-- Reading value: `69` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43051685`
 
 <h4>Objective</h4>To determine whether intrapartum hyoscine butylbromide, sodium bicarbonate, and their combination increase the rate of spontaneous vaginal birth in nulliparous women undergoing induction of labour.<h4>Design</h4>Multicentre, randomised, double blind, placebo controlled, 2×2 factorial phase 3 trial (SAINT).<h4>Setting</h4>11 Norwegian hospitals providing comprehensive obstetric care.<h4>Participants</h4>Nulliparous women aged 18-50 years with a singleton live fetus in cephalic presentation at term with an indication for induction of labour.<h4>Interventions</h4>Participants were randomly assigned (1:1:1:1) to oral sodium bicarbonate (4×1 g per dose) plus intravenous hyoscine butylbromide (20 mg per dose), oral sodium bicarbonate plus intravenous placebo, oral placebo plus intravenous hyoscine butylbromide, or double placebo. The investigational medicinal product was administered at the onset of active labour and repeated every four hours to a maximum of three doses.<h4>Main outcome measure</h4>Spontaneous vaginal birth (no instrumental or caesarean delivery).<h4>Results</h4>Between 4 January 2023 and 29 January 2025, 3094 nulliparous women were randomised, and 2963 comprised the full analysis set. Spontaneous vaginal birth occurred in 57% (422/741) in the bicarbonate plus hyoscine butylbromide arm, 61% (445/734) in the bicarbonate arm, 61% (449/741) in the hyoscine butylbromide arm, and 56% (422/747) in the double placebo arm. Marginal risk differences for spontaneous vaginal birth compared with double placebo were -0.2 (95% confidence interval -5.1 to 4.7; P=0.93) percentage points for combined treatment, 3.1 (-1.7 to 8.0; P=0.21) percentage points for bicarbonate, and 4.0 (-0.8 to 8.9; P=0.10) percentage points for hyoscine butylbromide. Serious adverse events were similar between groups, and no treatment related serious morbidity or deaths were observed.<h4>Conclusions</h4>No clear evidence was found that intrapartum hyoscine butylbromide, sodium bicarbonate, or their combination increased spontaneous vaginal birth compared with placebo. Although small beneficial effects cannot be excluded, the findings do not support routine intrapartum use of either agent to facilitate spontaneous vaginal birth after induction of labour.<h4>Trial registration</h4>European Clinical Trials Database (EudraCT; 2021-000392-37); EU Clinical Trials Information System (CTIS; EU CT number 2024-511848-55-00); ClinicalTrials.gov (NCT05719467).
 
+### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
+
+- Source: `fda_press` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+
+FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
+
 ### [Hone Health Secures $228M for Longevity Platform](https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/)
 
-- Source: `medcity_news` · published `2026-11-18` · freshness `fresh`
-- Reading value: `47` · status: `scored`
+- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/`
 
 <p><a href="https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg" class="attachment-large size-large wp-post-image" alt="money growth fundraise" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Hone Health&#8217;s funding includes $28 million in equity as Series A financing, as well as $200 million in growth financing from General Catalyst&#8217;s Customer Value Fund. </p> <p>The post <a href="https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/">Hone Health Secures $228M for Longevity Platform</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [I’ve Practiced Medicine for 40 Years — AI Gave Me Back My Evenings](https://medcitynews.com/2026/11/ive-practiced-medicine-for-40-years-ai-gave-me-back-my-evenings/)
 
-- Source: `medcity_news` · published `2026-11-18` · freshness `fresh`
-- Reading value: `10` · status: `scored`
+- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/11/ive-practiced-medicine-for-40-years-ai-gave-me-back-my-evenings/`
 
 <p><a href="https://medcitynews.com/2026/11/ive-practiced-medicine-for-40-years-ai-gave-me-back-my-evenings/"><img width="1024" height="585" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2204418056-1024x585.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2204418056-1024x585.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2204418056-300x171.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2204418056-768x439.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2204418056-1536x878.jpg 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2204418056-2048x1170.jpg 2048w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>If you&#8217;re a physician earlier in your career, the message is simple: whatever tools exist to get your evenings back, use them now, while you still have the evenings to spend them on. </p> <p>The post <a href="https://medcitynews.com/2026/11/ive-practiced-medicine-for-40-years-ai-gave-me-back-my-evenings/">I&#8217;ve Practiced Medicine for 40 Years — AI Gave Me Back My Evenings</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
-- Source: `apple_newsroom` · published `2026-11-18` · freshness `fresh`
-- Reading value: `10` · status: `scored`
+- Source: `apple_newsroom` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/`
 
 Apple announced the finalists for the 2026 App Store Awards, recognizing 45 developers from around the world for exceptional apps and games.
 
 ### [New Insights and Effectiveness of Digital Interventions for Health Anxiety: Systematic Review and Meta-Analysis](https://mhealth.jmir.org/2026/1/e91108)
 
-- Source: `jmir_mhealth` · published `2026-11-18` · freshness `fresh`
-- Reading value: `53` · status: `scored`
+- Source: `jmir_mhealth` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e91108`
 
 Background: Health anxiety (HA), classified in the ) under illness anxiety disorder (IAD) or somatic symptom disorder, is an increasingly prevalent condition associated with substantial psychological and health care burdens. Digital mental health interventions (DMHIs) offer scalable and accessible approaches to care, with digital behavioral interventions (DBIs), particularly internet-delivered cognitive and behavioral therapies, among the most frequently studied. However, their effectiveness in reducing HA has not been comprehensively synthesized. Objective: This study aimed to systematically evaluate the effectiveness of DBIs for reducing HA in adults and to examine their effects on related psychological outcomes. Methods: This systematic review and meta-analysis followed the PRISMA 2020 statement and Cochrane guidance. PubMed, Embase, Web of Science, ScienceDirect, PsycINFO, and the Cochrane Library were searched from database inception to November 1, 2025. Eligible studies included randomized controlled trials (RCTs), quasi-experimental studies, and cohort studies involving adults with HA. HA severity was the primary outcome. Random-effects meta-analyses were restricted to RCTs. Methodological quality was appraised using Joanna Briggs Institute tools, risk of bias in RCTs using Risk of Bias 2 (RoB 2), and certainty of evidence using Grading of Recommendations Assessment, Development, and Evaluation (GRADE). Results: Sixteen studies involving 2581 participants were included, comprising 9 RCTs, 6 quasi-experimental studies, and 1 cohort study. Six RCTs involving 585 participants contributed to the primary meta-analysis. Digital interventions significantly reduced HA compared with control conditions (Hedges =−0.77, 95% CI −1.25 to –0.30; =.002), although between-study heterogeneity was substantial (²=86.7%). Leave-one-out analyses showed that this effect remained significant after exclusion of any individual trial. By contrast, pooled effects on illness-related attitudes, general anxiety, anxiety sensitivity, and depressive symptoms were not statistically significant and were characterized by substantial heterogeneity. Among the 9 RCTs, 4 were judged as having low overall risk of bias, 2 had some concerns, and 3 were at high risk. GRADE certainty was low for HA and very low for the secondary outcomes. Conclusions: Digital interventions show potential for reducing core health-anxiety symptoms, but confidence in the magnitude and generalizability of the effect is limited by substantial heterogeneity, risk-of-bias concerns, and low certainty of evidence. Evidence for broader psychological outcomes remains inconclusive. Adequately powered, well-reported RCTs using rigorous outcome assessment, appropriate active comparators, and longer follow-up are needed to confirm effectiveness and clarify which patients benefit most and under what delivery conditions. Trial Registration: PROSPERO CRD420251238746; https://www.crd.york.ac.uk/prospero/
 
 ### [Passive Monitoring for Detecting Hypomanic Symptoms in Bipolar Disorder Using Explainable Machine Learning: Longitudinal Observational Study](https://mhealth.jmir.org/2026/1/e105647)
 
-- Source: `jmir_mhealth` · published `2026-11-18` · freshness `fresh`
-- Reading value: `62` · status: `scored`
+- Source: `jmir_mhealth` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e105647`
 
 Background: When trying to intervene early to prevent manic episodes, clinicians are hindered by patients underreporting their symptoms as they are becoming hypomanic or manic (ie, emerging symptoms). Continuous passive monitoring using wearable technology offers a potential solution to address this problem by capturing behavioral signals that do not depend on self-awareness. However, its clinical usefulness requires validation before implementation. Objective: This study aimed to evaluate whether passively collected wearable data can detect hypomanic symptoms using an explainable machine learning framework. Methods: We applied explainable machine learning to densely sampled multimodal data from a 2-year observational study of digital monitoring in 178 patients with a diagnosis of bipolar disorder (mean follow-up 540 days; range 120-706 days). Data on activity and sleep were collected continuously using wearable technology. Self-reported data were collected daily on their mood, energy, and anxiety, and weekly using the Altman Self-Rating Mania Scale (ASRM). To identify robust digital markers of hypomanic symptoms, we analyzed 252 time- and frequency-domain features from 43 participants who experienced at least 1 ASRM-defined symptomatic interval. Results: Passively collected data achieved high accuracy, comparable with daily self-reported data in detecting symptomatic intervals (area under the receiver operating characteristic curve 0.91 vs 0.93, respectively). Combined daily passive wearable data features achieved higher sensitivity (92.0% vs 85.4%), balanced accuracy (0.90 vs 0.89), and stronger rule-out usefulness (negative predictive value 97.8% vs 96.1%) than self-report data, with daily sleep features alone driving most of this signal (area under the receiver operating characteristic curve 0.91, sensitivity 91.8%). The high classification performance using wearable data was explained by reductions in spectral entropy and flux across domains, reflecting a decreased complexity and variability in mood, activity, and sleep patterns, consistent with a shift toward pathologically stable states. Conclusions: Passive monitoring using wearable technology can detect hypomanic symptoms with high accuracy, supporting its potential as a clinically meaningful tool for continuous, objective monitoring in patients who underreport hypomanic symptoms. These findings are associative and concurrent in nature; they do not establish predictive validity. Prospective studies are needed to evaluate predictive validity for early detection of ASRM-defined symptomatic intervals.
 
 ### [Pfizer’s Immunology Strategy Expands to In Vivo Cell Therapy With Starna Deal](https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/)
 
-- Source: `medcity_news` · published `2026-11-18` · freshness `fresh`
-- Reading value: `48` · status: `scored`
+- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/`
 
 <p><a href="https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/"><img width="600" height="399" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-600x399.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-600x399.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-768x511.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-e1586442906298.jpg 700w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Pfizer gains global rights, excluding Greater China, to three in vivo CAR-T cell therapies from Starna Therapeutics in preclinical development for undisclosed autoimmune diseases. It’s the latest in a series of big pharma business deals involving in vivo cell therapy assets and platform technologies. </p> <p>The post <a href="https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/">Pfizer’s Immunology Strategy Expands to In Vivo Cell Therapy With Starna Deal</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Physical activity coaching and text messaging for adults with mobility limitations (ComeBACK): hybrid type 1 effectiveness implementation randomised controlled trial.](https://doi.org/10.1136/bmj-2026-101157)
 
-- Source: `bmj_abstracts` · published `2026-11-18` · freshness `fresh`
-- Reading value: `63` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43052007`
 
 <h4>Objective</h4>To evaluate the effectiveness of a physical activity coaching intervention compared with text messaging intervention and waitlist control in adults with mobility limitations.<h4>Design</h4>Three arm, pragmatic, superiority, hybrid type 1 effectiveness implementation randomised controlled trial.<h4>Setting</h4>Health services and general communities across five Australian states, 19 December 2018 to 7 March 2023.<h4>Participants</h4>512 community dwelling adults (≥18 years) who self-reported mobility limitations (difficulty or inability to walk 800 m, with or without a walking aid) but were still able to leave home without physical assistance from another person.<h4>Interventions</h4>Participants were randomly assigned in a 1:1:1 allocation ratio to: a six month, multicomponent intervention including fortnightly physiotherapist delivered telephone coaching (coaching group, n=172); a six month, multicomponent intervention including regular unidirectional text messages (texting group, n=171); and no intervention for six months, followed by the six month text messaging intervention (waitlist control group, n=169). Participants and physiotherapists were unmasked to group allocation.<h4>Main outcome measure</h4>The primary outcome was device measured mean daily steps at six months, analysed according to treatment allocation using all available data. Outcome assessors and data analysts were masked to group allocation.<h4>Results</h4>Participants' mean age was 69 years (standard deviation (SD) 10 years) and 76% (n=388/511) were women. More than half (n=263/508, 51%) of participants reported multiple long term conditions as the main reason for their mobility limitation. At six months, mean daily steps were 931 higher (95% confidence interval 409 to 1452 steps; P=0.001) in the coaching group (mean 7256 (SD 3736) steps) compared with waitlist group (6526 (3003) steps); and 571 steps higher (58 to 1084, P=0.03) compared with the texting group (6529 (3029) steps). Mean daily steps in the texting group were 359 higher (-91 to 810, P=0.12) compared with the waitlist group, but this was not statistically significant. The number of adverse events was similar between groups (11/172 (6%) in the coaching group<i>,</i> 7/171 (4%) in the texting group, and 13/169 (8%) in the waitlist group) and none were serious.<h4>Conclusion</h4>A person centred coaching intervention produced modest increases in physical activity and was more effective than a less intensive texting intervention or no intervention among adults with mobility limitations.<h4>Trial registration</h4>Australian New Zealand Clinical Trials Registry ACTRN12618001983291.
 
 ### [Teladoc Launches Employer Contribution Option for GLP-1s](https://medcitynews.com/2026/11/teladoc-launches-employer-contribution-option-for-glp-1s/)
 
-- Source: `medcity_news` · published `2026-11-18` · freshness `fresh`
-- Reading value: `36` · status: `scored`
+- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/11/teladoc-launches-employer-contribution-option-for-glp-1s/`
 
 <p><a href="https://medcitynews.com/2026/11/teladoc-launches-employer-contribution-option-for-glp-1s/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-1366327730-600x400.jpg" class="attachment-large size-large wp-post-image" alt="obesity glp-1s costs" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-1366327730-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-1366327730-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-1366327730.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Teladoc launched a new offering that allows employers to contribute toward the cost of GLP-1 medications.</p> <p>The post <a href="https://medcitynews.com/2026/11/teladoc-launches-employer-contribution-option-for-glp-1s/">Teladoc Launches Employer Contribution Option for GLP-1s</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
@@ -3520,22 +3520,6 @@ Many women struggle with eating disorders before and after childbirth, but they 
 
 Large language models (LLMs) are increasingly used for mental health support despite lacking mechanisms to safely govern evolving risk. Existing safety approaches primarily detect risk but rarely shape how models respond as conversational risk unfolds. We developed a portable, model-external safety governance architecture that combines contextual risk detection, reasoning-based verification, and protocol-guided response generation for multi-turn mental health interactions. Using synthetic conversations grounded in real-world mental health narratives, the architecture’s performance was assessed with GPT-5-chat and Qwen3.5-27B, increasing clinician-preferred escalation responses by 25.6–59.2 pp, while achieving high risk detection performance (specificity: 0.85 (95%CI: 0.78;0.91), sensitivity: 0.92 (95%CI: 0.89;0.95)). Performance remained stable across conversation length and across models (proprietary and open-source), with preliminary evidence showing that rapport and connection were preserved. These findings demonstrate that clinically-grounded governance can extend beyond risk detection to improve how LLMs manage evolving mental health risk, providing a framework for scalable safety governance.
 
-### [Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10](https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/)
-
-- Source: `hn_ai_health_signals` · published `2026-11-27` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/`
-
-Hacker News community signal; score 58.
-
-### [Show HN: I restored Palm's last device, and brought its OS to other platforms](https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/)
-
-- Source: `hn_ai_health_signals` · published `2026-11-27` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/`
-
-Hacker News community signal; score 80.
-
 ### [Singapore HSA approves Gene Solutions’ SPOT-MAS 10 IVD test](https://www.medicaldevice-network.com/news/gene-solutions-singapore-ivd-registration-spot-mas-10/)
 
 - Source: `medical_device_network` · published `2026-11-27` · freshness `fresh`
@@ -3600,6 +3584,14 @@ STAT staffers have put together a list of the stories we’re thankful for this 
 
 Integrated clinical and wastewater monitoring during the 2024–2025 outbreaks of measles in South Africa enabled high-resolution tracking of virus spread and evolution. Whole-genome amplicon sequencing of wastewater samples revealed shifts in genotype prevalence, detailed transmission links and previously unreported interprovincial spread.
 
+### [At YC Startup School, No One Cares About Anything](https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares)
+
+- Source: `hn_ai_health_signals` · published `2026-11-28` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares`
+
+Hacker News community signal; score 10.
+
 ### [Clinical AI agents require oversight beyond answer accuracy](https://www.nature.com/articles/s41746-026-03559-5)
 
 - Source: `npj_digital_medicine` · published `2026-11-28` · freshness `fresh`
@@ -3612,9 +3604,9 @@ Clinical AI agents can carry tasks across steps. This changes the safety problem
 
 - Source: `hn_ai_health_signals` · published `2026-11-28` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://malspark.com/blog/malicious-gguf-models-hugging-face/`
+- Event: `updated` · identity: `url:https://malspark.com/blog/malicious-gguf-models-hugging-face/`
 
-Hacker News community signal; score 13.
+Hacker News community signal; score 217.
 
 ---
 

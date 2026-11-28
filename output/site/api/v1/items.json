@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T12:59:33+00:00",
-  "as_of": "2026-11-28",
-  "count": 23,
+  "generated_at": "2026-11-28T20:55:27+00:00",
+  "as_of": "2026-11-29",
+  "count": 22,
   "items": [
     {
       "id": "event:sanofi-insmed-2026-11-23",
@@ -800,93 +800,6 @@
         "why": "新批用途把这款药扩展到另一类患者，此前批准的晚期联用方案有独立适用范围。",
         "topic": "approval",
         "stage_label": "FDA 已批准"
-      }
-    },
-    {
-      "id": "event:2026-11-18-uk-boltz-series-a",
-      "title": "Bessemer 宣布领投 Boltz 1.1 亿美元 A 轮",
-      "original_title": "Boltz: building towards programmable molecular design",
-      "summary": "Bessemer Venture Partners宣布领投伦敦AI药物设计公司Boltz的1.1亿美元A轮。",
-      "url": "https://www.bvp.com/news/boltz-building-towards-programmable-molecular-design",
-      "source": "Bessemer Venture Partners",
-      "source_type": "企业披露",
-      "published_at": "2026-11-18",
-      "topics": [],
-      "event_type": "announced",
-      "provenance": {
-        "evidence_urls": [
-          "https://www.bvp.com/news/boltz-building-towards-programmable-molecular-design"
-        ]
-      },
-      "sections": [
-        "industry"
-      ],
-      "categories": {
-        "industry": [
-          "business"
-        ]
-      },
-      "research_stages": [],
-      "recommendation_reasons": {
-        "industry": "这轮投资将资源投向面向药物设计的工具和商业产品，为观察开源模型能否转化为企业付费提供线索。"
-      },
-      "reading_value_score": 91,
-      "editorial": {
-        "status": "scored",
-        "score": 91,
-        "selected": true,
-        "source_tier": "T2",
-        "threshold": 76,
-        "audiences": [
-          "industry"
-        ],
-        "reviews": [
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 9,
-              "novelty": 9,
-              "evidence": 9,
-              "relevance": 9,
-              "usefulness": 8
-            },
-            "total": 90,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "这轮投资将资源投向面向药物设计的工具和商业产品，为观察开源模型能否转化为企业付费提供线索。",
-            "support": "we’re leading their $110M Series A"
-          },
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 9,
-              "novelty": 9,
-              "evidence": 9,
-              "relevance": 10,
-              "usefulness": 8
-            },
-            "total": 93,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "这轮投资将资源投向面向药物设计的工具和商业产品，为观察开源模型能否转化为企业付费提供线索。",
-            "support": "we’re leading their $110M Series A"
-          }
-        ],
-        "reason": "这轮投资将资源投向面向药物设计的工具和商业产品，为观察开源模型能否转化为企业付费提供线索。",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa"
-      },
-      "reader_event": {
-        "id": "2026-11-18-uk-boltz-series-a",
-        "lane": "medical",
-        "region": "英国／美国",
-        "event_date": "2026-11-18",
-        "stage": "announced",
-        "why": "这轮投资将资源投向面向药物设计的工具和商业产品，为观察开源模型能否转化为企业付费提供线索。",
-        "topic": "business",
-        "stage_label": "已宣布"
       }
     },
     {
