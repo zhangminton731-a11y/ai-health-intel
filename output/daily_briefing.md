@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-11-29
 
-> Daily status: **complete_with_warning** · sources 26/26 · items 449
+> Daily status: **complete_with_warning** · sources 26/26 · items 450
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -142,7 +142,7 @@ Clinical large language models (LLMs) are commonly scaled by increasing model si
 
 No items.
 
-## Archive · 433
+## Archive · 434
 
 ### [Noninvasive imaging could replace finger pricks for people with diabetes](https://news.mit.edu/2025/noninvasive-imaging-could-replace-finger-pricks-diabetes-1203)
 
@@ -2172,7 +2172,7 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 - Source: `nature_biomedical_engineering` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01843-z`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01843-z`
 
 No summary supplied by the source.
 
@@ -3588,9 +3588,9 @@ Integrated clinical and wastewater monitoring during the 2024–2025 outbreaks o
 
 - Source: `hn_ai_health_signals` · published `2026-11-28` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares`
+- Event: `updated` · identity: `url:https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares`
 
-Hacker News community signal; score 10.
+Hacker News community signal; score 76.
 
 ### [Clinical AI agents require oversight beyond answer accuracy](https://www.nature.com/articles/s41746-026-03559-5)
 
@@ -3606,7 +3606,15 @@ Clinical AI agents can carry tasks across steps. This changes the safety problem
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://malspark.com/blog/malicious-gguf-models-hugging-face/`
 
-Hacker News community signal; score 217.
+Hacker News community signal; score 262.
+
+### [Show HN: Pippin – Message your agents from any device](https://pippin.chat/)
+
+- Source: `hn_ai_health_signals` · published `2026-11-28` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://pippin.chat/`
+
+Hacker News community signal; score 21.
 
 ---
 
