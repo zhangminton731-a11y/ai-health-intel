@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-11-29
 
-> Daily status: **complete_with_warning** · sources 26/26 · items 450
+> Daily status: **complete_with_warning** · sources 26/26 · items 449
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -142,7 +142,7 @@ Clinical large language models (LLMs) are commonly scaled by increasing model si
 
 No items.
 
-## Archive · 434
+## Archive · 433
 
 ### [Noninvasive imaging could replace finger pricks for people with diabetes](https://news.mit.edu/2025/noninvasive-imaging-could-replace-finger-pricks-diabetes-1203)
 
@@ -3176,14 +3176,6 @@ Myocardial injury with non-obstructive coronary arteries (MINOCA), formerly know
 
 <p>Under the partnership, Paradromics' initial focus will be on advancing speech and communication applications for its brain-computer interface (BCI).</p> <p>The post <a href="https://www.medicaldevice-network.com/news/paradromics-advances-bci-capabilities-with-nvidia-pair-up/">Paradromics advances BCI capabilities with NVIDIA pair-up</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
-### [Potential of multimedia-supported informed consent in clinical practice: a systematic review](https://www.nature.com/articles/s41746-026-03460-1)
-
-- Source: `npj_digital_medicine` · published `2026-11-25` · freshness `fresh`
-- Reading value: `54` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03460-1`
-
-Providing targeted, quality-assured patient information is essential for informed and autonomous decision-making but remains resource-intensive when delivered face-to-face. Multimedia-supported informed consent may enhance patient understanding and satisfaction while reducing physician time by complementing, rather than replacing, direct interaction. Our PRISMA-based systematic review, aiming to enable clinicians to implement and evaluate such a supplement, identified 907 articles of which 110 reports from OECD countries were included, including 62 randomized controlled trials. Among studies assessing the outcomes of interest, 71% reported improved patient understanding with multimedia tools compared to standard consent, 41% reported increased patient satisfaction (none reported decreases), and 91% found reduced or unchanged patient anxiety. In synthesis, to the extent possible despite substantial heterogeneity, findings suggest benefits and potential efficiency gains, and we were able to derive recommendations. However, considerable methodological variability and limitations affecting internal validity highlight the need for high-quality head-to-head comparative studies to draw more robust conclusions.
-
 ### [Preconception antidepressant use in fathers and risk of metabolic disorders in offspring: Danish population based cohort study.](https://doi.org/10.1136/bmj-2026-101239)
 
 - Source: `bmj_abstracts` · published `2026-11-25` · freshness `fresh`
@@ -3584,14 +3576,6 @@ STAT staffers have put together a list of the stories we’re thankful for this 
 
 Integrated clinical and wastewater monitoring during the 2024–2025 outbreaks of measles in South Africa enabled high-resolution tracking of virus spread and evolution. Whole-genome amplicon sequencing of wastewater samples revealed shifts in genotype prevalence, detailed transmission links and previously unreported interprovincial spread.
 
-### [At YC Startup School, No One Cares About Anything](https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares)
-
-- Source: `hn_ai_health_signals` · published `2026-11-28` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares`
-
-Hacker News community signal; score 76.
-
 ### [Clinical AI agents require oversight beyond answer accuracy](https://www.nature.com/articles/s41746-026-03559-5)
 
 - Source: `npj_digital_medicine` · published `2026-11-28` · freshness `fresh`
@@ -3606,15 +3590,23 @@ Clinical AI agents can carry tasks across steps. This changes the safety problem
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://malspark.com/blog/malicious-gguf-models-hugging-face/`
 
-Hacker News community signal; score 262.
+Hacker News community signal; score 311.
 
 ### [Show HN: Pippin – Message your agents from any device](https://pippin.chat/)
 
 - Source: `hn_ai_health_signals` · published `2026-11-28` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://pippin.chat/`
+- Event: `updated` · identity: `url:https://pippin.chat/`
 
-Hacker News community signal; score 21.
+Hacker News community signal; score 44.
+
+### [RD-Embed: unified representations of rare-disease knowledge from clinical records](https://www.nature.com/articles/s41746-026-03496-3)
+
+- Source: `npj_digital_medicine` · published `2026-11-29` · freshness `fresh`
+- Reading value: `63` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03496-3`
+
+Rare diseases often present with incomplete, evolving symptoms and signs scattered across clinical notes and coded records, making diagnosis and gene discovery difficult even when genomic data are available. Existing approaches either depend on curated phenotype profiles or use general biomedical language models that are not aligned to rare-disease knowledge, limiting performance in early or ambiguous clinical presentations. Here, we show that RD-Embed – a three-stage representation framework that builds a base space that preserves domain knowledge, aligns clinical text and SNOMED-derived signals, and refines relationships with graph-based learning – enables robust rare-disease retrieval from heterogeneous clinical records. Across ten rare-disease datasets, RD-Embed attains up to &gt;50% top-ten diagnostic retrieval using combined text and phenotype features, compared with ~30% on average for other embedding models and similarly sized large language models. On an EHR stress test, clinical alignment substantially improves text-based retrieval compared with ontology-only representations, supporting use in routine EHR data. We suggest that RD‑Embed is a lightweight model that can be incorporated into existing hospital systems to support rare‑disease identification and diagnosis, as well as gene prioritization.
 
 ---
 
