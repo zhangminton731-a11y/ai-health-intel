@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T13:24:23+00:00",
-  "as_of": "2026-11-29",
-  "count": 22,
+  "generated_at": "2026-11-30T02:43:15+00:00",
+  "as_of": "2026-11-30",
+  "count": 20,
   "items": [
     {
       "id": "event:sanofi-insmed-2026-11-23",
@@ -356,96 +356,6 @@
       }
     },
     {
-      "id": "event:2026-11-19-us-msd-isomorphic-research",
-      "title": "默沙东与 Isomorphic Labs 达成药物设计合作",
-      "original_title": "Merck and Isomorphic Labs Enter Strategic Research Collaboration",
-      "summary": "默沙东与Isomorphic Labs宣布围绕一个未公开的肿瘤靶点合作发现小分子候选药，Isomorphic将获得首付款，并可获得里程碑付款与分级销售版税。",
-      "url": "https://s2.q4cdn.com/584635680/files/doc_news/Merck-and-Isomorphic-Labs-Enter-Strategic-Research-Collaboration-2026.pdf",
-      "source": "Merck",
-      "source_type": "企业披露",
-      "published_at": "2026-11-19",
-      "topics": [
-        "research"
-      ],
-      "event_type": "signed",
-      "provenance": {
-        "evidence_urls": [
-          "https://s2.q4cdn.com/584635680/files/doc_news/Merck-and-Isomorphic-Labs-Enter-Strategic-Research-Collaboration-2026.pdf",
-          "https://www.isomorphiclabs.com/articles/isomorphic-labs-enters-into-a-research-collaboration-with-msd"
-        ]
-      },
-      "sections": [
-        "industry"
-      ],
-      "categories": {
-        "industry": [
-          "business"
-        ]
-      },
-      "research_stages": [],
-      "recommendation_reasons": {
-        "industry": "默沙东提供专有数据，并负责后续开发、生产和商业化，这份分工说明药企在合作中购买的是上游设计能力。"
-      },
-      "reading_value_score": 94,
-      "editorial": {
-        "status": "scored",
-        "score": 94,
-        "selected": true,
-        "source_tier": "T2",
-        "threshold": 76,
-        "audiences": [
-          "industry"
-        ],
-        "reviews": [
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 9,
-              "novelty": 9,
-              "evidence": 10,
-              "relevance": 10,
-              "usefulness": 9
-            },
-            "total": 95,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "默沙东提供专有数据，并负责后续开发、生产和商业化，这份分工说明药企在合作中购买的是上游设计能力。",
-            "support": "Isomorphic Labs will receive an upfront payment from Merck"
-          },
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 9,
-              "novelty": 9,
-              "evidence": 9,
-              "relevance": 10,
-              "usefulness": 9
-            },
-            "total": 93,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "默沙东提供专有数据，并负责后续开发、生产和商业化，这份分工说明药企在合作中购买的是上游设计能力。",
-            "support": "Isomorphic Labs will receive an upfront payment from Merck"
-          }
-        ],
-        "reason": "默沙东提供专有数据，并负责后续开发、生产和商业化，这份分工说明药企在合作中购买的是上游设计能力。",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa"
-      },
-      "reader_event": {
-        "id": "2026-11-19-us-msd-isomorphic-research",
-        "lane": "medical",
-        "region": "美国／英国",
-        "event_date": "2026-11-19",
-        "stage": "signed",
-        "why": "默沙东提供专有数据，并负责后续开发、生产和商业化，这份分工说明药企在合作中购买的是上游设计能力。",
-        "topic": "research",
-        "stage_label": "已签约"
-      }
-    },
-    {
       "id": "event:2026-11-20-us-cms-maha-elevate-awards",
       "title": "美国 HHS 宣布资助 15 家机构试验慢病防治，共 4,700 万美元",
       "original_title": "HHS Announces $47 Million in MAHA ELEVATE Awards to 15 Organizations to Test Chronic Disease Prevention Approaches in Medicare",
@@ -621,95 +531,6 @@
         "why": "本轮申报将划定医疗机构按厂牌填报需求量的范围，企业之后还需看具体采购公告。",
         "topic": "policy",
         "stage_label": "信息申报"
-      }
-    },
-    {
-      "id": "event:2026-11-19-cn-innogen-arcera",
-      "title": "银诺签约拓展 GLP-1 海外市场，首付款 1,500 万美元",
-      "original_title": "內幕消息 與 ARCERA LIFE SCIENCES LTD 訂立許可協議",
-      "summary": "银诺医药与Arcera签署初始期15年的独家许可，授权后者在非洲、拉美、中东和东欧部分市场推进其GLP-1药物注册和商业化，约定不可退还首付款1500万美元。",
-      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900513_c.pdf",
-      "source": "银诺医药 港交所公告",
-      "source_type": "企业披露",
-      "published_at": "2026-11-19",
-      "topics": [],
-      "event_type": "signed",
-      "provenance": {
-        "evidence_urls": [
-          "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900513_c.pdf",
-          "https://innogenpharm.com/en/news/4567890?from=news",
-          "https://www.globenewswire.com/de/news-release/2026/11/19/3406360/0/en/arcera-life-sciences-and-innogen-pharmaceuticals-sign-exclusive-licensing-agreement-to-expand-access-to-cardiometabolic-care-across-international-markets.html"
-        ]
-      },
-      "sections": [
-        "industry"
-      ],
-      "categories": {
-        "industry": [
-          "business"
-        ]
-      },
-      "research_stages": [],
-      "recommendation_reasons": {
-        "industry": "交易将中国原研药的海外商业渠道扩展到这些地区，最高3800万美元的首付款及近期里程碑包含该首付，超过10亿美元的潜在总值取决于条件款及销售表现。"
-      },
-      "reading_value_score": 92,
-      "editorial": {
-        "status": "scored",
-        "score": 92,
-        "selected": true,
-        "source_tier": "T2",
-        "threshold": 76,
-        "audiences": [
-          "industry"
-        ],
-        "reviews": [
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 9,
-              "novelty": 9,
-              "evidence": 10,
-              "relevance": 9,
-              "usefulness": 9
-            },
-            "total": 92,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "交易将中国原研药的海外商业渠道扩展到这些地区，最高3800万美元的首付款及近期里程碑包含该首付，超过10亿美元的潜在总值取决于条件款及销售表现。",
-            "support": "包括1,500萬美元的不可退還首付款"
-          },
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 9,
-              "novelty": 9,
-              "evidence": 10,
-              "relevance": 9,
-              "usefulness": 9
-            },
-            "total": 92,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "交易将中国原研药的海外商业渠道扩展到这些地区，最高3800万美元的首付款及近期里程碑包含该首付，超过10亿美元的潜在总值取决于条件款及销售表现。",
-            "support": "包括1,500萬美元的不可退還首付款"
-          }
-        ],
-        "reason": "交易将中国原研药的海外商业渠道扩展到这些地区，最高3800万美元的首付款及近期里程碑包含该首付，超过10亿美元的潜在总值取决于条件款及销售表现。",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa"
-      },
-      "reader_event": {
-        "id": "2026-11-19-cn-innogen-arcera",
-        "lane": "medical",
-        "region": "中国／阿联酋",
-        "event_date": "2026-11-19",
-        "stage": "signed",
-        "why": "交易将中国原研药的海外商业渠道扩展到这些地区，最高3800万美元的首付款及近期里程碑包含该首付，超过10亿美元的潜在总值取决于条件款及销售表现。",
-        "topic": "business",
-        "stage_label": "已签约"
       }
     },
     {
