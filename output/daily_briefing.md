@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-11-30
 
-> Daily status: **complete_with_warning** · sources 26/26 · items 447
+> Daily status: **complete_with_warning** · sources 26/26 · items 449
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -8,7 +8,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 No items.
 
-## Scan · 13
+## Scan · 12
 
 ### [Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.](https://doi.org/10.1016/s0140-6736(26)01483-2)
 
@@ -25,14 +25,6 @@ No items.
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04530-3`
 
 The silicon microelectrode ‘Utah’ array has enabled people with paralysis to control computer cursors, operate prosthetic limbs and communicate using high-performance brain–computer interfaces. However, reports so far have typically been limited to one or two individuals, with no systematic assessment of array longevity, decoding accuracy and day-to-day stability. Here we present a comprehensive 20-year evaluation of neural data from the BrainGate clinical trials, spanning 2,289 recording sessions, 20 arrays and 14 participants. On average, arrays successfully recorded neural spiking waveforms on 35.6% of electrodes, with a modest 7 percentage point decline over the recording period (up to 7.3 years). Using a ‘decoding signal-to-noise ratio’ (dSNR) metric, we found that 11 of 14 arrays provided meaningful movement decoding throughout participation (median dSNR &gt;1), with three achieving &gt;70% accuracy compared with able-bodied mouse control. We also found that dSNR increased approximately logarithmically with the number of electrodes, providing a pathway for scaling performance. While longevity exceeded previous nonhuman primate studies, achieving peak performance consistently may require further improvements. Utah arrays recorded stable spiking activity for up to 7.3 years, with modest signal decline on average and sustained movement decoding in the majority of arrays analyzed, demonstrating the long-term feasibility of intracortical brain–computer interfaces.
-
-### [STAT+: Pharmalittle: We’re reading about Sanofi buying Insmed, Roche touting its breast cancer pill, and more](https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `77` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss`
-
-Sanofi is buying the biotech Insmed for $41 billion, the largest biopharma acquisition in years and one that will give the French firm two new approved drugs
 
 ### [FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9)
 
@@ -118,7 +110,7 @@ Clinical large language models (LLMs) are commonly scaled by increasing model si
 
 No items.
 
-## Archive · 434
+## Archive · 437
 
 ### [Noninvasive imaging could replace finger pricks for people with diabetes](https://news.mit.edu/2025/noninvasive-imaging-could-replace-finger-pricks-diabetes-1203)
 
@@ -792,14 +784,6 @@ The U.S. Food and Drug Administration today released final guidance establishing
 
 <h4>Objective</h4>To assess the added value of acetic acid chromoendoscopy (AAC) for the detection of dysplasia and oesophageal adenocarcinoma during Barrett's oesophagus surveillance endoscopies.<h4>Design</h4>Prospective, open label, stepped wedge cluster, randomised trial.<h4>Setting</h4>18 Dutch community hospitals.<h4>Participants</h4>Patients undergoing surveillance for Barrett's oesophagus were eligible, excluding those with known or previously treated dysplasia.<h4>Interventions</h4>Hospitals randomly shifted from surveillance without AAC (control) to AAC (intervention), with endoscopists trained before implementation. Targeted biopsies were obtained if lesions were present; random four quadrant biopsies were conducted.<h4>Main outcome measures</h4>The primary endpoint was the neoplasia detection rate, defined as the percentage of participants with low grade dysplasia, high grade dysplasia, and oesophageal adenocarcinoma in any biopsy, confirmed by an experienced gastrointestinal pathologist. The secondary endpoint was the neoplasia detection rate in targeted biopsies.<h4>Results</h4>2267 participants were included, of whom 1438 (63%) were allocated to surveillance without AAC and 829 (37%) to surveillance with AAC; AAC was applied in 679 (82%) allocated participants. Overall, neoplasia was diagnosed in 163 (7.2%) participants (111 (4.9%) low grade dysplasia, 30 (1.3%) high grade dysplasia, and 22 (1.0%) oesophageal adenocarcinoma). AAC use did not increase the neoplasia detection rate (7.4% (50/679) with AAC versus 7.1% (113/1588) without AAC; odds ratio 0.97, 95% confidence interval 0.65 to 1.44; adjusted for calendar time and Barrett's oesophagus length). Suspected lesions were detected in 95 (14.0%) participants receiving AAC versus 101 (6.4%) without AAC (P<0.001), but the targeted neoplasia detection rate was not higher (2.1% (14/679) versus 1.8% (29/1588); odds ratio 1.05, 0.49 to 2.24).<h4>Conclusions</h4>Use of AAC did not improve detection of neoplasia in patients with Barrett's oesophagus undergoing endoscopic surveillance in routine clinical practice.<h4>Trial registration</h4>www.onderzoekmetmensen.nl; NL-OMON25059 (prospective registration; 4 Dec 2019).
 
-### [Developers bring incredible new app experiences to iPhone Duo](https://www.apple.com/newsroom/2026/10/developers-bring-incredible-new-app-experiences-to-iphone-duo/)
-
-- Source: `apple_newsroom` · published `2026-10-22` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/10/developers-bring-incredible-new-app-experiences-to-iphone-duo/`
-
-Starting this Friday, iPhone Duo users can discover amazing apps and games optimized for the first foldable iPhone.
-
 ### [FDA Launches New Program to Advance Neuroscience Medical Product Development](http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development)
 
 - Source: `fda_press` · published `2026-10-22` · freshness `stale`
@@ -807,14 +791,6 @@ Starting this Friday, iPhone Duo users can discover amazing apps and games optim
 - Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
 
 FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
-
-### [Formula 1® United States Grand Prix™ streams live on Apple TV this weekend](https://www.apple.com/newsroom/2026/10/formula-1-united-states-grand-prix-streams-live-on-apple-tv-this-weekend/)
-
-- Source: `apple_newsroom` · published `2026-10-22` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/10/formula-1-united-states-grand-prix-streams-live-on-apple-tv-this-weekend/`
-
-Formula 1® returns to the U.S. this weekend with the United States Grand Prix™, streaming in the U.S. exclusively on Apple TV.
 
 ### [Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P)](https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p)
 
@@ -1071,14 +1047,6 @@ Irritable bowel syndrome, chronic constipation, and functional diarrhoea are dis
 - Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
 
 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
-
-### [List of centrally authorised products with safety-related changes to the product information](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx)
-
-- Source: `ema_guidance` · published `2026-10-30` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx`
-
-List of centrally authorised products with safety-related changes to the product information
 
 ### [Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage, Final Rule (CMS 3409-F)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-organ-procurement-organizations-conditions-coverage-revisions-conditions)
 
@@ -2120,14 +2088,6 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 <h4>Importance</h4>Obesity is one of the most difficult challenges of the modern era, affecting more than 1 billion people worldwide. Nearly half of US adults and 1 in 5 US children meet the medical definition of having obesity, with major consequences for cardiometabolic, kidney, hepatic, pulmonary, musculoskeletal, reproductive, oncologic, and mental health. Obesity also carries social and economic harms through stigma, discrimination, and bias.<h4>Observations</h4>Drivers of the obesity epidemic include changes in food production and consumption accompanied by social, economic, and technological shifts that reduce food preparation, disrupt sleep, and decrease physical activity. The burden of these changes is not equally distributed, with higher obesity prevalence among socioeconomically disadvantaged populations. Current prevention measures include nutrition standards, food and menu labeling, school meal policies, sugar-sweetened beverage taxes, community-based lifestyle programs, and public assistance efforts. The impact of these approaches has been inadequate. Contemporary clinical management recognizes obesity as a chronic disease characterized by genetic, biological, and behavioral susceptibilities. Access, affordability, tolerability, and the chronicity of use remain major challenges for all available obesity management strategies, including new glucagon-like peptide-1 receptor agonist therapies. Potential solutions require a coordinated, multisector response and include efforts to prevent obesity at the societal level, improve care of individuals with obesity, and strengthen research and innovation. Priority areas include improving the food and physical activity environment; strengthening communication and education; strengthening childhood obesity prevention; addressing health inequities; reducing stigma and bias; modernizing obesity care delivery; expanding access to lifestyle, healthy food, medication, and surgical interventions; and supporting long-term treatment adherence and maintenance. Proposed actions include new government policies on food production, labeling, marketing, and school nutrition; modernization of drug evaluation; payment reform to support comprehensive obesity treatment; development of multidisciplinary care models; incentives to promote cross-sector partnerships; and research to advance personalized prevention and treatment strategies.<h4>Conclusions and relevance</h4>The emergence of effective obesity management medications offers a significant opportunity to curb the prevalence of obesity. However, no single intervention will be enough. Sustained improvement will require addressing the underlying structural and environmental drivers of obesity, along with person-centered, multilevel strategies that simultaneously improve prevention, reduce stigma, and expand equitable access to evidence-based treatment. Coordinated action across government, health care systems, clinicians, payers, industry, schools, communities, and researchers will be essential to achieving long-term improvement.
 
-### [Abridge Announcements during HLTH Emphasize Growing Healthcare Trend](https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/)
-
-- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/`
-
-<p><a href="https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/"><img width="600" height="337" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-600x337.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-600x337.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962-768x432.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1273886962.jpg 788w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>News emerging during the annual HLTH conference, including ones from Abridge, reflects the growing use of AI in clinical practice, emphasizing the need to bring clinical information into the workflows providers already use.</p> <p>The post <a href="https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/">Abridge Announcements during HLTH Emphasize Growing Healthcare Trend</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
 ### [Designer mucin-responsive nanomedicine for enhanced solid tumour penetration and therapy](https://www.nature.com/articles/s41551-026-01843-z)
 
 - Source: `nature_biomedical_engineering` · published `2026-11-18` · freshness `stale`
@@ -2152,14 +2112,6 @@ No summary supplied by the source.
 
 FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
-### [Hone Health Secures $228M for Longevity Platform](https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/)
-
-- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/`
-
-<p><a href="https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg" class="attachment-large size-large wp-post-image" alt="money growth fundraise" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Hone Health&#8217;s funding includes $28 million in equity as Series A financing, as well as $200 million in growth financing from General Catalyst&#8217;s Customer Value Fund. </p> <p>The post <a href="https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/">Hone Health Secures $228M for Longevity Platform</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
 - Source: `apple_newsroom` · published `2026-11-18` · freshness `stale`
@@ -2183,14 +2135,6 @@ Background: Health anxiety (HA), classified in the ) under illness anxiety disor
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e105647`
 
 Background: When trying to intervene early to prevent manic episodes, clinicians are hindered by patients underreporting their symptoms as they are becoming hypomanic or manic (ie, emerging symptoms). Continuous passive monitoring using wearable technology offers a potential solution to address this problem by capturing behavioral signals that do not depend on self-awareness. However, its clinical usefulness requires validation before implementation. Objective: This study aimed to evaluate whether passively collected wearable data can detect hypomanic symptoms using an explainable machine learning framework. Methods: We applied explainable machine learning to densely sampled multimodal data from a 2-year observational study of digital monitoring in 178 patients with a diagnosis of bipolar disorder (mean follow-up 540 days; range 120-706 days). Data on activity and sleep were collected continuously using wearable technology. Self-reported data were collected daily on their mood, energy, and anxiety, and weekly using the Altman Self-Rating Mania Scale (ASRM). To identify robust digital markers of hypomanic symptoms, we analyzed 252 time- and frequency-domain features from 43 participants who experienced at least 1 ASRM-defined symptomatic interval. Results: Passively collected data achieved high accuracy, comparable with daily self-reported data in detecting symptomatic intervals (area under the receiver operating characteristic curve 0.91 vs 0.93, respectively). Combined daily passive wearable data features achieved higher sensitivity (92.0% vs 85.4%), balanced accuracy (0.90 vs 0.89), and stronger rule-out usefulness (negative predictive value 97.8% vs 96.1%) than self-report data, with daily sleep features alone driving most of this signal (area under the receiver operating characteristic curve 0.91, sensitivity 91.8%). The high classification performance using wearable data was explained by reductions in spectral entropy and flux across domains, reflecting a decreased complexity and variability in mood, activity, and sleep patterns, consistent with a shift toward pathologically stable states. Conclusions: Passive monitoring using wearable technology can detect hypomanic symptoms with high accuracy, supporting its potential as a clinically meaningful tool for continuous, objective monitoring in patients who underreport hypomanic symptoms. These findings are associative and concurrent in nature; they do not establish predictive validity. Prospective studies are needed to evaluate predictive validity for early detection of ASRM-defined symptomatic intervals.
-
-### [Pfizer’s Immunology Strategy Expands to In Vivo Cell Therapy With Starna Deal](https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/)
-
-- Source: `medcity_news` · published `2026-11-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/`
-
-<p><a href="https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/"><img width="600" height="399" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-600x399.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-600x399.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-768x511.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2020/04/GettyImages-655297240-e1586442906298.jpg 700w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Pfizer gains global rights, excluding Greater China, to three in vivo CAR-T cell therapies from Starna Therapeutics in preclinical development for undisclosed autoimmune diseases. It’s the latest in a series of big pharma business deals involving in vivo cell therapy assets and platform technologies. </p> <p>The post <a href="https://medcitynews.com/2026/11/pfizer-immunology-inflammation-starna-in-vivo-car-t-cell-therapy-autoimmune-disease-pfe/">Pfizer’s Immunology Strategy Expands to In Vivo Cell Therapy With Starna Deal</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Physical activity coaching and text messaging for adults with mobility limitations (ComeBACK): hybrid type 1 effectiveness implementation randomised controlled trial.](https://doi.org/10.1136/bmj-2026-101157)
 
@@ -2320,14 +2264,6 @@ Background: Mobile health (mHealth) apps for menstrual cycle and fertility track
 
 <h4>Background</h4>The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa.<h4>Methods</h4>This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (intervention group) or no SMV (control group). All study villages received national standard malaria control interventions. In the intervention group, residents who were aged 5 months and older, willing to comply with trial procedures, and could provide written informed consent (from parents or guardians for children aged <18 years plus assent for children aged 12-17 years) were eligible for vaccination. The intervention was delivered as three monthly doses of 5 μg (participants aged <15 years) or 10 μg (participants aged ≥15 years) R21 plus 50 μg of Matrix-M. The primary outcome was malaria prevalence at peak transmission, defined as the proportion of participants with Plasmodium falciparum infection assessed by quantitative PCR. This trial is registered with ClinicalTrials.gov (NCT06578572) and the Pan-African Clinical Trials Registry (PACTR202404544467702), and is ongoing.<h4>Findings</h4>The intervention was delivered between May 30, and Aug 21, 2024. A cross-sectional survey to estimate the primary endpoint was conducted between Nov 18 and Dec 6, 2024. The population available for vaccination varied across the three rounds. In The Gambia, among 4311 total residents in intervention villages, 2565 (59·5%) received three vaccine doses; in Burkina Faso, among 6235 total residents in intervention villages, 4072 (65·3%) received three vaccine doses. SMV with R21 reduced the odds of malaria infection by 70% (adjusted odds ratio 0·30 [95% CI 0·20-0·44]; p<0·0001) in The Gambia and by 25% (0·75 [95% CI 0·58-0·98]; p=0·036) in Burkina Faso. In The Gambia, prevalence decreased across all age groups, whereas in Burkina Faso the largest effect was observed in children younger than 5 years. The vaccine was safe and well tolerated. 651 adverse events were reported in 581 (13·5%) vaccine recipients in The Gambia, and 795 adverse events were reported in 705 (11·3%) vaccine recipients in Burkina Faso. Among 69 serious adverse events reported overall, only one was considered related to vaccination (febrile convulsions in a female participant aged 8 years after the second dose in The Gambia).<h4>Interpretation</h4>SMV with R21 reduced malaria prevalence in both settings. It could become an additional strategy for malaria control in endemic areas of seasonal transmission. In low-to-moderate transmission settings, the vaccine could accelerate progress towards elimination; in high-transmission areas it could further reduce the malaria burden.<h4>Funding</h4>UK Medical Research Council and the UK Foreign, Commonwealth & Development Office.
 
-### [Small businesses, big results: How teams scale with AI](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories/)
-
-- Source: `fitbit_google_blog` · published `2026-11-19` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2096x1182px_4_1.max-600x600.format-webp.webp">See how four small businesses use Google Workspace with Gemini to cut busywork, save thousands, and grow on their own terms.
-
 ### [Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.](https://doi.org/10.1016/s0140-6736(26)01485-6)
 
 - Source: `lancet_abstracts` · published `2026-11-19` · freshness `stale`
@@ -2359,14 +2295,6 @@ The $2.6 trillion blue economy is creating startup opportunities in maritime aut
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e95742/`
 
 Transparency, explainability, and interpretability are ubiquitous in the health AI literature, yet are used inconsistently and often interchangeably. This viewpoint does not attempt to define the 3 terms. It asks a prior, meta-level question: what kind of claim do we make when we call a system transparent, explainable, or interpretable? I argue that the 3 terms pick out 3 different kinds of claim. A transparency claim is structural: it concerns what can be inspected about a system. An explainability claim is relational: it concerns whether understanding is successfully conveyed to a specified class of observer. An interpretability claim is functional: it concerns whether a bounded human agent can, in principle, rederive the system’s output by following its procedure. I use the framing example of a clinical decision support system that uses machine learning to identify patients at risk of deterioration. I develop each claim type through competing technical accounts, consider salient objections to each, and defend the taxonomy against them. I close by drawing out what the taxonomy implies for the design, evaluation, reporting, and regulation of health AI, and for physician autonomy at the point of care. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/4a75a6347e9e5cf5947db6107d1707d7" />
-
-### [What’s Next For Recruiting, Job Hunting And HR? More AI, Of Course](https://news.crunchbase.com/venture/data-recruiting-job-hunting-hr-ai-startups-mercor/)
-
-- Source: `crunchbase_news_feed` · published `2026-11-19` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.crunchbase.com/venture/data-recruiting-job-hunting-hr-ai-startups-mercor/`
-
-So far this year, venture backers have poured close to $4 billion into an assortment of global companies focused on recruiting, finding jobs and streamlining processes associated with HR and payroll management, Crunchbase data shows. Not surprisingly, the vast majority are also incorporating a heavy dose of AI.
 
 ### [When GLP-1 Costs Mask the Value of Care Management](https://medcitynews.com/2026/11/when-glp-1-costs-mask-the-value-of-care-management/)
 
@@ -2463,14 +2391,6 @@ Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Progra
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/idr-gateway-now-available`
 
 IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway improves functionality, security, and efficiency of the Federal IDR process On November 13, 2026, the Department of Health and Human Services, the Department of Labor, and the Department of the Treasury (the Departments) launched the Independent Dispute Resolution (IDR) Gateway, a new platform for group health plans, health insurance issuers, providers, facilities, and providers of air ambulance services (collectively referred to as “parties”) and their representatives to manage disputes under the Federal IDR process. The IDR Gateway provides a secure, centralized system that streamlines the dispute lifecycle, allowing users to submit, track, and manage payment disputes from start to finish. Managing Disputes Throughout the IDR Lifecycle The IDR Gateway is a single platform for managing payment disputes from start to finish. In the IDR Gateway, parties and their representatives can start a dispute using the “Notice of IDR Initiation” feature, respond to certified IDR entity selections by completing the “IDR Entity Selection Response” and “IDR Entity Reselection Response” feature, and submit payment offers by completing the “Notice of Offer” feature. IDR Gateway users can also view reports and access dispute records for all open and some closed disputes associated with their organization. Moreover, the IDR Gateway allows parties and their representatives to track disputes by phase and identify critical upcoming dispute deadlines. Tools available to IDR Gateway users include: IDR Gateway Dashboard: The IDR Gateway Dashboard is available to users who have joined an organization. It provides a visual snapshot of disputes associated with an organization by displaying color-coded information on dispute phases for open disputes. Phases can help organizations determine the current status or next actions on a dispute. Each color-coded section displays the total number of disputes in the IDR Entity Selection, IDR Entity Eligibility Review, Offer Submission, and IDR Entity Offer Review phases of the Federal IDR process. Search: The search function allows IDR Gateway users who have joined an organization to find disputes using dispute numbers or keywords. This function also provides filters to narrow search results by date range, dispute status or phase, or disputes with selection or offers due. Reports: Users who have joined an organization can view and filter a wide range of data associated with the organization’s disputes by generating specific reports to better monitor and analyze IDR processes and outcomes. Specifically, users can generate detailed reports of: open and closed disputes; open dispute line items; closed dispute line items; resubmission requested line items; disputes with selection due; and disputes with offers due. Notifications: System notifications provide important updates or actions related to a user’s account or disputes. Users can view a summary of recent system notifications, as well as manage, archive, filter, and review notifications by specific notification types (active, by dispute, by user, by organization, and archived). New tools and features that further enhance disputing party access and experience – such as the IDR Registry – will be added in the future on a rolling basis. Enhanced Security The IDR Gateway provides important new security features to protect the integrity of the Federal IDR process. Specifically, the IDR Gateway includes new identity verification processes and protocols that permit only U.S.-based users to access the Federal IDR process. All IDR Gateway users must verify their identity with an approved credential service provider during the account creation process. Individuals who do not verify their identity cannot access the IDR Gateway, helping to prevent fraud and unauthorized access. In addition to identity verification, the IDR Gateway will require users to agree to terms and conditions for responsible and secure usage of the IDR Gateway. The agreements signed by users include notice that unauthorized users may be subject to criminal prosecution, administrative actions or other adverse actions as needed. The Future of Web Forms Outside the IDR Gateway The IDR Gateway is replacing the single-use web forms that parties currently use to manage disputes. For a limited period, parties may continue to submit web forms without signing in to the IDR Gateway. The web forms will no longer be available outside the IDR Gateway after January 15, 2027 (with the exception of the “Notice of IDR Initiation – Resubmission” web form, which will remain available until that functionality is ended as finalized in the Federal IDR Operations final rule.) ### CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
-
-### [J&J to install first Ottava robot in US hospital](https://www.medtechdive.com/news/jj-to-install-first-ottava-robot-in-us-hospital/875343/)
-
-- Source: `medtech_dive_primary` · published `2026-11-20` · freshness `fresh`
-- Reading value: `53` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medtechdive.com/news/jj-to-install-first-ottava-robot-in-us-hospital/875343/`
-
-Johnson & Johnson said Thursday the first hospital to commercially install and use its Ottava robotic surgery system will be Memorial Hermann-Texas Medical Center. Tim Schmid, J&J’s worldwide chairman for medtech, said in a statement that the milestone is a significant step toward the company’s ambition to lead in surgical robotics. The Houston-based hospital will be the first in the U.S. to use Ottava as part of J&J’s early access commercial program.
 
 ### [Longevity and the Biomarkers of Healthy Aging](https://ouraring.wpengine.com/longevity-and-healthy-aging/)
 
@@ -2796,7 +2716,7 @@ Traditional preimplantation genetic testing for in vitro fertilization (IVF) req
 
 - Source: `medcity_news` · published `2026-11-24` · freshness `fresh`
 - Reading value: `36` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/11/houston-methodists-rural-remote-monitoring-expansion-shows-why-workflow-is-critical/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/houston-methodists-rural-remote-monitoring-expansion-shows-why-workflow-is-critical/`
 
 <p><a href="https://medcitynews.com/2026/11/houston-methodists-rural-remote-monitoring-expansion-shows-why-workflow-is-critical/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1288995955-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1288995955-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1288995955-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1288995955.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>New technology, for example, remote monitoring, has potential to improve patient care and expand access. A carefully thought-out program, such as Houston Methodist&#8217;s remote monitoring expansion to rural Kansas hospitals, means those new technologies are supported by the structure and staffing needed to make a difference.</p> <p>The post <a href="https://medcitynews.com/2026/11/houston-methodists-rural-remote-monitoring-expansion-shows-why-workflow-is-critical/">Houston Methodist’s Rural Remote Monitoring Expansion Shows Why Workflow is Critical</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -2840,14 +2760,6 @@ Traditional preimplantation genetic testing for in vitro fertilization (IVF) req
 
 <figure><div><img src="https://imgproxy.divecdn.com/oJCixz9dvLad9k78nsdzalCm9M0nSD-qrieQQ_YTJ4o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yVENQMktQLmpwZw==.webp"/></div></figure><p>The cardiovascular unit grew by double digits in the company&rsquo;s fiscal second quarter, supported by its cardiac ablation solutions portfolio.</p>
 
-### [Menopause hormone therapy med popularity increases 141% compared to previous years](https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `45` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/?utm_campaign=rss`
-
-In June 2026, 4.9M menopause hormone therapy medications were dispensed to cisgender women in the U.S. between the ages of 40 and 74.
-
 ### [MiniMed targets competition with upcoming diabetes devices](https://www.medtechdive.com/news/minimed-targets-competition-with-upcoming-diabetes-devices/875637/)
 
 - Source: `medtech_dive_primary` · published `2026-11-24` · freshness `fresh`
@@ -2855,14 +2767,6 @@ In June 2026, 4.9M menopause hormone therapy medications were dispensed to cisge
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/minimed-targets-competition-with-upcoming-diabetes-devices/875637/`
 
 <figure><div><img src="https://imgproxy.divecdn.com/Khd3zSA5bafPUm1E7YyWd3pLxLD1Br3_ULin8BVmrdA/g:nowe:0:171/c:852:481/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NaW5pTWVkX0ZpdF8yLmpwZw==.webp"/></div></figure><p>CEO Que Dallara said the company aims to give people a reason to switch with the launch of MiniMed&rsquo;s first insulin patch pump.</p>
-
-### [Opinion: Why medical students should keep going to class](https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `17` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss`
-
-“Attending lectures in person has become … the most powerful way I take care of my mental health,” medical student Brian Zhang writes.
 
 ### [Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.25614)
 
@@ -2887,14 +2791,6 @@ In June 2026, 4.9M menopause hormone therapy medications were dispensed to cisge
 - Event: `seen` · identity: `pmid:43071964`
 
 <h4>Background</h4>Reducing racial mortality disparities remains a central goal of U.S. health policy, and progress varies by cause of death.<h4>Objective</h4>To quantify cause-specific contributions to changes in excess mortality rate (EMR) among Black versus White populations.<h4>Design</h4>Cross-sectional temporal analyses.<h4>Setting</h4>Mortality data.<h4>Participants</h4>Non-Hispanic Black and non-Hispanic White decedents stratified by sex and age at death (<20, <65, or ≥65 years).<h4>Measurements</h4>EMRs among Black versus White populations in 1993 and 2023 for all-cause and 24 causes of death, calculated as differences in age-standardized mortality rates, and changes in EMRs, calculated by subtracting the 2023 EMR from the 1993 EMR with cause-specific contribution to all-cause EMR reduction, expressed as a percentage.<h4>Results</h4>In 2023, all-cause EMR for Black versus White persons decreased by 56% (288.5 deaths per 100 000 person-years) for males and by 68% (175.8 deaths per 100 000 person-years) for females compared with 1993. Among males, reductions were predominantly driven by cancer (38.2% [95% CI, 36.4% to 40.0%]), HIV (17.5% [CI, 17.0% to 18.1%]), and heart disease (12.3% [CI, 10.2% to 14.4%]); among females, primary drivers were heart disease (31.9% [CI, 29.8% to 34.0%]), cancer (13.0% [CI, 11.3% to 14.8%]), and HIV (7.9% [CI, 7.5% to 8.3%]). Further gains were limited by lower progress or worsening disparities in maternal death; nephritis and accidents and adverse effects in both sexes; and homicide and legal intervention, diabetes, hypertension without heart disease, and cerebrovascular diseases (≥65 years) in males. Over time, cancer fell from the leading contributor to sixth among males and from second to fifth among females, whereas HIV declined from fourth or fifth to tenth in both sexes as contributors to the Black-White mortality gap.<h4>Limitation</h4>The analysis compared 1993 and 2023, although peak EMR years varied by cause of death, and alternative periods could yield different cause-specific contributions.<h4>Conclusion</h4>Reductions in EMR among Black versus White populations were driven by improvements in mortality from major causes. Shifting drivers of the racial mortality gap highlight priorities for further progress.<h4>Primary funding source</h4>American Cancer Society and Research Ireland.
-
-### [Publisher Correction: Generational gains in cognitive capacity and dementia incidence rates in Western countries](https://www.nature.com/articles/s41591-026-04824-6)
-
-- Source: `nature_medicine` · published `2026-11-24` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04824-6`
-
-No summary supplied by the source.
 
 ### [Screening for Prostate Cancer : A Systematic Review and Meta-analysis.](https://doi.org/10.7326/annals-26-02921)
 
@@ -2936,38 +2832,6 @@ Background: The Military Health System mandates medical documentation at all ech
 
 Startup naming tends to be a cyclical endeavor. For a few years, founders might be enamoured of silly monikers, made-up words, and creative misspellings. Then the pendulum swings, and startups defer to simple names that describe what they actually do. So where are we now? Probably somewhere in the middle. Per a Crunchbase analysis of [&#8230;]
 
-### [STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026](https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `22` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss`
-
-In this edition of STAT Health Tech: Alaskan hospitals using AI to improve stroke care, a look ahead at RSNA 2026, and peptides go mainstream.
-
-### [STAT+: In a rare move, the FDA cites two drugmakers for failing to report clinical trial results to a database](https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `63` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss`
-
-For the first time in more than a year, the FDA sent notices to companies for failing to report required clinical trial information.
-
-### [STAT+: RFK Jr. spills his calendar into public, but leaves much to the imagination](https://www.statnews.com/2026/11/24/rfk-jr-calendar-hhs-records-rollout/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `36` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/24/rfk-jr-calendar-hhs-records-rollout/?utm_campaign=rss`
-
-A partially redacted calendar showing health secretary Robert F. Kennedy Jr.’s activities was made public on Tuesday.
-
-### [STAT+: Roche’s potential breast cancer blockbuster drug wins second FDA nod](https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-24` · freshness `fresh`
-- Reading value: `68` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss`
-
-Roche's breast cancer pill has picked up its second FDA clearance in a week, this time in early-stage breast cancer for use after surgery.
-
 ### [Urgent Care’s Expanding Role in Identifying Mental Health Crises](https://medcitynews.com/2026/11/urgent-cares-expanding-role-in-identifying-mental-health-crises/)
 
 - Source: `medcity_news` · published `2026-11-24` · freshness `fresh`
@@ -2996,7 +2860,7 @@ Roche's breast cancer pill has picked up its second FDA clearance in a week, thi
 
 - Source: `medcity_news` · published `2026-11-24` · freshness `fresh`
 - Reading value: `22` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/11/what-one-womens-health-advocate-is-watching-after-the-midterms/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/what-one-womens-health-advocate-is-watching-after-the-midterms/`
 
 <p><a href="https://medcitynews.com/2026/11/what-one-womens-health-advocate-is-watching-after-the-midterms/"><img width="600" height="399" src="https://medcitynews.com/wp-content/uploads/sites/7/2019/01/GettyImages-987995888-600x399.jpg" class="attachment-large size-large wp-post-image" alt="women&#039;s health healthcare" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2019/01/GettyImages-987995888-600x399.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2019/01/GettyImages-987995888-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2019/01/GettyImages-987995888.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>A women’s health advocate sees opportunities for bipartisan progress in the new Congress, particularly around maternal health, breast cancer and menopause.</p> <p>The post <a href="https://medcitynews.com/2026/11/what-one-womens-health-advocate-is-watching-after-the-midterms/">What One Women’s Health Advocate Is Watching After the Midterms</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3016,14 +2880,6 @@ Roche's breast cancer pill has picked up its second FDA clearance in a week, thi
 
 In a phase 3 study, children with obesity lost significantly more weight with semaglutide than with placebo, with more than one third achieving a body mass index below the threshold for obesity.
 
-### [A systematic review and meta analysis of extended reality interventions for chronic respiratory conditions](https://www.nature.com/articles/s41746-026-03494-5)
-
-- Source: `npj_digital_medicine` · published `2026-11-25` · freshness `fresh`
-- Reading value: `55` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03494-5`
-
-Extended reality (XR) is increasingly used in rehabilitation but its effectiveness in chronic respiratory conditions remains unclear. We conducted a systematic review and meta-analysis of experimental studies comparing XR-based interventions with usual care or alternatives. Searches were performed from inception to March 2025 and risk of bias was assessed by two independent reviewers. Fifteen experimental studies were included. XR-based interventions significantly improved 6-min walk distance (mean difference [MD] = 29.90 meters), forced vital capacity (MD = 0.37 liters), reduced dyspnea (standardized mean difference [SMD] = −0.61), anxiety (SMD = −2.08), and depression (SMD = −1.10), and improved quality of life (SMD = −1.87). No significant effects were observed for forced expiratory volume in one second percent predicted or fatigue. Subgroup analyses showed stronger effects in chronic obstructive pulmonary disease and with comprehensive XR programs. Exercise-based XR improved quality of life only, while activities of daily living simulations improved forced expiratory volume in one second percent predicted, and nature-based interventions showed no significant benefit. Heterogeneity was substantial, but sensitivity analyses confirmed robustness of primary outcomes. XR-based rehabilitation may improve exercise capacity, symptoms, and quality of life, but larger multicenter trials are required to confirm long-term effectiveness and cost-effectiveness.
-
 ### [Advances in the management of myasthenia gravis.](https://doi.org/10.1136/bmj-2026-085090)
 
 - Source: `bmj_abstracts` · published `2026-11-25` · freshness `fresh`
@@ -3039,14 +2895,6 @@ Myasthenia gravis is an autoimmune disorder of the neuromuscular junction charac
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04822-8`
 
 No summary supplied by the source.
-
-### [Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment](https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-25` · freshness `fresh`
-- Reading value: `50` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss`
-
-New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. biomedical workforce.
 
 ### [Functional Preferences for Health-Promoting New Media Among Rural Residents: Cross-Sectional Discrete Choice Experiment](https://mhealth.jmir.org/2026/1/e91168)
 
@@ -3068,7 +2916,7 @@ Background: Health-promoting new media can extend access to health information a
 
 - Source: `medcity_news` · published `2026-11-25` · freshness `fresh`
 - Reading value: `22` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/11/healthcares-real-inflation-problem-isnt-on-the-price-tag/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/healthcares-real-inflation-problem-isnt-on-the-price-tag/`
 
 <p><a href="https://medcitynews.com/2026/11/healthcares-real-inflation-problem-isnt-on-the-price-tag/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/03/GettyImages-517685620-600x450.jpg" class="attachment-large size-large wp-post-image" alt="money uncertainty" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/03/GettyImages-517685620-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/03/GettyImages-517685620-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/03/GettyImages-517685620.jpg 683w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>More and more health systems are making exactly the kind of investment the industry is urging, and not seeing the results they’re hoping for. </p> <p>The post <a href="https://medcitynews.com/2026/11/healthcares-real-inflation-problem-isnt-on-the-price-tag/">Healthcare&#8217;s Real Inflation Problem Isn&#8217;t on the Price Tag</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3079,14 +2927,6 @@ Background: Health-promoting new media can extend access to health information a
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/insulet-names-todd-trapp-as-cfo/875711/`
 
 <figure><div><img src="https://imgproxy.divecdn.com/bKyPPPQw2392XYGvmrvgPkvo0mD115NMdjA__pU5yp4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JbnN1bGV0X09tbmlwb2RfNV9kZXhjb21fc29jY2VyLmpwZw==.webp"/></div></figure><p>Insulet is changing CFOs 14 months after appointing Flavia Pease to the role.</p>
-
-### [Later-born generations have better memory and lose it more slowly](https://www.nature.com/articles/s41591-026-04758-z)
-
-- Source: `nature_medicine` · published `2026-11-25` · freshness `fresh`
-- Reading value: `49` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04758-z`
-
-Dementia risk at any age has been falling for decades. An analysis of ~219,000 people followed for up to 30 years shows that newer generations start old age with a larger cognitive capacity that declines more slowly than that of previous generations, and this combined advantage is large enough to account for the fall in dementia incidence.
 
 ### [Lifestyle and Clinical Factors Associated With Cardiometabolic Multimorbidity Among Adults in Beijing: Cross-Sectional Bayesian Network Analysis](https://medinform.jmir.org/2026/1/e91167)
 
@@ -3100,25 +2940,9 @@ Background: Cardiometabolic multimorbidity (CMM), defined as the co-occurrence o
 
 - Source: `medtech_dive_primary` · published `2026-11-25` · freshness `fresh`
 - Reading value: `49` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medtechdive.com/news/medtech-earnings-surgery-slowdown-takes-a-toll/875737/`
+- Event: `updated` · identity: `url:https://www.medtechdive.com/news/medtech-earnings-surgery-slowdown-takes-a-toll/875737/`
 
-<figure><div><img src="https://imgproxy.divecdn.com/JroMTiEO1J3X0W6sE138eLmgWx8i_zGjfigjLKYeNeU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTcwMTc2NjYxLmpwZw==.webp"/></div></figure><p>Lower surgical volumes weighed on results for some top medical device makers in the latest quarter, but not all companies saw an impact. MedTech Dive&rsquo;s coverage roundup breaks it down.</p>
-
-### [Medtronic reports 4.5% YoY profit rise in Q2 yet maintains prior FY27 outlook](https://www.medicaldevice-network.com/news/medtronic-reports-4-yoy-profit-rise-in-q2-yet-maintains-prior-fy27-outlook/)
-
-- Source: `medical_device_network` · published `2026-11-25` · freshness `fresh`
-- Reading value: `36` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/medtronic-reports-4-yoy-profit-rise-in-q2-yet-maintains-prior-fy27-outlook/`
-
-<p>While reporting a 4.5% YoY profit rise in Q2 of FY27, Medtronic’s stock fell by around the same percentage, with its maintained full-year outlook a likely contributor.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/medtronic-reports-4-yoy-profit-rise-in-q2-yet-maintains-prior-fy27-outlook/">Medtronic reports 4.5% YoY profit rise in Q2 yet maintains prior FY27 outlook</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
-### [Multimodal AI for bacterial vs viral upper respiratory tract infection multicentre development and internal validation](https://www.nature.com/articles/s41746-026-03492-7)
-
-- Source: `npj_digital_medicine` · published `2026-11-25` · freshness `fresh`
-- Reading value: `59` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03492-7`
-
-Distinguishing Group A streptococcus (GAS) pharyngitis from viral upper respiratory tract infections (URTIs) is critical for appropriate antibiotic use but remains difficult on symptoms alone. We developed and internally validated a multimodal artificial intelligence (AI) model fusing pharyngeal images (Swin Transformer) with clinical metadata via gradient boosting decision trees, using 6666 visits and 119,988 images from 44 facilities collected March 2023–August 2025. For discriminating GAS from non-GAS (influenza A/B, COVID-19), the fusion model achieved area under the curve (AUC) 0.917 (95% confidence interval 0.907–0.926), outperforming image-only (0.902), metadata-only (0.871) and proxy Centor/McIsaac scores. At a pre-specified high-specificity threshold (≥0.90) sensitivity was 0.761; simulations indicated antibiotic-prescription reductions of 23–56% across GAS prevalences of 5–20%. External validation and prospective evaluation are needed.
+<figure><div><img src="https://imgproxy.divecdn.com/6Tl9xYnA3nofH5sOsqVCz89Rl2KorJfwz614h7hHtYg/g:nowe:0:204/c:2000:1129/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTcwMTc2NjYxLmpwZw==.webp"/></div></figure><p>Lower surgical volumes weighed on results for some top medical device makers in the latest quarter, but not all companies saw an impact. MedTech Dive&rsquo;s coverage roundup breaks it down.</p>
 
 ### [Myocardial injury with non-obstructive coronary arteries: diagnostic pathways and stratified treatment.](https://doi.org/10.1016/s0140-6736(26)01640-5)
 
@@ -3127,22 +2951,6 @@ Distinguishing Group A streptococcus (GAS) pharyngitis from viral upper respirat
 - Event: `seen` · identity: `pmid:43085372`
 
 Myocardial injury with non-obstructive coronary arteries (MINOCA), formerly known as myocardial infarction with non-obstructive coronary arteries, challenges the long-standing assumption that myocardial infarction is synonymous with obstructive coronary artery disease. Rather than a paradox, MINOCA reflects the limitations of angiography-centred paradigms and the complexity of contemporary cardiovascular pathophysiology. Consistent with this updated definition, this Review approaches MINOCA as a working diagnosis that encompasses diverse mechanisms, including plaque disruption, coronary vasomotor dysfunction, microvascular disease, and non-coronary conditions. We propose a pragmatic, mechanism-oriented framework for selecting and sequencing complementary investigations, highlighting how intracoronary imaging, cardiac magnetic resonance, and coronary functional testing can be integrated according to the clinical scenario to refine diagnosis, while balancing diagnostic yield with procedural risk and resource availability. We discuss the implications for management, emphasising that treatment should be guided by underlying pathophysiology rather than a uniform approach derived from obstructive myocardial infarction. Emerging evidence supports the implementation of a stratified therapy to improve patient-centred outcomes. Finally, we discuss research priorities for improving mechanism-specific diagnosis and treatment, arguing that MINOCA represents both a conceptual advance and a transitional step toward a mechanism-based taxonomy of myocardial injury and infarction.
-
-### [Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach](https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-11-25` · freshness `fresh`
-- Reading value: `33` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss`
-
-“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. Kinch.
-
-### [Paradromics advances BCI capabilities with NVIDIA pair-up](https://www.medicaldevice-network.com/news/paradromics-advances-bci-capabilities-with-nvidia-pair-up/)
-
-- Source: `medical_device_network` · published `2026-11-25` · freshness `fresh`
-- Reading value: `31` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/paradromics-advances-bci-capabilities-with-nvidia-pair-up/`
-
-<p>Under the partnership, Paradromics' initial focus will be on advancing speech and communication applications for its brain-computer interface (BCI).</p> <p>The post <a href="https://www.medicaldevice-network.com/news/paradromics-advances-bci-capabilities-with-nvidia-pair-up/">Paradromics advances BCI capabilities with NVIDIA pair-up</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Preconception antidepressant use in fathers and risk of metabolic disorders in offspring: Danish population based cohort study.](https://doi.org/10.1136/bmj-2026-101239)
 
@@ -3159,14 +2967,6 @@ Myocardial injury with non-obstructive coronary arteries (MINOCA), formerly know
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/11/25/health-news-rfk-jr-weighs-in-on-plan-to-detonate-toxic-material-in-iowa/?utm_campaign=rss`
 
 This morning, the Army plans to detonate a cache of “dangerously degraded” toxic material in Iowa, with experts warning of dangerous health consequences:
-
-### [Sequential framework for predicting postoperative recurrence and antiseizure-medication withdrawal risk in mesial temporal lobe epilepsy](https://www.nature.com/articles/s41746-026-03502-8)
-
-- Source: `npj_digital_medicine` · published `2026-11-25` · freshness `fresh`
-- Reading value: `65` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03502-8`
-
-Mesial temporal lobe epilepsy (mTLE) is a common drug-resistant epilepsy. Temporal lobe resection is the most effective treatment, but postoperative recurrence and antiseizure medication (ASM) withdrawal remain major clinical challenges. Existing prediction tools are limited by endpoint specificity, restricted external validation, and lack of integration into sequential postoperative management pathways. We developed a sequential modelling strategy in mTLE, spanning recurrence prediction to ASM withdrawal risk stratification. In phase 1, postoperative recurrence models were developed and validated using 52 preoperative multimodal features in 1278 patients across cohorts 1–4 (three retrospective, one prospective). Five top-ranked models achieved AUCs of 0.926–0.932 (internal) and 0.830–0.931 (three external sets), with a three-tier (low/intermediate/high) risk stratification. In phase 2, ASM withdrawal recurrence models were developed and validated in 679 seizure-free, phase 1 low/intermediate-risk patients eligible for withdrawal across cohorts 5–8 (three retrospective, one prospective). Five top-ranked models achieved AUCs of 0.897–0.902 (internal) and 0.789–0.933 (three external sets), with risk stratification for individualized withdrawal estimation. Models showed good calibration, net clinical benefit, and SHAP-based interpretability. A research-based risk-estimation web tool was developed to support potential clinical translation. This promising modelling strategy integrates population-level risk stratification with individualized prediction, providing preliminary postoperative guidance: high-recurrence-risk patients may not be ideal for early ASM withdrawal despite seizure freedom, while low-risk patients may be considered for earlier withdrawal evaluation. Given the primarily retrospective design and relatively small phase 2 prospective cohort, further prospective external validation and clinical-impact studies are required before routine implementation.
 
 ### [STAT+: FDA approves Cogent’s drug for rare stomach cancer](https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss)
 
@@ -3343,14 +3143,6 @@ Background: HIV cure research has advanced since the first reported cure case in
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/11/26/primary-care-appointment-times-doctor-shortage/?utm_campaign=rss`
 
 Boston is supposed to be the medical capital of America. Yet many don’t have primary care access, hurting their ability to get treatments, screenings, and medical advice.
-
-### [Thermo Fisher receives expanded clearance for multiple myeloma assay](https://www.medicaldevice-network.com/news/thermo-fisher-fda-clearance-exent-assay/)
-
-- Source: `medical_device_network` · published `2026-11-26` · freshness `fresh`
-- Reading value: `47` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/thermo-fisher-fda-clearance-exent-assay/`
-
-<p>The US Food and Drug Administration (FDA) has cleared an expanded intended use for Thermo Fisher Scientific's EXENT Analyser with EXENT Immunoglobulin Isotypes (GAM) Assay.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/thermo-fisher-fda-clearance-exent-assay/">Thermo Fisher receives expanded clearance for multiple myeloma assay</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Wearables and Machine Learning Use for Activity of Daily Life and Fall Management in Older Adults: Systematic Review](https://ai.jmir.org/2026/1/e93640/)
 
@@ -3556,23 +3348,23 @@ Clinical AI agents can carry tasks across steps. This changes the safety problem
 
 - Source: `medcity_news` · published `2026-11-29` · freshness `fresh`
 - Reading value: `23` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/`
 
-<p><a href="https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/"><img width="600" height="488" src="https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314-600x488.jpg" class="attachment-large size-large wp-post-image" alt="funding money raise" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314-600x488.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314-300x244.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314.jpg 655w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Health tech companies made several major funding announcements in November. Here is a list of some of the biggest funding rounds.</p> <p>The post <a href="https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/">4 Notable Health Tech Funding Announcements in November</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/"><img width="600" height="488" src="https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314-600x488.jpg" class="attachment-large size-large wp-post-image" alt="funding money raise" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314-600x488.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314-300x244.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-610690314.jpg 655w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Health tech companies made several major funding announcements in November. Here is a list of some of the biggest funding rounds.</p> <p>The post <a href="https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/">4 Notable Health Tech Funding Announcements in November</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Age Is More Than a Number — And Blood Vessels May Prove It](https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/)
 
 - Source: `medcity_news` · published `2026-11-29` · freshness `fresh`
 - Reading value: `13` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/`
 
-<p><a href="https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/"><img width="788" height="443" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood.jpg" class="attachment-large size-large wp-post-image" alt="A 3D medical illustration of vascular constriction with white arrows indicating reduced and impeded blood flow. 3d rendering medical illustrastion." style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood.jpg 788w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood-768x432.jpg 768w" sizes="(max-width: 788px) 100vw, 788px" /></a></p><p>Vascular health is a valuable source of information about how well our patients&#8217; organ systems are functioning, and we can do our part as clinicians to know the signs.</p> <p>The post <a href="https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/">Age Is More Than a Number — And Blood Vessels May Prove It</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/"><img width="788" height="443" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood.jpg" class="attachment-large size-large wp-post-image" alt="A 3D medical illustration of vascular constriction with white arrows indicating reduced and impeded blood flow. 3d rendering medical illustrastion." style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood.jpg 788w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/brain-blood-768x432.jpg 768w" sizes="auto, (max-width: 788px) 100vw, 788px" /></a></p><p>Vascular health is a valuable source of information about how well our patients&#8217; organ systems are functioning, and we can do our part as clinicians to know the signs.</p> <p>The post <a href="https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/">Age Is More Than a Number — And Blood Vessels May Prove It</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Do We Have a Choice But to Ensure the Success of VBC? Part 2](https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/)
 
 - Source: `medcity_news` · published `2026-11-29` · freshness `fresh`
 - Reading value: `14` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/`
 
 <p><a href="https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/"><img width="591" height="447" src="https://medcitynews.com/wp-content/uploads/sites/7/2016/07/value-based-care-e1520889493759.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" /></a></p><p>Part 2 of this series delves into the perspectives of healthcare organizations that are invested in the success of value-based care, be they health systems or companies that work with primary care, health plans and hospitals.</p> <p>The post <a href="https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/">Do We Have a Choice But to Ensure the Success of VBC? Part 2</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3584,13 +3376,237 @@ Clinical AI agents can carry tasks across steps. This changes the safety problem
 
 Rare diseases often present with incomplete, evolving symptoms and signs scattered across clinical notes and coded records, making diagnosis and gene discovery difficult even when genomic data are available. Existing approaches either depend on curated phenotype profiles or use general biomedical language models that are not aligned to rare-disease knowledge, limiting performance in early or ambiguous clinical presentations. Here, we show that RD-Embed – a three-stage representation framework that builds a base space that preserves domain knowledge, aligns clinical text and SNOMED-derived signals, and refines relationships with graph-based learning – enables robust rare-disease retrieval from heterogeneous clinical records. Across ten rare-disease datasets, RD-Embed attains up to &gt;50% top-ten diagnostic retrieval using combined text and phenotype features, compared with ~30% on average for other embedding models and similarly sized large language models. On an EHR stress test, clinical alignment substantially improves text-based retrieval compared with ontology-only representations, supporting use in routine EHR data. We suggest that RD‑Embed is a lightweight model that can be incorporated into existing hospital systems to support rare‑disease identification and diagnosis, as well as gene prioritization.
 
+### [A Venture Investor On What It Takes For AI To Earn More Enterprise Spending](https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/)
+
+- Source: `crunchbase_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `20` · status: `scored`
+- Event: `new` · identity: `url:https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/`
+
+When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona’s report “Harnessing Enterprise Value – The [&#8230;]
+
+### [A workflow-oriented vision–language model with explicit diagnostic reasoning for breast ultrasound decision support](https://www.nature.com/articles/s41746-026-03514-4)
+
+- Source: `npj_digital_medicine` · published `2026-11-30` · freshness `fresh`
+- Reading value: `55` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03514-4`
+
+Accurate and consistent breast ultrasound interpretation remains challenging because diagnostic assessment is influenced by radiologist experience and interobserver variability. We propose Breast Ultrasound Chain-of-Thought Diagnosis (BUS-CoTD), a workflow-oriented vision–language framework for breast lesion diagnosis, in which lesion localization and lesion-guided report generation provide explicit intermediate evidence for diagnostic reasoning. Using five public breast ultrasound datasets and a private dataset, BUS-CoTD outperformed general-purpose closed-source models and conventionally trained open-source LVLMs across diagnostic-related tasks. On the external BUSI dataset, BUS-CoTD achieved balanced accuracy of 0.832, F1 score of 0.773, sensitivity of 0.776, and specificity of 0.889 for benign/malignant classification. In a retrospective reader study involving nine radiologists, AI assistance was associated with higher diagnostic performance, greater reader concordance, and fewer BI-RADS 4 A/4B assignments, particularly among junior and primary readers. These findings support BUS-CoTD as a promising retrospective proof-of-concept for structured breast ultrasound decision support, with potential value for improving transparency and supporting less-experienced readers.
+
+### [Apple partnerships expand access to news content in Siri AI responses](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)
+
+- Source: `apple_newsroom` · published `2026-11-30` · freshness `fresh`
+- Reading value: `18` · status: `scored`
+- Event: `new` · identity: `url:https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/`
+
+Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.
+
+### [Apple unveils all-new (RED) collection of products](https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/)
+
+- Source: `apple_newsroom` · published `2026-11-30` · freshness `fresh`
+- Reading value: `10` · status: `scored`
+- Event: `new` · identity: `url:https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/`
+
+To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.
+
+### [Ask HN: What software and hardware are you sing for self hosted LLM rigs?](https://news.ycombinator.com/item?id=50695664)
+
+- Source: `hn_ai_health_signals` · published `2026-11-30` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://news.ycombinator.com/item?id=50695664`
+
+Hacker News community signal; score 32.
+
+### [Estonia's top court overturns decision to allow mobile device voting in election](https://news.err.ee/1610208910/estonia-s-top-court-overturns-decision-to-allow-mobile-device-voting-in-2027-election)
+
+- Source: `hn_ai_health_signals` · published `2026-11-30` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://news.err.ee/1610208910/estonia-s-top-court-overturns-decision-to-allow-mobile-device-voting-in-2027-election`
+
+Hacker News community signal; score 8.
+
+### [FDA grants EUA for Roche’s cobas liat lesion panel](https://www.medicaldevice-network.com/news/fda-eua-roches-cobas-liat-lesion-panel/)
+
+- Source: `medical_device_network` · published `2026-11-30` · freshness `fresh`
+- Reading value: `50` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/fda-eua-roches-cobas-liat-lesion-panel/`
+
+<p>Roche has secured emergency use authorisation (EUA) from the US Food and Drug Administration (FDA) for its cobas liat Lesion panel.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/fda-eua-roches-cobas-liat-lesion-panel/">FDA grants EUA for Roche’s cobas liat lesion panel</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Health outcomes of adults using wearable stethoscope after acute asthma exacerbation: a randomized controlled trial](https://www.nature.com/articles/s41746-026-03310-0)
+
+- Source: `npj_digital_medicine` · published `2026-11-30` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03310-0`
+
+Wearable stethoscopes (WS) provide measurable acoustic biomarkers that potentially support asthma self-management, but such clinical application remains unevaluated. This study assessed the effectiveness of a WS on health outcomes and quality of life (QoL) of adults following rescue therapy for acute asthma exacerbations in ten public primary care clinics. The study was registered in Clinicaltrials.com (ID: NCT06377345, 04/08/2024, https://clinicaltrials.gov/study/NCT06377345). A randomised controlled trial was conducted on 161 Asian adults: those in the intervention group received the WS which recorded their breath sounds and respiratory rate; the usual care (control) group was managed without WS. Their asthma control and health outcomes were assessed using GINA scores, frequencies of rescue therapy, emergency visits, hospitalisations, and QoL (EQ-5D-5L and AQLQ scores) at week 4 and 12 post-enrolment. Their median age was 51 years, predominantly from minority groups in Singapore (Malays and Indians) and females (56.5%). Both groups demonstrated improvements in asthma control, health outcomes and QoL scores without statistically significant differences between them at the two time-points.
+
+### [Health Systems Are Facing Legal Challenges In Training AI Models](https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/)
+
+- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/`
+
+<p><a href="https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"><img width="600" height="257" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-600x257.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-600x257.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-300x129.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-768x329.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013.jpg 903w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities.</p> <p>The post <a href="https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/">Health Systems Are Facing Legal Challenges In Training AI Models</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
+
+- Source: `hn_ai_health_signals` · published `2026-11-30` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://weights-as-code.pages.dev/`
+
+Hacker News community signal; score 205.
+
+### [Imagine360 CEO: Alternative Health Plans Can Bend the Cost Curve by Addressing Unit Costs](https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/)
+
+- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
+- Reading value: `16` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/`
+
+<p><a href="https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/"><img width="1024" height="551" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-1024x551.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-1024x551.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-300x162.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-768x414.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-1536x827.png 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM.png 1842w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview with MedCity News Reporter Marissa Plescia, Imagine360 CEO Jeff Bak talked about the company&#8217;s advisory service to help self-insured employers with healthcare purchase options. </p> <p>The post <a href="https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/">Imagine360 CEO: Alternative Health Plans Can Bend the Cost Curve by Addressing Unit Costs </a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
 ### [Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows](https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/)
 
 - Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
 - Reading value: `31` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/`
 
-<p><a href="https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice-300x200.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI&#8217;s Grok Voice, with the aim of doing more than just fielding calls and scheduling appointments. </p> <p>The post <a href="https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/">Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice-300x200.jpg 300w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI&#8217;s Grok Voice, with the aim of doing more than just fielding calls and scheduling appointments. </p> <p>The post <a href="https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/">Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Knowledge-grounded artificial intelligence guides personalized practice in medical examination preparation](https://www.nature.com/articles/s41746-026-03522-4)
+
+- Source: `npj_digital_medicine` · published `2026-11-30` · freshness `fresh`
+- Reading value: `52` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03522-4`
+
+Medical examination preparation requires guidance on what to practice next across a structured curriculum, not only explanations of why answers are correct. We developed a knowledge-grounded practice system in which a large language model assisted pre-deployment question–knowledge mapping, senior clinician-educators validated the resulting graph, and predefined rules balanced remediation of weak knowledge areas with high-yield coverage. In a prospective stratified randomized educational evaluation, 500 medical undergraduates preparing for the Western Medicine Comprehensive examination were assigned to knowledge-grounded personalized practice or curriculum-balanced shuffled practice; 370 completed the 750-question training phase and independent 150-question post-test. The intervention increased remediation-targeted practice (49.6% vs 24.8%; adjusted difference, 24.8 percentage points; 95% CI, 23.4–26.2) and improved post-test accuracy (70.2% vs 65.1%; adjusted difference, 4.9 percentage points; 95% CI, 2.8–7.0). These findings suggest that expert-validated, knowledge-grounded systems can support personalized practice navigation in medical examination preparation.
+
+### [Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool](https://www.medicaldevice-network.com/news/mediwhale-fda-clearance-ai-powered-cardiovascular-risk-assessment-tool/)
+
+- Source: `medical_device_network` · published `2026-11-30` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/mediwhale-fda-clearance-ai-powered-cardiovascular-risk-assessment-tool/`
+
+<p>Mediwhale hopes to implement Dr Noon CVD into US primary care to progress the shift to preventative health.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/mediwhale-fda-clearance-ai-powered-cardiovascular-risk-assessment-tool/">Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool </a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [New technologies for One Health surveillance](https://www.nature.com/articles/s41591-026-04773-0)
+
+- Source: `nature_medicine` · published `2026-11-30` · freshness `fresh`
+- Reading value: `38` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04773-0`
+
+Climate change, environmental degradation, biodiversity loss, population growth and increasing mobility are accelerating the emergence and spread of vector-borne and zoonotic diseases, demanding more anticipatory One Health surveillance systems. Yet critical data gaps across environmental, animal and human domains—particularly for insect vectors and wildlife hosts—constrain surveillance at scale because these systems have evolved largely independently, resulting in fragmented, heterogeneous and poorly interoperable data. Here, we propose a framework for next-generation One Health surveillance that integrates emerging sensor technologies, artificial intelligence and predictive models to generate ecological intelligence for earlier detection of vector-borne and zoonotic disease risk. By combining fine-scale spatiotemporal observations across environmental, animal and human systems, we argue that surveillance should shift from monitoring pathogens and outbreaks towards anticipating the ecological and Earth-system changes that underpin disease transmission. Rather than simply generating more data, these approaches can generate timely evidence that supports interventions to prevent disease emergence and spread. We discuss key technological opportunities and implementation challenges, including interoperability, scalability, ethics, privacy and environmental sustainability. Amid accelerating planetary change, such integrated surveillance systems are urgently needed to safeguard environmental, animal and human health. The authors argue that surveillance should shift from monitoring pathogens and outbreaks towards anticipating the ecological changes that underpin disease transmission and outline the technological opportunities and implementation challenges to be overcome.
+
+### [Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead](https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `33` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss`
+
+“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman.
+
+### [Opinion: In blocking deramiocel, the FDA betrayed the rare disease community](https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `pending` · status: `failed`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss`
+
+FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.
+
+### [Philips unveils SmartDiagnost fixed radiography unit](https://www.medicaldevice-network.com/news/philips-smartdiagnost-fixed-radiography-unit/)
+
+- Source: `medical_device_network` · published `2026-11-30` · freshness `fresh`
+- Reading value: `22` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/philips-smartdiagnost-fixed-radiography-unit/`
+
+<p>Philips has launched SmartDiagnost, a fixed digital radiography system designed to assist clinical staff during examinations and support equipment performance over time.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/philips-smartdiagnost-fixed-radiography-unit/">Philips unveils SmartDiagnost fixed radiography unit</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Preparing health systems for the next El Niño.](https://www.nature.com/articles/s41591-026-04805-9)
+
+- Source: `nature_medicine` · published `2026-11-30` · freshness `fresh`
+- Reading value: `47` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04805-9`
+
+A global analysis links very strong El Niño years to more heat-related deaths in the tropics; no two events are alike, but the health decisions they call for can be agreed in advance.
+
+### [STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs](https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `53` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss`
+
+BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.
+
+### [STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave](https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `59` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss`
+
+The Medicare Advantage industry is staring down a future that could cut tens of billions of dollars annually from budgets.
+
+### [STAT+: Particle accelerator sales on the rise](https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `35` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss`
+
+Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:
+
+### [STAT+: Pharmalittle: We’re reading about trust in clinical trials, Democrats and Trump’s MFN plan, and more](https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `21` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss`
+
+Drugmakers are taking seriously the possibility that President Trump and Democrats might agree on requiring them to lower prices
+
+### [STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial](https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `72` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss`
+
+Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.
+
+### [STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients](https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `pending` · status: `failed`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss`
+
+Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?
+
+### [This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness](https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/)
+
+- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
+- Reading value: `22` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/`
+
+<p><a href="https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/"><img width="1024" height="767" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-1024x767.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-1024x767.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-300x225.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-768x575.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM.png 1362w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview at HLTH, Clever Care Health Plan Chief Medical and Innovation Officer Dr. Magda Lenartowicz said the plan wants to provide culturally attuned care.</p> <p>The post <a href="https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/">This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [US readies tariffs over manufacturing capacity, production concerns](https://www.medtechdive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875795/)
+
+- Source: `medtech_dive_primary` · published `2026-11-30` · freshness `fresh`
+- Reading value: `41` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.medtechdive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875795/`
+
+<figure><div><img src="https://imgproxy.divecdn.com/8Gw82sjdJ33g14uguhPZ0Wu0V2KzWdd2YltpuVELdUA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTY0Mjk2LmpwZw==.webp"/></div></figure><p>The proposed levies, ranging from 15% to 35%, target goods from China, the European Union and 12 other partners following a Section 301 probe earlier this year.</p>
+
+### [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)
+
+- Source: `fitbit_google_blog` · published `2026-11-30` · freshness `fresh`
+- Reading value: `17` · status: `scored`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/search/search-services-history-controls/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.
+
+### [Why it’s harder than ever to see a primary care doctor](https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-11-30` · freshness `fresh`
+- Reading value: `24` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss`
+
+Why primary care is such a mess in the United States, even when "everything is on your side":
 
 ---
 
