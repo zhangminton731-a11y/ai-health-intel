@@ -1,0 +1,5 @@
+{
+  "summary": "Large language models often match clinician-level performance on benchmarks but are rarely tested using real clinical data. We evaluated an LLM medication safety system in NHS primary care. Issue detection was strong, but fully correct issue–intervention pairs occurred in only 46.9% of an evaluation sample enriched for clinical complexity. Contextual reasoning failures predominated over medication knowledge gaps. Our taxonomy and de-identified vignettes expose major barriers to safe clinical deployment.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03457-w",
+  "url": "https://www.nature.com/articles/s41746-026-03457-w"
+}
