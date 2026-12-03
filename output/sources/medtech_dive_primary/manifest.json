@@ -2,14 +2,26 @@
   "checks": [
     {
       "attempt": 1,
-      "bytes_read": 9191,
+      "bytes_read": 9382,
       "content_type": "application/rss+xml",
-      "elapsed_ms": 99,
+      "elapsed_ms": 177,
       "error_code": null,
       "final_url": "https://www.medtechdive.com/feeds/news/",
       "http_status": 200,
       "kind": "rss_fetch",
       "response_kind": "feed"
+    },
+    {
+      "kind": "dive_brief",
+      "status": "ok"
+    },
+    {
+      "kind": "dive_brief",
+      "status": "ok"
+    },
+    {
+      "kind": "dive_brief",
+      "status": "cached"
     },
     {
       "kind": "dive_brief",
@@ -40,30 +52,18 @@
       "status": "cached"
     },
     {
-      "kind": "dive_brief",
-      "status": "unavailable"
-    },
-    {
-      "kind": "dive_brief",
-      "status": "unavailable"
-    },
-    {
-      "kind": "dive_brief",
-      "status": "unavailable"
-    },
-    {
       "count": 10,
       "kind": "rss_atom"
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 2228,
+  "elapsed_ms": 1612,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-02T07:59:50+00:00",
+  "generated_at": "2026-12-03T12:37:41+00:00",
   "item_count": 10,
-  "last_checked_at": "2026-12-02T07:59:50+00:00",
-  "last_success_at": "2026-12-02T07:59:50+00:00",
+  "last_checked_at": "2026-12-03T12:37:41+00:00",
+  "last_success_at": "2026-12-03T12:37:41+00:00",
   "recovered": false,
   "required": true,
   "role": "primary",
