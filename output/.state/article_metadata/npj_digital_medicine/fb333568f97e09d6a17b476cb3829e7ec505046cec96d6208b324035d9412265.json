@@ -1,0 +1,5 @@
+{
+  "summary": "Electrocardiography (ECG) and photoplethysmography (PPG) have been in use since the early 20th century, but recent advances in deep learning have revealed hidden insights in their waveforms, enabling diagnostics that exceed human abilities and multi-system disease prediction. Yet translating these signals into better care requires more than model accuracy. Robust benchmarking, uncertainty-aware predictions and evidence of clinical benefit will determine whether AI-enabled waveforms become useful biomarkers or remain promising algorithms.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03571-9",
+  "url": "https://www.nature.com/articles/s41746-026-03571-9"
+}

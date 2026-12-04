@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T08:17:35+00:00",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-04T19:03:48+00:00",
+  "as_of": "2026-12-05",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
       "id": "url:https://www.nature.com/articles/s41591-026-04764-1",
-      "t": "",
+      "t": "在全市部署沃尔巴克氏菌后，在高流行环境中长期控制登革热",
       "te": "Long-term dengue control in a hyperendemic setting following a city-wide <i>Wolbachia</i> deployment",
-      "s": "",
+      "s": "需要采取有效、可持续、可扩展的干预措施来应对不断升级的全球登革热疫情。通过短期释放感染沃尔巴克氏体的伊蚊，将昆虫细菌沃尔巴克氏体（wMel 菌株）引入埃及伊蚊的野外种群。埃及伊蚊已被证明可以降低登革热发病率，但有关全市部署后长期影响的证据有限。我们在印度尼西亚日惹（第一个在全市范围内实现沃尔巴克氏菌持续建立的登革热流行城市）进行了一项前瞻性强化监测研究，该研究于 2021 年 1 月释放完成后 2 年后开始。在此，我们利用常规登革热通报数据、基于临床的病毒学监测、空间分析和人群水平血清学，显示登革热传播和病例发病率在释放后 7 年内大幅持续减少。",
       "se": "Effective, sustainable, scalable interventions are needed to address escalating global dengue outbreaks. Introduction of the insect bacterium Wolbachia (wMel strain) into field populations of Aedes aegypti mosquitoes through short-term releases of Wolbachia-infected Ae. aegypti has been shown to reduce dengue incidence, but evidence on long-term impact following city-wide deployment is limited. We conducted a prospective enhanced surveillance study in Yogyakarta, Indonesia (the first dengue-endemic city to achieve sustained city-wide Wolbachia establishment), beginning 2 years after release was completed in January 2021. Here we show a large and sustained reduction in dengue transmission and case incidence up to 7 years post-release, using routine dengue notifications data, clinic-based virological surveillance, spatial analyses and population-level serology.",
       "u": "https://www.nature.com/articles/s41591-026-04764-1",
       "image": "",
@@ -123,7 +123,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -132,9 +132,9 @@
     },
     {
       "id": "url:https://mhealth.jmir.org/2026/1/e95253",
-      "t": "",
+      "t": "定制患者短信以减少中国农村呼吸道感染抗生素的使用：整群随机对照试验",
       "te": "Tailored Patient Text Messaging to Reduce Antibiotic Use for Respiratory Tract Infections in Rural China: Cluster Randomized Controlled Trial",
-      "s": "",
+      "s": "结论：针对患者会诊后抗生素使用而不是临床医生处方或一般教育的定制患者短信，减少了抗生素使用和会诊后抗生素获取的持续时间，而短期病程或症状严重程度没有统计学上显着恶化。作为一种潜在的低成本和可扩展的方法，它可以为资源有限的初级保健环境中对抗抗菌素耐药性提供实用的补充。试用注册：ISRCTN注册中心ISRCTN29801086；  结果：总共选择了 24 个 THC 作为试验地点，并按 1:1 随机分配至干预组或常规护理组。从这些 THC 中连续招募了 35 名临床诊断为 RTI 的成年患者，总共招募了 840 名患者。每组包括 12 名 THC 和 420 名患者。",
       "se": "Conclusions: Tailored patient text messaging, which targets patients’ postconsultation antibiotic use rather than clinician prescribing or generic education, reduced the duration of antibiotic use and postconsultation antibiotic acquisition without statistically significant worsening in short-term illness duration or symptom severity. As a potentially low-cost and scalable approach, it may offer a practical complement for combating antimicrobial resistance in resource-limited primary care settings. Trial Registration: ISRCTN Registry ISRCTN29801086; https://www.isrctn.com/ISRCTN29801086 Results: A total of 24 THCs were selected as trial sites and randomized 1:1 to intervention or usual care. Thirty-five adult patients with clinically diagnosed RTIs were recruited consecutively from each of these THCs, adding up to 840 patients in total. Each arm included 12 THCs and 420 patients.",
       "u": "https://mhealth.jmir.org/2026/1/e95253",
       "image": "",
@@ -159,7 +159,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jmir_mhealth"
@@ -250,7 +250,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -259,9 +259,9 @@
     },
     {
       "id": "url:https://www.nature.com/articles/s41551-026-01847-9",
-      "t": "",
+      "t": "主动、个性化和反事实指导的术中护理的基础模型",
       "te": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
-      "s": "",
+      "s": "我们开发了 ORacle，这是一种生理学基础模型，经过 168,000 多个手术的 2900 万分钟术中训练，整合了连续的生理和药物数据。该模型准确地重建了典型的药物反应曲线，并且在生理预测方面优于替代基准模型（Pearson r = 0.70-0.83）。当与执行相同预测任务的执业麻醉师进行正面比较时，ORacle 在预测平均动脉压方面实现了较低的误差（MAEmodel = 13.3 ± 8.0% 与 MAEclinician = 18.3 ± 11.5%，P < 0.001）。该模型还在发病前检测到即将发生的低血压（AUROC = 0.90；AUPRC = 0.46）。",
       "se": "We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug–response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70–0.83). When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieved lower error in forecasting mean arterial pressure (MAEmodel = 13.3 ± 8.0% versus MAEclinician = 18.3 ± 11.5%, P < 0.001). The model also detected impending hypotension before onset (AUROC = 0.90; AUPRC = 0.46).",
       "u": "https://www.nature.com/articles/s41551-026-01847-9",
       "image": "",
@@ -380,7 +380,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -389,9 +389,9 @@
     },
     {
       "id": "pmid:43123667",
-      "t": "",
+      "t": "9 至 10 岁与 11 至 12 岁开始接种 HPV 疫苗：集群随机临床试验。",
       "te": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
-      "s": "",
+      "s": "人乳头瘤病毒 (HPV) 相关癌症会导致显着的发病率和死亡率，但 HPV 疫苗在美国并未得到充分利用。建议在 11 至 12 岁时常规接种疫苗，但也可以在 9 岁时开始接种。关于提早开始治疗是否会增加 13 岁之前完成 2 剂系列的时间存在争议。确定在 9 至 10 岁时开始接种 HPV 疫苗系列的政策与在 11 至 12 岁时开始接种 HPV 疫苗系列的政策是否会导致完成疫苗系列的年龄提前。 2021 年 10 月至 2026 年 4 月期间，在加利福尼亚州和科罗拉多州的 31 个儿科诊所进行了一项整群随机临床试验，纳入了 62 246 名患者。最后一次随访日期是2026年4月29日。",
       "se": "Human papillomavirus (HPV)-related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years. To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion. A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026.",
       "u": "https://doi.org/10.1001/jama.2026.25893",
       "image": "",
@@ -420,9 +420,7 @@
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43123667",
         "upstream_id": "43123667"
@@ -509,7 +507,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项集群随机试验在62,246名患者中提供了明确证据：把HPV疫苗接种启动年龄提前到9–10岁，可使两剂系列更早完成、13岁前完成率更高；研究设计和效应量可供研究设计、疫苗政策与实施服务参考。局限在于仅覆盖加州和科罗拉多两个州的儿科诊所，且中位完成年龄的IQR上限不可估计，外推需谨慎。"
@@ -518,9 +516,9 @@
     },
     {
       "id": "pmid:43123572",
-      "t": "",
+      "t": "用于囊性纤维化携带者检测的综合测序与基于变体集的筛选。",
       "te": "Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection.",
-      "s": "",
+      "s": "常规生殖囊性纤维化携带者筛查不包括囊性纤维化跨膜电导调节因子 (CFTR) 全基因测序和删除/重复分析，尽管它有可能识别当前变异集方法遗漏的致病或可能致病 (P/LP) 变异。将使用综合 CFTR 测序鉴定的 P/LP 变体的测试方法与 3 个常用变体集进行比较，并确定拷贝数变体对总体 P/LP 变体负担的贡献。 2023 年 3 月 17 日至 2024 年 8 月 10 日期间，对提交给单一国家商业实验室进行常规生殖囊性纤维化携带者筛查的样本进行了一项回顾性队列研究，该研究使用完整的 CFTR 基因测序和删除/重复分析，包括 175 858 名个体。",
       "se": "Routine reproductive cystic fibrosis carrier screening does not include cystic fibrosis transmembrane conductance regulator (CFTR) full-gene sequencing with deletion/duplication analysis despite its potential to identify pathogenic or likely pathogenic (P/LP) variants missed by current variant set approaches. To compare testing approaches using P/LP variants identified by comprehensive CFTR sequencing with 3 commonly used variant sets and determine the contribution of copy number variants to the overall P/LP variant burden. A retrospective cohort study of samples submitted to a single national commercial laboratory for routine reproductive cystic fibrosis carrier screening using full CFTR gene sequencing with deletion/duplication analysis was conducted between March 17, 2023, and August 10, 2024, and included 175 858 individuals.",
       "u": "https://doi.org/10.1001/jama.2026.22376",
       "image": "",
@@ -549,9 +547,7 @@
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43123572",
         "upstream_id": "43123572"
@@ -638,7 +634,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -647,9 +643,9 @@
     },
     {
       "id": "pmid:43112597",
-      "t": "",
+      "t": "用于检测皮肤癌的移动应用程序的临床性能：一项横断面研究。",
       "te": "Clinical Performance of Mobile Applications for Detecting Skin Cancer : A Cross-Sectional Study.",
-      "s": "",
+      "s": "背景 使用人工智能评估皮肤病变的移动应用程序越来越多地被公众使用，但它们作为皮肤癌筛查工具的性能仍然不确定。设计横断面诊断测试准确性研究。 10 个应用中有两个实现了 90% 或更高的灵敏度，1 个实现了 80% 或更高的特异性，但没有一个实现了这两者。两项应用实现了 100% 的灵敏度，但特异性仅为 13.9% 和 14.5%；没有人达到这两个阈值。",
       "se": "Background Mobile applications using artificial intelligence to assess skin lesions are increasingly accessible to the public, yet their performance as skin cancer screening tools remains uncertain. Design Cross-sectional diagnostic test accuracy study. Two of 10 applications achieved sensitivity of 90% or greater, 1 achieved specificity of 80% or greater, and none achieved both. Two applications achieved 100% sensitivity but only 13.9% and 14.5% specificity; none achieved both thresholds.",
       "u": "https://doi.org/10.7326/annals-25-05128",
       "image": "",
@@ -677,9 +673,7 @@
         "observed_in_sources": [
           "annals_internal_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "annals_internal_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112597",
         "upstream_id": "43112597"
@@ -766,7 +760,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -801,14 +795,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/42669043",
         "upstream_id": "42669043"
@@ -895,7 +887,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -930,14 +922,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/42666092",
         "upstream_id": "42666092"
@@ -1024,7 +1014,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -1153,7 +1143,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -1190,14 +1180,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112883",
         "upstream_id": "43112883"
@@ -1284,7 +1272,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -1323,14 +1311,12 @@
         "analysis",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112882",
         "upstream_id": "43112882"
@@ -1417,7 +1403,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -1453,14 +1439,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112877",
         "upstream_id": "43112877"
@@ -1547,7 +1531,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -1582,14 +1566,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43111799",
         "upstream_id": "43111799"
@@ -1676,7 +1658,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -1805,7 +1787,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
@@ -1930,7 +1912,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
@@ -2058,7 +2040,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
@@ -2187,7 +2169,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
@@ -2224,14 +2206,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43098155",
         "upstream_id": "43098155"
@@ -2318,7 +2298,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
@@ -2327,9 +2307,9 @@
     },
     {
       "id": "pmid:43111415",
-      "t": "",
+      "t": "Giredestrant 用于治疗 ER 阳性、HER2 阴性早期乳腺癌。",
       "te": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
-      "s": "",
+      "s": "背景辅助内分泌治疗仍然是雌激素受体（ER）阳性早期乳腺癌患者治疗的基石。吉立地群组有 140 名患者（6.7%）报告侵袭性疾病复发或死亡，标准内分泌治疗组有 196 名患者（9.4%）报告侵袭性疾病复发或死亡（分层风险比，0.70；95% 置信区间 [CI]，0.57 至 0.87；P = 0.001）。",
       "se": "Background Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)-positive early breast cancer. Invasive-disease recurrence or death was reported in 140 patients (6.7%) in the giredestrant group and in 196 (9.4%) in the standard endocrine therapy group (stratified hazard ratio, 0.70; 95% confidence interval [CI], 0.57 to 0.87; P = 0.001).",
       "u": "https://doi.org/10.1056/nejmoa2608669",
       "image": "",
@@ -2358,9 +2338,7 @@
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43111415",
         "upstream_id": "43111415"
@@ -2447,7 +2425,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。"
@@ -2484,14 +2462,12 @@
         "design",
         "data"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "bmj_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "bmj_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43085815",
         "upstream_id": "43085815"
@@ -2578,7 +2554,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。"
@@ -2614,14 +2590,12 @@
         "analysis",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43082011",
         "upstream_id": "43082011"
@@ -2708,7 +2682,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。"
@@ -2832,7 +2806,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。"
@@ -2954,7 +2928,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。"
@@ -3084,7 +3058,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。"
@@ -3213,7 +3187,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。"
@@ -3344,7 +3318,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。"
@@ -3473,7 +3447,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。"
@@ -3602,7 +3576,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。"
@@ -3731,7 +3705,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。"
@@ -3860,7 +3834,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "该回顾性多中心队列显示，基于影像报告与临床数据的XGBoost模型在1/3/5年胰腺癌预测上AUC约0.94–0.96，并优于指南分层；研究者可借鉴其利用既有文本报告建模、以时间分层评估及与放射科医生对照的设计，但需注意事件率仅1.8%、缺乏外部独立验证和前瞻性验证，不能据此推断临床获益。"
@@ -3984,7 +3958,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-23",
       "reasons": {
         "industry": "这是首个针对LGMD2I/R9的获批药物，直接改变该罕见病无药可用的临床与市场格局，产业读者可据此判断罕见病研发注册路径与准入机会；但材料仅证实审批动作，未披露疗效数据、对照设计与定价信息，实质获益幅度仍待查。"
@@ -4112,7 +4086,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "这项多中心随机优效性试验直接比较儿童青少年急性行为紊乱的两种肌注镇静药，阴性的主要结局与一例呼吸暂停不良事件为急诊用药选择和研究设计提供可复用证据；限制在于开放标签、仅约三分之二受试者在随机后30分钟内给药，且两组有效率均有限。"
@@ -4237,7 +4211,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "基于158例治疗队列的9例活检确诊报告，用载体整合、流式和TCR测序多模态刻画CAR+克隆浸润的细胞毒表型与十二指肠富集，为CAR-T胃肠道毒性机制和鉴别T细胞淋巴瘤提供可复用分析路径；但为单中心回顾性观察，样本小且无对照干预，机制仍属关联。"
@@ -4365,7 +4339,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "这是一项开放标签、整群随机对照试验，在冈比亚和布基纳法索两个传播强度不同的西非现场评估R21季节性群体接种，显示疟疾感染几率下降70%；研究者可借鉴其整群随机设计、跨传播强度现场与横断面终点的实施细节及局限，对全人群接种策略的因果判断需结合开放性、接种覆盖差异和单季调查解读。"
@@ -4490,7 +4464,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "Natsal两次全国概率抽样调查的对比提供了英国女性生殖健康自主权指标的可比趋势，揭示了避孕使用下降、不想要孩子比例翻倍及社会经济不平等，对理解人口与生殖健康服务需求有实质价值；但横截面设计只能提示关联，且需注意概率与非概率样本合并分析的限制。"
@@ -4618,7 +4592,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "大型多中心回顾性队列（约370万儿童、4500万人年、1536例脑瘤）量化了儿童医学影像累积脑部辐射剂量与脑瘤风险的剂量-反应关系，为儿科CT等检查的临床 justification 和剂量最小化提供了可引用的定量依据。限制是观察性设计、依赖剂量与诊断记录，不能直接证明因果，摘要也未给出具体风险估计值。"
@@ -4742,7 +4716,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-18",
       "reasons": {
         "industry": "FDA首次批准针对3型戈谢病神经系统症状的药物，填补了这一适应症的空白，属于明确的监管审批事件；产业读者可据此判断该罕见病领域的市场准入与未满足需求，但材料仅有批准动作，缺少疗效数据和试验设计细节。"
@@ -4867,7 +4841,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-17",
       "reasons": {
         "research": "该研究基于约21.9万人的长期纵向队列和约78.3万次记忆评估，把世代认知优势拆成“进入老年时水平更高”和“下降更慢”两部分，并对应临床损害与海马萎缩，为痴呆发病率下降提供了机制层面的证据。限制在于这是观察性队列，不能证明因果，也不能据此评估具体预防干预的效应。"
@@ -4995,7 +4969,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-17",
       "reasons": {
         "industry": "这是Medicare共享节余计划PY2025的官方结算与质量结果，并披露CY2027支付规则对ACO激励、基准调整、数字质量报告和Part B自付减免的最终政策；产业读者可据此判断责任医疗组织的付费阶段、风险轨道迁移和参与策略，但材料为CMS汇总口径，缺少ACO层面明细和因果设计。"
@@ -5119,7 +5093,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-17",
       "reasons": {
         "industry": "FDA 首次批准可延长婴儿期起病 NPC 患者生存期的药物，是明确的监管审批与市场准入事实，产业读者可据此判断罕见病治疗领域的新准入节点；但材料仅提供批准结论，未披露试验设计、样本量、效应幅度与安全性细节，疗效与商业价值判断受限。"
@@ -5247,7 +5221,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-16",
       "reasons": {
         "research": "这项3b期随机对照试验（RCT）首次为6至<12岁肥胖儿童提供司美格鲁肽治疗证据；主要结果（第68周BMI变化-13.5%对+2.7%）为儿科用药与临床决策提供参考。但摘要未给出不良事件、停药后体重反弹及生长发育等关键安全性细节，也缺少长期结局数据。"
@@ -5375,7 +5349,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-15",
       "reasons": {
         "research": "中国人群多中心3期随机双盲安慰剂对照试验，报告新型GIP/GLP-1双激动剂ribupatide三个剂量48周减重幅度及安慰剂校正差值，为研究者提供剂量效应、效应量估计和胃肠道耐受性信息；但摘要未给出安全性事件发生率、停药率及人群外推限制。"
@@ -5503,7 +5477,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-15",
       "reasons": {
         "research": "这是替尔泊肽在青少年肥胖中的3期随机双盲试验，报告了72周BMI降低18.5%、对照升0.5%及不良事件框架，为儿科减重药物研究者和临床决策提供直接证据；但样本仅160例、摘要未给出安全性细节与停药/依从数据，限制外推与获益-风险判断。"
@@ -5518,7 +5492,7 @@
         "url:https://www.nature.com/articles/s41591-026-04764-1",
         "url:https://mhealth.jmir.org/2026/1/e95253"
       ],
-      "minutes": 6
+      "minutes": 2
     },
     {
       "date": "2026-12-02",
@@ -5527,7 +5501,7 @@
         "pmid:43123667",
         "pmid:43123572"
       ],
-      "minutes": 7
+      "minutes": 3
     },
     {
       "date": "2026-12-01",
@@ -5536,7 +5510,7 @@
         "pmid:43112597",
         "pmid:42669043"
       ],
-      "minutes": 4
+      "minutes": 3
     },
     {
       "date": "2026-11-30",
@@ -5573,7 +5547,7 @@
         "pmid:43111415",
         "pmid:43082011"
       ],
-      "minutes": 3
+      "minutes": 2
     },
     {
       "date": "2026-11-24",

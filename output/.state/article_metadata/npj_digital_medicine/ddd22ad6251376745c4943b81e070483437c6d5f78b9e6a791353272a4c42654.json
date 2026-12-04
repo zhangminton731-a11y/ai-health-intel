@@ -1,0 +1,5 @@
+{
+  "summary": "Clinical AI is still predominantly built model-first, with workflow treated as a downstream implementation problem. We suggest that workflow should be a primary design object across the AI lifecycle, and name two failure mechanisms: workflow debt, hidden assumptions about clinical work embedded during development, and workflow drift, post-deployment loss of impact as care delivery evolves while model performance holds. We propose how to specify, measure, and govern both.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03560-y",
+  "url": "https://www.nature.com/articles/s41746-026-03560-y"
+}
