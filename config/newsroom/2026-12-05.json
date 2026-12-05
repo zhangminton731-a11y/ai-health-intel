@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T18:05:44+08:00",
+  "updated_at": "2026-12-05T18:06:34+08:00",
   "revisions": [],
   "events": [
     {
@@ -23,7 +23,8 @@
       "url": "https://www.genesis.ml/news/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery",
       "evidence": [
         "https://www.genesis.ml/news/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery",
-        "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html"
+        "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+        "https://x.com/genesismolai/status/2128111950483914855"
       ],
       "verification": "passed",
       "reviews": [
@@ -516,7 +517,7 @@
       "title": "线上精神科平台 Legion Health 获 1,700 万美元 A 轮融资",
       "original_title": "Legion Health raises $17M Series A to make high-quality psychiatric care more accessible",
       "summary": "Legion Health 12 月 1 日披露完成 1,700 万美元 A 轮融资，Nava Ventures 领投，Y Combinator 和 Alumni Ventures 等参投。",
-      "why": "这笔钱投向线上精神科服务和自研交付平台。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
+      "why": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
       "source_excerpt": "a $17 million Series A led by Nava Ventures",
       "url": "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
       "evidence": [
@@ -538,7 +539,7 @@
           "audiences": [
             "industry"
           ],
-          "reason": "这笔钱投向线上精神科服务和自研交付平台。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
+          "reason": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
           "support": "a $17 million Series A led by Nava Ventures"
         },
         {
