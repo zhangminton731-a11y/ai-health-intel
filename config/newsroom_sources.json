@@ -94,5 +94,13 @@
     "publisher": "Strava",
     "scope": "原始新闻稿与平台统计",
     "verified": "2026-12-05"
+  },
+  "czju.suzhou.gov.cn": {
+    "paths": [
+      "/zfcg/html/project/"
+    ],
+    "publisher": "苏州市政府采购网",
+    "scope": "政府采购招标、结果及合同公告，以栏目对应原文为准",
+    "verified": "2026-12-05"
   }
 }

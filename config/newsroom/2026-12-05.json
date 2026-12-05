@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T17:53:01+08:00",
+  "updated_at": "2026-12-05T18:04:42+08:00",
   "revisions": [],
   "events": [
     {
@@ -443,6 +443,61 @@
           ],
           "reason": "员工二级交易给健康运动平台提供可比估值，交易额没有披露。",
           "support": "the company’s valuation has risen to $3.2 billion in an employee tender"
+        }
+      ]
+    },
+    {
+      "id": "kunshan-tcm-ai-platform-award-2026-12-03",
+      "lane": "medical",
+      "kind": "policy",
+      "stage": "award",
+      "topic": "adoption",
+      "region": "中国江苏昆山",
+      "event_date": "2026-12-03",
+      "published_at": "2026-12-03",
+      "source": "苏州市政府采购网",
+      "source_tier": "T1",
+      "source_type": "官方机构",
+      "title": "昆山市中医医院 98.6 万元采购 AI 平台，覆盖预问诊和骨折随访",
+      "original_title": "AI慧诊智管平台一期中标公告",
+      "summary": "12 月 3 日，苏州市政府采购网公告昆山市中医医院 AI 慧诊智管平台一期的中标结果，苏州天下布医信息科技以人民币 98.6 万元中标。",
+      "why": "标书把预问诊、脆性骨折院后随访和医院系统对接列入同一笔采购，下一步可追踪签约与上线验收。",
+      "source_excerpt": "自合同签订之日起2个月内完成系统建设、接口联调",
+      "url": "https://czju.suzhou.gov.cn/zfcg/html/project/93ee74ad2c3d49a4b819cf4550f5e311.shtml",
+      "evidence": [
+        "https://czju.suzhou.gov.cn/zfcg/html/project/93ee74ad2c3d49a4b819cf4550f5e311.shtml"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "policy",
+          "axes": {
+            "significance": 8,
+            "novelty": 9,
+            "evidence": 10,
+            "relevance": 10,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "标书把预问诊、脆性骨折院后随访和医院系统对接列入同一笔采购，下一步可追踪签约与上线验收。",
+          "support": "自合同签订之日起2个月内完成系统建设、接口联调"
+        },
+        {
+          "kind": "policy",
+          "axes": {
+            "significance": 7,
+            "novelty": 9,
+            "evidence": 10,
+            "relevance": 10,
+            "usefulness": 8
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "医院付费采购明确到人群和接口，后续可观察项目是否写入正式合同并完成验收。",
+          "support": "自合同签订之日起2个月内完成系统建设、接口联调"
         }
       ]
     }
