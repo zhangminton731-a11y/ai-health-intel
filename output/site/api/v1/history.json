@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T02:55:06+00:00",
+  "generated_at": "2026-12-05T10:07:37+00:00",
   "as_of": "2026-12-05",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -287,7 +287,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -544,7 +544,7 @@
       "stages": [
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "bmj_abstracts"
@@ -671,7 +671,7 @@
       "stages": [
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"

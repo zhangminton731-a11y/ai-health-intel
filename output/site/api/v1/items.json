@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T02:55:06+00:00",
+  "generated_at": "2026-12-05T10:07:37+00:00",
   "as_of": "2026-12-05",
-  "count": 2,
+  "count": 17,
   "items": [
     {
       "id": "event:nhsa-pharmacy-pricing-2026-11-25",
@@ -93,6 +93,448 @@
       }
     },
     {
+      "id": "event:oura-counsel-hsr-2026-12-03",
+      "title": "Oura 收购 Counsel Health 的美国反垄断等待期提前结束",
+      "original_title": "Early Termination Notice: 20270292",
+      "summary": "美国 FTC 记录显示，Oura 收购 Counsel Health 的 HSR 等待期于 12 月 3 日提前终止。双方尚未公开宣布交割。",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270292",
+      "source": "美国 FTC",
+      "source_type": "官方机构",
+      "published_at": "2026-12-03",
+      "topics": [],
+      "event_type": "waiting_period_ended",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270292",
+          "https://ouraring.com/blog/oura-to-acquire-counsel-health/"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "Oura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。"
+      },
+      "reading_value_score": 93,
+      "editorial": {
+        "status": "scored",
+        "score": 93,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 95,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "Oura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。",
+            "support": "Early Termination Granted"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 92,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "等待期明确缩短了并购流程，下一步核对交割和医生服务的开放安排。",
+            "support": "Early Termination Granted"
+          }
+        ],
+        "reason": "等待期明确缩短了并购流程，下一步核对交割和医生服务的开放安排。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "oura-counsel-hsr-2026-12-03",
+        "lane": "consumer",
+        "region": "美国",
+        "event_date": "2026-12-03",
+        "stage": "waiting_period_ended",
+        "why": "Oura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。",
+        "topic": "services",
+        "stage_label": "监管等待期结束"
+      }
+    },
+    {
+      "id": "event:fabric-plushcare-2026-12-04",
+      "title": "Fabric 收购 PlushCare，将远程家庭医生服务纳入医疗平台",
+      "original_title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
+      "summary": "Fabric 12 月 4 日称已收购美国远程初级保健机构 PlushCare，交易价格未披露。",
+      "url": "https://www.fabrichealth.com/press/fabric-acquires-plushcare",
+      "source": "Fabric",
+      "source_type": "企业披露",
+      "published_at": "2026-12-04",
+      "topics": [],
+      "event_type": "closed",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.fabrichealth.com/press/fabric-acquires-plushcare"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "Fabric 表示 PlushCare 将保留品牌并继续由医生提供服务，平台同时获得 240 多名临床人员所在的团队。"
+      },
+      "reading_value_score": 91,
+      "editorial": {
+        "status": "scored",
+        "score": 91,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 90,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "Fabric 原有面向雇主、健康计划和医疗系统的服务，现在可以整合 PlushCare 的医生网络及线上初级保健能力。",
+            "support": "it has acquired PlushCare, the national virtual primary care practice"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 93,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "医疗平台并入可直接提供护理的医生团队，保留患者熟悉的品牌。",
+            "support": "it has acquired PlushCare, the national virtual primary care practice"
+          }
+        ],
+        "reason": "Fabric 原有面向雇主、健康计划和医疗系统的服务，现在可以整合 PlushCare 的医生网络及线上初级保健能力。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "fabric-plushcare-2026-12-04",
+        "lane": "consumer",
+        "region": "美国",
+        "event_date": "2026-12-04",
+        "stage": "closed",
+        "why": "Fabric 表示 PlushCare 将保留品牌并继续由医生提供服务，平台同时获得 240 多名临床人员所在的团队。",
+        "topic": "services",
+        "stage_label": "已完成"
+      }
+    },
+    {
+      "id": "event:genentech-fda-gazyva-sle-2026-12-04",
+      "title": "罗氏称 Gazyva 在美国获批用于成人中重度系统性红斑狼疮",
+      "original_title": "FDA Approves Genentech’s Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus",
+      "summary": "罗氏旗下基因泰克 12 月 4 日公布，美国 FDA 已批准 Gazyva 用于正在接受标准治疗的成人中重度系统性红斑狼疮患者。",
+      "url": "https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
+      "source": "基因泰克",
+      "source_type": "企业披露",
+      "published_at": "2026-12-04",
+      "topics": [
+        "regulation"
+      ],
+      "event_type": "fda_approved",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
+          "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+          "https://www.gene.com/download/pdf/gazyva_prescribing.pdf"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "products"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。"
+      },
+      "reading_value_score": 87,
+      "editorial": {
+        "status": "scored",
+        "score": 87,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 8,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 88,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。",
+            "support": "for the treatment of moderate-to-severe systemic lupus erythematosus"
+          },
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 86,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "新适应症扩大美国市场的适用人群，值得追踪支付和准入安排。",
+            "support": "for the treatment of moderate-to-severe systemic lupus erythematosus"
+          }
+        ],
+        "reason": "新适应症扩大美国市场的适用人群，值得追踪支付和准入安排。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "genentech-fda-gazyva-sle-2026-12-04",
+        "lane": "medical",
+        "region": "美国",
+        "event_date": "2026-12-04",
+        "stage": "fda_approved",
+        "why": "此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。",
+        "topic": "approval",
+        "stage_label": "FDA 已批准"
+      }
+    },
+    {
+      "id": "event:charles-river-frontage-credit-2026-12-04",
+      "title": "Charles River 为方达资产交易修订授信，额外 5 亿美元有交割条件",
+      "original_title": "Charles River Laboratories International, Inc. Form 8-K",
+      "summary": "Charles River 12 月 4 日签署信贷修订协议，拟购方达控股的生物分析及 DMPK 业务按期交割后，循环信贷额度才会从 20 亿升至 25 亿美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm",
+      "source": "Charles River／SEC 8-K",
+      "source_type": "企业披露",
+      "published_at": "2026-12-04",
+      "topics": [],
+      "event_type": "signed",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。"
+      },
+      "reading_value_score": 87,
+      "editorial": {
+        "status": "scored",
+        "score": 87,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 87,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。",
+            "support": "increases the revolving commitments thereunder by $500.00 million"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 87,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "公开授信把拟收购与实际融资承诺分开，交割条件仍值得追踪。",
+            "support": "increases the revolving commitments thereunder by $500.00 million"
+          }
+        ],
+        "reason": "这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "charles-river-frontage-credit-2026-12-04",
+        "lane": "medical",
+        "region": "美国／中国香港",
+        "event_date": "2026-12-04",
+        "stage": "signed",
+        "why": "这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。",
+        "topic": "business",
+        "stage_label": "已签约"
+      }
+    },
+    {
+      "id": "event:omdia-wearables-q3-2026",
+      "title": "无屏款占基础手环出货两成，Fitbit Air 单季估计出货 110 万台",
+      "original_title": "Omdia: Global wearable band shipments rebound in 3Q26 as ASPs hit record highs",
+      "summary": "Omdia 估计 2026 年三季度全球腕戴设备出货 5,620 万台，同比增长 2.9%。无屏型号首次占基础手环出货的 20%，Fitbit Air 约出货 110 万台。",
+      "url": "https://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs",
+      "source": "Omdia",
+      "source_type": "原始市场数据",
+      "published_at": "2026-12-03",
+      "topics": [
+        "consumer"
+      ],
+      "event_type": "market_update",
+      "provenance": {
+        "evidence_urls": [
+          "https://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "Omdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。"
+      },
+      "reading_value_score": 86,
+      "editorial": {
+        "status": "scored",
+        "score": 86,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 87,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "Omdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。",
+            "support": "screenless bands accounted for 20% of basic band shipments for the first time"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 85,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "无屏类型及均价同时变化，能帮助厂商判断下一代手环的价格带。",
+            "support": "screenless bands accounted for 20% of basic band shipments for the first time"
+          }
+        ],
+        "reason": "无屏类型及均价同时变化，能帮助厂商判断下一代手环的价格带。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "omdia-wearables-q3-2026",
+        "lane": "consumer",
+        "region": "全球",
+        "event_date": "2026-12-03",
+        "stage": "market_update",
+        "why": "Omdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。",
+        "topic": "wearables",
+        "stage_label": "市场数据"
+      }
+    },
+    {
       "id": "event:jilin-huiminbao-framework-2026-11-25",
       "title": "吉林公布省级惠民保规范，明确职工医保个人账户缴费路径",
       "original_title": "关于规范发展全省惠民型商业医疗保险的通知",
@@ -179,6 +621,897 @@
         "why": "文件给省内居民及承保机构明确了参保和付费渠道，具体费率、参保窗口和同步结算安排仍待公布。",
         "topic": "policy",
         "stage_label": "政策公布"
+      }
+    },
+    {
+      "id": "event:genesis-gilead-expanded-2026-12-02",
+      "title": "吉利德扩大与 Genesis 的 AI 制药合作，新增两个项目",
+      "original_title": "Genesis Molecular AI Expands Strategic Collaboration with Gilead Sciences to Advance AI-Driven Drug Discovery",
+      "summary": "Genesis 宣布双方把合作从三个靶点扩至五个，扩约约定首付款 2500 万美元，13 亿美元为含原协议在内的五项目潜在里程碑上限。",
+      "url": "https://www.genesis.ml/news/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery",
+      "source": "Genesis Molecular AI",
+      "source_type": "企业披露",
+      "published_at": "2026-12-02",
+      "topics": [],
+      "event_type": "signed",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.genesis.ml/news/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery",
+          "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+          "https://x.com/genesismolai/status/2128111950483914855"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "吉利德扩大对同一 AI 药物发现平台的采购范围，并继续负责后续临床开发和商业化。"
+      },
+      "reading_value_score": 95,
+      "editorial": {
+        "status": "scored",
+        "score": 95,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 10,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 96,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "吉利德扩大对同一 AI 药物发现平台的采购范围，并继续负责后续临床开发和商业化。",
+            "support": "Genesis will receive an upfront payment of $25 million"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 10,
+              "evidence": 9,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 95,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "两家把两年商业合作扩到五个靶点，首付款提供可检验的采购力度。",
+            "support": "Genesis will receive an upfront payment of $25 million"
+          }
+        ],
+        "reason": "两家把两年商业合作扩到五个靶点，首付款提供可检验的采购力度。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "genesis-gilead-expanded-2026-12-02",
+        "lane": "medical",
+        "region": "美国",
+        "event_date": "2026-12-02",
+        "stage": "signed",
+        "why": "吉利德扩大对同一 AI 药物发现平台的采购范围，并继续负责后续临床开发和商业化。",
+        "topic": "research",
+        "stage_label": "已签约"
+      }
+    },
+    {
+      "id": "event:merck-kgaa-bio-techne-close-2026-12-02",
+      "title": "德国默克完成收购 Bio-Techne，企业价值约 113 亿美元",
+      "original_title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+      "summary": "德国默克 12 月 2 日披露已完成收购美国生命科学工具商 Bio-Techne，估算企业价值约为 113 亿美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_ex99-1.htm",
+      "source": "德国默克／SEC 文件",
+      "source_type": "企业披露",
+      "published_at": "2026-12-02",
+      "topics": [
+        "business"
+      ],
+      "event_type": "closed",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_ex99-1.htm"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "交易把 Bio-Techne 的蛋白分析、空间生物学和精准诊断工具并入默克，扩大其面向药企的研发及生产工具组合。"
+      },
+      "reading_value_score": 94,
+      "editorial": {
+        "status": "scored",
+        "score": 94,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 10,
+              "novelty": 8,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 93,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "交易把 Bio-Techne 的蛋白分析、空间生物学和精准诊断工具并入默克，扩大其面向药企的研发及生产工具组合。",
+            "support": "an enterprise value of approximately US$ 11.3 billion"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 10,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 95,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "十亿美元级工具商交割直接改变药企工具采购与服务的供应格局。",
+            "support": "an enterprise value of approximately US$ 11.3 billion"
+          }
+        ],
+        "reason": "交易把 Bio-Techne 的蛋白分析、空间生物学和精准诊断工具并入默克，扩大其面向药企的研发及生产工具组合。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "merck-kgaa-bio-techne-close-2026-12-02",
+        "lane": "medical",
+        "region": "德国／美国",
+        "event_date": "2026-12-02",
+        "stage": "closed",
+        "why": "交易把 Bio-Techne 的蛋白分析、空间生物学和精准诊断工具并入默克，扩大其面向药企的研发及生产工具组合。",
+        "topic": "business",
+        "stage_label": "已完成"
+      }
+    },
+    {
+      "id": "event:kunshan-tcm-ai-platform-award-2026-12-03",
+      "title": "昆山市中医医院 98.6 万元采购 AI 平台，覆盖预问诊和骨折随访",
+      "original_title": "AI慧诊智管平台一期中标公告",
+      "summary": "12 月 3 日，苏州市政府采购网公告昆山市中医医院 AI 慧诊智管平台一期的中标结果，苏州天下布医信息科技以人民币 98.6 万元中标。",
+      "url": "https://czju.suzhou.gov.cn/zfcg/html/project/93ee74ad2c3d49a4b819cf4550f5e311.shtml",
+      "source": "苏州市政府采购网",
+      "source_type": "官方机构",
+      "published_at": "2026-12-03",
+      "topics": [],
+      "event_type": "award",
+      "provenance": {
+        "evidence_urls": [
+          "https://czju.suzhou.gov.cn/zfcg/html/project/93ee74ad2c3d49a4b819cf4550f5e311.shtml"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "regulation"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "标书把预问诊、脆性骨折院后随访和医院系统对接列入同一笔采购，下一步可追踪签约与上线验收。"
+      },
+      "reading_value_score": 90,
+      "editorial": {
+        "status": "scored",
+        "score": 90,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "policy",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 92,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "标书把预问诊、脆性骨折院后随访和医院系统对接列入同一笔采购，下一步可追踪签约与上线验收。",
+            "support": "自合同签订之日起2个月内完成系统建设、接口联调"
+          },
+          {
+            "kind": "policy",
+            "axes": {
+              "significance": 7,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 8
+            },
+            "total": 88,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "医院付费采购明确到人群和接口，后续可观察项目是否写入正式合同并完成验收。",
+            "support": "自合同签订之日起2个月内完成系统建设、接口联调"
+          }
+        ],
+        "reason": "医院付费采购明确到人群和接口，后续可观察项目是否写入正式合同并完成验收。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "kunshan-tcm-ai-platform-award-2026-12-03",
+        "lane": "medical",
+        "region": "中国江苏昆山",
+        "event_date": "2026-12-03",
+        "stage": "award",
+        "why": "标书把预问诊、脆性骨折院后随访和医院系统对接列入同一笔采购，下一步可追踪签约与上线验收。",
+        "topic": "adoption",
+        "stage_label": "中标公告"
+      }
+    },
+    {
+      "id": "event:velexbru-us-accelerated-approval-2026-12-03",
+      "title": "FDA 加速批准 Velexbru，为既往治疗过的成人中枢神经系统淋巴瘤增加选择",
+      "original_title": "FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma",
+      "summary": "美国 FDA 12 月 3 日加速批准 Velexbru，用于此前至少接受过一线治疗且包括大剂量甲氨蝶呤方案的成人原发性中枢神经系统淋巴瘤。",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
+      "source": "美国 FDA",
+      "source_type": "官方机构",
+      "published_at": "2026-12-03",
+      "topics": [
+        "regulation"
+      ],
+      "event_type": "fda_accelerated",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "products"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "这个适应症有了专门获批的产品。是否取得常规批准，仍取决于后续确证工作。"
+      },
+      "reading_value_score": 88,
+      "editorial": {
+        "status": "scored",
+        "score": 88,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 88,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "这个适应症有了专门获批的产品。是否取得常规批准，仍取决于后续确证工作。",
+            "support": "granted accelerated approval to tirabrutinib"
+          },
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 88,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "罕见适应症获专门许可，临床机构和支付方可以据此跟踪可及性。",
+            "support": "granted accelerated approval to tirabrutinib"
+          }
+        ],
+        "reason": "这个适应症有了专门获批的产品。是否取得常规批准，仍取决于后续确证工作。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "velexbru-us-accelerated-approval-2026-12-03",
+        "lane": "medical",
+        "region": "美国",
+        "event_date": "2026-12-03",
+        "stage": "fda_accelerated",
+        "why": "这个适应症有了专门获批的产品。是否取得常规批准，仍取决于后续确证工作。",
+        "topic": "approval",
+        "stage_label": "FDA 加速批准"
+      }
+    },
+    {
+      "id": "event:strava-employee-secondary-2026-12-02",
+      "title": "Strava 员工老股交易估值 32 亿美元，Durable 与红杉领投",
+      "original_title": "Strava Reaches a Quarter Billion Users and $3.2B Valuation",
+      "summary": "Strava 12 月 2 日披露，员工老股交易按 32 亿美元估值进行，新股东 Durable Capital Partners 与红杉共同领投，交易总金额未披露。",
+      "url": "https://press.strava.com/en-gb/articles/strava-reaches-a-quarter-billion-users-and-3-2b-valuation",
+      "source": "Strava",
+      "source_type": "企业披露",
+      "published_at": "2026-12-02",
+      "topics": [],
+      "event_type": "announced",
+      "provenance": {
+        "evidence_urls": [
+          "https://press.strava.com/en-gb/articles/strava-reaches-a-quarter-billion-users-and-3-2b-valuation"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "这笔交易为运动数据平台提供了新的私募定价，也让员工股东获得退出渠道。"
+      },
+      "reading_value_score": 88,
+      "editorial": {
+        "status": "scored",
+        "score": 88,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 90,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "估值来自有实际资本参与的员工老股交易，帮助跟踪运动数据平台的商业价值。",
+            "support": "the company’s valuation has risen to $3.2 billion in an employee tender"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 87,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "员工二级交易给健康运动平台提供可比估值，交易额没有披露。",
+            "support": "the company’s valuation has risen to $3.2 billion in an employee tender"
+          }
+        ],
+        "reason": "员工二级交易给健康运动平台提供可比估值，交易额没有披露。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "strava-employee-secondary-2026-12-02",
+        "lane": "consumer",
+        "region": "美国",
+        "event_date": "2026-12-02",
+        "stage": "announced",
+        "why": "这笔交易为运动数据平台提供了新的私募定价，也让员工股东获得退出渠道。",
+        "topic": "business",
+        "stage_label": "已宣布"
+      }
+    },
+    {
+      "id": "event:legion-health-series-a-2026-12-01",
+      "title": "线上精神科平台 Legion Health 获 1,700 万美元 A 轮融资",
+      "original_title": "Legion Health raises $17M Series A to make high-quality psychiatric care more accessible",
+      "summary": "Legion Health 12 月 1 日披露完成 1,700 万美元 A 轮融资，Nava Ventures 领投，Y Combinator 和 Alumni Ventures 等参投。",
+      "url": "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
+      "source": "Legion Health",
+      "source_type": "企业披露",
+      "published_at": "2026-12-01",
+      "topics": [
+        "business"
+      ],
+      "event_type": "closed",
+      "provenance": {
+        "evidence_urls": [
+          "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
+          "https://x.com/ArthurMacwaters/status/2127892630881304817",
+          "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。"
+      },
+      "reading_value_score": 86,
+      "editorial": {
+        "status": "scored",
+        "score": 86,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 9,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 87,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
+            "support": "a $17 million Series A led by Nava Ventures"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 85,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "融资改变线上精神科平台的扩张能力，监管原文给出续配试点的具体可用边界。",
+            "support": "a $17 million Series A led by Nava Ventures"
+          }
+        ],
+        "reason": "融资改变线上精神科平台的扩张能力，监管原文给出续配试点的具体可用边界。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "legion-health-series-a-2026-12-01",
+        "lane": "consumer",
+        "region": "美国",
+        "event_date": "2026-12-01",
+        "stage": "closed",
+        "why": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
+        "topic": "business",
+        "stage_label": "已完成"
+      }
+    },
+    {
+      "id": "event:biointellisense-biobutton-pro-2026-12-02",
+      "title": "BioButton Pro 获美国准入，拟在 2027 年上半年供医院与居家监测项目使用",
+      "original_title": "BioIntelliSense Receives FDA Clearance for BioButton Pro System",
+      "summary": "BioIntelliSense 12 月 2 日披露胸贴式 BioButton Pro 已于 11 月 19 日通过 FDA 510(k) 审查，新版本支持持续采集单导联心电和血氧数据。",
+      "url": "https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/",
+      "source": "BioIntelliSense",
+      "source_type": "企业披露",
+      "published_at": "2026-12-02",
+      "topics": [
+        "regulation"
+      ],
+      "event_type": "cleared",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/",
+          "https://api.fda.gov/device/510k.json?search=k_number%3AK261552&limit=1"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "products"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "这给医院及居家随访项目增加一种可重复使用的监测设备。厂商预计 2027 年上半年在美国商用。"
+      },
+      "reading_value_score": 85,
+      "editorial": {
+        "status": "scored",
+        "score": 85,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 84,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "这给医院及居家随访项目增加一种可重复使用的监测设备。厂商预计 2027 年上半年在美国商用。",
+            "support": "anticipates U.S. commercial availability of BioButton Pro"
+          },
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 86,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "监管准入和商用计划均可核对，补足院外监测如何落地。",
+            "support": "anticipates U.S. commercial availability of BioButton Pro"
+          }
+        ],
+        "reason": "这给医院及居家随访项目增加一种可重复使用的监测设备。厂商预计 2027 年上半年在美国商用。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "biointellisense-biobutton-pro-2026-12-02",
+        "lane": "consumer",
+        "region": "美国",
+        "event_date": "2026-11-19",
+        "stage": "cleared",
+        "why": "这给医院及居家随访项目增加一种可重复使用的监测设备。厂商预计 2027 年上半年在美国商用。",
+        "topic": "home",
+        "stage_label": "获准上市"
+      }
+    },
+    {
+      "id": "event:tinavi-tirobot-us-fda-2026-12-03",
+      "title": "天智航披露两款膝髋导航系统通过美国 510(k) 审查",
+      "original_title": "关于自愿披露产品通过美国 FDA 510(k)审查的公告",
+      "summary": "天智航 12 月 3 日披露，由合作伙伴 MicroPort Orthopedics 申报的 TiRobot Elite 两款系统通过美国 510(k) 审查，用于辅助初次全膝或全髋关节置换。",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704427.PDF",
+      "source": "天智航／巨潮资讯",
+      "source_type": "企业披露",
+      "published_at": "2026-12-03",
+      "topics": [
+        "regulation"
+      ],
+      "event_type": "cleared",
+      "provenance": {
+        "evidence_urls": [
+          "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704427.PDF"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "products"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "准入为国产手术导航进入美国市场迈进一步，公告未公布美国开售日期。"
+      },
+      "reading_value_score": 83,
+      "editorial": {
+        "status": "scored",
+        "score": 83,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 84,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "准入为国产手术导航进入美国市场迈进一步，公告未公布美国开售日期。",
+            "support": "申请通过美国 FDA（美国食品药品监督管理局）510(k) 审查"
+          },
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 7
+            },
+            "total": 82,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "具体合作渠道和获准范围可追踪，在美交付和医院采购则仍待验证。",
+            "support": "申请通过美国 FDA（美国食品药品监督管理局）510(k) 审查"
+          }
+        ],
+        "reason": "具体合作渠道和获准范围可追踪，在美交付和医院采购则仍待验证。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "tinavi-tirobot-us-fda-2026-12-03",
+        "lane": "medical",
+        "region": "中国／美国",
+        "event_date": "2026-12-03",
+        "stage": "cleared",
+        "why": "准入为国产手术导航进入美国市场迈进一步，公告未公布美国开售日期。",
+        "topic": "approval",
+        "stage_label": "获准上市"
+      }
+    },
+    {
+      "id": "event:huamei-haolian-series-dplus-2026-12-02",
+      "title": "华美浩联披露完成 D+ 轮融资，将投向技术研发和业务拓展",
+      "original_title": "华美浩联完成D+轮融资，持续加码AI数字健康生态",
+      "summary": "华美浩联 12 月 2 日披露已完成 D+ 轮融资，公司称多家国资机构参投，未公布金额。",
+      "url": "https://www.huameihaolian.com/h-nd-812.html",
+      "source": "华美浩联",
+      "source_type": "企业披露",
+      "published_at": "2026-12-02",
+      "topics": [
+        "consumer",
+        "business"
+      ],
+      "event_type": "closed",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.huameihaolian.com/h-nd-812.html"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "公司已推出智能戒指和配套应用，并在推进与保险服务衔接，值得跟踪硬件监测能否转化为持续付费的健康管理服务。"
+      },
+      "reading_value_score": 79,
+      "editorial": {
+        "status": "scored",
+        "score": 79,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 7,
+              "evidence": 8,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 81,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "公司已推出智能戒指和配套应用，并在推进与保险服务衔接，值得跟踪硬件监测能否转化为持续付费的健康管理服务。",
+            "support": "本轮融资由多家国资机构联合投资。募集资金将主要围绕技术研发迭代和业务经营拓展"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 7,
+              "novelty": 7,
+              "evidence": 8,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 78,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "国资追加支持是一项真实资本动作，后续应跟踪商业支付与收入兑现。",
+            "support": "本轮融资由多家国资机构联合投资。募集资金将主要围绕技术研发迭代和业务经营拓展"
+          }
+        ],
+        "reason": "国资追加支持是一项真实资本动作，后续应跟踪商业支付与收入兑现。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "huamei-haolian-series-dplus-2026-12-02",
+        "lane": "consumer",
+        "region": "中国",
+        "event_date": "2026-12-02",
+        "stage": "closed",
+        "why": "公司已推出智能戒指和配套应用，并在推进与保险服务衔接，值得跟踪硬件监测能否转化为持续付费的健康管理服务。",
+        "topic": "business",
+        "stage_label": "已完成"
+      }
+    },
+    {
+      "id": "event:bayalarm-sos-micro2-2026-12-04",
+      "title": "Bay Alarm 开售 SOS Micro 2，给老年求助挂件加上 GPS",
+      "original_title": "Award-winning Medical Alert System Bay Alarm Medical Launches SOS Micro 2, a Medical Alert Device With GPS and Fall Detection",
+      "summary": "Bay Alarm Medical 上架美国老年人 SOS Micro 2，在一代 Wi‑Fi 定位基础上加入 GPS，提供双向通话与可选跌倒检测。",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415888/0/en/award-winning-medical-alert-system-bay-alarm-medical-launches-sos-micro-2-a-medical-alert-device-with-gps-and-fall-detection.html",
+      "source": "Bay Alarm Medical",
+      "source_type": "企业披露",
+      "published_at": "2026-12-04",
+      "topics": [
+        "business"
+      ],
+      "event_type": "on_sale",
+      "provenance": {
+        "evidence_urls": [
+          "https://www.globenewswire.com/news-release/2026/12/04/3415888/0/en/award-winning-medical-alert-system-bay-alarm-medical-launches-sos-micro-2-a-medical-alert-device-with-gps-and-fall-detection.html",
+          "https://www.bayalarmmedical.com/medical-alert-system/sos-micro-2/"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "products"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "使用者可在离家时联系 24 小时求助中心。选购时需要同时看移动信号覆盖、监护订阅和跌倒检测的额外费用。"
+      },
+      "reading_value_score": 77,
+      "editorial": {
+        "status": "scored",
+        "score": 77,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 7,
+              "evidence": 9,
+              "relevance": 8,
+              "usefulness": 8
+            },
+            "total": 80,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "使用者可在离家时联系 24 小时求助中心。选购时需要同时看移动信号覆盖、监护订阅和跌倒检测的额外费用。",
+            "support": "adds GPS to the WiPS location tracking of the original SOS Micro"
+          },
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 6,
+              "novelty": 7,
+              "evidence": 8,
+              "relevance": 8,
+              "usefulness": 8
+            },
+            "total": 74,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "已经可以购买，新增GPS有助于理解居家养老产品怎样向户外服务延伸。",
+            "support": "adds GPS to the WiPS location tracking of the original SOS Micro"
+          }
+        ],
+        "reason": "已经可以购买，新增GPS有助于理解居家养老产品怎样向户外服务延伸。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "bayalarm-sos-micro2-2026-12-04",
+        "lane": "consumer",
+        "region": "美国",
+        "event_date": "2026-12-04",
+        "stage": "on_sale",
+        "why": "使用者可在离家时联系 24 小时求助中心。选购时需要同时看移动信号覆盖、监护订阅和跌倒检测的额外费用。",
+        "topic": "home",
+        "stage_label": "实售"
       }
     }
   ]

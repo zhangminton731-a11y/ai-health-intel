@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-05
 
-> Daily status: **complete_with_warning** · sources 25/26 · items 441
+> Daily status: **complete_with_warning** · sources 28/28 · items 503
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -52,7 +52,7 @@ Effective, sustainable, scalable interventions are needed to address escalating 
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `fresh`
 - Reading value: `79` · status: `scored`
-- Event: `new` · identity: `pmid:43132082`
+- Event: `seen` · identity: `pmid:43132082`
 
 <h4>Background</h4>Chronic post-surgical pain is a common and debilitating surgical complication. Ketamine, a WHO-listed essential medicine, is an N-methyl-D-aspartate receptor antagonist with unique anaesthetic and analgesic properties, now widely used in multimodal perioperative analgesia for major surgery but with dose-limiting psychomimetic side-effects. Meta-analysis of small trials suggests it might prevent progression of acute postoperative pain to chronic post-surgical pain. We aimed to determine the effectiveness and safety of perioperative ketamine to prevent chronic post-surgical pain after major surgery.<h4>Methods</h4>The ROCKet (Reduction of Chronic Post-Surgical Pain with Ketamine) trial was a multicentre, placebo-controlled, superiority randomised trial conducted in 36 acute care hospitals in Australia, Aotearoa New Zealand, and Hong Kong. The eligible participants were adults (aged 18-85 years) presenting for elective or expedited major surgery under general anaesthesia (comprising abdominal surgery with a planned incision of at least 8 cm in length, thoracic surgery, hip, knee, or shoulder joint arthroplasty, and spinal surgery) who were at risk of chronic post-surgical pain. Participants were randomly assigned (1:1) on the day of surgery, using a password-protected web-based portal embedded in the online trial data collection system, to intravenous ketamine or placebo. Patients in the ketamine arm received an intraoperative intravenous loading dose of 0·5 mg/kg ketamine before incision then 0·125 mg/kg per h intraoperatively and for 72 h or until hospital discharge if sooner; patients in the placebo arm received double-blind saline solution at an identical volume and infusion rate. The primary outcome was relative risk reduction of chronic post-surgical pain at 3 months after at-risk surgery (defined as pain in the area of the index surgery in the week before 3-month follow-up), measured at a structured telephone interview by: patient's free text description of the pain, the modified Brief Pain Inventory Short Form and Neuropathic Pain Questionnaire for pain severity (worst, least, and average numerical rating scale pain scores in previous 24 h at rest and with movement or activity), and neuropathic characteristics. A 25% relative reduction in chronic post-surgical pain incidence at 3 months post-surgery was considered clinically significant. Safety was measured by presence of postoperative complications (eg, need for reoperation or hospital readmission), at hospital discharge and at 3-month follow-up. Efficacy analysis included all randomly assigned participants who underwent surgery per treatment assigned. Safety analysis included all randomly assigned participants who underwent surgery per treatment received. The trial was prospectively registered with the Australian New Zealand Clinical Trials Registry, ACTRN12617001619336.<h4>Findings</h4>Between Dec 19, 2017, and March 5, 2025, 4884 patients (2269 [47·0%] male and 2562 [53·0%] female, mean age 61·3 years [SD 12·7], 3679 [76·2%] White) were randomly assigned, of whom 4831 (2426 [50·2%] in the ketamine arm and 2405 [49·8%] in the placebo arm) underwent surgery; 4692 patients provided complete data for the primary outcome at 3-month follow-up, including 25 patients who died before follow-up assessment. Chronic post-surgical pain or death at 3 months was found in 532 (22·6%) of 2353 patients in the ketamine arm and 575 (24·6%) of 2339 patients in the placebo arm (risk ratio [RR] 0·91 [95·1% CI 0·83-1·01]; p=0·074). The incidence of moderate or severe chronic post-surgical pain at 3 months was 348 (14·9%) versus 382 (16·4%; RR 0·91 [95·1% CI 0·80-1·03]). Adverse psychomimetic side-effects occurred in 699 (28·0%) of 2496 patients in the ketamine arm, and 300 (13·0%) of 2311 patients in the placebo arm (RR 2·15 [95% CI 1·90-2·43]), which prompted early cessation of the trial infusion by treating clinicians in 408 (17·0%) of 2402 of patients in the ketamine arm and 181 (7·6%) of 2385 in the placebo arm. No clinically significant differences were found between treatment arms in major perioperative complication rates, or in the incidence of hospital readmission, reoperation, or wound or other complications.<h4>Interpretation</h4>Perioperative intravenous ketamine does not significantly reduce the overall incidence of chronic post-surgical pain at 3 months postoperatively in patients undergoing major noncardiac surgery.<h4>Funding</h4>Australian National Health and Medical Research Council and Hong Kong Research Grants Council.
 
@@ -108,7 +108,7 @@ Modern anaesthesiology draws on a wide range of interventions to support surgica
 
 - Source: `jama_abstracts` · published `2026-12-02` · freshness `fresh`
 - Reading value: `73` · status: `scored`
-- Event: `updated` · identity: `pmid:43123667`
+- Event: `seen` · identity: `pmid:43123667`
 
 <h4>Importance</h4>Human papillomavirus (HPV)-related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years.<h4>Objective</h4>To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion.<h4>Design, setting, and participants</h4>A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026.<h4>Interventions</h4>Pediatric practices were randomized to a policy recommending HPV vaccination at 9 to 10 years of age (16 practices including 28 407 patients) vs vaccination at 11 to 12 years (15 practices including 33 839 patients). Clinicians received similar annual online training in both groups about best practices for HPV vaccination.<h4>Main outcomes and measures</h4>The primary outcome was age at completion of the 2-dose vaccine series. The secondary outcomes were vaccine series completion by 13 years of age and the age at initiation of the vaccine series.<h4>Results</h4>A total of 62 246 patients participated (mean age, 8 [SD, 1.4] years; 51.2% male and 48.5% female) at 31 pediatric practices. The age at completion of the 2-dose HPV series was earlier in practices with the policy recommending vaccination at 9 to 10 years of age (median age, 12.2 years [IQR, 11.1 years to not estimable]) vs the policy recommending vaccination at 11 to 12 years (median age, 13.3 years [IQR, 12.2 years to not estimable]) (between-group difference, -1.1 [95% CI, -1.9 to -0.3] years; adjusted hazard ratio, 2.37 [95% CI, 1.94 to 2.89]). With the policy recommending HPV vaccination at 9 to 10 years, 61.7% completed the vaccine series by 13 years of age vs 45.1% with the policy recommending vaccination at 11 to 12 years (between-group difference, 16.5% [95% CI, 4.1% to 29.2%]; risk ratio, 1.37 [95% CI, 1.04 to 1.74]). The median age at initiation of the vaccine series was 11.0 years (IQR, 9.9 to 12.5 years) with the policy recommending HPV vaccination earlier (at 9 to 10 years) vs 11.8 years (IQR, 11.1 years to not estimable) with the policy recommending vaccination later (at 11 to 12 years) (between-group difference, -0.8 [95% CI, -1.3 to -0.1] years; adjusted hazard ratio, 2.19 [95% CI, 1.84 to 2.62]).<h4>Conclusions and relevance</h4>A policy to initiate HPV vaccination at 9 to 10 years of age vs 11 to 12 years resulted in earlier age at vaccine series completion and a higher rate of completion by age 13 years. These findings support a preferential recommendation for HPV vaccination at 9 to 10 years of age.<h4>Trial registration</h4>ClinicalTrial.gov Identifier: NCT04722822.
 
@@ -116,7 +116,7 @@ Modern anaesthesiology draws on a wide range of interventions to support surgica
 
 - Source: `bmj_abstracts` · published `2026-12-02` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `updated` · identity: `pmid:43126528`
+- Event: `seen` · identity: `pmid:43126528`
 
 <h4>Objective</h4>To evaluate the effect of a long term exercise intervention (combined supervised and e-health based) on atrial fibrillation burden and quality of life in patients with non-permanent atrial fibrillation.<h4>Design</h4>Multicentre randomised controlled trial.<h4>Setting</h4>University hospitals and local hospitals in Norway.<h4>Participants</h4>Patients aged 18-80 years with paroxysmal or persistent atrial fibrillation who reported fewer than 150 minutes of moderate intensity physical activity or fewer than 75 minutes of vigorous intensity physical activity over the past three months.<h4>Intervention</h4>Patients were randomised to either an exercise intervention (comprising supervised and e-health based exercises) in addition to usual care for 12 months, or to usual care alone.<h4>Main outcome measures</h4>Primary endpoints were total atrial fibrillation burden (percentage time in atrial fibrillation using insertable cardiac monitors) and the overall score of the atrial fibrillation effect on quality of life (AFEQT) questionnaire at 12 months.<h4>Results</h4>295 patients were randomised to exercise (n=147) or usual care (n=148). At 12 month follow-up, the exercise group had improved their peak oxygen uptake compared to the usual care group (2.1 (95% confidence interval (CI) 1.2 to 2.9) mL/kg/min, P<0.001) suggesting a significant cardiovascular response to the intervention. During the 12 month intervention, the exercise group had a total mean atrial fibrillation burden of 3.9% (median 0.22%) compared to 7.1% (median 0.52%) in the usual care group (adjusted mean difference 3.4 percentage points, 95% CI 0.6 to 6.2, P=0.016). The overall AFEQT score improved in both groups from baseline to 12 months, with no significant difference between groups (adjusted mean difference 1.2 points, 95% CI -1.8 to 4.2, P=0.43).<h4>Conclusions</h4>In patients with non-permanent atrial fibrillation, a long term exercise intervention resulted in a reduction in total atrial fibrillation burden over one year, with no additional benefit on patient reported quality of life, compared with usual care alone.<h4>Trial registration</h4>ClinicalTrials.gov NCT05164718.
 
@@ -148,7 +148,63 @@ Background: Inappropriate antibiotic use is a primary driver of antimicrobial re
 
 No items.
 
-## Archive · 424
+## Archive · 486
+
+### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
+
+- Source: `biointellisense_news` · published `2022-05-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/`
+
+<p>Houston-based Houston Methodist and BioIntelliSense, a continuous health monitoring and clinical intelligence company, today announced a new collaboration to advance cutting-edge remote monitoring and analytics technologies across the healthcare continuum,...</p> <p>The post <a href="https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/">Houston Methodist and BioIntelliSense Announce Strategic Collaboration</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
+### [BioIntelliSense Acquires Alertwatch Clinical Intelligence Engine](https://www.biointellisense.com/biointellisense-acquires-alertwatch-clinical-intelligence-engine/)
+
+- Source: `biointellisense_news` · published `2022-10-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-acquires-alertwatch-clinical-intelligence-engine/`
+
+<p>BioIntelliSense, a continuous health monitoring and clinical intelligence company, today announced its acquisition of AlertWatch®, an FDA-cleared, clinically proven patient monitoring solution. AlertWatch uniquely provides robust integration, data analysis and...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-acquires-alertwatch-clinical-intelligence-engine/">BioIntelliSense Acquires Alertwatch Clinical Intelligence Engine</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
+### [Ardent Health Services and BioIntelliSense Launch Continuous Inpatient Monitoring Initiative](https://www.biointellisense.com/ardent-health-services-and-biointellisense-launchcontinuous-inpatient-monitoring-initiative/)
+
+- Source: `biointellisense_news` · published `2022-11-29` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/ardent-health-services-and-biointellisense-launchcontinuous-inpatient-monitoring-initiative/`
+
+<p>Ardent Health Services and BioIntelliSense, today announced the launch of a new continuous patient monitoring initiative to empower clinicians with greater data-driven insights for patient care and to optimize clinical...</p> <p>The post <a href="https://www.biointellisense.com/ardent-health-services-and-biointellisense-launchcontinuous-inpatient-monitoring-initiative/">Ardent Health Services and BioIntelliSense Launch Continuous Inpatient Monitoring Initiative</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
+### [BioIntelliSense Announces Completion of Houston Methodist Inpatient Expansion of the BioButton](https://www.biointellisense.com/biointellisense-announces-completion-of-houston-methodist-inpatient-expansion-of-the-biobutton/)
+
+- Source: `biointellisense_news` · published `2024-04-24` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-announces-completion-of-houston-methodist-inpatient-expansion-of-the-biobutton/`
+
+<p>The BioIntelliSense FDA-cleared BioButton® multiparameter wearable is now monitoring tens of thousands of patients across more than 2,600 non-ICU beds across Houston Methodist as part of the leading healthcare system’s...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-completion-of-houston-methodist-inpatient-expansion-of-the-biobutton/">BioIntelliSense Announces Completion of Houston Methodist Inpatient Expansion of the BioButton</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
+### [BioIntelliSense Announces FDA Clearance of the BioButton® Multi-Patient Wearable and BioDashboard™](https://www.biointellisense.com/biointellisense-announces-fda-clearance-of-the-biobutton-multi-patientwearable-and-biodashboard-system-for-continuous-patient-monitoring/)
+
+- Source: `biointellisense_news` · published `2024-10-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-announces-fda-clearance-of-the-biobutton-multi-patientwearable-and-biodashboard-system-for-continuous-patient-monitoring/`
+
+<p>BioIntelliSense, a continuous health monitoring and clinical intelligence company, announces FDA clearance of the rechargeable BioButton® Multi-Patient wearable and BioDashboard™ system to cost-effectively grow and scale hospital virtual care programs....</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-fda-clearance-of-the-biobutton-multi-patientwearable-and-biodashboard-system-for-continuous-patient-monitoring/">BioIntelliSense Announces FDA Clearance of the BioButton® Multi-Patient Wearable and BioDashboard™</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
+### [BioIntelliSense Partners with Hicuity Health](https://www.biointellisense.com/biointellisense-partners-with-hicuity-health/)
+
+- Source: `biointellisense_news` · published `2025-02-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-partners-with-hicuity-health/`
+
+<p>The new partnership integrates the BioIntelliSense medical-grade BioButton® wearable and BioDashboard™ clinical intelligence solution with Hicuity Health’s robust patient monitoring services to scale virtual care programs from in-hospital to home....</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-partners-with-hicuity-health/">BioIntelliSense Partners with Hicuity Health</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
+### [BioIntelliSense Announces Observational Study in Journal of Clinical Medicine](https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/)
+
+- Source: `biointellisense_news` · published `2025-11-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/`
+
+<p>The large-scale study of nearly 12,000 hospitalized patients highlights continuous multiparameter vital sign monitoring resulted in significant positive impact on patient outcomes BioIntelliSense, a continuous health monitoring and clinical intelligence...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/">BioIntelliSense Announces Observational Study in Journal of Clinical Medicine</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
 ### [MIT-Hood Pediatric Innovation Hub convenes leaders to advance pediatric health](https://news.mit.edu/2025/mit-hood-pediatric-innovation-hub-convenes-leaders-1217)
 
@@ -222,6 +278,14 @@ WITEC is working to develop the first wearable ultrasound imaging system to moni
 
 Professor James Collins discusses how collaboration has been central to his research into combining computational predictions with new experimental platforms.
 
+### [Earlier Detection, Better Outcomes: Houston Methodist ICU Transfer Results with BioButton](https://www.biointellisense.com/houston-methodist-icu-transfer-study/)
+
+- Source: `biointellisense_news` · published `2026-02-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/houston-methodist-icu-transfer-study/`
+
+<p>New research from Houston Methodist published in the Journal of Clinical Medicine reveals the life-saving potential of continuous patient monitoring at scale. Houston Methodist studied 1,120 high-risk patients undergoing transfer...</p> <p>The post <a href="https://www.biointellisense.com/houston-methodist-icu-transfer-study/">Earlier Detection, Better Outcomes: Houston Methodist ICU Transfer Results with BioButton</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
 ### [AI algorithm enables tracking of vital white matter pathways](https://news.mit.edu/2026/new-window-on-brainstem-ai-algorithm-enables-tracking-white-matter-pathways-0210)
 
 - Source: `mit_health` · published `2026-02-10` · freshness `stale`
@@ -245,6 +309,14 @@ MagMix, an onboard mixing device, enables scalable manufacturing of 3D-printed t
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/using-synthetic-biology-ai-address-global-antimicrobial-resistance-0211`
 
 Driven by overuse and misuse of antibiotics, drug-resistant infections are on the rise, while development of new antibacterial tools has slowed.
+
+### [Solving for Telemetry Overuse in Patient Monitoring with BioIntelliSense](https://www.biointellisense.com/solving-for-telemetry-overuse-in-patient-monitoring-with-biointellisense/)
+
+- Source: `biointellisense_news` · published `2026-02-13` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://www.biointellisense.com/solving-for-telemetry-overuse-in-patient-monitoring-with-biointellisense/`
+
+<p>Current challenges in patient monitoring Telemetry has become a standard tool in hospitals for monitoring patients who require continuous ECG monitoring, but evidence shows it’s widely overused. Up to 43%...</p> <p>The post <a href="https://www.biointellisense.com/solving-for-telemetry-overuse-in-patient-monitoring-with-biointellisense/">Solving for Telemetry Overuse in Patient Monitoring with BioIntelliSense</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
 ### [Bridging science and society in the emerging bioeconomy](https://news.mit.edu/2026/bridging-science-and-society-in-emerging-bioeconomy-0218)
 
@@ -366,6 +438,14 @@ The MIT Marble Center for Cancer Nanomedicine looks back at 10 years of turning 
 
 Researchers can now use custom-built microscopy and nanotechnology to tag and follow the activity of individual proteins in real-time.
 
+### [The latest AI news we announced in May 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/)
+
+- Source: `fitbit_google_blog` · published `2026-06-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/May_AI_Recap_still.max-600x600.format-webp.webp">Here are Google’s latest AI updates from May 2026
+
 ### [Augmented reality system could make medical ultrasounds easier to interpret](https://news.mit.edu/2026/augmented-reality-system-could-make-medical-ultrasounds-easier-to-interpret-0610)
 
 - Source: `mit_health` · published `2026-06-10` · freshness `stale`
@@ -381,6 +461,14 @@ MIT researchers have designed an ultrasound system that creates a real-time 3D r
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/fluorescent-nanosensor-enables-rapid-detection-key-gut-health-biomarker-0615`
 
 Researchers developed an optical nanosensor to rapidly detect a key gut biomarker, enabling faster, accessible screening.
+
+### [Google Fitbit Air is now HSA/FSA eligible in the U.S.](https://blog.google/products-and-platforms/devices/fitbit/buy-fitbit-air-pre-tax-health-savings/)
+
+- Source: `fitbit_google_blog` · published `2026-06-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/buy-fitbit-air-pre-tax-health-savings/`
+
+U.S. customers can use pre-tax HSA and FSA funds to buy the Google Fitbit Air to monitor daily health and wellness routines.
 
 ### [MIT in the media: Exploring how curiosity-driven science is an essential ingredient in America’s success](https://news.mit.edu/2026/mit-media-exploring-how-curiosity-driven-science-essential-ingredient-americas-success)
 
@@ -398,6 +486,14 @@ Researchers developed an optical nanosensor to rapidly detect a key gut biomarke
 
 Cell biologist Whitney Henry and immunologist Harikesh Wong will receive four years of flexible funding to advance early-career research on ferroptosis and immune decision-making.
 
+### [Bryson DeChambeau partners with Google Health.](https://blog.google/products-and-platforms/products/google-health/bryson-dechambeau/)
+
+- Source: `fitbit_google_blog` · published `2026-07-10` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/bryson-dechambeau/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Bryson_DeChambeau_x_Google_Heal.max-600x600.format-webp.webp">Professional golfer Bryson DeChambeau partners with Google Health to track fitness metrics using Fitbit Air to bring data-driven athletic training to daily health routin…
+
 ### [Emery Brown, Daniel Hastings, and Douglas Lauffenburger named Institute Professors](https://news.mit.edu/2026/emery-brown-daniel-hastings-douglas-lauffenburger-named-institute-professors-0720)
 
 - Source: `mit_health` · published `2026-07-20` · freshness `stale`
@@ -414,6 +510,46 @@ Longtime professors and experts in the fields of anesthesiology, aerospace engin
 
 The visionary PhysioNet platform launched 25 years ago, based on a system developed at MIT in the 1970s. It has become one of the most comprehensive biomedical and clinical data repositories in existence.
 
+### [AMIE, our research medical AI system, demonstrates real-time clinical video consultation capabilities in a first-of-its-kind study.](https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/)
+
+- Source: `fitbit_google_blog` · published `2026-08-11` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AIME_SIZZLE_THUMBNAIL.Aug10.max-600x600.format-webp.webp">Google introduces AMIE for real-time clinical video consultations in simulated settings.
+
+### [Google Health announces a strategic partnership with Abbott, a leader in health and wellness.](https://blog.google/products-and-platforms/products/google-health/abbott-google-health-partnership/)
+
+- Source: `fitbit_google_blog` · published `2026-08-11` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/abbott-google-health-partnership/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Health_Abbott_Flo_social.max-600x600.format-webp.webp">Google Health is teaming up with Abbott to give more holistic views of metabolic and women’s health.
+
+### [How your Pixel Watch steps in if you stop breathing](https://blog.google/products-and-platforms/devices/pixel/pixel-watch-breathing-emergency-detection/)
+
+- Source: `fitbit_google_blog` · published `2026-08-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/pixel-watch-breathing-emergency-detection/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BED_social.max-600x600.format-webp.webp">Breathing emergency detection calls emergency services when you stop breathing so you can get potentially life-saving care.
+
+### [Pixel Watch 5: Proactive assistance and advanced health tracking on your wrist](https://blog.google/products-and-platforms/devices/pixel/pixel-watch-5/)
+
+- Source: `fitbit_google_blog` · published `2026-08-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/pixel-watch-5/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Active_Band_Olive_Flat_Lay_-_Ed.max-600x600.format-webp.webp">Google Pixel Watch 5 offers proactive alerts, low-latency Gemini AI features, and health tracking to keep you connected.
+
+### [Track subtle changes in your body with Health Guardian features on Pixel and Fitbit](https://blog.google/products-and-platforms/products/google-health/pixel-watch-health-guardian/)
+
+- Source: `fitbit_google_blog` · published `2026-08-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/pixel-watch-health-guardian/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HealthGuardian_social.max-600x600.format-webp.webp">A new level of proactive health and wellness is coming to your wrist.
+
 ### [Drug that targets an inflammatory enzyme could help prevent lung cancer](https://news.mit.edu/2026/drug-targeting-inflammatory-enzyme-could-help-prevent-lung-cancer-0814)
 
 - Source: `mit_health` · published `2026-08-14` · freshness `stale`
@@ -421,6 +557,22 @@ The visionary PhysioNet platform launched 25 years ago, based on a system develo
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/drug-targeting-inflammatory-enzyme-could-help-prevent-lung-cancer-0814`
 
 A new study by MIT researchers shows that inhibiting caspase-1 can reduce the risk of tumor growth.
+
+### [Our Fitbit Air Special Edition Pokémon Sleep is here](https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-special-edition-pokemon-sleep/)
+
+- Source: `fitbit_google_blog` · published `2026-08-27` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-special-edition-pokemon-sleep/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/pokemon_fitbit_herosocial.max-600x600.format-webp.webp">Level up your sleep routine with the Fitbit Air Special Edition Pokémon Sleep, which makes tracking your sleep more fun.
+
+### [MrBeast partners with Gemini to turn impossibly big ideas into reality](https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health/)
+
+- Source: `fitbit_google_blog` · published `2026-09-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/MR.BEAST_Resize_16x9.max-600x600.format-webp.webp">Google is kicking off a multi-year partnership with Jimmy Donaldson, better known as MrBeast, across Gemini and Google Health.
 
 ### [A burst of “pink noise” may lead to more restorative sleep](https://news.mit.edu/2026/pink-noise-burst-may-mean-more-restorative-sleep-0909)
 
@@ -502,6 +654,14 @@ Patricia and James Poitras ’63 provide fellowships for graduate students and p
 
 <h4>Objective</h4>To compare the effect of specific antidepressants with placebo on heart rate corrected QT interval (QTc) during the first eight weeks of treatment for major depressive disorder in adults, and to investigate whether antidepressant use is associated with early major cardiovascular adverse events (MACE).<h4>Design</h4>Individual participant data (IPD) network meta-regression and aggregate pairwise meta-analysis.<h4>Data sources</h4>Individual and aggregate level data from randomised controlled trials identified through Cochrane Central Register of Controlled Trials, CINAHL, Embase, LILACS, Medline, Medline In-Process, PsycINFO, the websites of regulatory agencies, and international registers.<h4>Methods</h4>IPD were harmonised to enhance comparability and analysed using network meta-regressions to explore the interplay with baseline QTc, age, sex assigned at birth, body mass index, serum potassium level, and estimated glomerular filtration rate. The primary outcome was changes in QTc Fridericia (QTcF) associated with specific antidepressants and placebo after taking into account modifiable and non-modifiable risk factors. Aggregate data on early MACE were analysed using pairwise meta-analysis comparing antidepressants with placebo.<h4>Eligibility criteria for selecting studies</h4>Double blind randomised trials of adults (≥18 years) with major depressive disorder diagnosed according to standardised, operationalised criteria.<h4>Results</h4>Of 130 unique randomised controlled trials identified, 35 (27%) included individual level data (8679 participants) on QTc with placebo and 10 antidepressants (amitriptyline, bupropion, duloxetine, escitalopram, fluoxetine, mirtazapine, paroxetine, trazodone, venlafaxine, vortioxetine). Compared with placebo, escitalopram and amitriptyline were associated with increased QTc intervals (8.7 milliseconds (ms), 95% credibility interval (CrI) 1.6 to 15.8, and 5.3 ms, 0.8 to 9.8, respectively). When risk factors were considered, amitriptyline and escitalopram were also associated with the highest QTc prolongations (58.8% and 21.3%, respectively), whereas venlafaxine and vortioxetine were often associated with the lowest QTc intervals (24.1% and 9.7%, respectively). Important variability of effects was observed, especially for escitalopram, fluoxetine, and mirtazapine. An aggregate analysis of 139 trials (52 398 participants) did not identify an association between antidepressant use and increased rates of early MACE and non-suicidal death compared with placebo (risk difference 0.01%, 95% CrI -0.01% to 0.02%).<h4>Conclusions</h4>The effect of specific antidepressants on QTc interval differed between adults with depression. No evidence associated antidepressant use with early MACE and non-suicidal sudden death. To support shared decision making and taking into account the trade-off between benefits and harms, individual modifiable and non-modifiable risk factors should be considered when choosing antidepressants.<h4>Systematic review registration</h4>Open Science Framework https://osf.io/c8k65/.
 
+### [Our new health and safety tools are live in the Google Health app.](https://blog.google/products-and-platforms/products/google-health/health-guardian-features-live/)
+
+- Source: `fitbit_google_blog` · published `2026-09-24` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/health-guardian-features-live/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleHealthUpdates_H22026_soci.max-600x600.format-webp.webp">Pixel Watch users can explore the new health and safety tools in the Google Health app.
+
 ### [MIT students gain a humanist lens on technical innovation in Tulsa, Oklahoma](https://news.mit.edu/2026/mit-students-gain-humanist-lens-technical-innovation-tulsa-oklahoma-0925)
 
 - Source: `mit_health` · published `2026-09-25` · freshness `stale`
@@ -534,6 +694,22 @@ In 1788, the Birmingham physician William Withering was consulted by an apotheca
 
 <h4>Objective</h4>To evaluate the early comparative effectiveness of robotic versus conventional total knee replacement (TKR) and unicompartmental knee replacement (UKR) in the UK.<h4>Design</h4>Target trial emulation study.<h4>Setting</h4>Public and private hospitals using data from the National Joint Registry of England, Wales, Northern Ireland, the Isle of Man, Guernsey, and Jersey.<h4>Participants</h4>697 145 knee replacement surgeries between 2018 and 2024: 675 034 were conventional (TKRs and UKRs) and 22 111 were robotic.<h4>Main outcome measures</h4>The main outcome was five year knee replacement survival (mean 2.5 years follow-up); all cause revision risk; cause specific revision risk; intraoperative complications; and revision complexity of robotic versus conventional (TKR and UKR) knee replacement. Kaplan-Meier and Cox regression analyses were used to compare implant survival and indications for revision surgery. Propensity score matching using target trial emulation framework was used to estimate the average treatment effect in the treated population.<h4>Results</h4>The five year implant survival of the matched conventional and robotic TKR groups was 98.5% (95% confidence interval (CI) 98.3% to 98.7%) and 98.6% (98.2% to 99.0%), respectively, with no between group difference in revision risk (hazard ratio 1.03, 95% CI 0.86 to 1.26; P=0.71). The five year implant survival of the matched conventional and robotic UKR groups was 97.8% (95% CI 97.2% to 98.3%) and 96.4% (92.4% to 98.3%), respectively, with no between group difference in revision risk (hazard ratio 1.03, 95% CI 0.75 to 1.42; P=0.86). Cause specific revision risk and intraoperative complication risks did not differ between groups for either TKR or UKR.<h4>Conclusions</h4>No statistically significant differences were detected in revision risk, cause specific risk, or intraoperative complication risk between the robotic and conventional groups. This was consistent for both TKR and UKR. The possibility of unmeasured and residual confounding cannot be ruled out, however, owing to the observational design of the study. These results highlight the importance of careful evaluation of robotic technology in publicly funded healthcare systems, given the substantially higher capital and procedural costs involved.
 
+### [FDA Launches Nationwide Effort to Expand Scientific Expertise and Consumer Voices to Advisory Committees](http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees)
+
+- Source: `fda_press` · published `2026-09-30` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees`
+
+The U.S. Food and Drug Administration today announced a broad, nationwide recruitment effort to expand the range of qualified voices and perspectives on its advisory committees— the independent bodies that inform some of the most consequential decisions in American public health. As part of an effort to broaden and strengthen participation on its advisory committees, the FDA is publishing two Federal Register notices: one seeking qualified scientific, technical, and professional voting members across all committees with current or anticipated vacancies, and a companion notice seeking consumer representatives to ensure the public’s voice is at the table. “FDA advisory committees bring together leading scientific minds to engage with the most difficult questions in public health. We are actively inviting people from across the country who are on the forefront of their fields — clinicians, researchers, and community voices who can bring the latest science, real-world experience, and fresh perspectives to the FDA’s deliberations,” said Acting FDA Commissioner of Food and Drugs, Kyle Diamantas, J.D. “These panels provide independent expertise and rigorous scrutiny as the FDA navigates complex and rapidly evolving areas of science. The Trump Administration is deeply committed to strengthening the partnership between the FDA and the nation’s brightest minds. Advisory committees are a cornerstone of the FDA’s science-based, transparent regulatory process. These committees and panels bring together scientific experts such as physicians, researchers, biostatisticians, along with patient advocates and consumer representatives to evaluate the evidence on drugs, vaccines, biologics, medical devices, and other FDA-regulated products — providing independent recommendations that help the FDA make well-informed decisions on behalf of the American public. The FDA is recruiting qualified candidates for vacancies spanning multiple scientific domains — from oncology and cardiovascular medicine to neurology, genetics, and medical devices. Interested candidates — whether applying as scientific experts or as consumer representatives — are encouraged to begin the process through the centralized FDA Advisory Committee Membership Nomination application portal. Nominees for scientific and technical voting member positions must demonstrate subject-matter expertise relevant to one or more FDA advisory committees, the ability to interpret complex scientific and technical information, an understanding of the public health significance of issues before the committee, and the capacity to provide objective, independent advice. Nominees for consumer representative positions should have demonstrated affiliation with or active participation in consumer or community-based organizations, and the ability to analyze technical data, discuss benefits and risks, and evaluate product safety and efficacy from a public perspective. The FDA will consider nominations for current and anticipated near-term vacancies and will accept nominations on a continuing basis. To receive first consideration for current and near-term vacancies, nominations for consumer representative positions should be submitted no later than November 15, 2026, and nominations for scientific, technical, professional, and other voting-member positions should be submitted no later than November 30, 2026. Nominations received after these dates will be considered as later vacancies arise. Self-nominations are accepted. Members are invited to serve for terms of up to four years. Media:FDA Request for Comment202-690-6343 Consumer:888-INFO-FDA ### The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, radiation-emitting electronic products, and for regulating tobacco products.
+
+### [FDA Approves First Heart Valve Designed to Grow with Children](http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children)
+
+- Source: `fda_press` · published `2026-10-01` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children`
+
+The U.S. Food and Drug Administration today approved the Autus Size-Adjustable Valve, a surgically implanted pulmonary heart valve for pediatric patients with congenital pulmonary valve disease. This innovative device may reduce the need for repeat open-heart surgeries in children with heart defects, reflecting the Trump Administration’s commitment to bringing breakthrough medical technologies to market as quickly and safely as possible. The Autus Size-Adjustable Valve is the first heart valve designed to be expanded after surgery to keep pace with a child’s growth, and the first valve approved in the U.S. to use polymeric material rather than animal-derived tissue for its inner flaps (called leaflets). “For far too long, children with congenital heart defects who need pulmonary valve replacement have had very limited surgical options, and those options have historically required multiple open-heart surgeries as children grow,” said Acting FDA Commissioner Kyle Diamantas, J.D. “Today’s landmark approval is a historic turning point and reflects the Trump Administration and the FDA’s commitment to help bring innovative, life-changing devices to the patients who need them most.” Congenital heart defects are among the most common types of birth defects in the United States, affecting about 1 in every 100 births. Among these conditions are pulmonary valve abnormalities — including pulmonary valve stenosis, in which the valve is narrowed, and pulmonary valve atresia, in which the valve fails to form normally — both of which restrict blood flow from the heart to the lungs. According to the Centers for Disease Control and Prevention, pulmonary valve atresia and stenosis together affect around 4,200 babies in the United States each year. While treatment can improve blood flow and help repair these congenital defects, some children may be left with significant pulmonary regurgitation, or leakage of blood back through the pulmonary valve. Over time, this can weaken or enlarge the right ventricle and create a need for pulmonary valve replacement as the child grows. “For children born with congenital heart disease, valve replacement timing has always been a difficult decision — wait too long and you risk harm to the child, but intervene too early and they may need multiple open-heart surgeries as they grow,” said Michelle Tarver, M.D., Ph.D., director of the FDA’s Center for Devices and Radiological Health. “The Autus Size-Adjustable Valve gives doctors the option of far fewer trips to the operating room, which may result in better quality of life for these children and their families.” The Autus Size-Adjustable Valve can be initially implanted as small as approximately 13 millimeters in diameter — the right size for a toddler or preschool-aged child — and later widened using a small inflatable tube (balloon catheter) as the child grows, eventually reaching up to 22 millimeters, which is comparable to an adult-sized pulmonary valve. In addition, the Autus Size-Adjustable Valve uses polymeric material for its leaflets — the flaps inside the valve that open and close to control blood flow. Traditional valves use tissue derived from animals, which tends to harden and break down faster in children, often requiring earlier repeat surgery. One-year follow-up data suggest the Autus valve’s synthetic leaflets hold up well over time. This is the first time the FDA has approved a valve that uses polymeric leaflet material for any indication. The FDA’s approval is based on data from a clinical study, which enrolled 62 pediatric patients across 12 U.S. sites. At the six-month follow-up, the first 60 patients demonstrated acceptable hemodynamic performance, meaning blood flow through the right side of the heart was within acceptable limits, and there was no more than mild leakage back through the valve. All patients in the study had a successful procedure, with no deaths, blood clots requiring additional treatment, strokes or other clot-related complications. Three patients experienced a fracture in the valve frame and two patients had reduced movement of one of the valve leaflets (the flaps that open and close), but none of these events resulted in symptoms for the patients. Additionally, valve performance began deteriorating in two patients who started to outgrow it. Both patients had their valves successfully expanded without an invasive surgical procedure, but the experience is limited. Longer-term studies are being conducted to better understand these risks, and to collect more data to show that expansion can maintain a functional valve that may lead to fewer surgical procedures for patients. The Autus Size-Adjustable Valve is the first pediatric approval to come out of the FDA’s Total Product Life Cycle Advisory Program (TAP), a voluntary program for device developers intended to spur more rapid development of high-quality, safe, effective and innovative medical devices for all patients. The FDA previously granted the Autus Size-Adjustable Valve Breakthrough Device designation, which is meant to expedite the development and review of devices that provide for more effective treatment or diagnosis of life-threatening or irreversibly debilitating diseases or conditions. The Autus Size-Adjustable Valve was approved through the premarket approval pathway, the FDA’s most stringent type of medical device marketing application. The pathway is used for certain Class III devices, which generally pose the greatest risk. Before approving a device, the FDA reviews scientific evidence, including nonclinical and clinical data, to determine whether there is reasonable assurance that the device is safe and effective for its intended use and whether the benefits outweigh the known risks. Edwards Lifesciences received approval for the Autus Size-Adjustable Valve, developed by Autus Valve Technologies Inc. Media:FDA Request for Comment202-690-6343 Consumer:888-INFO-FDA The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, radiation-emitting electronic products, and for regulating tobacco products. ###
+
 ### [Medicare Improvement Fund Premium Rebate Frequently Asked Questions](https://www.cms.gov/newsroom/fact-sheets/medicare-improvement-fund-premium-rebate-frequently-asked-questions)
 
 - Source: `cms_fact_sheets` · published `2026-10-03` · freshness `stale`
@@ -541,6 +717,14 @@ In 1788, the Birmingham physician William Withering was consulted by an apotheca
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/medicare-improvement-fund-premium-rebate-frequently-asked-questions`
 
 Medicare Improvement Fund Premium Rebate Frequently Asked Questions Q: What will the Medicare Improvement Fund do for Medicare beneficiaries? A: The Administration is making a $90 Premium Rebate available for Part B premiums to certain Medicare beneficiaries because the best way to improve Medicare is to put healthcare dollars back where they belong – in the hands of our Medicare beneficiaries – and make coverage more affordable. Q: How much is the Medicare Improvement Fund Premium Rebate and when will beneficiaries receive it? A: Eligible beneficiaries will receive one $90 rebate in October 2026. Most beneficiaries will receive a direct deposit for $90 on or around October 8 th followed by an email or a letter from the President in mid-October. Some beneficiaries will receive a paper check for $90 from the U.S. Department of the Treasury later in October with the following accompanying message “Medicare Improvement Fund Payment; $90 Payment to Offset October Premium.” Q: Who will receive the Medicare Improvement Fund Premium Rebate? A: The 20.8 million Americans in Original Medicare Part B who are: (1) Living in the United States, are (2) not receiving premium assistance from Medicaid; or, (3) not paying an Income-Related Monthly Adjustment Amount. Beneficiaries enrolled in Medicare Advantage are not eligible. Q: How will eligible Medicare beneficiaries receive the Medicare Improvement Fund Premium Rebate? A: The vast majority of eligible Medicare beneficiaries will receive the Medicare Improvement Fund Premium Rebate via direct deposit from the Social Security Administration. Those without direct deposit will receive a check to the mailing address they have registered with Medicare. Q: How can I check if I am eligible for the Medicare Improvement Fund Premium Rebate or if the Premium Rebate has been delivered? A: Beneficiaries enrolled in Medicare Part B who are not receiving premium assistance through Medicaid or do not pay an Income-Related Monthly Adjustment Amount can call 1-800-MEDICARE (1-800-633-4227) to check on their eligibility for the premium rebate. Beneficiaries who want to check on the status of their payment should call the Social Security Administration at 1-800-772-1213 beginning on October 15, 2026. Q: What is the Medicare Improvement Fund? A: The Medicare Improvement Fund was created by Sec. 7002 of the Supplemental Appropriations Act of 2008 “to make improvements under the original fee-for-service program under parts A and B for individuals entitled to, or enrolled for, benefits under part A or enrolled under part B.”[1] Q: How has the Medicare Improvement Fund been used in the past? A: President Trump is the first president to actually use the Medicare Improvement Fund to improve Medicare by making the program more affordable for enrollees. In the past, Congress has repeatedly withdrawn from the fund to “offset” new spending around 20 times.[2] For instance, President Obama worked with Congress to take $20.7 billion from the Medicare Improvement Fund to help pay for Obamacare in 2010.[3] ### ^ https://www.cbo.gov/publication/59115#footnote-005 ^ https://www.cbo.gov/publication/59115#footnote-005 ^ https://www.cbo.gov/sites/default/files/111th-congress-2009-2010/costestimate/amendreconprop.pdf CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
+
+### [FDA Seeks Public Input to Support Ibogaine Research](http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research)
+
+- Source: `fda_press` · published `2026-10-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research`
+
+The U.S. Food and Drug Administration today announced a request for information (RFI) describing approaches the agency is considering for the design of early-phase clinical trials of ibogaine drug products and seeking public input on those approaches.
 
 ### [Transparency in Coverage Final Rules (CMS 9882-F)](https://www.cms.gov/newsroom/fact-sheets/transparency-coverage-final-rules-cms-9882-f)
 
@@ -565,6 +749,46 @@ Transparency in Coverage Final Rules (CMS 9882-F) Introduction Consistent with t
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-star-ratings`
 
 2027 Medicare Advantage and Part D Star Ratings Note: The information included in this Fact Sheet is based on the 2027 Medicare Advantage (MA) and Part D Star Ratings published on the Medicare Plan Finder on Oct. 8, 2026. For details on the methodology of the MA and Part D Star Ratings, please refer to the 2027 Part C & D Star Ratings Technical Notes available at http://go.cms.gov/partcanddstarratings . Ensuring that Medicare works for seniors and people with disabilities and that people with Medicare have access to robust, stable, high-quality, and affordable options for the coverage they need are top priorities for the Centers for Medicare & Medicaid Services (CMS). CMS continues to implement enhancements to the Medicare Advantage (MA) and Medicare Part D Star Ratings programs to incentivize plans to strive for ongoing quality improvement and to help ensure that Medicare enrollees receive high-quality care. CMS publishes the MA (Medicare Part C) and Part D Star Ratings each year to measure the quality of health and prescription drug services received by consumers enrolled in MA and Part D prescription drug plans (PDPs or Part D plans). An important component of the Star Ratings is to provide people with Medicare and their caregivers with meaningful information about the quality of plans in Medicare Plan Finder, alongside information about benefits and costs, to assist them in comparing Medicare health and drug plans and choosing the Medicare coverage option that best fits their health needs. The 2027 Star Ratings announced today appear on Medicare Plan Finder for 2027 Open Enrollment, which begins on October 15, 2026 and runs through December 7, 2026, and will impact 2028 MA quality bonus payments. Highlights of Contract Performance in 2027 Star Ratings MA Prescription Drug (MA-PD) contracts are rated on up to 43 unique quality and performance measures; MA-only contracts (without Part D coverage) are rated on up to 32 measures; and standalone PDP contracts are rated on up to 13 measures. For each measure, CMS establishes thresholds called “cut points” that are used to determine whether each contract’s performance for that measure receives a one, two, three, four, or five-star rating. Changes in the Methodology for the 2027 Star Ratings CMS made changes to the methodology for the 2027 Star Ratings through previous notice and comment rulemaking. There are two new measures added beginning with the 2027 Star Ratings: Concurrent Use of Opioids and Benzodiazepines (COB) and Polypharmacy: Use of Multiple Anticholinergic Medications in Older Adults (Poly-ACH). i The Care for Older Adults — Functional Status Assessment measure is returning to the 2027 Star Ratings after substantive specification changes. i The respecified Colorectal Cancer Screening measure was moved into the 2027 Star Ratings as a new measure, replacing the legacy Colorectal Cancer Screening measure. i All of these measures are process measures developed from evidence-based clinical treatment guidelines, each with a weight of one. These clinical process measures are critical for measuring healthcare and medication use quality, ensuring that care is delivered effectively, and preventing long-term health consequences by addressing potential health concerns early in the beneficiary’s care. The weight of the Improving or Maintaining Physical Health and Improving or Maintaining Mental Health measures increased from a weight of one for the 2026 Star Ratings to a weight of three beginning with the 2027 Star Ratings following a substantive measure specification change. The Medication Therapy Management (MTM) Program Completion Rate for Comprehensive Medication Review (Part D) measure i was transitioned to the display page for measurement years 2025 and 2026 and will return to the Star Ratings as a new measure beginning with the 2029 Star Ratings (measurement year 2027). Additionally, the Care for Older Adults — Pain Assessment (Part C) ii and Medication Reconciliation Post-Discharge (Part C) i measures were retired from the Star Ratings. For the 2027 Star Ratings, CMS began using data collected through the Part C Reporting Requirements (as described at § 422.516(a)) to confirm the completeness of the Independent Review Entity (IRE) data used in the calculation of the Plan Makes Timely Decisions about Appeals and Reviewing Appeals Decisions measures. i As codified at § 422.164(g)(1)(iii), CMS used these data to implement scaled reductions data integrity issues were identified. Rating Distribution iii The last row in Table 1 shows the trend in the average overall Star Ratings weighted by enrollment for MA-PDs from 2024-2027 after any adjustments for extreme and uncontrollable circumstances. iv Approximately 37% of MA-PDs (188 contracts) that will be offered in 2027 earned four stars or higher for their 2027 overall rating. Weighted by enrollment, approximately 71% of MA-PD enrollees are currently in contracts that will have four or more stars in 2027. Changes in Star Ratings year-over-year are normal and expected and vary by measure. Star Ratings are intended to capture a contract’s performance during the measurement period, with some contracts performing better or worse in different years. The cut points are recalculated each year based on performance during the measurement period. The 2026 overall rating data reflect the updates for MA contracts that had their 2027 Quality Bonus Payment rating updated in June 2026 and their 2026 overall rating updated in Medicare Plan Finder in July 2026. Table 1: Overall Star Rating Distribution for MA-PD Contracts (2024 – 2027) Overall Rating 2024 2025 2026 2027 #a % Weighted by Enrollment #a % Weighted by Enrollment #a % Weighted by Enrollment #a % Weighted by Enrollment 5 stars 38 6.97 7.64 9 1.73 1.98 22 4.26 2.43 15 2.95 2.25 4.5 stars 81 14.86 31.76 85 16.31 29.73 89 17.25 38.78 65 12.80 32.70 4 stars 123 22.57 36.94 120 23.03 32.15 118 22.87 25.95 108 21.26 35.78 3.5 stars 141 25.87 15.89 170 32.63 29.19 166 32.17 25.50 164 32.28 19.71 3 stars 126 23.12 6.77 115 22.07 5.96 98 18.99 6.82 124 24.41 8.75 2.5 stars 32 5.87 0.96 21 4.03 0.99 21 4.07 0.48 31 6.10 0.81 2 stars 4 0.73 0.03 1 0.19 0.01 2 0.39 0.04 1 0.20 0.01 Total Rated Contracts 545 521 516 508 Average Star Rating b 4.07 3.95 4.01 3.99 a Number of contracts b The average overall MA-PD Star Rating is weighted by enrollment. The overall rating is a weighted average of the Part C and D measure stars. The last row in Table 2 shows the average Part D Ratings weighted by enrollment for stand-alone PDPs from 2024-2027 after any adjustments for extreme and uncontrollable circumstances. iv Approximately 27% of PDPs (11 contracts) that will be active in 2027 received four or more stars for their 2027 Part D Rating. Weighted by enrollment, approximately 22% of PDP enrollees are currently in contracts that will have four or more stars in 2027, an increase from 2% in 2026. Table 2: Part D Rating Distribution for PDPs (2024 – 2027) Part D Rating 2024 2025 2026 2027 #c % Weighted by Enrollment #c % Weighted by Enrollment #c % Weighted by Enrollment #c % Weighted by Enrollment 5 stars 2 4.17 0.04 2 4.88 0.04 2 5 0.04 0 0 0 4.5 stars 4 8.33 0.60 6 14.63 0.94 5 12.5 0.87 3 7.32 16.39 4 stars 12 25.00 22.82 3 7.32 3.60 2 5 0.94 8 19.51 5.93 3.5 stars 10 20.83 24.45 11 26.83 53.61 6 15 35.65 4 9.76 4.43 3 stars 14 29.17 49.56 10 24.39 4.04 18 45 36.54 14 34.15 51.27 2.5 stars 2 4.17 0.04 8 19.51 36.23 5 12.5 13.90 11 26.83 21.97 2 stars 4 8.33 2.48 1 2.44 1.54 2 5 12.07 0 0 0 1.5 stars 0 0 0 0 0 0 0 0 0 1 2.44 0.00e Total Rated Contracts 48 41 40 41 Average Star Ratingd 3.34 3.12 3.01 3.22 c Number of contracts d The average Star Rating is weighted by enrollment. e The contract with 1.5 stars is very small. Five-Star Contracts A total of 15 MA-PD contracts are highlighted on the Medicare Plan Finder with a high-performing icon v indicating they earned five stars (Table A1 in Appendix). For 2027, six of the contracts receiving the high-performing icon also received it in 2026. Consistently Low Performers There are four MA-PD contracts identified on the Medicare Plan Finder with a low-performing icon (LPI) vi for 2027 for consistently low-quality ratings (Table A2 in Appendix). Last year, four contracts received this icon. Tax Status and Performance Nonprofit organizations more frequently earn higher ratings than organizations that are for-profit. For MA-PDs, approximately 44% of nonprofit contracts received four or more stars compared to 34% of for-profit MA-PDs. For PDPs, approximately 28% of nonprofit PDPs received four or more stars compared to 27% of for-profit PDPs. Below are the ratings distributions by tax status for MA-PD (Table 3) and PDP (Table 4) contracts after any adjustments for extreme and uncontrollable circumstances. iv Table 3: Distribution of 2027 Overall Star Ratings for For-profit and Nonprofit MA-PDs 2027 Overall Rating Number of For-Profit Contracts % For-Profit Weighted By Enrollment For-Profit Number of Nonprofit Contracts % Nonpro fit Weighted By Enrollment Nonprofit 5 stars 14 3.80 2.82 1 0.71 0.28 4.5 stars 40 10.87 29.81 25 17.86 42.64 4 stars 72 19.57 37.26 36 25.71 30.68 3.5 stars 120 32.61 19.72 44 31.43 19.67 3 stars 94 25.54 9.58 30 21.43 5.93 2.5 stars 27 7.34 0.81 4 2.86 0.80 2 stars 1 0.27 0.01 0 0 0 Total Rated Contracts 368 140 Table 4: Distribution of 2027 Part D Ratings for For-profit and Nonprofit PDPsf 2027 Part D Rating Number of For-Profit Contracts %For-Profit Weighted By Enrollment For-Profit Number of Nonprofit Contracts % Nonpro fit Weighted By Enrollment Nonprofit 5 stars 0 0 0 0 0 0 4.5 stars 1 4.55 17.67 2 11.11 0.80 4 stars 5 22.73 5.17 3 16.67 17.77 3.5 stars 3 13.64 4.78 1 5.56 0.10 3 stars 6 27.27 53.44 7 38.89 11.78 2.5 stars 6 27.27 18.92 5 27.78 69.56 2 stars 0 0 0 0 0 0 1.5 stars 1 4.55 0 g 0 0 0 Total Rated Contracts 22 18 f One PDP is missing information about tax status. g The contract with 1.5 stars is very small. Length of Time in Program and Performance Generally, higher overall Star Ratings are associated with contracts that have more experience in the MA program. MA-PDs with 10 or more years in the program are more likely to have four or more stars compared to MA-PDs with less experience in the program. There are very few PDPs with less than 10 years of experience in the program so the relationship is not as clear. There are only five PDPs with less than 10 years of experience, and they all earned 3.5 or fewer stars. The tables below show the distribution of ratings by the number of years in the program (MA-PDs are shown in Table 5 and PDPs in Table 6 after adjustments for extreme and uncontrollable circumstances). iv Table 5: Distribution of 2027 Overall Star Ratings by Length of Time in Program for MA-PDs 2027 Overall Rating Number of Contracts with Less than 5 Years % Less than 5 Years Number of Contracts with 5 years to Less than 10 Years % 5 Years to Less than 10 Years Number of Contracts with 10 or More Years % 10 or More Years 5 stars 2 2.13 6 4.35 7 2.54 4.5 stars 10 10.64 17 12.32 38 13.77 4 stars 16 17.02 20 14.49 72 26.09 3.5 stars 30 31.91 45 32.61 89 32.25 3 stars 23 24.47 38 27.54 63 22.83 2.5 stars 12 12.77 12 8.70 7 2.54 2 stars 1 1.06 0 0 0 0 Total Rated Contracts 94 138 276 Table 6: Distribution of 2027 Part D Ratings by Length of Time in Program for PDPs 2027 Part D Rating Number of Contracts with Less than 5 Years % Less than 5 Years Number of Contracts with 5 years to Less than 10 Years % 5 Years to Less than 10 Years Number of Contracts with 10 or More Years % 10 or More Years 5 stars 0 0 0 0 0 0 4.5 stars 0 0 0 0 3 8.33 4 stars 0 0 0 0 8 22.22 3.5 stars 0 0 1 100.00 3 8.33 3 stars 2 50.00 0 0 12 33.33 2.5 stars 1 25.00 0 0 10 27.78 2 stars 0 0 0 0 0 0 1.5 stars 1 25.00 0 0 0 0 Total Rated Contracts 4 1 36 Average Star Rating for Each Measure The tables below list the average Star Ratings for 2024, 2025, 2026, and 2027 Part C and D measures (Tables
+
+### [From game days to daily life: The familiar faces teaming up with Google Health](https://blog.google/products-and-platforms/products/google-health/google-health-partnership-athletes-creators/)
+
+- Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/google-health-partnership-athletes-creators/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Olive_Active_Lifestyle_Strength.max-600x600.format-webp.webp">See the athletes, creators, and wellness experts who are using Google Health to help make our technology better for everyone.
+
+### [Google Fitbit Edge: Our all-new smartest fitness tracker ever](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/)
+
+- Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Fitbit_Edge_thumb.max-600x600.format-webp.webp">Pre-order our newest fitness tracker and get access to our most advanced health tools — plus, a week of battery life from a single charge.
+
+### [Google Health: Evolving so you can focus on living better](https://blog.google/products-and-platforms/products/google-health/google-health-updates/)
+
+- Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/google-health-updates/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google_health_fitbit_edge_blog.max-600x600.format-webp.webp">What’s new from Google Health: Explore the new Fitbit Edge, expanded workout tracking, and dedicated women's health insights.
+
+### [How we’re making Google Health and Fitbit Air smarter than ever](https://blog.google/products-and-platforms/products/google-health/fitbit-google-health-updates/)
+
+- Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/fitbit-google-health-updates/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google_health_fitbit_air_metal_.max-600x600.format-webp.webp">Our most advanced wellness tools, premium metal bands, and deeper app partnerships bring everything you need directly to your wrist.
+
+### [We’re partnering with Flo Health to elevate women’s health](https://blog.google/products-and-platforms/products/google-health/commitment-womens-health-flo-health-partnership/)
+
+- Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/commitment-womens-health-flo-health-partnership/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Redefining_Reproductive_Wellnes.max-600x600.format-webp.webp">Google Health announces new partnership and deeper commitment to women’s health with Flo Health.
 
 ### [How artificial neural networks build their own learning machinery](https://news.mit.edu/2026/how-artificial-neural-networks-build-their-own-learning-machinery-1013)
 
@@ -598,6 +822,22 @@ Climate change and biodiversity loss are global environmental crises driving eme
 
 <h4>Objectives</h4>To evaluate the accuracy and completeness of adverse event summary reports for medical devices and compliance of the reports with the Food and Drug Administration (FDA) requirements.<h4>Design</h4>Cross sectional study.<h4>Setting</h4>The FDA manufacturer and user facility device experience (MAUDE) database.<h4>Participants</h4>All adverse event summary reports filed in MAUDE from July 2019 to June 2025.<h4>Main outcome measures</h4>Identification of device problem codes, appropriate identification as summary reports in the submission form, concordance between the number of events data field and the report narrative, and compliance with FDA reporting deadlines.<h4>Results</h4>6308 summary reports were submitted to MAUDE containing 159 503 adverse events. Use of summary reports increased from 808 to 1757 between 2020 and 2024, a factor of 1.21 per year (P<0.001). Most (91%) adverse events in summary reports were for class 3 high risk devices. Summary reports lacked descriptions of potential device related problems: 57% of reports denoted an "adverse event without identified device or use problem" and 38% of reports selected "insufficient information" in the device problem code data field. Manufacturers incorrectly checked "N" (no) in the summary report (Y/N, reporting yes/no) field for 694 summary reports (11%) and erroneously listed "n=1" under the number of events field for 423 summary reports (7%), causing an undercount of 11 902 adverse events. The majority (55%) of summary reports failed to comply with the FDA reporting deadline of 30 days after the manufacturer became aware of the adverse event.<h4>Conclusions</h4>Adverse event summary reports in MAUDE are frequently incomplete, inaccurate, and delayed. Improvements are needed to ensure timely identification of device safety signals and uphold FDA transparency standards.
 
+### [FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer)
+
+- Source: `fda_press` · published `2026-10-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer`
+
+FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer
+
+### [FDA Launches the Rare Disease Framework Initiative to Develop a Holistic, Fit-For-Purpose Framework for Rare Disease Drug Development](http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease)
+
+- Source: `fda_press` · published `2026-10-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease`
+
+The U.S. Food and Drug Administration, a division within the U.S. Department of Health and Human Services (HHS), today announced the Rare Disease Framework Initiative to reimagine the development of drugs and biologics for rare diseases.
+
 ### [AI model decodes the language cells use to communicate](https://news.mit.edu/2026/ai-model-decodes-language-cells-use-communicate-1015)
 
 - Source: `mit_health` · published `2026-10-15` · freshness `stale`
@@ -613,6 +853,14 @@ A new computational approach reveals how cells communicate to assemble into tiss
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/medicare-program-implementation-sections-6219-6220-6224-consolidated-appropriations-act-2026-cms`
 
 Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026 (CMS-4214-P) Background On Oct. 16, 2026, the Centers for Medicare & Medicaid Services (CMS) issued a proposed rule to implement key sections of the Consolidated Appropriations Act of 2026 including section 6220 (Requiring Enhanced and Accurate Lists of (REAL) Health Providers Act) and section 6224 (Modernizing and Ensuring Pharmacy Benefit Manager Accountability). This rule also proposes a conforming change mandated by section 6219 of the CAA (Adjustments to Medicare Part D Cost-Sharing Reductions for Low-Income Individuals) that would reduce the generic drug copayment from $1 to $0 for full-benefit dual eligible individuals. Implementing Certain Provisions of Consolidated Appropriations Act, 2026 On February 3, 2026, the CAA of 2026, which included several changes to the MA and Part D programs, was signed into law. In this rule, we are proposing to implement the following sections: Adjustments to Medicare Part D Cost-Sharing Reductions for Low-Income Individuals (Section 6219): This proposed rule implements Section 6219 of the CAA that would reduce the generic drug copayment from $1 to $0 for full-benefit dual eligible individuals at or below 100% of the Federal Poverty Level, effective for plan years starting Jan. 1, 2028. Requiring Enhanced and Accurate Lists of (REAL) Health Providers Act (Section 6220): CMS proposes to codify regulations to implement the REAL Health Providers Act, which establishes new provider directory verification and accuracy requirements for MA organizations beginning in contract year 2028. Specifically, CMS proposes requirements to implement this new law related to provider directory verification and maintenance standards, annual accuracy analysis and reporting, public reporting of accuracy scores, and cost-sharing protections for enrollees who rely on inaccurate provider directory information. CMS also proposes to codify the statutory requirements for contract year 2029, including that CMS must publicly display provider directory accuracy scores in a machine-readable format, and MA organizations must prominently display those scores in their provider directories. Through these proposed codifications implementing the REAL Health Providers Act, CMS seeks to promote provider directory accuracy and accountability among MA organizations to ensure that beneficiaries are provided with clear, accurate information on the network of providers available to meet their healthcare needs. Modernizing and Ensuring Pharmacy Benefit Manager Accountability (Section 6224): CMS has several proposals to implement section 6224 of the CAA, which established requirements related to pharmacy benefit managers (PBMs) and their affiliates specific to the Medicare Part D program. These proposals include new requirements governing the remuneration that PBMs and their affiliates may receive for services in connection with the utilization of Part D drugs, data reporting by PBMs to Part D prescription drug plan (PDP) sponsors and CMS, transparency in PBM price guarantee arrangements, disclosure by PBMs to PDP sponsors of the terms of certain agreements between PBMs or their affiliates and pharmaceutical manufacturers, and other requirements added by the CAA. CMS also proposes to define key terms related to such requirements and establish compliance and enforcement mechanisms, including disgorgement of funds to CMS for violations of the remuneration requirements. The proposed rule will be open for public comment for 60 days following publication in the Federal Register. View this regulation on the Federal Register . The proposed rule will be open for public comment for 60 days following publication in the Federal Register. ### CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
+
+### [FDA Approves Immunotherapy That May Allow Certain Patients with Rectal Cancer to Avoid Chemotherapy, Radiation and Surgery](http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and)
+
+- Source: `fda_press` · published `2026-10-19` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and`
+
+The U.S. Food and Drug Administration today granted accelerated approval for a new use of the immunotherapy Jemperli (dostarlimab-gxly) that may allow some patients with locally advanced rectal cancer to avoid common treatments that can have a lasting impact on their daily life.
 
 ### [Why teaching AI about symmetry could make prenatal diagnosis more reliable](https://news.mit.edu/2026/teaching-ai-about-symmetry-could-make-prenatal-diagnosis-more-reliable-1019)
 
@@ -630,6 +878,54 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 <h4>Objective</h4>To evaluate whether providing authors with a manuscript template structured according to the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) 2025 reporting guideline for use during revision improves the completeness of reporting in randomised trial protocols.<h4>Design</h4>Randomised controlled trial.<h4>Setting</h4>BMJ Open.<h4>Population</h4>70 of 74 manuscripts screened between 29 April and 27 May 2025 that reported randomised controlled trial protocols with a decision of minor or major revision after the first round of peer review were randomly allocated (1:1) using an R generated sequence. Authors were not informed of the study.<h4>Interventions</h4>Handling editors asked the intervention group authors to use a SPIRIT based manuscript template when preparing their first revision. The template included structured subheadings corresponding to SPIRIT 2025 items, along with guidance on reporting. Editorial decisions were not conditional on use of the template. Control group manuscripts underwent standard peer review.<h4>Main outcome measures</h4>The primary outcome was completeness of reporting score in the revised manuscript (adjusted for baseline), calculated as the mean of 11 SPIRIT items that are frequently inadequately reported (each scored 0, 0.5, or 1) and linearly rescaled to a 0-10 score. After submission of their first revision, authors in the intervention group completed an online survey. The survey included both fixed response and open ended questions designed to capture the authors' perceptions of ease of use, helpfulness, and any challenges encountered when using the template. Secondary outcomes included mean completeness of reporting scores for each item, median time to submission of the revised manuscript, and authors' experiences of using the template. Outcome assessors, but not editors or investigators, were masked.<h4>Results</h4>Of the 70 manuscripts randomised (35 in each group), all were analysed, with no loss to follow-up. In the intervention group, completeness of reporting in randomised trial protocols improved by 0.61 points (95% confidence interval 0.20 to 1.01) compared with the control group, with mean (standard deviation) scores increasing from 5.42 (1.07) to 6.70 (1.23) and 5.77 (1.19) to 6.32 (0.94), respectively. The largest improvements were observed for recruitment, data collection methods, and access to data. Median time to submission of the first revision was similar between the intervention and control groups (27.10 <i>v</i> 29.86 days, respectively). Data on harms were not systematically collected. Among 14 of 35 survey respondents (40%), many (8/13, 62%) reported the template as time consuming and some (5/13, 39%) as burdensome. Most respondents, however, found it easy to use (10/13, 77%), helpful for improving the manuscript (9/13, 69%), and reassuring for adherence to SPIRIT (13/13, 100%).<h4>Conclusions</h4>Providing authors of randomised controlled trials with a SPIRIT based template during manuscript revision modestly improved the completeness of reporting in the trial protocols without extending revision times.<h4>Trial registration</h4>Open Science Framework 10.17605/OSF.IO/C4YQZ.
 
+### [FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment](http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+
+FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
+
+### [FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women](http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+
+Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
+
+### [FDA Issues Final Guidance on Prescription Drug Apps and Software](http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+
+The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
+
+### [Tailored for Every Home: Samsung “The Brief” Goes Global With AI-Powered Home Appliances](https://news.samsung.com/global/tailored-for-every-home-samsung-the-brief-goes-global-with-ai-powered-home-appliances)
+
+- Source: `samsung_newsroom` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/tailored-for-every-home-samsung-the-brief-goes-global-with-ai-powered-home-appliances`
+
+Samsung Electronics hosted “The Brief,” a series of home appliance tech seminars across five regions: the US, Europe, Latin America, Southwest Asia, and Southeast Asia. The event showcased AI-powered home appliance experiences reflecting each region’s living environment and consumer needs. Across the five regions, Samsung highlighted AI appliance technologies and how they are applied in […]
+
+### [[Infographic] 80 Years of JBL: From Studios and Stages to Everyday Life](https://news.samsung.com/global/infographic-80-years-of-jbl-from-studios-and-stages-to-everyday-life)
+
+- Source: `samsung_newsroom` · published `2026-10-21` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/infographic-80-years-of-jbl-from-studios-and-stages-to-everyday-life`
+
+The devices people use to listen to music and the ways they enjoy it have changed over time. How has JBL, the professional audio brand of HARMAN, a Samsung subsidiary, maintained its appeal amid these shifts? As JBL celebrates its 80th anniversary in 2026, the company’s history is closely intertwined with how people create and […]
+
+### [[Photo] Inside Samsung’s ‘Design Is an Act of Love’ Exhibition at Seoul Design Week 2026](https://news.samsung.com/global/photo-inside-samsungs-design-is-an-act-of-love-exhibition-at-seoul-design-week-2026)
+
+- Source: `samsung_newsroom` · published `2026-10-21` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/photo-inside-samsungs-design-is-an-act-of-love-exhibition-at-seoul-design-week-2026`
+
+Samsung Electronics opened its “Design is an Act of Love” exhibition on October 15 at Dongdaemun Design Plaza (DDP) in Seoul as part of Seoul Design Week 2026, one of Korea’s leading design events running through October 25. Samsung collaborated with Italian design education institution POLI.design and 14 teams of emerging Italian artists to present […]
+
 ### [Acetic acid chromoendoscopy for detection of neoplastic Barrett's oesophagus: stepped wedge cluster randomised controlled trial (ACID-trial).](https://doi.org/10.1136/bmj-2026-100872)
 
 - Source: `bmj_abstracts` · published `2026-10-21` · freshness `stale`
@@ -638,6 +934,22 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 <h4>Objective</h4>To assess the added value of acetic acid chromoendoscopy (AAC) for the detection of dysplasia and oesophageal adenocarcinoma during Barrett's oesophagus surveillance endoscopies.<h4>Design</h4>Prospective, open label, stepped wedge cluster, randomised trial.<h4>Setting</h4>18 Dutch community hospitals.<h4>Participants</h4>Patients undergoing surveillance for Barrett's oesophagus were eligible, excluding those with known or previously treated dysplasia.<h4>Interventions</h4>Hospitals randomly shifted from surveillance without AAC (control) to AAC (intervention), with endoscopists trained before implementation. Targeted biopsies were obtained if lesions were present; random four quadrant biopsies were conducted.<h4>Main outcome measures</h4>The primary endpoint was the neoplasia detection rate, defined as the percentage of participants with low grade dysplasia, high grade dysplasia, and oesophageal adenocarcinoma in any biopsy, confirmed by an experienced gastrointestinal pathologist. The secondary endpoint was the neoplasia detection rate in targeted biopsies.<h4>Results</h4>2267 participants were included, of whom 1438 (63%) were allocated to surveillance without AAC and 829 (37%) to surveillance with AAC; AAC was applied in 679 (82%) allocated participants. Overall, neoplasia was diagnosed in 163 (7.2%) participants (111 (4.9%) low grade dysplasia, 30 (1.3%) high grade dysplasia, and 22 (1.0%) oesophageal adenocarcinoma). AAC use did not increase the neoplasia detection rate (7.4% (50/679) with AAC versus 7.1% (113/1588) without AAC; odds ratio 0.97, 95% confidence interval 0.65 to 1.44; adjusted for calendar time and Barrett's oesophagus length). Suspected lesions were detected in 95 (14.0%) participants receiving AAC versus 101 (6.4%) without AAC (P<0.001), but the targeted neoplasia detection rate was not higher (2.1% (14/679) versus 1.8% (29/1588); odds ratio 1.05, 0.49 to 2.24).<h4>Conclusions</h4>Use of AAC did not improve detection of neoplasia in patients with Barrett's oesophagus undergoing endoscopic surveillance in routine clinical practice.<h4>Trial registration</h4>www.onderzoekmetmensen.nl; NL-OMON25059 (prospective registration; 4 Dec 2019).
 
+### [“Discover New Ways to Live Smarter”: Samsung Electronics Launches Samsung Week 2026 in 63 Countries](https://news.samsung.com/global/discover-new-ways-to-live-smarter-samsung-electronics-launches-samsung-week-2026-in-63-countries)
+
+- Source: `samsung_newsroom` · published `2026-10-21` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/discover-new-ways-to-live-smarter-samsung-electronics-launches-samsung-week-2026-in-63-countries`
+
+To mark its founding, Samsung Electronics is holding its global Samsung Week 2026 promotion from October 12 to November 1 in 63 countries. Samsung Week is Samsung’s largest annual promotion for customers around the world. Now in its seventh year, the event is being held under the theme “Discover New Ways to Live Smarter.” During […]
+
+### [FDA Launches New Program to Advance Neuroscience Medical Product Development](http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development)
+
+- Source: `fda_press` · published `2026-10-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+
+FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
+
 ### [Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P)](https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p)
 
 - Source: `cms_fact_sheets` · published `2026-10-23` · freshness `stale`
@@ -645,6 +957,14 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p`
 
 Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P) Introduction Consistent with the President’s goal to prevent waste, fraud, and abuse, today the U.S. Department of Health and Human Services (HHS), through the Centers for Medicare & Medicaid Services (CMS), issued the Exchange Pre-Eligibility Verification Notice of Proposed Rulemaking. This rule would align Exchange eligibility and verification regulations with new requirements specified under the Working Families Tax Cuts (WFTC) legislation (P.L. 119-21). The WFTC legislation amended the Internal Revenue Code to establish new eligibility requirements for the premium tax credit (PTC). The Exchange Pre-Eligibility Verification proposed rule would establish new Exchange requirements that align advance payments of the premium tax credit (APTC) and cost-sharing reductions (CSRs) eligibility with PTC eligibility changes enacted under sec. 71303 of the WFTC legislation and proposed to be codified in regulations issued by the Department of the Treasury on October 15, 2026. Currently, when consumers apply for coverage through Exchanges, they provide certain information that Exchanges may attempt to verify electronically. If an Exchange cannot verify the information electronically, the consumer enters an inconsistency period during which they need to submit documentation to verify their information. Under existing policy established by the Affordable Care Act (ACA), Exchanges provide APTC and CSRs (collectively, financial assistance) during the inconsistency period to consumers who otherwise appear eligible. If they do not submit documentation to verify their eligibility before the end of the inconsistency period, APTC and CSRs are generally reduced or ended. The Exchange Pre-Eligibility Verification proposed rule would require Exchanges to verify the following criteria before providing financial assistance: household income and family size status as a citizen, U.S. national, or eligible noncitizen (including lawfully present) eligibility for or enrollment in other qualifying coverage place of residence However, under the proposed rule, consumers could enroll in Exchange coverage without financial assistance during the inconsistency period while verifications are pending. It would also establish a verification period beginning August 1 before Open Enrollment (OE) each year to ensure that consumers have ample opportunity to provide and confirm information impacting their eligibility before the following coverage year. This proposed rule also includes provisions on annual eligibility redeterminations and re-enrollment, eligibility redeterminations during the plan year, timeline requirements for states seeking to transition to a State-based Exchange, binder payments, a waiver of the proposed verification requirements for certain Special Enrollment Periods (SEPs), effective dates for eligibility determinations, annual OE notices, and plan selection requirements. The proposed regulations would ensure financial assistance is only provided when income can be verified, potentially reducing the risk that consumers would have to repay excess APTC at tax filing due to inaccurate income estimates. They also would reduce improper or fraudulent enrollments by requiring verification of certain eligibility criteria before providing financial assistance, improving program integrity. The provisions in the Exchange Pre-Eligibility Verification proposed rule would be effective starting with eligibility determinations made for plan year 2028. The rule would require Exchanges to make a pre-OE verification period available starting August 1 each year ahead of OE, during which consumers could choose to provide eligibility verification information earlier for next coverage year. The first pre-OE window would start August 1, 2027, for 2028 coverage. The Exchange Pre-Eligibility Verification proposed rule is available on the Federal Register at: https://www.federalregister.gov/public-inspection/2026-21891/patient-protection-and-affordable-care-act-exchange-pre-eligibility-verification . Stakeholders may submit public comments for a 30-day period following publication of the proposed rule. Strengthening Program Integrity Requiring Verification Before Receiving Financial Assistance CMS proposes new regulations for verification requirements for consumers requesting financial assistance for Exchange coverage. Exchanges would no longer be permitted to provide financial assistance during inconsistency periods when certain eligibility criteria cannot be verified electronically. Additionally, CMS proposes that Exchanges maintain or reduce the amount of financial assistance provided during such inconsistency periods after an enrollee voluntarily reports a change in circumstances that impacts eligibility for financial help. These new requirements would help ensure that only eligible consumers receive financial assistance. Requiring Annual Verification CMS proposes that currently enrolled consumers would only be automatically re-enrolled with financial assistance if they return to the Exchange to confirm certain eligibility criteria annually and have it re-verified by the Exchange. Consumers who don't actively return and have their information re-verified for financial help would be automatically re-enrolled without financial assistance. The new requirement would help ensure that only eligible consumers receive financial assistance through annual re-enrollment. Supporting Exchange Consumers Opportunity for Verification Before Open Enrollment Beginning August 1, 2027, CMS proposes that Exchanges provide consumers the option to submit certain eligibility information for the Exchange to verify before annual OE. CMS proposes requiring all Exchanges make this pre-OE verification period available to new and returning applicants to provide a minimum set of eligibility information and that all Exchanges start their annual pre-OE verification period on August 1 each year. By providing the early opportunity for verification, the proposed rule would help Exchange enrollees to have their eligibility fully verified before the upcoming coverage year, ensuring continuous coverage with financial assistance from year to year. Flexible Enrollment Options for Consumers CMS proposes requiring Exchanges to allow consumers to select a contingent plan during OE or a SEP such that the plan selection would become effective only if the consumer is determined eligible for financial assistance. This means consumers may choose a plan based on preliminary financial assistance estimates that would only start after they confirm eligibility for financial assistance. This process would enable consumers who elect not to enroll when they do not receive financial assistance during their inconsistency period to enroll once they are determined eligible for financial assistance, even if OE or their SEP, as applicable, has ended. Ensuring Timely Access to Financial Assistance CMS proposes new effective date rules for eligibility determinations and redeterminations made under the other proposed requirements in this rule. These proposals include new effective dates for financial assistance eligibility determinations and redeterminations after successful verification of eligibility. For consumers already enrolled in a health plan when their eligibility for financial assistance is verified, we propose providing financial assistance retroactively for the months during their inconsistency period when they were enrolled. For consumers who select a plan pending verification of eligibility for financial assistance, meaning the plan won’t start until after verification, we propose that their enrollment and financial assistance become effective and will start based on when their eligibility is verified. These proposed rules would provide clarity to consumers, Exchanges, and issuers; ensure timely access to coverage and financial assistance; and limit risks of adverse selection. Flexibility in Open Enrollment Notification Starting with plan year 2028, CMS proposes to permit Exchanges to provide the written annual OE notification to each enrollee before the pre-OE verification period, instead of in the month before OE starts. This would permit Exchanges to design the most effective outreach strategy to educate their consumers about the earlier verification period opportunity and the annual OE. Exception for Changes in Family Size CMS proposes waiving new verification requirements for consumers with certain changes in family size, as outlined in Treasury’s regulations, so that their financial assistance is based on their attested application information during inconsistency periods. This applies when a consumer or their household member qualifies for an SEP triggered by birth, adoption, marriage, or loss of a dependent through divorce, separation, or death (if allowed by the Exchange). Improving Exchange Rules Comment Solicitation on Enhancing Verification Procedures CMS seeks comment on how to strengthen Exchange requirements to verify family size and residency, including which data sources CMS should consider using or making available. CMS seeks comment on ways to increase program integrity while limiting burden on consumers and limiting operational costs and burdens for state and federal Exchanges. State Exchange Transitions CMS proposes that a state submits its application for HHS’ review and approval to become a State-based Exchange 15 months before a state begins operations as a State Exchange for the pre-OE verification period, instead of 15 months before OE. This would ensure the required pre-OE verification period is available to consumers when a State-based Exchange launches, removing the risk that a consumer first verifies on the Federally-facilitated Exchange (FFE) during the pre-OE verification period and then must reverify on the State-based Exchange. This requirement would ensure transitioning states align their transition timeline with the start of the pre-OE verification period, which would be the start of their operations as a State-based Exchange, instead of the start of OE. Binder Payment Alignment CMS proposes that the FFE and State-based Exchanges on the Federal Platform (SBE-FPs) must make prospective and retroactive enrollments under this proposed rule subject to the existing binder payment rules for prospective and retroactive enrollments, respectively. In addition, State-based Exchanges have the option to adopt the same changes. This would give issuers additional flexibility to set binder payment due dates for the proposed new enrollment scenarios. Effective Dates CMS proposes limited updates for current rules on effective dates for financial assistance eligibility redeterminations, when an existing enrollee reports a change to the Exchange during the coverage year. Specifically, in cases where the enrollee does not qualify for an SEP, CMS proposes no longer allowing Exchanges to delay effective dates for such eligibility redeterminations beyond the first of the month after the redetermination occurs. This change would align effective dates across existing and new scenarios and ensure timely eligibility updates. CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
+
+### [Inside JBL Playback Gallery: 80 Years of Sound Innovation](https://news.samsung.com/global/inside-jbl-playback-gallery-80-years-of-sound-innovation)
+
+- Source: `samsung_newsroom` · published `2026-10-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/inside-jbl-playback-gallery-80-years-of-sound-innovation`
+
+To celebrate its 80th anniversary, JBL will host the JBL Playback Gallery at Project Space Line in Seoul from October 24 to 31. The exhibition traces the globally renowned audio brand’s evolution through eight decades of innovation, inviting visitors to explore its history firsthand. Throughout the year, HARMAN has showcased JBL’s iconic products from different […]
 
 ### [Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.](https://doi.org/10.1056/nejmoa2608323)
 
@@ -686,6 +1006,14 @@ Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P) Introduction Co
 
 <h4>Background</h4>Pembrolizumab plus chemotherapy with a platinum-based agent and pemetrexed is a widely used standard first-line treatment option for patients with programmed death ligand 1 (PD-L1)-negative advanced nonsquamous non-small-cell lung cancer (NSCLC) without targetable genomic alterations, but outcomes remain suboptimal.<h4>Methods</h4>In this phase 3, open-label, randomized trial, we evaluated sacituzumab tirumotecan plus pembrolizumab in patients with previously untreated locally advanced or metastatic nonsquamous NSCLC without targetable genomic alterations and a PD-L1 tumor proportion score of less than 1%. Patients were randomly assigned in a 1:1 ratio to receive sacituzumab tirumotecan plus pembrolizumab or chemotherapy plus pembrolizumab. The primary end point was progression-free survival as assessed by blinded independent central review. Overall survival was a secondary end point. This report presents the results of the prespecified interim analysis.<h4>Results</h4>A total of 455 patients were randomly assigned to receive sacituzumab tirumotecan plus pembrolizumab (229 patients) or chemotherapy plus pembrolizumab (226 patients). After a median follow-up of 9.7 months, the median progression-free survival was significantly longer with sacituzumab tirumotecan plus pembrolizumab than with chemotherapy plus pembrolizumab (15.0 months vs. 5.7 months; hazard ratio for disease progression or death, 0.49; 95% confidence interval [CI], 0.36 to 0.65; P<0.001). An objective response occurred in 50.2% and 47.3% of the patients, respectively, and the median duration of response was 13.6 months and 6.8 months. Overall survival data were immature; the hazard ratio for death was 0.58 (95% CI, 0.38 to 0.88). Adverse events of grade 3 or higher that occurred after the start of treatment were reported in 47.6% of the patients assigned to receive sacituzumab tirumotecan plus pembrolizumab and in 60.6% of those assigned to receive chemotherapy plus pembrolizumab. Stomatitis was common with sacituzumab tirumotecan plus pembrolizumab, but the events were predominantly grade 1 or 2.<h4>Conclusions</h4>Among patients with PD-L1-negative advanced nonsquamous NSCLC without targetable genomic alterations, first-line treatment with sacituzumab tirumotecan plus pembrolizumab led to significantly longer progression-free survival than chemotherapy plus pembrolizumab. (Funded by Sichuan Kelun-Biotech Biopharmaceutical; OptiTROP-Lung06 ClinicalTrials.gov number, NCT06711900.).
 
+### [[Interview] Sound That Connects: 80 Years of Audio and the Future of Connected Experiences](https://news.samsung.com/global/interview-sound-that-connects-80-years-of-audio-and-the-future-of-connected-experiences)
+
+- Source: `samsung_newsroom` · published `2026-10-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/interview-sound-that-connects-80-years-of-audio-and-the-future-of-connected-experiences`
+
+From concerts and cars to homes and headphones, high-quality sound enriches everyday experiences. For 80 years, JBL has evolved alongside changing listening habits while remaining deeply connected to music and culture. Meanwhile, Bowers & Wilkins has spent 60 years pursuing exceptional sound through precision engineering, craftsmanship, and an uncompromising commitment to reproducing the original performance. […]
+
 ### [Advances in the management of renal cell carcinoma.](https://doi.org/10.1136/bmj-2026-100785)
 
 - Source: `bmj_abstracts` · published `2026-10-26` · freshness `stale`
@@ -693,6 +1021,14 @@ Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P) Introduction Co
 - Event: `seen` · identity: `pmid:42933810`
 
 Renal cell carcinoma (RCC) is the most common form of kidney cancer, with 435 000 patients newly diagnosed worldwide each year. In addition to morphology and histology, molecular subtyping has advanced the diagnostic classification of RCC. Contemporary diagnosis relies on cross sectional imaging in the form of computed tomography or magnetic resonance imaging and selective biopsy. For localised disease, nephrectomy remains the standard of care, with partial nephrectomy being an option for smaller tumours. Ablation or stereotactic radiation is appropriate for selected patients. Adjuvant pembrolizumab provides improved disease-free and overall survival in high risk clear cell RCC. In metastatic disease, the introduction of immune checkpoint inhibitor based combinations has extended overall survival, providing a durable response in some patients. Despite these advances, primary and secondary resistance, along with the lack of predictive and prognostic biomarkers, remain a challenge.
+
+### [[Hands-On] Comfort, Convenience, and More: A Day With Galaxy Buds On](https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on)
+
+- Source: `samsung_newsroom` · published `2026-10-27` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on`
+
+Earbuds have become an everyday essential for listening to music, taking calls, exercising, and working. With all-day use increasingly common, comfort and awareness of one’s surroundings are now just as important as sound quality. To meet these needs, Samsung Electronics has launched Galaxy Buds On, its first open-ear earbuds. Combining a clip-on design with rich […]
 
 ### [Apple Creator Studio adds powerful new AI features and even more creative tools](https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/)
 
@@ -725,6 +1061,14 @@ Apple today announced the new iMac featuring the superfast M6, delivering even m
 - Event: `seen` · identity: `pmid:42946338`
 
 <h4>Objective</h4>To compare the clinical effectiveness of three splints after repair of zone 1 and 2 flexor tendons: forearm based (long), Manchester short (short), and relative motion flexion (mini) splints.<h4>Design</h4>Prospective, randomised, parallel group, pragmatic, superiority, clinical trial.<h4>Setting</h4>26 UK hospitals.<h4>Participants</h4>430 participants (aged ≥16 years) requiring rehabilitation after primary repair of zone 1 and 2 flexor tendons in one or two fingers of the hand according to British Society for Surgery of the Hand guidelines.<h4>Interventions</h4>Participants were randomly assigned 1:1:1 to the long, short, or mini splint. Splints were worn continuously for five weeks and intermittently for a further week at night and in vulnerable situations such as public environments. Masking participants was not possible owing to the nature of the intervention.<h4>Main outcome measures</h4>The primary outcome was the mean post-randomisation score on the patient-rated wrist and hand evaluation (PRWHE) instrument at 6, 12, 26, and 52 weeks, analysed by intention to treat.<h4>Results</h4>430 participants were randomised to the long splint (n=143), short splint (n=140), or mini splint (n=147) and 403 were included in the intention-to-treat analysis. Adherence, defined as wearing the splint for a minimum of five weeks, was 83% (118/143) for the long splint, 76% (106/140) for the short splint, and 78% (115/147) for the mini splint. Mean post-randomisation PRWHE scores were 24.5 (standard deviation 15.5) in the long splint group, 23.5 (16.7) in the short splint group, and 22.4 (15.0) in the mini splint group, with adjusted between group differences of 0.3 (98.3% confidence interval -4.0 to 4.6, P=0.88) for the long versus short splint, 2.3 (-1.9 to 6.5, P=0.19) for the long versus mini splint, and 2.0 (-2.2 to 6.3, P=0.25) for the short versus mini splint. Serious adverse event rates occurred in 10% (14/143) of participants in the long splint group, 11% (15/140) in the short splint group, and 11% (16/147) in the mini splint group.<h4>Conclusion</h4>This trial found no statistically significant difference in clinical effectiveness between the long, short, and mini splint. Apart from some small differences, secondary outcomes were comparable across all three groups.<h4>Trial registration</h4>ISRCTN Registry ISRCTN10236011.
+
+### [Fitbit Edge: Premium design for an active life](https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-design/)
+
+- Source: `fitbit_google_blog` · published `2026-10-27` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-design/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FitEdge_Metal_Links_Matte_Black.max-600x600.format-webp.webp">With a reimagined screen, refined mechanics, and elevated style, Fitbit Edge looks as good as it performs, year after year.
 
 ### [In Vitro Fertilization or Intrauterine Insemination in Unexplained Infertility.](https://doi.org/10.1056/nejmoa2602728)
 
@@ -766,6 +1110,14 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 
 <h4>Objective</h4>To describe the epidemiological characteristics, public health response, and evidence of international spread of a large measles outbreak that contributed to the loss of Canada's measles elimination status.<h4>Design</h4>Descriptive analysis of the cohort of measles outbreak cases reported to Ontario's public health surveillance system during the outbreak period: epidemiological week of 28 October 2024 to 6 October 2025.<h4>Setting</h4>Ontario, Canada.<h4>Participants</h4>Individuals meeting the outbreak case definition for confirmed or probable measles infection during the outbreak period.<h4>Exposure</h4>Exposure to measles virus associated with the Ontario outbreak and related transmission chains.<h4>Main outcome measures</h4>Demographic characteristics, vaccination status, admission to hospital, complications, pregnancy associated outcomes, mortality, and evidence of international spread based on measles virus genotyping and sequencing. Cases were identified using an outbreak-specific case definition incorporating epidemiological, clinical, laboratory, and viral sequencing criteria. Phylogenetic analysis of measles virus sequences was used to assess evidence of onwards spread to other countries.<h4>Results</h4>The outbreak consisted of 2377 cases (2064 confirmed and 313 probable) over 49 weeks and contributed to the loss of Canada's measles elimination status. Most cases (2146/2377, 90.3%) occurred among members of historically under-vaccinated communities, with limited spillover into the broader population. Among the 2377 cases, approximately three quarters of cases (n=1736, 73.0%) occurred in individuals aged 19 years or younger, 2121 (89.2%) were unvaccinated, and 97 (4.1%) had unknown vaccination status. The outbreak was associated with 166 (7%) admissions to hospital, 13 (<1%) admissions to intensive care unit, 51 (2.1%) infections during pregnancy, 10 (<1%) congenital measles infections, one (<1%) case of encephalitis, and one (<1%) infant death. Sequencing identified a novel N450 distinct sequence identifier that was subsequently detected in countries including the United States of America, Mexico, and the Netherlands. The outbreak strain was designated a World Health Organization named strain (MVs/Ontario.CAN/47.24).<h4>Conclusions</h4>These findings highlight the risk of measles re-establishment in countries that have attained elimination and underscore the importance of culturally appropriate community engagement to build trust in immunisation and prevent future outbreaks. This outbreak shows the fragility of measles elimination in the presence of long standing immunity gaps within interconnected communities across the Americas and the population-level protection that limited broader community transmission.
 
+### [Samsung Ranks No. 5 in Interbrand’s ‘Best Global Brands 2026’ for Seventh Consecutive Year](https://news.samsung.com/global/samsung-ranks-no-5-in-interbrands-best-global-brands-2026-for-seventh-consecutive-year)
+
+- Source: `samsung_newsroom` · published `2026-10-28` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-ranks-no-5-in-interbrands-best-global-brands-2026-for-seventh-consecutive-year`
+
+Samsung Electronics today announced that Interbrand, a global brand consultancy, ranked the company No. 5 on its annual “Best Global Brands” list for the seventh consecutive year, with a brand value of USD 105.2 billion. Samsung is the only company based in Asia to remain in the global top five each year since 2020. Interbrand’s […]
+
 ### [Seven MIT affiliates elected to the National Academy of Medicine for 2026](https://news.mit.edu/2026/mit-affiliates-elected-national-academy-medicine-1028)
 
 - Source: `mit_health` · published `2026-10-28` · freshness `stale`
@@ -773,6 +1125,30 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/mit-affiliates-elected-national-academy-medicine-1028`
 
 Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.
+
+### [Samsung Electronics Announces Third Quarter 2026 Results](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results)
+
+- Source: `samsung_newsroom` · published `2026-10-29` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results`
+
+Samsung Electronics today reported financial results for the third quarter ended Sept. 30, 2026. The Company posted KRW 195.3 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 14%. Operating profit reached KRW 107.4 trillion, making Samsung Electronics the world’s first tech company to exceed KRW 100 trillion in quarterly […]
+
+### [FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis](http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis)
+
+- Source: `fda_press` · published `2026-10-30` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+
+The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
+
+### [Google Fitbit Edge: On shelves now](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/)
+
+- Source: `fitbit_google_blog` · published `2026-10-30` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Fitbit_Edge_thumb_OOMcorw.max-600x600.format-webp.webp">Shop the new Google Fitbit Edge featuring a bright, large display and physical side buttons for easy control. Upgrade your fitness tracker today.
 
 ### [Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage, Final Rule (CMS 3409-F)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-organ-procurement-organizations-conditions-coverage-revisions-conditions)
 
@@ -870,6 +1246,14 @@ Malaria continues to be a major health challenge worldwide, causing an estimated
 
 Apple today announced financial results for its fiscal 2026 fourth quarter ended September 26, 2026.
 
+### [FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality](http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality)
+
+- Source: `fda_press` · published `2026-11-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+
+The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
+
 ### [Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery](https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102)
 
 - Source: `mit_health` · published `2026-11-02` · freshness `stale`
@@ -878,6 +1262,14 @@ Apple today announced financial results for its fiscal 2026 fourth quarter ended
 
 The MIT professors collaborated to identify the first AI-discovered antibiotic, a scientific breakthrough that is widely recognized as a milestone in AI-driven drug discovery.
 
+### [Samsung Champions Young Olympians at Dakar 2026, First-Ever Olympic Event on African Continent](https://news.samsung.com/global/samsung-champions-young-olympians-at-dakar-2026-first-ever-olympic-event-on-african-continent)
+
+- Source: `samsung_newsroom` · published `2026-11-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-champions-young-olympians-at-dakar-2026-first-ever-olympic-event-on-african-continent`
+
+Samsung Electronics, a Worldwide Olympic and Paralympic Partner, today announced that it is bringing Galaxy technology and athlete-centered programming to the Youth Olympic Games Dakar 2026 to enrich the experience of young athletes during an important stage in their Olympic journeys. Taking place in Senegal from Oct. 31 to Nov. 13, Dakar 2026 is bringing […]
+
 ### [TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features.](https://doi.org/10.1056/nejmoa2607326)
 
 - Source: `nejm_abstracts` · published `2026-11-02` · freshness `stale`
@@ -885,6 +1277,22 @@ The MIT professors collaborated to identify the first AI-discovered antibiotic, 
 - Event: `seen` · identity: `pmid:42970708`
 
 <h4>Background</h4>For patients with moderate aortic stenosis, current guidelines recommend clinical surveillance with echocardiographic assessment every 1 or 2 years. Whether transcatheter aortic-valve replacement (TAVR) will improve outcomes in these patients remains unknown.<h4>Methods</h4>We conducted an international, open-label, randomized trial to evaluate whether TAVR will result in better outcomes than clinical surveillance among patients with moderate aortic stenosis with at least one at-risk feature (i.e., a symptom or structural or functional abnormality that has been shown to be associated with faster disease progression or adverse cardiovascular outcomes). The patients were assigned in a 1:1 ratio to undergo transfemoral TAVR with a balloon-expandable valve or clinical surveillance. The primary effectiveness end point was a composite of death from any cause or a heart-failure event with or without hospitalization at 2 years. Superiority testing was performed in the intention-to-treat population.<h4>Results</h4>A total of 744 patients underwent randomization: 373 patients were assigned to the TAVR group and 371 to the clinical-surveillance group. The mean age of patients was 78 years, 39.1% were women, and 45.6% were at low surgical risk. The mean aortic-valve area was 1.2 cm<sup>2</sup>, and the mean aortic-valve peak velocity was 3.3 m per second. At 2 years, the Kaplan-Meier estimate of the percentage of patients with a primary effectiveness end-point event was 16.7% in the TAVR group and 23.9% in the clinical-surveillance group (risk difference, -7.2 percentage points; 95% confidence interval, -13.1 to -1.3; P = 0.02 for superiority). The Kaplan-Meier estimate of the percentage of patients who died from any cause was 8.4% in the TAVR group and 7.3% in the clinical-surveillance group; the estimates for a heart-failure event were 10.8% and 19.0%, respectively. The incidence of procedure-related adverse events did not differ meaningfully between the patients in the TAVR group and those in the clinical-surveillance group who underwent aortic-valve replacement.<h4>Conclusions</h4>Among patients with moderate aortic stenosis and at-risk features, a strategy of TAVR was superior to clinical surveillance in lowering the incidence of death or a heart-failure event at 2 years. (Funded by Edwards Lifesciences; PROGRESS ClinicalTrials.gov number, NCT04889872.).
+
+### [The latest AI news we announced in October 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/)
+
+- Source: `fitbit_google_blog` · published `2026-11-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp">Here are Google’s latest AI updates from October 2026
+
+### [[Video] Inside the Tech: Samsung Micro RGB TV](https://news.samsung.com/global/video-inside-the-tech-samsung-micro-rgb-tv)
+
+- Source: `samsung_newsroom` · published `2026-11-03` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/video-inside-the-tech-samsung-micro-rgb-tv`
+
+The TV is often the centerpiece of the living room, and when it comes to big screens, every detail counts. Meet Samsung Micro RGB TV, with microscopic RGB LEDs under 100 μm creating a world of vivid, precise color. With a powerful AI engine that upgrades your favorite content and a Glare-Free, anti-fingerprint surface for […]
 
 ### [After PCI in AF, DAT for 1 mo was noninferior to 12 mo for mortality or thromboembolic events and reduced major or nonmajor bleeding.](https://doi.org/10.7326/annals-26-04074-jc)
 
@@ -974,6 +1382,14 @@ Measles is reemerging, with cases and outbreaks increasing across the United Sta
 
 Apple announced expanded language support for the redesigned Health app, bringing personalized health insights to millions of people worldwide.
 
+### [Samsung Partners With Englesson To Integrate TV Technology Into Swedish Furniture Design](https://news.samsung.com/global/samsung-partners-with-englesson-to-integrate-tv-technology-into-swedish-furniture-design)
+
+- Source: `samsung_newsroom` · published `2026-11-03` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-partners-with-englesson-to-integrate-tv-technology-into-swedish-furniture-design`
+
+Samsung Electronics has partnered with Swedish furniture manufacturer Englesson to introduce a new collection of TV furniture that blends advanced display technology with classic Scandinavian design. Featuring motorized lift mechanisms, the collection offers flexible screen positioning and concealment options, giving users greater freedom in home interior design. The TV-Lift Slim Swivel 55-inch model features a […]
+
 ### [Timing of Long COVID Improvement in Prospectively Followed RECOVER-Adult Participants.](https://doi.org/10.7326/annals-25-05275)
 
 - Source: `annals_internal_abstracts` · published `2026-11-03` · freshness `stale`
@@ -981,6 +1397,14 @@ Apple announced expanded language support for the redesigned Health app, bringin
 - Event: `seen` · identity: `pmid:42970801`
 
 <h4>Background</h4>Long COVID (LC) is widespread; however, limited information has been reported on the likelihood that symptoms remit over time.<h4>Objective</h4>To evaluate the likelihood of improvement among persons with likely LC.<h4>Design</h4>Prospective, multisite cohort study (RECOVER-Adult [Researching COVID to Enhance Recovery]).<h4>Setting</h4>83 U.S.-based sites across 33 states; Washington, DC; and Puerto Rico.<h4>Participants</h4>1019 persons in RECOVER-Adult with likely LC (LC Research Index [LCRI] ≥11) 12 months after first SARS-CoV-2 infection.<h4>Measurements</h4>The primary outcome was time until 2 consecutive study visits with LCRI less than 11. Secondary outcomes were time until LCRI measure reduced 50% or more and quality of life was good or better, and LCRI decreased to 0. Unadjusted estimates of cumulative incidence and adjusted marginal cumulative incidence by age, sex, SARS-CoV-2 wave, and LC subtype were reported across all follow-up time points.<h4>Results</h4>An estimated 36.2% (95% CI, 33.0% to 39.5%) met the primary outcome by 24 months after infection, and 50.1% (CI, 46.1% to 54.0%) met the primary outcome by 36 months. An estimated 56.4% (CI, 52.2% to 60.4%) and 26.9% (CI, 23.3% to 30.5%), respectively, met the 2 secondary outcomes by 36 months. Among persons who still reported likely LC at 18 months and 24 months after first infection, relative timing of subsequent symptom improvement was similar.<h4>Limitation</h4>Findings in this observational cohort are interpretable in a population with prevalent likely LC and do not address causal relationships between individual characteristics and symptom improvement.<h4>Conclusion</h4>Among persons with likely LC 12 months after initial SARS-CoV-2 infection, one half experience meaningful reductions in symptoms by 36 months, whereas a quarter experience complete remission of symptoms. These findings underscore both the potential for natural recovery and the urgent need for placebo-controlled therapeutic intervention trials.<h4>Primary funding source</h4>National Institutes of Health.
+
+### [Upgraded Sleep Apnea Feature Now Available on Galaxy Ring Following Regulatory Approvals From US FDA and Korea MFDS](https://news.samsung.com/global/upgraded-sleep-apnea-feature-now-available-on-galaxy-ring-following-regulatory-approvals-from-us-fda-and-korea-mfds)
+
+- Source: `samsung_newsroom` · published `2026-11-03` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/upgraded-sleep-apnea-feature-now-available-on-galaxy-ring-following-regulatory-approvals-from-us-fda-and-korea-mfds`
+
+Samsung Electronics today announced that its updated Sleep Apnea feature is now available on Galaxy Watch and Ring. Following United States Food and Drug Administration (FDA) clearance in July, the updated feature has also received approval from Korea’s Ministry of Food and Drug Safety (MFDS). With this update, Samsung becomes the first company in the world […]
 
 ### [Use of GLP-1 RAs before or during pregnancy was not linked to maternal pregnancy complications.](https://doi.org/10.7326/annals-26-03882-jc)
 
@@ -1054,6 +1478,22 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 
 Retinoblastoma, the most common primary intraocular malignancy of childhood, represents a substantial global health equity concern, exemplifying profound disparities in global burden and outcome despite being a largely curable cancer. Retinoblastoma is thought to arise from cone photoreceptor precursor cells of the developing retina, mainly driven by biallelic inactivation of the RB1 tumour suppressor gene. Fewer than 2% of cases have no detectable RB1 pathogenic variant; approximately half of these cases instead show high-level amplification of the MYCN oncogene. Diagnosis and monitoring currently rely on clinical examination and multimodal imaging. Emerging molecular diagnostic approaches such as aqueous humour liquid biopsy hold promise for minimally invasive tumour characterisation and real-time disease monitoring. Management has shifted towards eye-preserving strategies, with intra-arterial, intravitreal, and intracameral chemotherapy showing efficacy and safety. The global burden and mortality of retinoblastoma remains highest in regions with a low sociodemographic index, highlighting the need for continued interdisciplinary, equity-focused efforts to ensure timely diagnosis and accessible, high-quality care worldwide. This Seminar reviews the advances in retinoblastoma biology, diagnosis, treatment, survivorship, and global efforts to reduce inequities.
 
+### [Samsung Launches SmartPlan in Singapore With Flexible Payments and Extended Product Care](https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care)
+
+- Source: `samsung_newsroom` · published `2026-11-04` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care`
+
+Samsung Electronics Singapore has launched Samsung SmartPlan, a program that brings together flexible monthly payments, extended coverage, and after-sales care services. The service covers a range of eligible Samsung products, including smartphones and tablets, televisions, and home appliances. SmartPlan combines the cost of an eligible product and its selected care package into fixed monthly payments, […]
+
+### [Beyond the Medal: Samsung Helps Young Athletes Explore What Comes Next at Dakar 2026](https://news.samsung.com/global/beyond-the-medal-samsung-helps-young-athletes-explore-what-comes-next-at-dakar-2026)
+
+- Source: `samsung_newsroom` · published `2026-11-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/beyond-the-medal-samsung-helps-young-athletes-explore-what-comes-next-at-dakar-2026`
+
+The Youth Olympic Games Dakar 2026 are under way in Senegal from October 31 to November 13, bringing together some 2,700 young athletes across 25 sports for the first Olympic event ever held on the African continent. As a Worldwide Olympic and Paralympic Partner, Samsung Electronics is supporting the Games with Galaxy technology — from […]
+
 ### [Eating disorders.](https://doi.org/10.1016/s0140-6736(26)01326-7)
 
 - Source: `lancet_abstracts` · published `2026-11-05` · freshness `stale`
@@ -1061,6 +1501,14 @@ Retinoblastoma, the most common primary intraocular malignancy of childhood, rep
 - Event: `seen` · identity: `pmid:42987891`
 
 The eating and feeding disorders are serious psychiatric disorders at the mind-body interface, often with an exceptionally high burden for affected individuals, their families and supporters, and wider society. In anorexia nervosa, high acute medical risk and patients' ambivalence about treatment can make a challenging combination that can impede engagement. First-line treatments for eating disorders are mainly psychological, with medications playing an adjunctive role. Novel biological and technology-based interventions are only slowly emerging. Compared with other psychiatric disorders, research into these disorders is seriously underfunded. Many uncertainties regarding their aetiology, maintenance, and treatment remain. Controversies mainly concern the treatment and care of those with the most severe and longstanding forms of illness. Advances in knowledge are most likely to arise from longitudinal studies combining multimodal assessments, using big data to develop better mechanistic understanding, and greater use of flexible trial designs to allow development of more personalised and precise interventions.
+
+### [FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma](http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma)
+
+- Source: `fda_press` · published `2026-11-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+
+The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
 ### [Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care (CARE) (CMS-3484-P)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-cutting-administrative-requirements-excellence-patient-care-care-cms-3484)
 
@@ -1085,6 +1533,14 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 - Event: `seen` · identity: `pmid:42988384`
 
 <h4>Objectives</h4>To evaluate the effectiveness of paravertebral blockade versus thoracic epidural during the perioperative period in reducing chronic post-thoracotomy pain.<h4>Design</h4>Open label, parallel group, superiority, multicentre, randomised controlled trial.<h4>Setting</h4>15 thoracic centres in the UK.<h4>Participants</h4>Adult patients undergoing thoracotomy randomised (1:1) to either paravertebral blockade or thoracic epidural using a web based service between January 2019 and September 2023.<h4>Interventions</h4>Participants in the paravertebral group received three single-shot paravertebral injections of local anaesthetic before incision <b>f</b>ollowed by placement of a paravertebral catheter. Participants in the epidural group had a thoracic epidural catheter placed and loaded with local anaesthetic before incision.<h4>Main outcome measure</h4>The primary outcome was incidence of chronic post-thoracotomy pain at six months after randomisation, defined as a 100 mm visual analogue score greater than or equal to 40 mm (indicating moderate pain) when considering worst chest pain over the past week. Secondary outcomes included acute pain (visual analogue score of 100 mm) and complications.<h4>Results</h4>770 patients were enrolled, of which 428 (56%) were male (mean (standard deviation, SD) age 66.6 (11.0) years). After 33 exclusions of patients after randomisation who did not proceed to thoracotomy, 737 remained in the modified intention-to-treat population (364 in the paravertebral group, 373 in the epidural group). Six months after randomisation, 59 (22%) of 272 participants in the paravertebral group and 47 (16%) of 292 participants in the epidural group developed chronic post-thoracotomy pain (adjusted risk ratio 1.32 (95% confidence interval (CI) 0.93 to 1.86), adjusted risk difference 0.05 (95% CI -0.01 to 0.11), P=0.12). During the acute phase, worst and average pain was greater on day 1 with paravertebral blockade (adjusted mean difference 7.7 mm (95% CI 2.8 to 12.5 mm) and 7.0 mm (95% CI 2.7 to 11.2 mm), respectively), but no different on days 2-3. Hypotension was less common in the paravertebral group than the epidural group (12% <i>v</i> 18%, respectively, adjusted risk ratio 0.66 (95% CI 0.46 to 0.94), adjusted risk difference -0.06 (95% CI -0.11 to -0.01)), as was pruritis (4% <i>v</i> 12%, adjusted risk ratio 0.37 (95% CI 0.21 to 0.64), adjusted risk difference -0.07 (95% CI -0.11 to -0.03)), although more participants in this group experienced urinary retention (12% <i>v</i> 6%, adjusted risk ratio 2.21 (95% CI 1.35 to 3.61), adjusted risk difference 0.05 (95% CI 0.01 to 0.09)), complications were similar otherwise.<h4>Conclusions</h4>Paravertebral blockade did not reduce chronic post-thoracotomy pain at six month follow-up compared to thoracic epidural. Thoracic epidural provided marginally better acute pain relief one day after the operation, but showed no difference thereafter. Postoperative complications were comparable between groups. The findings support the ongoing use of both techniques.<h4>Trial registration</h4>ClinicalTrials.gov NCT03677856.
+
+### [Samsung Employees Celebrate Diwali With Lights, Color, and Togetherness](https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness)
+
+- Source: `samsung_newsroom` · published `2026-11-06` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness`
+
+Samsung Electronics employees across India celebrated Diwali, the festival of lights, with colorful decorations, traditional festivities, and activities that brought colleagues together. Celebrations took place at the company’s R&D centers, Design Center, manufacturing plants, corporate offices, and customer service teams, showcasing the local traditions and fostering a sense of community among employees. At Samsung India’s […]
 
 ### [Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial.](https://doi.org/10.1016/s0140-6736(26)00976-1)
 
@@ -1214,6 +1670,14 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 
 <h4>Background</h4>Efinopegdutide is a pharmacologically distinct once-weekly GLP-1-glucagon receptor co-agonist with a relative receptor potency balance of approximately 2:1 under development for metabolic dysfunction-associated steatohepatitis (MASH). We aimed to investigate the efficacy and safety of efinopegdutide in adults with non-cirrhotic MASH.<h4>Methods</h4>We did a phase 2b, randomised, placebo-controlled, double-blind study conducted at 176 academic and community centres in 26 countries. We included adults (aged ≥18 years) with biopsy-confirmed MASH and stage 2 or stage 3 fibrosis. Eligible participants were randomly assigned (1:1:1:1:1) to receive either efinopegdutide (4 mg, 7 mg, or 10 mg), placebo, or open-label semaglutide 2·4 mg, all administered subcutaneously once weekly. Randomisation was performed centrally. The primary endpoint was MASH resolution without worsening of fibrosis at week 52. The key secondary histological endpoint was fibrosis improvement of at least one stage without worsening of steatohepatitis. Missing end-of-treatment biopsies were considered as failure for the primary analysis. This study is registered with EU CT, 2022-502647-35-00, and ClinicalTrials.gov, NCT05877547, and is complete.<h4>Findings</h4>Between June 23, 2023, and Dec 29, 2025, we screened 1704 participants. We randomly assigned 386 (23%) participants, of whom 381 (99%; 194 [51%] women and 187 [49%] men) received at least one dose of study intervention and were included in the analysis. Baseline characteristics were similar across groups; 239 (63%) of 381 participants had F2 fibrosis and 142 (37%) had F3 fibrosis; the mean age of participants was 53 years (SD 13). At week 52, MASH resolution without worsening of fibrosis occurred in 31 (56%) of 55 participants in the 4 mg efinopegdutide group, 31 (63%) of 49 participants in the 7 mg efinopegdutide group, and 35 (61%) of 57 participants in the 10 mg efinopegdutide group versus seven (13%) of 53 participants in the placebo group (difference vs placebo 43·0 percentage points [95% CI 25·7 to 57·8; p<0·0001] for 4 mg, 49·5 percentage points [31·4 to 64·2; p<0·0001] for 7 mg, and 47·8 percentage points [30·7 to 62·0; p<0·0001] for 10 mg); 26 (53%) of 49 participants receiving semaglutide met this endpoint. For the key secondary endpoint, fibrosis improvement of at least one stage without worsening of steatohepatitis occurred in 32 (43%) of 75 participants in the efinopegdutide 4 mg group, 39 (52%) of 75 participants in the 7 mg efinopegdutide group, and 26 (34%) of 77 participants in the efinopegdutide 10 mg group versus 16 (21%) of 77 participants receiving placebo (difference vs placebo 21·7 percentage points [7·1 to 35·7; p=0·0038] in the efinopegdutide 4 mg group, 30·4 percentage points [15·4 to 44·3; p<0·0001] in the efinopegdutide 7 mg group, and 13·0 percentage points [-1·2 to 26·8; p=0·072] in the efinopegdutide 10 mg group); 16 (25%) of 65 participants receiving semaglutide met this endpoint. The most frequently reported adverse events with efinopegdutide were gastrointestinal, with the highest rates among participants receiving efinopegdutide 10 mg. Adverse events leading to discontinuation of study intervention occurred more frequently among participants receiving efinopegdutide 10 mg (nine [11%] of 79 participants) compared with the other doses of efinopegdutide (range 3-4%) or placebo (one [1%]).<h4>Interpretation</h4>Treatment with efinopegdutide resulted in a significantly greater proportion of participants with MASH resolution without worsening of fibrosis compared with placebo. The 7 mg dose showed the most favourable benefit-risk profile, improving fibrosis by at least one stage without worsening steatohepatitis in approximately half of participants after 1 year of treatment. These findings support the potential utility of efinopegdutide as a once-weekly GLP-1-glucagon receptor co-agonist in MASH.<h4>Funding</h4>Merck Sharp & Dohme, a subsidiary of Merck & Co.
 
+### [FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk](http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk)
+
+- Source: `fda_press` · published `2026-11-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+
+FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
+
 ### [Olivia Dean is Apple Music’s Artist of the Year for 2026](https://www.apple.com/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026/)
 
 - Source: `apple_newsroom` · published `2026-11-09` · freshness `stale`
@@ -1245,6 +1709,14 @@ Pharmacovigilance-related regulatory recommendations for centrally authorised ve
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards`
 
 Rural Health Transformation Program: Year 2 Awards The Centers for Medicare & Medicaid Services (CMS) announced $10 billion in this year’s awards to all 50 states through the Rural Health Transformation Program (RHTP), continuing this historic investment to strengthen rural healthcare across America. Established through the Working Families Tax Cuts Act, RHTP provides $50 billion over five years to help states improve healthcare access, quality, and outcomes in rural communities. Rural health challenges extend beyond geography and long travel distances. Many communities also face shortages of health professionals, high rates of chronic disease, limited specialty and behavioral health capacity, barriers to healthy living, aging infrastructure, workforce recruitment and retention challenges, and fragmented care delivery. RHTP gives states resources and flexibility to address these interconnected challenges while establishing clear expectations for implementation, accountability, and measurable progress. RHTP at a Glance $50 billion over five years for rural health transformation. Each year $10 billion is awarded from fiscal year (FY) 2026 through FY 2030. All funds must be expended by Sept. 30, 2032, or they will be returned to the U.S. Treasury. All 50 states participate in the program. At least $100 million per state, per year, is given through equal baseline funding. State-led transformation plans address the needs of each state’s rural communities. Annual reporting and funding determinations help CMS monitor implementation and progress throughout the five-year program. RHTP supports transformation across the rural healthcare delivery system. It is not limited to one type of provider or designed simply to provide short-term operating support to individual hospitals. States are pursuing strategies involving hospitals, clinics, emergency medical services, behavioral health providers, community organizations, workforce partners, technology, and other parts of the rural health ecosystem. What Does RHTP Support? RHTP is designed to address the interconnected challenges facing rural communities and strengthen healthcare delivery across five strategic goals: Make rural America healthy again: Support rural health innovations and new access points to promote preventive health and address root causes of diseases. Projects will use evidence-based, outcomes-driven interventions to improve disease prevention, chronic disease management, behavioral health, and prenatal care. Sustainable access: Help rural providers become long-term access points for care by improving efficiency and sustainability. With RHTP support, rural facilities work together — or with high-quality regional systems — to share or coordinate operations, technology, primary and specialty care, and emergency services. Workforce development: Attract and retain a highly skilled healthcare workforce by strengthening recruitment and retention of healthcare providers in rural communities. Help rural providers practice at the top of their license and develop a broader set of providers to serve a rural community’s needs, such as community health workers, pharmacists, and individuals trained to help patients navigate the healthcare system. Innovative care: Spark the growth of innovative care models to improve health outcomes, coordinate care, and promote flexible care arrangements. Develop and implement payment mechanisms incentivizing providers or Accountable Care Organizations (ACOs) to reduce healthcare costs, improve quality of care, and shift care to lower cost settings. Tech innovation: Foster use of innovative technologies that promote efficient care delivery, data security, and access to digital health tools by rural facilities, providers, and patients. Projects support access to remote care, improve data sharing, strengthen cybersecurity, and invest in emerging technologies. The five strategic goals set the overall direction for RHTP. States must use RHTP funds for at least three approved uses under the program. These include prevention and chronic disease management; rural workforce recruitment and retention; technology-enabled care and health IT; behavioral health and substance use disorder services; innovative care and payment models; and investments that help rural communities strengthen and right-size their healthcare delivery systems. How Does RHTP Funding Work? Congress established a two-part structure for distributing the $10 billion available each year: 50% — Baseline Funding Half of the annual funding is distributed equally among all approved states. With all 50 states participating in RHTP, each state receives $100 million in baseline funding each year. 50% — Workload Funding The other half is allocated using factors established in the RHTP Notice of Funding Opportunity (NOFO). These factors account for differences among states and include: Characteristics of a state’s rural population and healthcare facilities; Initiatives included in the state’s rural health transformation plan; Certain state policy actions; and Other technical, data-driven factors described in the NOFO. The baseline and workload portions together determine each state’s annual RHTP award. What Is Different About Year 2? The initial FY 2026 awards reflected the statutory funding structure and evaluation of states’ plans. Subsequent funding is also determined pursuant to statutory requirements and is informed by states’ progress implementing their approved plans. All 50 states submitted annual reports to CMS documenting their progress during the program’s first year. CMS uses annual reporting to monitor implementation and inform funding for subsequent budget periods. For initiative-based portions of the funding framework, CMS uses an established checkpoint model to assess implementation progress. Checkpoints measure concrete steps in implementation, such as establishing program governance, developing and receiving approval of project plans, launching initiatives, reaching milestones, establishing methods for measuring results, and planning for long-term sustainability. This approach recognizes that transformation occurs over time. Early implementation may focus on building the capacity needed to produce longer-term changes in healthcare access, delivery, and outcomes. Why Can State Awards Change From Year to Year? RHTP was designed so that a portion of the funding is competitively allocated and can change from year to year. The equal baseline portion remains the same for participating states. The workload portion can change as CMS applies the program’s annual funding methodology, including factors that reflect implementation progress and progress toward state policy actions. As a result, a state’s total award may increase, decrease, or remain similar from one year to the next. A decrease in one year does not determine a state’s funding trajectory for the remainder of the program; funding is dynamic as determined annually under the program’s established methodology. Annual funding determinations do not change the program’s underlying goal: supporting all participating states as they implement long-term strategies to transform rural healthcare. Year 1: Building the Foundation During Year 1, states worked to establish governance structures, build partnerships, hire staff, develop and approve project plans, establish contracts and subawards, purchase equipment and technology, launch initiatives, and begin implementing programs in rural communities. Because states entered RHTP with different rural populations, workforce capacity, disease burdens, health system designs, and implementation plans, progress does not look identical in every state. Some initiatives are already reaching patients and communities, while others have focused initially on building the infrastructure needed to deliver new or restored services and produce measurable results over the remaining years of the program. Learn more about how states are putting their rural health transformation plans into action through CMS’ state snapshots and additional state progress materials, available at https://www.medicaid.gov/resources-for-states/rural-health . Understanding RHTP RHTP addresses more than geographic barriers. Long travel distances can make accessing care difficult in rural communities, but rural health challenges also include health professional shortages, chronic disease burden, limited specialty and behavioral health services, aging infrastructure, workforce instability, and fragmented delivery systems. RHTP gives states tools to address these challenges within their states. RHTP is about more than hospitals. Rural hospitals are an important part of rural health systems, but RHTP supports broader transformation involving providers, workforce, technology, emergency services, prevention, behavioral health, community partnerships, and new care-delivery models. States are in the driver’s seat. Each state developed its own rural health transformation plan based on the needs of its rural communities. CMS establishes program requirements and provides oversight, while states determine how to implement their approved strategies within those requirements. RHTP is a transformation program, not a replacement for other federal healthcare funding. RHTP funds must support approved transformation activities and may not supplant existing government funding sources or programs. Awards come with ongoing accountability. RHTP is a cooperative agreement, meaning CMS remains substantially involved throughout implementation. States must report progress, comply with federal requirements, and use funding for approved purposes. CMS provides ongoing technical assistance and monitors implementation through dedicated Project Officers, reporting, financial oversight, and other program controls. Funding, obligations and accountability. States must obligate RHTP funds within the applicable budget period. Funds that are properly obligated within that period generally remain available for expenditure through the end of the following fiscal year, subject to program requirements. CMS has published state obligation data through July 31, 2026, as a point-in-time look at states’ use of Year 1 funding. These figures do not, by themselves, measure a state’s overall progress or determine its Year 2 award. Unexpended funds are subject to redistribution under the statute. This redistribution process is based on the same methodology used to determine each state’s allocation amount and would be allocated to the other states in a different distribution cycle. It is distinct from the annual process CMS uses to determine each state’s next RHTP award. What Happens Next? This year’s awards mark the next phase of implementation as states build on the groundwork and partnerships established during the first year. States will begin more detailed quarterly reporting in November 2026. States will continue submitting required quarterly and annual reports to CMS throughout the program. CMS will use information submitted by states to monitor implementation, provide technical assistance, assess compliance, and inform annual funding determinations. Over time, this data will help CMS assess progress toward the access, workforce, health, technology, and sustainability goals states committed to pursue through their transformation plans. New RHTP funding allocations continue through FY 2030, and all RHTP funds must be expended by Sept. 30, 2032, or they will be returned to the U.S. Treasury. Additional Resources • Rural Health Transformation Program Webpage • RHTP Notice of Funding Opportunity • September 2026 RHTP Post-Award Frequently Asked Questions • RHTP Reporting and Rescoring Webinar • State Program Snapshots • RHTP Obligation Funds Report, Year 1 • State Data Maps CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
+
+### [Samsung Celebrates 100,000 Smart Signage Flip Displays Sold in Germany](https://news.samsung.com/global/samsung-celebrates-100000-smart-signage-flip-displays-sold-in-germany)
+
+- Source: `samsung_newsroom` · published `2026-11-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-celebrates-100000-smart-signage-flip-displays-sold-in-germany`
+
+Samsung Electronics has marked a major milestone with the sale of its 100,000th Smart Signage Flip interactive display in Germany. At a ceremony on Nov. 4, 2026, Samsung presented the 100,000th unit — the latest-generation Smart Signage Flip WMFX — to Berufsbildungswerk (bbw) Südhessen, a vocational education and training institution in Karben near Frankfurt. The […]
 
 ### [A blended digital parenting intervention for the prevention of sexual violence, exploitative sex, and maltreatment of children at scale in Tanzania: a cluster-randomised, controlled trial.](https://doi.org/10.1016/s0140-6736(26)01819-2)
 
@@ -1286,6 +1758,14 @@ Today Apple Arcade welcomes Football Manager 27 Touch, plus four new games for e
 
 <p>Knowing your Sleep Score is dipping or your resting heart rate is above average is useful. Knowing what to do about it is better. Oura has always helped you learn more about your body. Now, Oura Advisor can also help you act on what you learn. With Advisor plans, you can turn a goal like [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/personalized-plans-with-oura-advisor/">From Insights to Action: Build a Personalized Plan with Oura Advisor</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
+### [Get step-by-step workout guidance on your Pixel Watch.](https://blog.google/products-and-platforms/devices/pixel/step-by-step-workouts-watch/)
+
+- Source: `fitbit_google_blog` · published `2026-11-10` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/step-by-step-workouts-watch/`
+
+<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Step-by-step_workouts_roll_out_.max-600x600.format-webp.webp">Get live workout guidance on your Pixel Watch with Google. Follow custom routines and track reps directly on your wrist. See how it works.
+
 ### [Oura Announces Agreement to Acquire Counsel Health, the AI-Native, Physician-Supervised Care Platform](https://ouraring.wpengine.com/oura-to-acquire-counsel-health/)
 
 - Source: `oura_blog` · published `2026-11-10` · freshness `stale`
@@ -1309,6 +1789,14 @@ Optimizing health and management of medical conditions before conception can imp
 - Event: `seen` · identity: `pmid:43008767`
 
 Chronic obstructive pulmonary disease (COPD) remains a leading cause of morbidity and mortality worldwide, with increasing global burden driven by population growth and ageing, persistent harmful exposures, and substantial health inequities. The Lancet Commission on COPD articulated an ambitious vision for disease elimination with prevention, early detection, and intervention. This Review revisits that vision, assesses progress since 2022, and calls for a broader commitment to lifelong lung health as an update of the Commission. Across seven sections, this Review advances a unified framework integrating the biology of lung development and ageing, precision medicine, patient-centred outcomes, and regulatory reform. COPD is not a single, uniform disease; rather, a biologically complex condition shaped by genetic, developmental, environmental, infectious, and behavioural factors across the entire life course. Effective prevention and care should therefore move beyond the detection and treatment of late physiological impairment toward earlier disease recognition, biological stratification, and interventions to preserve lung health, reduce symptoms, and prevent morbidity and premature mortality. The Review charts a path from reactive, late-stage management toward proactive, equitable, precision-based prevention and care. The central premise is unequivocal: the global burden of COPD can be substantially reduced. Success should be measured not only by gains in lung function and survival but also by improvements in daily functioning, quality of life, and wellbeing. In this expanded vision, COPD is no longer viewed solely as a chronic disease to be managed but as a preventable and modifiable condition within a broader commitment to lifelong lung health.
+
+### [Samsung Gallery Makes It Easier To Access Photos and Videos Across Galaxy Devices](https://news.samsung.com/global/samsung-gallery-makes-it-easier-to-access-photos-and-videos-across-galaxy-devices)
+
+- Source: `samsung_newsroom` · published `2026-11-10` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-gallery-makes-it-easier-to-access-photos-and-videos-across-galaxy-devices`
+
+As people capture, store, and revisit memories across multiple devices like mobile phones and tablets, keeping those moments safe and easily accessible has become increasingly important. To help meet this growing need, Samsung Electronics offers a Gallery sync service in collaboration with Google. Samsung Gallery sync with Google storage gives you access to photos and […]
 
 ### [The Surprising Key to Improving Sleep & Long-Term Health](https://ouraring.wpengine.com/sleep-consistency/)
 
@@ -1350,6 +1838,14 @@ Chronic obstructive pulmonary disease (COPD) remains a leading cause of morbidit
 
 <h4>Background</h4>Intismeran autogene (intismeran) is an individualized neoantigen therapy that is designed to induce new T-cell responses and expand preexisting T-cell responses against patient-specific tumor neoantigens, which may potentially improve the efficacy of adjuvant therapy in patients with melanoma.<h4>Methods</h4>In this phase 3, double-blind trial, we randomly assigned patients with completely resected stage IIB to IV cutaneous melanoma in a 2:1 ratio to receive intramuscular intismeran (at a dose of 1 mg) or placebo every 3 weeks for nine doses; all the patients received intravenous pembrolizumab (at a dose of 400 mg) every 6 weeks for nine cycles. The primary end point was investigator-determined recurrence-free survival, assessed in a time-to-event analysis. Key secondary end points included investigator-determined distant-metastasis-free survival (assessed in a time-to-event analysis) and safety.<h4>Results</h4>A total of 1137 patients underwent randomization: 757 to the intismeran-pembrolizumab group and 380 to the placebo-pembrolizumab group. The median follow-up was 24.6 months. Recurrence-free survival at 24 months was 82.2% in the intismeran-pembrolizumab group and 70.0% in the placebo-pembrolizumab group (two-sided P<0.001); the piecewise hazard ratio was 0.99 (95% confidence interval [CI], 0.66 to 1.49) before 6 months and 0.42 (95% CI, 0.30 to 0.58) after 6 months. Distant-metastasis-free survival at 24 months was 88.5% with intismeran-pembrolizumab and 80.2% with placebo-pembrolizumab (two-sided P = 0.002); the piecewise hazard ratio was 1.01 (95% CI, 0.58 to 1.79) before 6 months and 0.50 (95% CI, 0.34 to 0.73) after 6 months. Adverse events of grade 3 or higher occurred in 23.6% of the patients in the intismeran-pembrolizumab group and 20.3% of the patients in the placebo-pembrolizumab group. Eight patients (1.1%) in the intismeran-pembrolizumab group died from an adverse event; five of the deaths occurred before intismeran was administered.<h4>Conclusions</h4>Adjuvant therapy with intismeran plus pembrolizumab significantly prolonged recurrence-free survival and distant-metastasis-free survival as compared with pembrolizumab alone in patients with completely resected, high-risk cutaneous melanoma. (Funded by Merck Sharp and Dohme and Moderna; ClinicalTrials.gov number, NCT05933577.).
 
+### [Samsung and IOC Back Young Innovators at Africa’s First Olympic Games](https://news.samsung.com/global/samsung-and-ioc-back-young-innovators-at-africas-first-olympic-games)
+
+- Source: `samsung_newsroom` · published `2026-11-11` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-and-ioc-back-young-innovators-at-africas-first-olympic-games`
+
+Samsung Electronics and the International Olympic Committee (IOC) are spotlighting young innovators from Samsung Solve for Tomorrow (SFT) programme at the Youth Olympic Games Dakar 2026, the first Olympic Games to be held in Africa. The innovators are sharing solutions they have developed to address social challenges in their communities. Launched in 2010, Solve for […]
+
 ### [Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.](https://doi.org/10.1016/s0140-6736(26)01953-7)
 
 - Source: `lancet_abstracts` · published `2026-11-11` · freshness `stale`
@@ -1366,6 +1862,14 @@ Chronic obstructive pulmonary disease (COPD) remains a leading cause of morbidit
 
 <h4>Objective</h4>To evaluate the effect of intensive compared with standard treatment of systolic blood pressure (SBP) on cognitive outcomes and brain structures in adults with type 2 diabetes.<h4>Design</h4>Multicentre, open label, outcome assessor masked, randomised controlled trial.<h4>Setting</h4>145 clinical centres across seven geographical regions in China.<h4>Participants</h4>12 821 adults aged ≥50 years with type 2 diabetes, raised SBP, and increased cardiovascular risk, of whom 12 434 without probable dementia at baseline were included in this cognitive ancillary study. Further assessments were performed annually and at the end of study.<h4>Interventions</h4>Participants were randomly assigned to receive intensive treatment targeting SBP <120 mm Hg or standard treatment targeting SBP <140 mm Hg for up to five years.<h4>Main outcome measures</h4>The primary cognitive outcome was a composite of all cause dementia or mild cognitive impairment. Secondary cognitive outcomes included all cause dementia, mild cognitive impairment, changes in cognitive functions, and changes in brain magnetic resonance imaging (MRI) characteristics. A subset of participants underwent brain MRI at baseline (n=862) and at the end of study (n=605) to assess changes in white matter lesion volume and total brain volume.<h4>Results</h4>6219 participants were assigned to receive intensive treatment and 6215 to receive standard treatment. Baseline mean age was 63.7 years, and 5567 (44.8%) participants were women. After one year, mean SBP was 121.6 mm Hg in the intensive treatment group and 133.2 mm Hg in the standard treatment group. During a median follow-up of 3.8 years, the primary cognitive outcome of all cause dementia or mild cognitive impairment occurred in 747 participants (3.69 events per 100 person years) in the intensive treatment group and 783 participants (3.89 events per 100 person years) in the standard treatment group (hazard ratio 0.96, 95% confidence interval (CI) 0.86 to 1.06; P=0.38). In the MRI substudy (428 intensive treatment <i>v</i> 434 standard treatment), the intensive treatment group had a smaller increase in white matter lesion volume compared with the standard treatment group (between group difference -0.09 inverse hyperbolic sine (asinh) transformed cm<sup>3</sup>, 95% CI -0.15 to -0.02; P=0.01).<h4>Conclusions</h4>Over a median of about four years, no statistically significant difference in incidence of a composite of all cause dementia or mild cognitive impairment was observed among adults with type 2 diabetes receiving standard treatment of SBP (target <140 mm Hg) and intensive treatment (target <120 mm Hg). Intensive treatment was, however, associated with a reduction in the accrual of cerebral white matter lesion volume.<h4>Trial registration</h4>ClinicalTrials.gov NCT03808311.
 
+### [Finding the Perfect TV: A Guide to Samsung TVs](https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs)
+
+- Source: `samsung_newsroom` · published `2026-11-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs`
+
+Choosing the right TV is a long-term decision that involves several factors — including screen size, picture quality, brightness, viewing environment, and preferred content. Advances in TV technology have expanded the options available, from OLED, QLED, and Neo QLED to the latest Micro RGB. AI capabilities now go beyond picture and sound optimization to support […]
+
 ### [Izalontamab Brengitecan in Recurrent or Metastatic Esophageal Squamous Cell Carcinoma: The PANKU-Esophagus01 Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.20250)
 
 - Source: `jama_abstracts` · published `2026-11-12` · freshness `stale`
@@ -1381,6 +1885,14 @@ Chronic obstructive pulmonary disease (COPD) remains a leading cause of morbidit
 - Event: `seen` · identity: `pmid:43020098`
 
 Lynch syndrome is the most common inherited cancer predisposition syndrome, affecting approximately one in 350-450 individuals, yet the majority of carriers remain undiagnosed, representing a substantial and preventable public health burden. Caused by germline pathogenic variants in DNA mismatch repair (MMR) genes, Lynch syndrome confers markedly elevated and heterogeneous risks of colorectal, endometrial, and multiple extracolonic cancers. Advances in molecular diagnostics, particularly universal tumour testing for MMR deficiency, have transformed case identification and enabled targeted germline testing and cascade screening of relatives at risk. Despite these advances, implementation remains inconsistent, with substantial attrition across diagnostic pathways and inequities in access to care. Preventive strategies-including colonoscopic surveillance, aspirin chemoprevention, and risk-reducing surgery-are effective but require gene-specific and individualised application. Therapeutically, the immunogenic biology of MMR-deficient tumours has positioned Lynch syndrome at the forefront of precision oncology, with immune checkpoint inhibitors delivering substantial benefit and emerging vaccine strategies offering promise for cancer interception. In this Review, we provide an integrated overview of Lynch syndrome across the continuum of care, highlighting advances in biology, diagnosis, prevention, and treatment, while emphasising the crucial need to align scientific progress with equitable and effective health-system delivery.
+
+### [Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World](https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world)
+
+- Source: `samsung_newsroom` · published `2026-11-12` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world`
+
+Samsung Electronics today announced the upcoming launch of the full lineup of intelligent eyewear, delivering a smarter way to see the world through intuitive, hands-free AI assistance. Set for release in the U.S. and South Korea on Dec. 10 with pre-orders beginning today, the collection combines Samsung’s mobile engineering expertise with 30 distinctive designs from […]
 
 ### [Treatment of Acute Ischemic Stroke: A Review.](https://doi.org/10.1001/jama.2026.19482)
 
@@ -1438,6 +1950,14 @@ Researchers now hope to investigate whether increasing the flow of cerebrospinal
 
 <h4>Importance</h4>Obesity is a major health problem in China; more pharmacotherapy choices for long-term weight management are needed.<h4>Objective</h4>To evaluate the efficacy and safety of once-weekly subcutaneous ribupatide, a dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonist, for weight loss in adults in China with overweight or obesity without diabetes.<h4>Design, setting, and participants</h4>This multicenter, randomized, double-blind, placebo-controlled, phase 3 clinical trial was conducted at 55 sites in China. From May to June 2024, adults without diabetes who had a body mass index of 28 or greater or 24 or greater with at least 1 weight-related comorbidity were enrolled, with final follow-up on June 20, 2025.<h4>Interventions</h4>Participants were randomized to receive once-weekly subcutaneous ribupatide (target doses of 2 mg, 4 mg, or 6 mg) or matching placebo for 48 weeks, with dose escalation for up to 20 weeks and concomitant lifestyle intervention.<h4>Main outcomes and measures</h4>The primary outcome was change in body weight from baseline to week 48, including percent change in body weight and the percentage of participants achieving at least 5% body weight reduction, analyzed under the treatment policy estimand.<h4>Results</h4>Among 567 randomized participants (309 [54.5%] female; mean [SD] age was 34.4 [8.4] years, body weight was 93.0 [17.3] kg, and body mass index was 33.3 [4.5]), 514 (90.7%) completed the 48-week treatment period. Least-squares mean percentage changes in body weight at week 48 were -10.7%, -16.4%, and -17.7% with ribupatide 2, 4, and 6 mg, respectively, vs -1.4% with placebo. At week 48, the placebo-adjusted differences in percentage change in body weight were -9.3 (95% CI, -11.4 to -7.3) percentage points with ribupatide 2 mg, -15.0 (95% CI, -17.1 to -12.9) percentage points with ribupatide 4 mg, and -16.3 (95% CI, -18.4 to -14.2) percentage points with ribupatide 6 mg (P < .001 for all). For at least 5% body weight reduction at week 48, the multiply imputed response rates were 68.1% (95% CI, 59.9% to 75.3%) for ribupatide 2 mg (97 of 142), 88.0% (95% CI, 81.3% to 92.6%) for ribupatide 4 mg (124 of 141), 85.7% (95% CI, 78.6% to 90.7%) with ribupatide 6 mg (121 of 141), and 16.0% (95% CI, 10.8% to 23.1%) with placebo (23 of 143). Placebo-adjusted differences for ribupatide 2, 4, and 6 mg were 52.0 (95% CI, 42.2 to 61.9), 72.0 (95% CI, 63.7 to 80.2), and 69.7 (95% CI, 61.1 to 78.3) percentage points, respectively (all P < .001). The most frequent treatment-emergent adverse events with ribupatide were gastrointestinal events, occurring in 47.9%, 58.2%, and 63.1% of participants receiving ribupatide 2 mg, 4 mg, and 6 mg, respectively, compared with 23.1% receiving placebo; most were mild to moderate in severity and few participants (0.7%) permanently discontinued study treatment because of adverse events.<h4>Conclusions and relevance</h4>Among adults in China with overweight or obesity without diabetes, once-weekly subcutaneous ribupatide resulted in significantly greater weight loss at 48 weeks. Gastrointestinal adverse events were the most frequent tolerability findings.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT06396429.
 
+### [Samsung’s Latest Products Recognized by Consumer Technology Association Ahead of CES 2027](https://news.samsung.com/global/samsungs-latest-products-recognized-by-consumer-technology-association-ahead-of-ces-2027)
+
+- Source: `samsung_newsroom` · published `2026-11-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsungs-latest-products-recognized-by-consumer-technology-association-ahead-of-ces-2027`
+
+Samsung Electronics, a global leader in technology, today announced that a range of its products and services have been recognized by the Consumer Technology Association (CTA)® as part of the CES Innovation Awards® 2027 program, doubling the number of Best of Innovation winners from 2026. The CES Innovation Awards celebrate excellence in design and engineering […]
+
 ### [Tirzepatide in Adolescents With Obesity: The SURMOUNT-ADOLESCENTS Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.23420)
 
 - Source: `jama_abstracts` · published `2026-11-15` · freshness `stale`
@@ -1477,6 +1997,14 @@ Comprehensive Regulations to Uncover Suspicious Healthcare (CRUSH) Proposed Rule
 - Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments`
 
 Fiscal Year 2026 Improper Payments The Centers for Medicare & Medicaid Services (CMS) is committed to being a responsible steward of public funds and promoting the sustainability of its programs for future generations. Measuring improper payments is an important part of that responsibility. An improper payment is a payment that does not meet CMS program requirements. Improper payments include overpayments, underpayments, and payments for which there is insufficient information to determine whether payment requirements were met. Improper payment rates do not measure fraud. While some improper payments may involve fraud or abuse, others reflect missing documentation or administrative errors. For example, a state or contractor may miss a required administrative step, where completing that step would have established the payment was proper. Estimated Fiscal Year (FY) 2026 Improper Payment Rates: Original Medicare: 7.32%, or $33.96 billion, compared to the FY 2025 reported rate of 6.55%, or $28.83 billion. The FY 2026 estimate marks the tenth consecutive year this figure has been below the 10% threshold for compliance established by improper payment statutory requirements. 1 Medicare Part C : 5.68%, or $23.86 billion, compared to the FY 2025 reported rate of 6.09%, or $23.67 billion. Most Part C improper payments were attributable to situations where the Medicare Advantage Organization’s supporting documentation failed to substantiate beneficiary diagnosis data submitted for payment. Medicare Part D : 3.85%, or $5.16 billion, compared to the FY 2025 reported rate of 4%, or $4.23 billion. Most Part D improper payments occurred because plan sponsors failed to provide sufficient documentation to support prescription data used for payment determinations. Medicaid: 7.08%, or $46.84 billion (composed of the past three cycles of approximately 17 states per cycle from reviews in 2024, 2025, and 2026), compared to the FY 2025 reported rate of 6.12%, or $37.39 billion. About 79.41% of the improper payments were the result of insufficient documentation. The Children’s Health Insurance Program (CHIP) : 9.81%, or $2.26 billion (composed of reviews in 2024, 2025, and 2026), compared to the FY 2025 reported rate of 7.05%, or $1.37 billion. About 55.93% of the improper payments were the result of insufficient documentation. The increase in national Medicaid and CHIP improper payment estimates reflects, in part, the effects of unwinding the flexibilities given to states during the COVID-19 public health emergency, such as conducting eligibility redeterminations and provider revalidation requirements, which resumed in April 2023. Advance Payments of the Premium Tax Credit (APTC) program for the Federally-Facilitated Exchange (FFE) for Benefit Year 2024 (Jan. 1 to Dec. 31, 2024): The FY 2026 improper payment rate, for BY 2024 is 0.84% or $830.37 million, compared to the FY 2025, for BY 2023, reported rate of 0.89%, or $657.46 million. The primary cause of improper payments was overpayments due to automated errors (59.24% of improper payments) where most relate to duplicate payment errors, which encapsulates duplicate member and duplicate use of Social Security Number (SSN) errors. The secondary cause of improper payments was overpayments found in manual errors related to failures to properly examine consumer submitted documents. While CMS’ improper payment reporting programs are not designed to measure fraud, the agency is committed to crushing fraud, waste, and abuse throughout its programs and fully expects these efforts to impact improper payment rates going forward. The 2026 Original Medicare and Medicaid/CHIP improper payment measurements are based on claims submitted from July 1, 2024, through June 30, 2025. This timeframe is before many of CMS’ current crushing fraud initiatives were implemented including: Medicare enrollment moratoria for high-risk provider types (including home health agencies and hospices); Large-scale provider enrollment revocations and payment suspensions targeting suspicious billing patterns; Greater use of advanced data analytics to identify high-risk Medicaid providers and coordinate rapid investigations with states and HHS' Office of Inspector General; Development of new data dashboards that give states a Super Intelligence-powered tool to track claims and catch Medicaid outliers before losses occur. To further strengthen stewardship of taxpayer dollars and secure the Medicare Trust Fund, CMS is also advancing a best-in-class commercial claims processing effort, ClaimsCore, that will re-platform Original Medicare claims processing onto a secure, configurable, and modern foundation. CMS estimates it will save millions through this work, not including the additional billions that may be saved through improved program integrity. ClaimsCore is designed to support modern payment integrity controls, faster and more transparent policy execution, and advanced capabilities such as Super Intelligence, while improving operational efficiency and care delivery over time. The impact of these and CMS’ other actions to combat fraud will begin to appear in the improper payment data for FY 2027, with more substantial effects expected in FY 2028. What You Need to Know: The Payment Integrity Information Act of 2019 (Public Law 116- 117) defines significant improper payments as either: Greater than $10 million and over 1.5% of all payments made under that program, or Greater than $100 million. The FY 2026 HHS Agency Financial Report provides the improper payment data for the Original Medicare, Medicare Part C, Medicare Part D, Medicaid, CHIP, and Affordable Care Act Health Insurance Exchange APTC programs. Most improper payments occurred in situations where a reviewer could not determine if a payment was proper because of insufficient documentation from a state, provider, a Medicare Advantage Organization, Part D Sponsor, or Marketplace insurer. Improper payments can result from a variety of circumstances, including: Items or services with no documentation; Items or services with insufficient documentation; Items or services with documentation that does not substantiate the payment; Items or services where the payment was to the right recipient for the right amount, but the payment process did not comply with applicable statutory or regulatory payment requirements; or With respect to Medicaid and CHIP, there is no record of the required verification of an individual’s eligibility factors, such as income. Proper payments occur when there is sufficient documentation to support payment in accordance with the program payment requirements. Two examples of proper payments include: Payments where CMS or the state appropriately maintained documentation of an eligibility verification requirement and appropriately determined eligibility based on program eligibility and payment requirements. Payments where sufficient documentation was provided to support program payment requirements. More information on CMS’ Improper Payments Measurement Programs can be found at: https://www.cms.gov/data-research/monitoring-programs/improper-payment-measurement-programs. To view the HHS Agency Financial Report, visit: www.hhs.gov/afr. _______________ 1 Originally published under the Improper Payments Elimination and Recovery Act of 2010 and adopted by the Payment Integrity Information Act of 2019. ### CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
+
+### [Inside Dakar 2026: How Galaxy Innovation Shaped the Athlete Experience](https://news.samsung.com/global/inside-dakar-2026-how-galaxy-innovation-shaped-the-athlete-experience)
+
+- Source: `samsung_newsroom` · published `2026-11-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/inside-dakar-2026-how-galaxy-innovation-shaped-the-athlete-experience`
+
+The Youth Olympic Games Dakar 2026 opened in Senegal on October 31, giving young athletes a defining stage to test their limits and grow on and off the field. As a Worldwide Olympic and Paralympic Partner, Samsung Electronics has been a constant force behind that journey — bringing Galaxy technology to medal ceremonies, competition venues, […]
 
 ### [Semaglutide for the Treatment of Obesity in Children 6 to <12 Years of Age.](https://doi.org/10.1056/nejmoa2604058)
 
@@ -1526,6 +2054,22 @@ Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, hon
 
 Background: Mobile health (mHealth) apps for weight and glycemic control support self-monitoring and behavior change, but engagement often declines over time. Although relapse in diet and exercise is common, little is known about how users experience relapse within digital contexts or how apps should respond. Objective: This study aimed to explore how users of mHealth apps for weight and glycemic control experience, manage, and wish to be supported during dietary and exercise relapses. Methods: A descriptive qualitative design was adopted. Semistructured online interviews were conducted with 26 adults who had used weight or glycemic control apps for at least 3 months and reported at least 1 relapse. Data were analyzed using inductive thematic analysis. Results: Seven themes emerged: stress and reduced capacity as conditions surrounding relapse; cultural, temporal, and environmental misalignment; psychological disengagement and avoidance; social and relational influences; relapse as emotional disengagement rather than simply a behavioral lapse; informal relapse management and self-directed recalibration; and desire for compassionate, context-aware support. Participants described relapse in relation to stress, grief, caregiving and occupational demands, religious observances, festivals, shift work, travel, and constrained food environments. Relapse was frequently experienced as emotional disengagement, characterized by guilt, shame, identity threat, and loss of meaning, and was often accompanied by avoidance of the app or monitoring devices. Participants managed relapse through self-directed strategies such as temporal resets, goal adjustment, partial engagement, and social support, but reported few structured relapse-recovery tools within apps. They expressed a strong preference for flexible goals, context-aware modes, mood-sensitive feedback, neutral language, and gentle reentry pathways. Conclusions: Participants’ accounts suggest that relapse in mHealth contexts involves emotional responses, contextual constraints, and changing self-management capacity. Flexible goals, neutral feedback, context-sensitive support, and graded reentry are promising design targets for relapse-responsive apps, but their effects on engagement and clinical outcomes require prospective evaluation.
 
+### [FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+
+FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
+
+### [FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide](http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+
+FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
+
 ### [Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend](https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/)
 
 - Source: `apple_newsroom` · published `2026-11-17` · freshness `stale`
@@ -1574,6 +2118,14 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 <h4>Objective</h4>To determine whether intrapartum hyoscine butylbromide, sodium bicarbonate, and their combination increase the rate of spontaneous vaginal birth in nulliparous women undergoing induction of labour.<h4>Design</h4>Multicentre, randomised, double blind, placebo controlled, 2×2 factorial phase 3 trial (SAINT).<h4>Setting</h4>11 Norwegian hospitals providing comprehensive obstetric care.<h4>Participants</h4>Nulliparous women aged 18-50 years with a singleton live fetus in cephalic presentation at term with an indication for induction of labour.<h4>Interventions</h4>Participants were randomly assigned (1:1:1:1) to oral sodium bicarbonate (4×1 g per dose) plus intravenous hyoscine butylbromide (20 mg per dose), oral sodium bicarbonate plus intravenous placebo, oral placebo plus intravenous hyoscine butylbromide, or double placebo. The investigational medicinal product was administered at the onset of active labour and repeated every four hours to a maximum of three doses.<h4>Main outcome measure</h4>Spontaneous vaginal birth (no instrumental or caesarean delivery).<h4>Results</h4>Between 4 January 2023 and 29 January 2025, 3094 nulliparous women were randomised, and 2963 comprised the full analysis set. Spontaneous vaginal birth occurred in 57% (422/741) in the bicarbonate plus hyoscine butylbromide arm, 61% (445/734) in the bicarbonate arm, 61% (449/741) in the hyoscine butylbromide arm, and 56% (422/747) in the double placebo arm. Marginal risk differences for spontaneous vaginal birth compared with double placebo were -0.2 (95% confidence interval -5.1 to 4.7; P=0.93) percentage points for combined treatment, 3.1 (-1.7 to 8.0; P=0.21) percentage points for bicarbonate, and 4.0 (-0.8 to 8.9; P=0.10) percentage points for hyoscine butylbromide. Serious adverse events were similar between groups, and no treatment related serious morbidity or deaths were observed.<h4>Conclusions</h4>No clear evidence was found that intrapartum hyoscine butylbromide, sodium bicarbonate, or their combination increased spontaneous vaginal birth compared with placebo. Although small beneficial effects cannot be excluded, the findings do not support routine intrapartum use of either agent to facilitate spontaneous vaginal birth after induction of labour.<h4>Trial registration</h4>European Clinical Trials Database (EudraCT; 2021-000392-37); EU Clinical Trials Information System (CTIS; EU CT number 2024-511848-55-00); ClinicalTrials.gov (NCT05719467).
 
+### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
+
+- Source: `fda_press` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+
+FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
+
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
 - Source: `apple_newsroom` · published `2026-11-18` · freshness `stale`
@@ -1605,6 +2157,14 @@ Background: When trying to intervene early to prevent manic episodes, clinicians
 - Event: `seen` · identity: `pmid:43052007`
 
 <h4>Objective</h4>To evaluate the effectiveness of a physical activity coaching intervention compared with text messaging intervention and waitlist control in adults with mobility limitations.<h4>Design</h4>Three arm, pragmatic, superiority, hybrid type 1 effectiveness implementation randomised controlled trial.<h4>Setting</h4>Health services and general communities across five Australian states, 19 December 2018 to 7 March 2023.<h4>Participants</h4>512 community dwelling adults (≥18 years) who self-reported mobility limitations (difficulty or inability to walk 800 m, with or without a walking aid) but were still able to leave home without physical assistance from another person.<h4>Interventions</h4>Participants were randomly assigned in a 1:1:1 allocation ratio to: a six month, multicomponent intervention including fortnightly physiotherapist delivered telephone coaching (coaching group, n=172); a six month, multicomponent intervention including regular unidirectional text messages (texting group, n=171); and no intervention for six months, followed by the six month text messaging intervention (waitlist control group, n=169). Participants and physiotherapists were unmasked to group allocation.<h4>Main outcome measure</h4>The primary outcome was device measured mean daily steps at six months, analysed according to treatment allocation using all available data. Outcome assessors and data analysts were masked to group allocation.<h4>Results</h4>Participants' mean age was 69 years (standard deviation (SD) 10 years) and 76% (n=388/511) were women. More than half (n=263/508, 51%) of participants reported multiple long term conditions as the main reason for their mobility limitation. At six months, mean daily steps were 931 higher (95% confidence interval 409 to 1452 steps; P=0.001) in the coaching group (mean 7256 (SD 3736) steps) compared with waitlist group (6526 (3003) steps); and 571 steps higher (58 to 1084, P=0.03) compared with the texting group (6529 (3029) steps). Mean daily steps in the texting group were 359 higher (-91 to 810, P=0.12) compared with the waitlist group, but this was not statistically significant. The number of adverse events was similar between groups (11/172 (6%) in the coaching group<i>,</i> 7/171 (4%) in the texting group, and 13/169 (8%) in the waitlist group) and none were serious.<h4>Conclusion</h4>A person centred coaching intervention produced modest increases in physical activity and was more effective than a less intensive texting intervention or no intervention among adults with mobility limitations.<h4>Trial registration</h4>Australian New Zealand Clinical Trials Registry ACTRN12618001983291.
+
+### [Samsung Begins One UI 9.5 Beta Program](https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program)
+
+- Source: `samsung_newsroom` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program`
+
+Samsung has launched the One UI 9.5 beta program, giving users an early look at One UI 9.5 ahead of its official debut. The One UI 9.5 beta introduces more precise camera controls, personalized health insights, improved accessibility features, and stronger privacy protections for everyday use. Enhanced Pro and Pro video modes put finer settings […]
 
 ### [A Gift That Gives Back: Oura Ring 5](https://ouraring.wpengine.com/your-oura-ring-gifting-guide/)
 
@@ -1662,6 +2222,14 @@ Background: Mobile health (mHealth) apps for menstrual cycle and fertility track
 
 <h4>Background</h4>Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024.<h4>Methods</h4>Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024). Using 3198 Natsal-4 probability sample participants (assigned female at birth, aged 16-54 years, and reported vaginal sex ever), we estimated weighted prevalences of key health indicators of reproductive autonomy: reporting no effective contraception use, hormonal contraception use, abortion, unplanned or ambivalent pregnancy, infertility, help-seeking for infertility, and fertility intentions, and compared these with Natsal-3. Age-adjusted regression assessed changes between Natsal-3 and Natsal-4 by sociodemographic subgroups. Using Natsal-4 combined probability and non-probability samples (N=7053), we examined associations with age, education, area-level deprivation, ethnicity, and country of birth.<h4>Findings</h4>In Natsal-4, 18·5% (95% CI 16·6-20·7) of women at risk of unintended pregnancy reported not using any effective contraception, and 41·9% (33·8-50·6) of past-year pregnancies were scored as unplanned or ambivalent. The prevalence of ever having had an abortion increased from Natsal-3 to Natsal-4 (from 16·0% to 20·7%, age-adjusted odds ratio [OR] 1·35, 95% CI 1·18-1·55), whereas overall prevalences of other indicators were stable. Subgroup analyses showed declining overall hormonal contraception use in those younger than 35 years (eg, from 64·6% to 50·3% for those aged 16-24 years, OR 0·55, 95% CI 0·39-0·79). The proportion of those aged 16-44 years reporting definitely not wanting children more than doubled from Natsal-3 to Natsal-4 (from 7·7% to 16·6%; adjusted OR 1·66, 95% CI 1·28-2·16), driven by women younger than 35 years. In Natsal-4, women with below degree-level education, living in more deprived areas, or of Black, African, Caribbean, or Black British ethnicity were more likely to report no effective contraception use and ever having had an abortion. Women living outside the most affluent areas or reporting below degree-level education were less likely to seek help for infertility.<h4>Interpretation</h4>The increase in women not intending to have children has major demographic implications and, alongside the persistent unmet need for effective contraception, underscores the importance of high-quality, easily accessible contraceptive services. The paucity of improvement in women's reproductive health in Britain and its entrenched inequalities demand person-centred, culturally competent policies and integrated services that uphold reproductive autonomy.<h4>Funding</h4>The Wellcome Trust, the Economic and Social Research Council, and the National Institute for Health and Care Research.
 
+### [Samsung TV Plus Brings 2026 MAMA AWARDS to K-pop Fans Around the World](https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world)
+
+- Source: `samsung_newsroom` · published `2026-11-19` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world`
+
+Samsung Electronics is once again connecting K-pop fans worldwide by livestreaming 2026 MAMA AWARDS. Through a partnership with CJ ENM, a leading Korean entertainment company, Samsung TV Plus will broadcast the entire two-day event, with CHAPTER 1 taking place on November 20 and CHAPTER 2 on November 21. 2026 MAMA AWARDS will air live on […]
+
 ### [Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.](https://doi.org/10.1016/s0140-6736(26)01562-x)
 
 - Source: `lancet_abstracts` · published `2026-11-19` · freshness `stale`
@@ -1710,6 +2278,14 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 
 <p>Americans are starting to take their health into their own hands—spending more time and money on longevity. But what does longevity really mean? Most people think of longevity as living longer, but there’s another aspect to consider: healthspan, the years you spend in good health, free from chronic disease and serious illness. Between 2009 and [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/longevity-and-healthy-aging/">Longevity and the Biomarkers of Healthy Aging</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
+### [Samsung Electronics Announces New Leadership](https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5)
+
+- Source: `samsung_newsroom` · published `2026-11-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5`
+
+Samsung Electronics today announced new leadership for the next phase of the Company’s growth and to strengthen its future competitiveness on the semiconductor business. Sang Joon Hwang was promoted to President and will become the Head of Memory Business, while Sangyeun Cho was also promoted to President and will lead the System LSI Business. Jong […]
+
 ### [Chinese Smokers’ Perspectives on Smoking Cessation Apps: Qualitative Descriptive Study](https://mhealth.jmir.org/2026/1/e102678)
 
 - Source: `jmir_mhealth` · published `2026-11-23` · freshness `stale`
@@ -1717,6 +2293,22 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e102678`
 
 <strong>Background:</strong> Tobacco use remains a major global public health challenge, with a disproportionate burden in low- and middle-income countries. China, with the largest smoking population worldwide, faces additional challenges in smoking cessation due to sociocultural factors such as limited depth of risk awareness and strong social norms supporting smoking. Mobile health (mHealth) interventions, particularly smoking cessation apps, offer scalable and accessible support for behavior change. Limited qualitative research explores how Chinese smokers perceive smoking cessation apps and their roles in supporting quitting. <strong>Objective:</strong> This study aims to explore Chinese smokers’ experience of using smoking cessation apps to support smoking cessation. <strong>Methods:</strong> Chinese smokers with experience using smoking cessation apps were recruited via purposive sampling through social media. In total, 24 semistructured interviews were conducted online in Mandarin, audio-recorded, and transcribed verbatim. Interview questions explored participants’ experiences of using smoking cessation apps, including their perceptions of different app features, factors influencing their engagement, and how these features supported or hindered their quit attempts. Qualitative analysis was conducted to identify themes related to participants’ experiences regarding smoking cessation apps. <strong>Results:</strong> Ten themes were identified through qualitative analysis. Smoking cessation apps were perceived as most effective for users who were motivated to quit and believed in the usefulness of the apps. Features such as progress tracking and feedback enhanced extrinsic motivation and self-efficacy, with potential to foster intrinsic motivation over time. However, engagement with apps could decrease as users became more confident in maintaining abstinence. Social support functions provided emotional and informational support, and interactions with other quitters generated positive competition, particularly for users experiencing social isolation, although engagement with these features varied. Relapse prevention components, such as withdrawal symptoms education and recording features, were infrequently used when support was perceived as generic, low intensity, or insufficiently actionable. Good usability and user experience design were key drivers of sustained engagement. Participants valued apps that were simple and intuitive while offering different content formats, although preferences varied between users. Participants also described generic and nonpersonalized support as a limitation, despite rarely explicitly requesting greater personalization. <strong>Conclusions:</strong> Smoking cessation apps may support quitting through multiple mechanisms, including enhancing motivation and self-efficacy and facilitating social support, but their perceived value and use depend on users’ needs, beliefs, and contexts. The findings highlight broader considerations for mHealth intervention design and evaluation, including interpreting engagement in relation to changing support needs, recognizing that social features may generate additional motivational mechanisms through peer interaction, providing actionable and responsive behavioral support, accommodating diverse user preferences while maintaining usability, and using co-design to identify underlying user needs that may not be explicitly articulated. These considerations may inform the development of more responsive and user-centered mHealth interventions for smoking cessation and other behavior change contexts.
+
+### [FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years](http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+
+The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
+
+### [FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+
+The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
 ### [Hypertrophic Cardiomyopathy: A Review.](https://doi.org/10.1001/jama.2026.21415)
 
@@ -1733,6 +2325,22 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `pmid:43072799`
 
 <h4>Importance</h4>Acute behavioral disturbance is a high-risk emergency department presentation. There is limited evidence for the comparative effectiveness of intramuscular sedative medications in children and adolescents, which may be required when there is imminent risk of serious harm due to agitation.<h4>Objective</h4>To determine whether olanzapine is more effective than droperidol intramuscularly in achieving behavioral containment.<h4>Design, setting, and participants</h4>This investigator-initiated, open-label, multicenter, superiority, randomized clinical trial recruited children and adolescents aged 9 to 17 years presenting to 10 Australian emergency departments with acute behavioral disturbance clinically deemed to require intramuscular medication from November 8, 2021, to February 16, 2026. The last participant follow-up occurred on March 17, 2026. Data were analyzed from April 15 to 27, 2026.<h4>Interventions</h4>Participants were randomly assigned to a single weight-based dose of olanzapine or droperidol (<40 kg, 5 mg; ≥40 kg, 10 mg).<h4>Main outcomes and measures</h4>The primary outcome was successful sedation (Sedation Assessment Tool score ≤0) without the need for additional sedatives 1 hour after randomization. A range of secondary outcomes, including adverse events, were assessed.<h4>Results</h4>Of 348 recruited individuals (mean [IQR] age, 14.9 [13.6-16.1] years; 215 [62%] female; 75 Aboriginal or Torres Strait Islander individuals), 176 were assigned to olanzapine and 172 to droperidol. Of those randomized, 117 individuals (66%) in the olanzapine group and 121 individuals (70%) in the droperidol group were administered their study medication within 30 minutes of randomization. Successful sedation without the requirement for additional sedatives occurred in 89 individuals (53%) in the olanzapine group and 104 individuals (62%) in the droperidol group. No evidence of superiority was observed (adjusted risk difference, -8.3% [95% CI, -18.6% to 2.1%]; P = .12). One serious adverse event (apnea) occurred in the olanzapine group.<h4>Conclusions and relevance</h4>In this randomized clinical trial in children and adolescents presenting to the emergency department with behavioral disturbance, intramuscular olanzapine did not result in a clinically meaningfully greater proportion achieving successful sedation compared with droperidol. The limited effectiveness observed with both medications highlights the need for more effective pharmacological and nonpharmacological management strategies.<h4>Trial registration</h4>anzctr.org.au Identifier: ACTRN12621001238864.
+
+### [Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor](https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor)
+
+- Source: `samsung_newsroom` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor`
+
+Samsung Electronics today announced the launch of the 27-inch Odyssey G6 (G60H), the world’s first gaming monitor to support a refresh rate of up to 1,100Hz in HD. The monitor also features Dual Mode, which allows players to choose between HD at up to 1,100Hz and QHD at up to 600Hz to suit their game and […]
+
+### [The Technology Behind More Precise Finding With Galaxy SmartTag3 and SmartThings](https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings)
+
+- Source: `samsung_newsroom` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings`
+
+Samsung Electronics launched Galaxy SmartTag3, a compact tracker that helps locate personal belongings or pets. Weighing just 9.15 g — approximately 33% lighter and 35% smaller by volume than its predecessor — Galaxy SmartTag3 offers improved portability and battery life of up to 550 days under standard usage or 790 days in Power Saving Mode. […]
 
 ### [Automated Diet Management App Use and Health Outcomes in Japanese Employees: Panel Data Analysis](https://mhealth.jmir.org/2026/1/e76036)
 
@@ -1822,6 +2430,22 @@ No summary supplied by the source.
 
 <h4>Background</h4>Sexually transmitted infection (STI) diagnoses have increased in Britain since 2010, alongside major changes to sexual health policy, services, and disruptions owing to the COVID-19 pandemic. Meanwhile, sexual activity has decreased at population level, and more people report same-sex behaviours. To understand implications for HIV and STI control, we examined the general population prevalence of three STIs, sexual behaviours associated with STIs, and uptake of sexual health services, including HIV and chlamydia testing.<h4>Methods</h4>We conducted the fourth National Surveys of Sexual Attitudes and Lifestyles (Natsal-4) between Sept 20, 2022, and April 5, 2024. In this analysis, we used cross-sectional data from 5949 sexually experienced (who reported ever having sex) participants aged 16-59 years in Britain from the probability sample surveys. We estimated weighted prevalences for STIs using biosamples (vaginal swabs or urine samples; n=2721), self-reported STI-associated behaviours (including a composite of ≥4 partners, condomless sex with ≥2 partners in the past year, or overlapping partners in the past 5 years), and sexual health service uptake. Comparisons were made between groups defined by partners' sex and over time by comparing with Natsal-3 (2010-12).<h4>Findings</h4>In Natsal-4, overall prevalence of Chlamydia trachomatis, Neisseria gonorrhoeae, and Trichomonas vaginalis was less than 1·0%. C trachomatis prevalence was highest in women aged 16-24 years (4·0%, 95% CI 1·3-11·7). STI-associated behaviours (composite) were most prevalent in young people (aged 16-24 years) with only opposite-sex partners (women 26·5%, 95% CI 20·2-33·9; men 29·4%, 22·5-37·6), women reporting sex with women and men (WSWM; 60·0%, 49·0-70·1), and men reporting sex with men (MSM; 57·1%, 48·6-65·3). Among those with only opposite-sex partners, past-year uptake was higher in women than men for sexual health service use (women 8·3%, 7·2-9·6; men 3·9%, 3·0-5·1), HIV testing (women 5·8%, 4·9-7·0; men 2·8%, 2·1-3·7), and chlamydia testing (women 8·4%, 7·1-10·1; men 4·7%, 3·4-6·4). Among participants reporting STI-associated behaviours, apart from MSM (47·3%, 36·1-58·8), the majority of people who reported STI-associated behaviours had not taken up services (eg, for sexual health services in participants with opposite-sex partners: women 73·8%, 67·8-79·1; men 84·9%, 79·4-89·4; WSWM 68·6%, 54.1-80.2). Between Natsal-3 and Natsal-4, HIV testing increased in MSM, sexual health service use decreased in young men with only opposite-sex partners, and chlamydia testing markedly declined (eg, in all women aged 16-24 years: Natsal-3 54·2%, 51·4-57·0; Natsal-4 17·8%, 12·7-24·5).<h4>Interpretation</h4>Many people remain at behavioural risk for STIs, particularly young people, WSWM, and MSM. Most people with STI-associated behaviours had not used sexual health services in the past year. Declining chlamydia testing and high prevalence in young women might cause reproductive harm. Universal sexual health services remain essential.<h4>Funding</h4>Wellcome Trust, Economic and Social Research Council, and the National Institute for Health and Care Research.
 
+### [[Video] [Voices of Galaxy] Meet the Physician From Mexico Whose Galaxy Watch Helped Him Care for His Mother — and Himself](https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself)
+
+- Source: `samsung_newsroom` · published `2026-11-25` · freshness `fresh`
+- Reading value: `13` · status: `needs_review`
+- Event: `new` · identity: `url:https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself`
+
+For emergency physician Dr. José Elías Ortega, 37, his smartwatch was once simply used for counting steps, managing notifications, and keeping time. But a few years ago, his Galaxy Watch helped him make a critical decision while he was visiting his mother, who lives alone. One morning after a night shift at the hospital, Dr. […]
+
+### [A Day in the Life of a Dog With Galaxy SmartTag3 and SmartThings](https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings)
+
+- Source: `samsung_newsroom` · published `2026-11-25` · freshness `fresh`
+- Reading value: `15` · status: `scored`
+- Event: `new` · identity: `url:https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings`
+
+Samsung Electronics released Galaxy SmartTag3, a compact tracker that helps users locate valuables and care for their pets. As SmartThings expands beyond home device control to pets’ outdoor activities and everyday care, Galaxy SmartTag3 brings new connected experiences to the ecosystem. Pet owners often wonder what their pets are doing when they’re apart. This has […]
+
 ### [Advances in the management of myasthenia gravis.](https://doi.org/10.1136/bmj-2026-085090)
 
 - Source: `bmj_abstracts` · published `2026-11-25` · freshness `fresh`
@@ -1878,6 +2502,14 @@ Background: Nutritional problems are common during colorectal cancer (CRC) treat
 
 <h4>Background</h4>Safe and highly effective oral treatment options for patients with moderate-to-severe psoriasis are scarce. Here, we aimed to assess the efficacy and safety of envudeucitinib (ESK-001), an investigational next-generation, highly selective, oral, allosteric tyrosine kinase 2 inhibitor, in patients with moderate-to-severe plaque psoriasis.<h4>Methods</h4>ONWARD1 (NCT06586112) and ONWARD2 (NCT06588738) are completed, replicate, multicentre, randomised, double-blinded, placebo-controlled and active comparator-controlled, phase 3 trials that enrolled patients in 333 sites (eg, research and medical centres, private practices, and hospitals) across 19 countries. Adults with a diagnosis of plaque psoriasis for at least 6 months, body surface area of at least 10%, and Psoriasis Area Severity Index (PASI) of at least 12 were randomly assigned 2:1:1 to oral envudeucitinib 40 mg twice daily, placebo, or apremilast 30 mg twice daily for 24 weeks of treatment. At week 16, patients receiving placebo were transitioned to envudeucitinib. Coprimary endpoints were at least 75% improvement from baseline in Psoriasis Area Severity Index (PASI 75) and static Physician's Global Assessment (sPGA) of 0 or 1 at week 16 (envudeucitinib vs placebo). Secondary endpoints were assessed at weeks 16 and 24 (envudeucitinib vs placebo and/or apremilast). Safety assessments included adverse events and laboratory parameters.<h4>Findings</h4>From July 25, 2024, to Dec 18, 2025, 912 and 859 patients were randomly assigned to ONWARD1 and ONWARD2, respectively (envudeucitinib, n=459 and n=433; placebo, n=230 and n=211; apremilast, n=223 and n=215). In both trials, coprimary and all key secondary endpoints were met (all p<0·0001). At week 16, envudeucitinib resulted in statistically significant PASI 75 responses versus placebo (ONWARD1: 351 [76·5%] of 459 vs 43 [18·7%] of 230; ONWARD2: 305 [70·4%] of 433 vs 29 [13·7%] of 211; both p<0·0001) and sPGA of 0 or 1 responses versus placebo (ONWARD1: 280 [61·0%] of 459 vs 23 [10·0%] of 230; ONWARD2: 248 [57·3%] of 433 vs 12 [5·7%] of 211; both p<0·0001). Up to week 16, 525 (59·0%) of 890 receiving envudeucitinib, 166 (37·6%) of 441 receiving placebo, and 224 (51·1%) of 438 patients receiving apremilast had one or more treatment-emergent adverse event. Up to week 24, 566 (63·6%) of 890 and 248 (56·6%) of 438 patients originally randomly assigned to envudeucitinib or apremilast had one or more treatment-emergent adverse event. Treatment-emergent adverse events were mostly mild or moderate and responsive to standard therapies; headache (97 [10·9%] of 890), nasopharyngitis (93 [10·4%] of 890), acne (60 [6·7%] of 890), and upper respiratory tract infection (57 [6·4%] of 890) occurred in at least 5% of patients receiving envudeucitinib during the trials. Up to week 16, serious adverse events occurred in 19 (2·1%) of 890 patients receiving envudeucitinib, five (1·1%) of 441 patients receiving placebo, and five (1·1%) of 438 patients receiving apremilast.<h4>Interpretation</h4>Envudeucitinib improved both skin signs and patient-reported outcomes, and maintained favourable tolerability, supporting its role as a promising oral treatment for patients with moderate-to-severe plaque psoriasis.<h4>Funding</h4>Alumis.
 
+### [Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App](https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app)
+
+- Source: `samsung_newsroom` · published `2026-11-26` · freshness `fresh`
+- Reading value: `10` · status: `scored`
+- Event: `new` · identity: `url:https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app`
+
+The holidays are a time for giving back, and for Galaxy users, one of the easiest ways to take part may already be on their phone. The Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP), gives the global Galaxy user community a simple way to support the UN’s 17 […]
+
 ### [Wearables and Machine Learning Use for Activity of Daily Life and Fall Management in Older Adults: Systematic Review](https://ai.jmir.org/2026/1/e93640/)
 
 - Source: `jmir_ai` · published `2026-11-26` · freshness `fresh`
@@ -1914,7 +2546,7 @@ EU Implementation Guide (IG) on veterinary medicines product data in the Union P
 
 - Source: `crunchbase_news_feed` · published `2026-11-30` · freshness `fresh`
 - Reading value: `20` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/`
 
 When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona’s report “Harnessing Enterprise Value – The [&#8230;]
 
@@ -2010,7 +2642,7 @@ This is a correction of the third author&#039;s affiliation.
 
 - Source: `nih_funding` · published `2026-11-30` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html`
 
 Notice NOT-LM-27-002 from the NIH Guide for Grants and Contracts
 
@@ -2018,7 +2650,7 @@ Notice NOT-LM-27-002 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-11-30` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-HG-27-001.html`
 
 Notice NOT-HG-27-001 from the NIH Guide for Grants and Contracts
 
@@ -2026,7 +2658,7 @@ Notice NOT-HG-27-001 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-11-30` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-001.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-001.html`
 
 Notice NOT-AR-27-001 from the NIH Guide for Grants and Contracts
 
@@ -2034,7 +2666,7 @@ Notice NOT-AR-27-001 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-11-30` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-009.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-009.html`
 
 Notice NOT-CA-27-009 from the NIH Guide for Grants and Contracts
 
@@ -2061,22 +2693,6 @@ Background: Evidence that simultaneously quantifies local temperature-demand ass
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/`
 
 <p><a href="https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/"><img width="1024" height="767" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-1024x767.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-1024x767.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-300x225.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-768x575.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM.png 1362w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview at HLTH, Clever Care Health Plan Chief Medical and Innovation Officer Dr. Magda Lenartowicz said the plan wants to provide culturally attuned care.</p> <p>The post <a href="https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/">This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [4 artists debut works from our first Dataland residency](https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `5` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x11.max-600x600.format-webp.webp">Four artists debut new artworks in "Plus Ultra" at DATALAND, created through an AI residency with Google Arts & Culture.
-
-### [4 new updates in the Android 17 December release](https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `9` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header-A17-Dec-26-V8.max-600x600.format-webp.webp">The Android 17 December release brings custom color hues, Auracast™ voice broadcast, and new security tools.
 
 ### [A validated digital prostate model for clinical decision support](https://www.nature.com/articles/s41551-026-01839-9)
 
@@ -2110,14 +2726,6 @@ To cope with low levels of oxygen, cells call on a quality-control system for RN
 
 <h4>Importance</h4>New antiretroviral drugs and formulations continue to become available for the treatment of HIV infection, and new challenges have emerged as people with HIV are living longer than ever before.<h4>Objective</h4>To provide updated recommendations for treatment and clinical management for adults with HIV.<h4>Evidence review</h4>An international panel of volunteer expert physician scientists was appointed to provide updated consensus recommendations. Relevant evidence in the literature since the last report was identified from PubMed and Embase searches; from monitoring of the literature by the panel members; from data submitted by product manufacturers; and from studies presented at peer-reviewed scientific conferences between October 2024 and September 2026.<h4>Findings</h4>Antiretroviral therapy is recommended for all individuals with HIV. New data support the current recommendation for initial therapy with an integrase strand transfer inhibitor, specifically bictegravir or dolutegravir, and 2 nucleoside reverse transcriptase inhibitors, namely tenofovir alafenamide or tenofovir disoproxil fumarate and emtricitabine or lamivudine (3TC). There are also additional data for using dolutegravir/3TC for initial therapy. Options for treating HIV with new antiretroviral combinations and long-acting medications are now available and expand the ability to customize regimens based on patient preferences and needs. Specific recommendations for switching therapy and laboratory monitoring are included. Recommendations are made for specific clinical circumstances, such as pregnancy, active opportunistic diseases (such as tuberculosis), solid organ transplant, cancer, and substance use disorders. Considerations for treating people with HIV who are transgender or gender diverse are discussed. Treatment recommendations are provided for people with HIV who are at risk for or who have cardiometabolic complications. Threats to global access to HIV treatment are highlighted and solutions are proposed.<h4>Conclusions and relevance</h4>New treatment options provide an opportunity for all people with HIV to achieve virologic suppression and highlight the importance of expanding access to HIV treatment and care.
 
-### [Ask Family Link makes managing parental controls easier](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `13` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp">Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.
-
 ### [Attitudes Toward Sharing Mobile Health and Wearable Data for Primary and Secondary Uses: Scoping Review](https://mhealth.jmir.org/2026/1/e89440)
 
 - Source: `jmir_mhealth` · published `2026-12-01` · freshness `fresh`
@@ -2150,14 +2758,6 @@ Background: The rapid growth of scientific software has created practical barrie
 
 <p><a href="https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg 683w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Carrot launched Good Answers, an AI agent providing evidence-based support for pregnancy and postpartum.</p> <p>The post <a href="https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/">Carrot Launches AI Agent to Support Pregnancy and Postpartum</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `24` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp">CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.
-
 ### [Comprehensive Cancer Pain Management.](https://doi.org/10.1056/nejmra2514107)
 
 - Source: `nejm_abstracts` · published `2026-12-01` · freshness `fresh`
@@ -2182,29 +2782,21 @@ Cancer pain remains one of the most prevalent and burdensome complications of th
 
 <h4>Importance</h4>SARS-CoV-2 remains a substantial cause of respiratory illness, morbidity, and mortality. Evidence to date has demonstrated that COVID-19 vaccines reduce the risk of severe disease, including hospitalization and death.<h4>Objective</h4>This systematic review identifies and summarizes newly published studies reporting on the effectiveness and safety of COVID-19 vaccines and COVID-19 epidemiology in the US.<h4>Evidence review</h4>Cochrane Central Register of Controlled Trials, PubMed/MEDLINE, Embase, and Scopus were searched from August 1, 2025, through June 29, 2026. Studies were eligible if they reported on the effectiveness, efficacy, or safety of a US-licensed COVID-19 vaccine or SARS-CoV-2 epidemiology in the US.<h4>Findings</h4>From 11 829 identified references, 155 publications were eligible (15 randomized clinical trials, 84 observational studies with a comparator group, 38 product safety studies without a comparator group [single group], and 18 descriptive studies of disease burden). Consistent with prior evidence, studies reported that updated COVID-19 vaccines were associated with a reduction in the risk of hospitalization among both older adults (≥65 years; vaccine effectiveness [VE], 53.0%; 95% CI, 37.0%-65.0%; 2025-2026 season) and adults (18-64 years; VE, 54.0%; 95% CI, 1.0%-78.0%; 2024-2025 season). Maternal vaccination was associated with reduced risk of COVID-19-associated emergency department/urgent care encounters among individuals vaccinated (VE, 58.0%; 95% CI, 24.0%-77.0%) and with fewer COVID-19-related hospital contacts in the first 2 months of life among infants born subsequently (VE range, 50.0%-54.0%), regardless of trimester of vaccination. Vaccination was also associated with a significant reduction in COVID-19-related pediatric emergency department visits (9 months to 4 years; VE, 76.0%; 95% CI, 58.0%-87.0%). Vaccination was associated with a reduced risk of critical COVID-19 illness (intensive care unit admission or death) in immunocompromised adults (VE range, 32.0%-53.0%, depending on condition and other factors). Health care personnel who received 3 to 5 vaccine doses were less likely to develop laboratory-confirmed COVID-19 illness (VE, 41.0%; 95% CI, 34.0%-47.0%) and postacute COVID-19 symptoms (VE, 57.0%; 95% CI, 46.0%-66.0%) compared with those who received only 2 doses. Across adverse events of special interest (eg, stroke, thrombosis, myocarditis), safety profiles were consistent with those of previous reviews. No identified studies conducted under the updated guidance on extended dosing intervals for the primary series reported an increased risk of myocarditis or pericarditis. No new safety signals were reported in the recently published studies eligible for this updated review of US-licensed COVID-19 vaccines.<h4>Conclusions and relevance</h4>COVID-19 vaccines were consistently associated with a reduction in the risk of hospitalization and other outcomes, including among individuals at high risk of severe COVID-19, such as infants, and those who were pregnant. No new safety concerns were identified.
 
-### [Create polished videos out of your everyday clips in Google Photos.](https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `3` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp">Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.
-
 ### [Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO](https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/)
 
 - Source: `crunchbase_news_feed` · published `2026-12-01` · freshness `fresh`
 - Reading value: `15` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/`
 
 Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker’s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Brockman, said in November that he expects the company to be ready to go public next year. Some [&#8230;]
 
-### [December Android Drop: Share moments with tap to share, video maker, and more](https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/)
+### [FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards](https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards)
 
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
+- Source: `samsung_newsroom` · published `2026-12-01` · freshness `fresh`
 - Reading value: `8` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/`
+- Event: `new` · identity: `url:https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards`
 
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp">Share photos with a tap, create polished videos, express yourself with 3D emoji, and more.
+Samsung Electronics today announced that FläktGroup, a Samsung company, received the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards. It is an awards program led and managed by Microsoft’s Global Supply Chain organization, recognizing supplier innovation that delivers measurable impact through greater efficiency and scalability. The annual Microsoft Supplier Prestige Awards honor suppliers for […]
 
 ### [In acutely ill adults receiving supplemental oxygen, autonomous oxygen titration increased time spent in normoxemia vs. usual care.](https://doi.org/10.7326/annals-26-04304-jc)
 
@@ -2318,14 +2910,6 @@ Labcorp said Monday it has agreed to acquire select assets of Mako Medical in a 
 
 <h4>Background</h4>The association between moderate alcohol consumption and mortality remains uncertain.<h4>Objective</h4>To examine long-term and sustained alcohol consumption in relation to all-cause and cause-specific mortality.<h4>Design</h4>Cohort study with repeated assessments of alcohol intake over 28 years.<h4>Setting</h4>Two Swedish population-based cohorts.<h4>Participants</h4>81 598 women and men.<h4>Measurements</h4>Alcohol intake was assessed in 1997, 2009, and 2019 using validated questionnaires. Long-term intake was evaluated from repeated assessments. Sustained intake was evaluated among participants in the same intake category in 1997 and 2009. Deaths were identified through the Swedish Cause of Death Register.<h4>Results</h4>Over 1 727 826 person-years of follow-up, 47 101 deaths occurred, including 18 259 cardiovascular, 11 972 cancer, and 317 liver disease deaths. Compared with current drinkers consuming 1 to less than 25 g per week, participants consuming 25 to less than 100 g per week (hazard ratio [HR], 0.79 [95% CI, 0.76 to 0.82]) and 100 to less than 200 g per week (HR, 0.78 [CI, 0.75 to 0.81]) had lower all-cause mortality. Similar associations were seen for cardiovascular mortality. Compared with current drinkers consuming 1 to less than 25 g per week, never drinkers had lower all-cause (HR, 0.90 [CI, 0.87 to 0.93]), cardiovascular, and cancer mortality, whereas 200 g or more per week was associated with increased liver disease mortality (HR, 2.95 [CI, 2.02 to 4.30]). In sustained intake analyses, 25 to less than 100 g per week was associated with 21 fewer deaths per 1000 persons over 16 years, whereas 200 g or more per week was associated with 58 excess deaths per 1000 persons versus 1 to less than 25 g per week.<h4>Limitation</h4>Self-reported alcohol intake and participants of predominantly Scandinavian ancestry.<h4>Conclusion</h4>Compared with low alcohol consumption, moderate alcohol consumption was associated with lower all-cause and cardiovascular mortality, whereas never drinking was associated with lower all-cause, cardiovascular, and cancer mortality. Consumption of 200 g or more per week was associated with higher liver disease mortality.<h4>Primary funding source</h4>Swedish Heart Lung Foundation.
 
-### [Look back at your year with YouTube Recap](https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `5` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp">Explore your 2026 YouTube Recap for a personalized look at your top creators and viewing habits. See your year in review and get the details.
-
 ### [MedCity FemFwd: What the Midterm Results Mean for Women’s Health](https://medcitynews.com/2026/12/medcity-femfwd-what-the-midterm-results-mean-for-womens-health/)
 
 - Source: `medcity_news` · published `2026-12-01` · freshness `fresh`
@@ -2398,14 +2982,6 @@ Antidepressant non-adherence is pervasive, driving relapse, hospitalization, sui
 
 <p><a href="https://medcitynews.com/2026/12/will-2027-be-the-turning-point-for-fhir-adoption/"><img width="600" height="424" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-600x424.jpg" class="attachment-large size-large wp-post-image" alt="trend predictions outlook" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-600x424.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-300x212.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914.jpg 703w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>The ultimate measure of success will be whether authorization requests can move seamlessly without redundant manual entry, if external clinical data is trusted and actively utilized, and whether staff spend less time chasing missing information.</p> <p>The post <a href="https://medcitynews.com/2026/12/will-2027-be-the-turning-point-for-fhir-adoption/">Will 2027 Be the Turning Point for FHIR Adoption?</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [YouTube’s 2026 end-of-year lists are here](https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/)
-
-- Source: `fitbit_google_blog` · published `2026-12-01` · freshness `fresh`
-- Reading value: `2` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp">YouTube’s 2026 end-of-year lists highlight top trends like Grand Theft Auto VI and The Backrooms. Explore the full creator and song rankings here.
-
 ### [3 Healthcare IT Predictions for 2027 That Break the Current AI Script](https://medcitynews.com/2026/12/3-healthcare-it-predictions-for-2027-that-break-the-current-ai-script/)
 
 - Source: `medcity_news` · published `2026-12-02` · freshness `fresh`
@@ -2421,14 +2997,6 @@ Antidepressant non-adherence is pervasive, driving relapse, hospitalization, sui
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/fertility-myths-debunked/`
 
 <p>Start trying to conceive and the advice comes from everywhere: a friend&#8217;s sure-fire trick, a forum thread from 2009, a relative who swears by a certain position. Some of it is harmless. But a lot of it is outdated, and it can leave you feeling like you&#8217;re never doing enough. Below: five common fertility myths, [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/fertility-myths-debunked/">5 Fertility Myths, Debunked</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
-
-### [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/)
-
-- Source: `fitbit_google_blog` · published `2026-12-02` · freshness `fresh`
-- Reading value: `8` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/products/ads-commerce/how-to-spot-scam-ads/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp">Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.
 
 ### [9amHealth Exec Addresses GLP-1 Coverage Debate](https://medcitynews.com/2026/12/9amhealth-exec-addresses-glp-1-coverage-debate/)
 
@@ -2478,11 +3046,19 @@ No summary supplied by the source.
 
 <p>The immediate application of the funds will support Berlin Heals' trial evaluating its C-MIC device in HF patients.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/berlin-heals-raises-38m-in-medtronic-led-financing-round/">Berlin Heals raises $38m in Medtronic-led financing round</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
+### [BioIntelliSense Receives FDA Clearance for BioButton® Pro System, Adding Continuous Single-Lead ECG Plus SpO2](https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/)
+
+- Source: `biointellisense_news` · published `2026-12-02` · freshness `fresh`
+- Reading value: `49` · status: `scored`
+- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/`
+
+<p>Rechargeable, reusable chest-worn wearable captures nine physiological and biometric parameters on a single device and delivers them into the BioDashboard<sup>®</sup> clinical intelligence platform health systems already use today</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/">BioIntelliSense Receives FDA Clearance for BioButton&lt;sup&gt;®&lt;/sup&gt; Pro System, Adding Continuous Single-Lead ECG Plus SpO&lt;sub&gt;2&lt;/sub&gt;</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
+
 ### [Biotech Megarounds Are On The Rise, Boosted By AI](https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/)
 
 - Source: `crunchbase_news_feed` · published `2026-12-02` · freshness `fresh`
 - Reading value: `37` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/`
 
 This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025.
 
@@ -2490,7 +3066,7 @@ This year has delivered a record-setting biotech round, and eight of the largest
 
 - Source: `jama_abstracts` · published `2026-12-02` · freshness `fresh`
 - Reading value: `68` · status: `scored`
-- Event: `updated` · identity: `pmid:43123572`
+- Event: `seen` · identity: `pmid:43123572`
 
 <h4>Importance</h4>Routine reproductive cystic fibrosis carrier screening does not include cystic fibrosis transmembrane conductance regulator (CFTR) full-gene sequencing with deletion/duplication analysis despite its potential to identify pathogenic or likely pathogenic (P/LP) variants missed by current variant set approaches.<h4>Objective</h4>To compare testing approaches using P/LP variants identified by comprehensive CFTR sequencing with 3 commonly used variant sets and determine the contribution of copy number variants to the overall P/LP variant burden.<h4>Design, setting, and participants</h4>A retrospective cohort study of samples submitted to a single national commercial laboratory for routine reproductive cystic fibrosis carrier screening using full CFTR gene sequencing with deletion/duplication analysis was conducted between March 17, 2023, and August 10, 2024, and included 175 858 individuals. Identified P/LP variants were compared with 3 commonly used variant sets: American College of Medical Genetics and Genomics (ACMG)/American College of Obstetricians and Gynecologists (ACOG)-23, a commercial 32-variant set, and the 2023 ACMG-100.<h4>Exposure</h4>Routine reproductive carrier screening using full CFTR gene sequencing with deletion/duplication analysis.<h4>Main outcomes and measures</h4>Carrier and distinct P/LP variant detection of variants associated with classic cystic fibrosis or CFTR-related disorders using full-gene sequencing compared with 3 CFTR variant sets, as well as the contribution of copy number variants to the overall P/LP variant burden.<h4>Results</h4>Among the initial screened population of 176 092 individuals, 173 233 (98.4%) were female. Among 175 858 individuals tested solely for routine reproductive screening purposes, 6142 (3.5%) were identified as carriers of P/LP CFTR variants associated with classic cystic fibrosis or CFTR-related disorders. Among the 6142 individuals identified as carriers, 6002 (97.7%) were female. Of the 6224 identified variants, 6160 (99%) were detected by sequencing and 64 (1%) by deletion/duplication analysis. Of 6142 carriers, 3376 (55.0%), 3532 (57.5%), and 4044 (65.8%) would have been detected by the ACMG/ACOG-23, 32-variant, and ACMG-100 sets, respectively. Among the overall 340 distinct P/LP CFTR variants identified, 23 (6.8%), 32 (9.4%), and 100 (29.4%) were included in these respective sets. Thus, at least 70.6% of P/LP variants would have been missed with the most inclusive CFTR variant set.<h4>Conclusions and relevance</h4>For routine reproductive cystic fibrosis screening, CFTR full-gene sequencing with deletion/duplication analysis detected a higher proportion of individual carriers than guideline-recommended variant genotyping set-based approaches. Full-gene sequencing also identified a broader and more representative spectrum of P/LP CFTR variants, including several rare variants absent from existing genotyping tests.
 
@@ -2514,7 +3090,7 @@ No summary supplied by the source.
 
 - Source: `bmj_abstracts` · published `2026-12-02` · freshness `fresh`
 - Reading value: `62` · status: `scored`
-- Event: `updated` · identity: `pmid:43126568`
+- Event: `seen` · identity: `pmid:43126568`
 
 <h4>Objective</h4>To examine whether cannabis related visits to an emergency department are associated with an increased risk of subsequent visits for falls among older adults.<h4>Design</h4>Population based retrospective cohort study.<h4>Setting</h4>Linked health administrative data from a universal healthcare system in Ontario, Canada, 2008-22.<h4>Participants</h4>All adults aged 50-105 years eligible for Ontario's universal health insurance during the study period. People with an emergency department visit due to cannabis were compared with those with emergency department visits for all causes.<h4>Main outcome measures</h4>The primary outcome was a fall requiring emergency department care. Sub-distribution hazard models with overlap propensity score weighting were used to adjust for sociodemographic factors, 13 chronic health conditions, and previous prescriptions for opioids or sedatives/hypnotics. Sensitivity analyses in adults aged ≥65 years, who have universal drug coverage, adjusted for additional use of drugs associated with an increased risk of falls (fall risk increasing drugs).<h4>Results</h4>Analyses included 3 197 822 (mean age 65.1 years) adults, 8371 with an emergency department visit due to cannabis and 3 189 451 with an emergency department visit for another cause. Within three years, 13.0% (n=780) of those with a cannabis related visit had a fall compared with 7.6% (n=203 076) of those with a visit for another cause. In the overlap weighted population, which had a higher prevalence of comorbid mental health conditions and other substance use than the preweighted population, those with a cannabis related visit had a higher risk of a subsequent emergency department visit for a fall within three years than those with a visit for other reasons (sub-distribution hazard ratio 1.37, 95% confidence interval 1.25 to 1.52). Among adults aged ≥65, the association remained after adjustment for fall risk increasing drugs (1.37, 1.13 to 1.67). Falls among those with previous cannabis related emergency department visits frequently led to hospital admission (13.3%), emergency surgery (5.9%), and death within 30 days (1.4%).<h4>Conclusions</h4>Among adults aged ≥50 years, compared with emergency department visits for all other reasons, an emergency department visit due to cannabis was associated with a higher hazard of a subsequent visit for a fall. This association was observed independent of age, comorbidities, and concurrent medications. Cannabis use resulting in emergency department care, and potentially heavy cannabis use, may represent an under-recognised and modifiable risk factor for falls, with implications for fall prevention, counselling, and emergency care.
 
@@ -2538,7 +3114,7 @@ Background: Clinical AI systems are often developed separately for different tre
 
 - Source: `crunchbase_news_feed` · published `2026-12-02` · freshness `fresh`
 - Reading value: `14` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/workplace/startup-founder-leadership-advice-how-to-take-a-december-vacation/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/workplace/startup-founder-leadership-advice-how-to-take-a-december-vacation/`
 
 A company that can run for a week without its founder is worth more than one that can't.
 
@@ -2549,14 +3125,6 @@ A company that can run for a week without its founder is worth more than one tha
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e93240/`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Cataract surgery is one of the world’s most frequently performed surgical procedures and is essential for restoring vision and quality of life. A key challenge in preoperative counseling is estimating a patient’s visual potential when dense cataracts obscure the fundus or when comorbidities coexist. Current diagnostic workflows using optical biometry (IOLMaster 700, Carl Zeiss Meditec) generate standardized images that remain underused as diagnostic inputs. &lt;strong&gt;Objective:&lt;/strong&gt; We aim to evaluate the feasibility of a deep learning framework for objectively inferring same-day visual acuity (VA) and forecasting postoperative VA improvement by leveraging latent anatomical features from routine biometry images. &lt;strong&gt;Methods:&lt;/strong&gt; A retrospective feasibility study was performed at the University Eye Clinic of Freiburg using two cohorts: a same-day inference cohort (n=15,025 eyes, 7619 patients) and a longitudinal postoperative cohort (n=650 eyes, 447 patients). High-dimensional embeddings were extracted from 3 standardized IOLMaster 700 image types using 3 pretrained architectures: OpenAI CLIP (ViT-B/32; Contrastive Language-Image Pre-Training), Meta DINOv2 (ViT-S/14), and YOLO11n-cls (ultralytics). Six classical machine learning classifiers with balanced class weights mapped the concatenated embedding vectors onto 3 classes of same-day best-corrected VA and 3 classes of postoperative VA gain. A reference model based on numerical biometry parameters was built with the same protocol. Data were split 70/30 at the patient level. For each embedder, the classifier with the highest mean macro-averaged area under the receiver operating characteristic curve (AUC) in 10-fold patient-grouped cross-validation was preselected. Primary results are holdout estimates with 95% CIs from a patient-level cluster bootstrap. &lt;strong&gt;Results:&lt;/strong&gt; For same-day VA inference, holdout macro-AUCs were 0.809 (95% CI 0.799-0.820) for YOLO11n-cls, 0.801 (95% CI 0.791-0.812) for CLIP, and 0.814 (95% CI 0.804-0.825) for DINOv2, with accuracies of 61.7%-63.7% vs 38.7% for majority-class prediction. Eyes with low VA (≤0.30 decimal) were identified with per-class AUCs of 0.898-0.901. Differences between embedders were at most 0.013 AUC. For postoperative VA gain, holdout macro-AUCs were 0.675, 0.652, and 0.649, respectively, with 95% CIs above chance for all embedders. Large gains were identified best (per-class AUC 0.742-0.789), whereas moderate gains were difficult to distinguish (0.537-0.589). Accuracy (45.5%-46.4%) exceeded the majority-class baseline (40.3%). No embedder differed significantly from another in this task. A reference model using numerical biometry parameters alone performed worse than the image models in both tasks (macro-AUC 0.608 for same-day VA and 0.550 for postoperative gain). &lt;strong&gt;Conclusions:&lt;/strong&gt; Routine biometry images contain a robust signal for current VA and a weaker but detectable signal for postoperative VA gain that exceeds the information in standard biometry parameters. These results demonstrate the feasibility of the approach. The postoperative model, trained on 650 eyes, is a proof of concept and not yet suitable for individual counseling. Larger cohorts and external validation on raw device data are needed. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/131d8fb620dbd4f933cc7979735ef6d1" />
-
-### [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
-
-- Source: `fitbit_google_blog` · published `2026-12-02` · freshness `fresh`
-- Reading value: `11` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp">Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.
 
 ### [Introducing Oura’s New Trying to Conceive Experience](https://ouraring.wpengine.com/trying-to-conceive-experience/)
 
@@ -2614,13 +3182,13 @@ List of centrally authorised products with safety-related changes to the product
 
 <p><a href="https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/"><img width="600" height="391" src="https://medcitynews.com/wp-content/uploads/sites/7/2017/01/radiology-600x391.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2017/01/radiology-600x391.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2017/01/radiology-300x195.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2017/01/radiology.jpg 732w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Aidoc’s blinded, peer-review-style evaluation of First Read looked at more than 20,000 CT and chest X-ray images. Results showed that when First Read was used to help draft imaging reports, there were 45% fewer clinically significant discrepancies for CT scans and 31% fewer for chest X-rays.</p> <p>The post <a href="https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/">New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [See what 14 builders are making with Gemini 4 models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/)
+### [Samsung Electronics Launches Newsrooms in Denmark and Finland](https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland)
 
-- Source: `fitbit_google_blog` · published `2026-12-02` · freshness `fresh`
+- Source: `samsung_newsroom` · published `2026-12-02` · freshness `fresh`
 - Reading value: `8` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland`
 
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp">See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.
+Samsung Electronics today announced the launch of Samsung Newsroom Denmark and Samsung Newsroom Finland to serve as the official news sources of the company for media and consumers in each country. Both newsrooms join existing Samsung Newsrooms in Norway and Sweden, strengthening the company’s communication across the Nordic region. Samsung Newsroom Denmark and Finland will […]
 
 ### [Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers](https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/)
 
@@ -2638,14 +3206,6 @@ List of centrally authorised products with safety-related changes to the product
 
 <p><a href="https://medcitynews.com/2026/12/virtual-care-provider-focuses-on-small-to-medium-sized-businesses-to-improve-navigation-utilization/"><img width="1024" height="465" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-12-01-at-5.30.46-PM-1024x465.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-12-01-at-5.30.46-PM-1024x465.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-12-01-at-5.30.46-PM-300x136.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-12-01-at-5.30.46-PM-768x349.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-12-01-at-5.30.46-PM-1536x698.png 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-12-01-at-5.30.46-PM.png 1744w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] First Stop Health CEO Teira Gunlock talked about how the health tech business is meeting the moment by helping small and medium-sized employers better serve their employees healthcare needs in an interview at HLTH. </p> <p>The post <a href="https://medcitynews.com/2026/12/virtual-care-provider-focuses-on-small-to-medium-sized-businesses-to-improve-navigation-utilization/">Virtual Care Provider Focuses on Small to Medium-Sized Businesses to Improve Navigation, Utilization</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/)
-
-- Source: `fitbit_google_blog` · published `2026-12-02` · freshness `fresh`
-- Reading value: `16` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/691A1676.max-600x600.format-webp.webp">Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.
-
 ### [Why a Mother on Medicaid Takes Her Kids to the ER Just for Tylenol](https://medcitynews.com/2026/12/why-a-mother-on-medicaid-takes-her-kids-to-the-er-just-for-tylenol/)
 
 - Source: `medcity_news` · published `2026-12-02` · freshness `fresh`
@@ -2658,17 +3218,9 @@ List of centrally authorised products with safety-related changes to the product
 
 - Source: `crunchbase_news_feed` · published `2026-12-03` · freshness `fresh`
 - Reading value: `25` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/`
 
 Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal — Anthropic’s record-setting IPO — happened outside the [&#8230;]
-
-### [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `7` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.
 
 ### [<i>Wolbachia</i> adds to the growing evidence for dengue control](https://www.nature.com/articles/s41591-026-04767-y)
 
@@ -2677,6 +3229,22 @@ Global venture funding rose 18% year over year to $50 billion in November, Crunc
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04767-y`
 
 A 5-year study confirms the lasting impact of Wolbachia in one city, showing how far the evidence for dengue control has advanced while also highlighting knowledge gaps about where, when and why such interventions work.
+
+### [[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art TVs](https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs)
+
+- Source: `samsung_newsroom` · published `2026-12-03` · freshness `fresh`
+- Reading value: `8` · status: `needs_review`
+- Event: `new` · identity: `url:https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs`
+
+Home to the artistic legacy of the Habsburgs, Kunsthistorisches Museum Vienna houses masterpieces that have endured for centuries. Featuring works by Bruegel, Vermeer, Raphael, Rembrandt, and Caravaggio, the museum’s collection captures the essence of European art history. Samsung Art Store has partnered with the museum to bring 43 renowned works to Samsung Art TVs. Glare […]
+
+### [[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’](https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look)
+
+- Source: `samsung_newsroom` · published `2026-12-03` · freshness `fresh`
+- Reading value: `7` · status: `needs_review`
+- Event: `new` · identity: `url:https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look`
+
+Samsung Electronics will host “The First Look” ahead of CES® 2027, the world’s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX) Division and showcase a wide range of innovative new products. Now in its second year, “The First Look” is Samsung’s standalone event that kicks off […]
 
 ### [A GCIEM perspective on AI integration and competency development in medical education](https://www.nature.com/articles/s41746-026-03548-8)
 
@@ -2738,7 +3306,7 @@ No summary supplied by the source.
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `fresh`
 - Reading value: `37` · status: `scored`
-- Event: `new` · identity: `pmid:43132084`
+- Event: `seen` · identity: `pmid:43132084`
 
 In this Seminar, we highlight developments in the field of autism over the past decade. Autism was initially considered a rare childhood disorder, but based on clinical experience, increased awareness, and improved screening, has become a much more common and varied condition identified across the lifespan. Autism is a lifelong condition, though outcomes are highly variable. The condition is predominantly genetic, caused by the additive effect of both common and rare variants, probably with a small contribution of prenatal and perinatal environmental factors. No reliable biomarkers exist at an individual level and there are no medical treatments for core autism symptoms. Factors such as intellectual disability, seizures, spoken language level, and broader mental and physical health contribute to outcomes. The clearest evidence for improvement in these factors is for early developmental-behavioural interventions and for medical and cognitive-behavioural interventions targeting commonly co-occurring disorders. In the past decade, a neurodiversity-affirming approach highlights the importance of respect, autonomy, positive autistic identity, and lived experience. Another movement, led by parents, seeks recognition of the high level of support needs of autistic people with severe intellectual disability or minimal language (or both), proposing the term profound autism. Referral to interventions that support functional language and social communication is essential in early childhood. Within the context of an autistic person's needs and family circumstances, supporting the development of adaptive skills and addressing co-occurring mental health issues are highly effective first-line interventions. Overall, improvements have occurred in the proportion of autistic children acquiring some spoken language and achieving academic milestones, including completion of higher education and inclusion in mainstream schools. Nonetheless, rates of unemployment or underemployment, co-occurring mental health conditions, and inadequate access to appropriate resources remain high. Personalised approaches that consider an individual's strengths, intellectual and language level, mental health, and access to various formal and informal resources, including family and community support, can make a difference, but require time and effort from providers.
 
@@ -2818,7 +3386,7 @@ Using data routinely gathered during doctor’s visits, MIT researchers looked a
 
 - Source: `crunchbase_news_feed` · published `2026-12-03` · freshness `fresh`
 - Reading value: `14` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/`
 
 Malu Sinistra’s bid to become Brazil’s biggest influencer began in a series of short videos. Her animated soap opera now runs for half an hour or more each week on YouTube, and fans ask about her clothes and her life, according to Fly Media co-founder and CEO Victor “Eagle” Trindade. Malu is one of several [&#8230;]
 
@@ -2834,7 +3402,7 @@ HASTS doctoral student Thea Applebaum Licht researches the institutional, financ
 
 - Source: `fda_press` · published `2026-12-03` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
 
 FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
 
@@ -2862,19 +3430,11 @@ FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults wit
 
 <p><a href="https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/"><img width="600" height="392" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/09/GettyImages-925101084-600x392.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/09/GettyImages-925101084-600x392.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/09/GettyImages-925101084-300x196.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/09/GettyImages-925101084.jpg 732w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Flo Health acquired Elektra Health and partnered with Hello Alpha to expand into virtual care through its new Flo Clinic.</p> <p>The post <a href="https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/">Flo Health Acquires Elektra Health, Partners with Hello Alpha</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Googlebook’s December update makes organizing, multitasking, and gaming easier.](https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `9` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp">Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.
-
 ### [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.](https://doi.org/10.1016/s0140-6736(26)02024-6)
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `fresh`
 - Reading value: `68` · status: `scored`
-- Event: `new` · identity: `pmid:43132083`
+- Event: `seen` · identity: `pmid:43132083`
 
 <h4>Background</h4>Women who undergo induction of labour are often prescribed oxytocin. Optimal oxytocin dosing during induction of labour remains uncertain despite widespread use. We aimed to determine whether a high-dose oxytocin regimen reduced caesarean section rates without increasing maternal or neonatal morbidity compared with a standard-dose regimen in nulliparous women.<h4>Methods</h4>We performed a multicentre, parallel-group, double-blind, randomised controlled trial across 16 maternity units in England, Scotland, and Wales. Nulliparous women undergoing induction of labour, who required oxytocin after rupture of membranes, were included in the study. Participants were centrally randomly assigned (1:1) to receive either high-dose oxytocin (starting 4 mU/min, titrated to a maximum dose of 64 mU/min) or standard-dose oxytocin (starting 2 mU/min, titrated to a maximum dose of 32 mU/min), using minimisation to balance for gestation (<39 or ≥39 weeks), method of cervical ripening (prostaglandin only, mechanical only, both, or none), cervical dilation (<4, 4 to <6, or ≥6 cm), and maternity unit. Ampoules of both standard-dose and high-dose oxytocin were manufactured to be identical to maintain masking of participants, clinical staff, and other researchers. The primary outcome was caesarean section analysed in the intention-to-treat population. Safety was assessed on an available case basis within randomised groups. The trial is registered at the ISRCTN registry, ISRCTN79220656.<h4>Findings</h4>Between May 31, 2022, and Sept 7, 2025, 976 women were randomly assigned to high-dose (n=489) or standard-dose oxytocin (n=487). Participants had a mean age of 27·9 years (SD 5·7) and were predominately White (850 [87%] of 976). Following a futility analysis requested by the Data Monitoring Committee, recruitment stopped prematurely because of the low probability of benefit with high-dose oxytocin. Caesarean section occurred in 218 (45%) of 489 participants in the high-dose group and 193 (40%) of 487 participants in the standard-dose group (adjusted risk ratio 1·14 [95% CI 0·99 to 1·32]; adjusted risk difference 0·05 [95% CI -0·01 to 0·11]; p=0·078). Total dose received was 47% higher in the high-dose group (10·3 mU/min vs 7·0 mU/min). Uterine tachysystole was more common with the high dose (208 [43%] of 481 vs 167 [35%] of 481; adjusted risk ratio 1·21 [95% CI 1·03 to 1·41]; adjusted risk difference 0·10 [0·04 to 0·16]). 960 babies were discharged home with their mother (481 in the high-dose group and 479 in the standard-dose group). The total number of mothers or babies with a serious adverse event was 28 (6%) in the high-dose group and 18 (4%) in the low-dose group.<h4>Interpretation</h4>High-dose oxytocin did not reduce caesarean section rates compared with the standard dose; therefore, these findings do not support the use of a high-dose oxytocin regimen for induction of labour.<h4>Funding</h4>National Institute for Health and Care Research, UK.
 
@@ -2886,26 +3446,10 @@ FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults wit
 
 <p><a href="https://medcitynews.com/2026/12/how-to-eliminate-administrative-burden-from-primary-care-practices/"><img width="1024" height="543" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-02-at-3.54.32-PM-1024x543.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-02-at-3.54.32-PM-1024x543.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-02-at-3.54.32-PM-300x159.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-02-at-3.54.32-PM-768x408.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-02-at-3.54.32-PM.png 1432w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview at HLTH, Elation Health CEO and Co-founder Kyna Fong talked about how her father&#8217;s primary care practice influenced the mission behind the business.</p> <p>The post <a href="https://medcitynews.com/2026/12/how-to-eliminate-administrative-burden-from-primary-care-practices/">How to Eliminate Administrative Burden from Primary Care Practices</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Introducing MedGemma 2: our most advanced open model for healthcare](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `29` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/health/medgemma-2/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp">Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.
-
-### [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `16` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp">Update system instructions and tools mid-conversation while preserving your prompt cache.
-
 ### [Is medicine ready for agentic AI?](https://www.nature.com/articles/s41591-026-04795-8)
 
 - Source: `nature_medicine` · published `2026-12-03` · freshness `fresh`
-- Reading value: `pending` · status: `failed`
+- Reading value: `40` · status: `needs_review`
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04795-8`
 
 Autonomous artificial intelligence (AI) systems are moving from drug discovery into hospital workflows. Nature Medicine talks to experts in the field about the growing independence of AI tools and what it means for clinical oversight, safety and accountability.
@@ -2998,37 +3542,13 @@ A group of institutional investors has filed shareholder proposals asking some o
 
 States are struggling with new Medicaid rules, and how to curb the measles crisis.
 
-### [Stay ahead of culture with YouTube Insights.](https://blog.google/products/ads-commerce/youtube-insights-launch/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `0` · status: `scored`
-- Event: `seen` · identity: `url:https://blog.google/products/ads-commerce/youtube-insights-launch/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp">Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.
-
-### [Supporting the U.S. government's guidance on post-quantum cryptography](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `7` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/`
-
-We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…
-
 ### [The Frontier Is Now Priced. Next Comes The Hard Part.](https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/)
 
 - Source: `crunchbase_news_feed` · published `2026-12-03` · freshness `fresh`
 - Reading value: `14` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/`
 
 Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive.
-
-### [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp">Here are Google’s latest AI updates from November 2026
 
 ### [TRL without SRL is not enough: why societal readiness is the missing condition for clinical AI deployment](https://www.nature.com/articles/s41746-026-03499-0)
 
@@ -3037,14 +3557,6 @@ Capability describes what a system can do on its best day. Economic value depend
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03499-0`
 
 Clinical AI advances technically but fails to reach patients. We argue this reflects a structural failure, not a pipeline lag: the field tracks Technology Readiness Level (TRL) while leaving Societal Readiness Level (SRL), trust, organisational capacity, governance, and regulation, systematically underdeveloped. A technology can reach TRL 9 at SRL 1. Clinical AI will not deploy until TRL and SRL are co-developed from inception.
-
-### [Try Pillowfort, an experimental game creation tool built with game creators](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/)
-
-- Source: `fitbit_google_blog` · published `2026-12-03` · freshness `fresh`
-- Reading value: `10` · status: `needs_review`
-- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/`
-
-<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp">Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.
 
 ### [VDyne raises $167M for head-to-head trial against Edwards device](https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/)
 
@@ -3086,14 +3598,6 @@ Injected gas vesicles make mouse glioblastomas visible to ultrasound during surg
 
 The rapid growth, invasiveness and resistance to treatment of glioblastoma multiforme (GBM) underscore the urgent need for improved diagnostics and therapies. Current surgical practice is limited by challenges with intraoperative imaging, while recurrence monitoring requires highly sensitive and accurate but expensive magnetic resonance or nuclear imaging scans. Here we introduce ‘acoustic tumour paint’, an approach to labelling brain tumours for imaging using ultrasound, a widely accessible, real-time and cost-effective imaging modality. We show that gas vesicles (GVs)—natural air-filled protein nanostructures—preferentially accumulate in brain tumours following systemic administration in syngeneic and xenograft mouse models of GBM. This enables real-time tumour visualization during surgery and postoperative monitoring of recurrence. We characterize GV uptake and clearance within tumours and support clinical translatability by documenting non-toxic repeated administration. We also demonstrate the potential for postoperative monitoring in humans by imaging GVs through both an intact human skull segment and a skull prosthesis approved by the US Food and Drug Administration. Acoustic tumour paint has the potential to enhance diagnostic accuracy, improve surgical outcomes and expand access to postoperative monitoring, ultimately contributing to extended survival in patients with GBM. Gas vesicles, air-filled protein nanostructures derived from microorganisms, preferentially accumulate in brain tumours for use in intraoperative imaging and recurrence monitoring with ultrasound.
 
-### [Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC](https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/)
-
-- Source: `hn_ai_health_signals` · published `2026-12-04` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/`
-
-Hacker News community signal; score 6.
-
 ### [Bioscope.ai and Fitnescity Health partner to expand preventive imaging access](https://www.medicaldevice-network.com/news/bioscope-ai-and-fitnescity-health-partner-to-expand-preventive-imaging-access/)
 
 - Source: `medical_device_network` · published `2026-12-04` · freshness `fresh`
@@ -3106,7 +3610,7 @@ Hacker News community signal; score 6.
 
 - Source: `crunchbase_news_feed` · published `2026-12-04` · freshness `fresh`
 - Reading value: `48` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/`
 
 Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.
 
@@ -3114,7 +3618,7 @@ Companies at the intersection of biotech and AI have raised about $15 billion th
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `40` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/`
 
 <p><a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams.</p> <p>The post <a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/">Blackbird Health Raises $32M to Advance Pediatric Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3130,9 +3634,9 @@ Boston Scientific has received Food and Drug Administration approval for its Sei
 
 - Source: `hn_ai_health_signals` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://github.com/needlestack/lest-c64`
+- Event: `updated` · identity: `url:https://github.com/needlestack/lest-c64`
 
-Hacker News community signal; score 107.
+Hacker News community signal; score 120.
 
 ### [Deaths of two young marathoners raise new research questions about rhabdomyolysis](https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss)
 
@@ -3146,7 +3650,7 @@ After two healthy athletes die, researchers have new questions about the rare mu
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/`
 
 <p><a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Ono Pharmaceutical’s BTK inhibitor Velexbru may now be used as a second-line treatment for primary central nervous system lymphoma (PCNSL). Regulatory approval of the drug gives Ono its third product for the U.S. market, joining two from its 2024 acquisition of Deciphera Pharmaceuticals. </p> <p>The post <a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/">Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3194,7 +3698,7 @@ On this week's 'The Readout LOUD:' How soon could FDA approve the first psychede
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
 - Reading value: `41` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e94993`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e94993`
 
 Background: Health information seeking helps people use health services and manage illness. In Central and Eastern Europe, where digital divides persist and chronic disease burden is high, offline clinical and interpersonal channels remain important. Few population-level studies have examined how adults combine different information sources. Objective: This study aimed to identify (1) sociodemographic, economic, and health-related correlates of the overall frequency of health information seeking across 8 sources (primary outcome); (2) correlates of active engagement with each source; and (3) latent seeker profiles and the characteristics associated with profile membership. Methods: A nationwide cross-sectional survey of 1031 Romanian adults aged 20 to 65 years was conducted in September to October 2025 using a dual-mode, quota-based design combining computer-assisted web interviewing (n=773) with in-person tablet-assisted personal interviewing (n=258) in rural localities. Data were weighted to 2021 census distributions. Frequency ratings for 8 information sources in the preceding month were summed, after a preliminary assessment of dimensionality and internal consistency, into a study-specific index, the health information seeking frequency score (HISFS, range 8-32; primary outcome). Weighted multivariable linear regression estimated its associations with age, sex, residence, education, personal income, chronic conditions, self-rated health, and survey mode. Secondary exploratory analyses used the same predictors in logistic regressions of active engagement (sometimes or often) with each source and in a multinomial regression of membership in profiles from a latent class analysis (LCA) of the 8 engagement indicators. Results: Internal consistency of the 8 items was high (Cronbach α=0.861), although a 1-factor model fitted poorly. In the primary model, chronic disease burden showed the strongest association with the HISFS: scores were 4.30 points higher (95% CI 2.85-5.76) with 3 or more conditions and 2.42 points higher (95% CI 1.63-3.21) with 1 or 2 conditions than with none. Scores were also higher among female respondents and at higher personal income and lower at older ages and with in-person rural administration (β=–1.82, 95% CI –2.83 to –0.81). Multimorbidity was associated with higher odds of active engagement with all 8 sources (adjusted odds ratios 1.89-4.20). The LCA identified 3 profiles: high-engagement multichannel seekers, physician-internet-family seekers, and low-engagement seekers. Compared with the low-engagement profile, membership in the high-engagement multichannel profile was associated with multimorbidity (adjusted relative risk ratio [aRRR] 9.42, 95% CI 4.09-21.69) and, inversely, with in-person rural administration (aRRR 0.36, 95% CI 0.18-0.71). Conclusions: Health information seeking across multiple channels was associated with chronic conditions, personal income, and survey mode. Public health communication may need to combine online information with clinical communication and community outreach to reach less engaged groups; the effectiveness of such approaches was not assessed in this study. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/a0f1d9a40ddabf32e67e22bbea58c200" />
 
@@ -3202,7 +3706,7 @@ Background: Health information seeking helps people use health services and mana
 
 - Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
 - Reading value: `41` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss`
 
 Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.
 
@@ -3210,7 +3714,7 @@ Patients fear that a new classification for a type of Ehlers-Danlos syndrome wil
 
 - Source: `jmir_medinform` · published `2026-12-04` · freshness `fresh`
 - Reading value: `52` · status: `scored`
-- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e96744`
+- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e96744`
 
 <strong>Background:</strong> Recognizing what is most important to patients, including their goals and preferences, helps inform treatment decisions that are not only clinically effective but also personally meaningful. Large language models (LLMs) may help identify this information in unstructured communication between patients and health care providers. <strong>Objective:</strong> This study compared 3 LLMs for identifying predefined patient goal and preference categories and evaluated whether fine-tuning improved performance. <strong>Methods:</strong> We analyzed a random sample of 1000 secure portal messages from patients with depression or substance use disorder. GPT-4o-mini, DeepSeek-R1-Distill-Llama-70B, and Llama-3.3-70B-Instruct segmented the messages and assigned predefined goal or preference categories. Model outputs were examined through human review and pairwise span overlap. Llama-3.3-70B-Instruct was subsequently fine-tuned and evaluated on a held-out annotated set. <strong>Results:</strong> There was considerable variation in how the models interpreted and extracted information. Llama-3.3-70B-Instruct captured the broadest range of functional and psychosocial goals, GPT-4o-mini produced fewer candidates with narrower coverage, and DeepSeek showed intermediate behavior and the greatest overlap with Llama across all 22 populated categories (micro-<i>F</i><sub>1</sub>-score=0.350). Fine-tuned Llama increased candidate-verification micro-<i>F</i><sub>1</sub>-score from 0.484 to 0.548 on the 217-example held-out set, below the constant-no majority-class baseline of 0.728. Macro-<i>F</i><sub>1</sub>-score was higher for fine-tuned Llama than for this baseline (0.524 vs 0.421). <strong>Conclusions:</strong> The evaluated LLMs differed in how they identified patient goals and preferences from portal communication. Llama provided the broadest candidate coverage, whereas DeepSeek overlapped most closely with Llama across all 22 populated categories (micro-<i>F</i><sub>1</sub>-score=0.350). Fine-tuning increased candidate-verification micro-<i>F</i><sub>1</sub>-score relative to untuned Llama but remained below the majority-class baseline (0.548 vs 0.728).
 
@@ -3218,7 +3722,7 @@ Patients fear that a new classification for a type of Ehlers-Danlos syndrome wil
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
 - Reading value: `63` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e98575`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e98575`
 
 Background: Autism spectrum disorder (ASD) is a lifelong neurodevelopmental condition affecting approximately 1%‐2% of the population, yet specialist-led diagnosis is costly and frequently delayed. Mobile devices and wearable sensors capture rich streams of behavioral, motor, physiological, and interactional data covering a broader range of diagnosis-relevant features than any single social-behavioral criterion. Machine learning (ML) offers a pathway for translating such signals into scalable ASD detection. No quantitative synthesis of diagnostic performance in this field is available. Moreover, nested data structures, in which primary studies routinely report multiple algorithmic results from the same sample, have generally been treated as independent in previous syntheses. Objective: This study aimed to quantify the pooled diagnostic performance of ML models trained on mobile and wearable sensor data for ASD detection, and to apply a 3-level generalized linear mixed-effects model (GLMM) framework that accommodates the nested structure of this evidence base. Methods: We searched PubMed, Embase, PsycINFO, CENTRAL, IEEE Xplore, and ACM Digital Library up to November 30, 2025, for studies applying ML classification to mobile or wearable sensor data in autistic and nonautistic participants. Study selection, data extraction, and risk-of-bias assessment (using the Quality Assessment of Diagnostic Accuracy Studies-3 [QUADAS-3]) were conducted independently and in duplicate. The primary analysis applied 3-level bivariate GLMMs to confusion-matrix data, jointly modeling sensitivity and false-positive rate while partitioning variance into between-study and model-within-study components, and constructed a summary receiver operating characteristic (SROC) curve. The secondary synthesis applied 3-level multivariate meta-regression to all reported sensitivity, specificity, and accuracy values, extending coverage to all included studies. Moderators included algorithm family, age range, country, device type, sensor modality, and study design features. Results: A total of 22 studies (N=3597 participants) were included. The primary analysis (51 study-model observations) yielded a pooled sensitivity of 0.810 (95% CI 0.743‐0.863), specificity of 0.867 (95% CI 0.668‐0.955), and diagnostic odds ratio of 17.16 (95% CI 4.73‐62.33). Likelihood-ratio tests favored 3-level over 2-level specifications for all outcomes. The secondary synthesis (145 study-algorithm observations per outcome) yielded pooled estimates in the same range (sensitivity 0.784, 95% CI 0.749‐0.815; specificity 0.828, 95% CI 0.747‐0.887; accuracy 0.819, 95% CI 0.754‐0.870). Participant age, geographic region, and device type were significant sources of heterogeneity. Leave-one-study-out analyses showed no single study materially altered the pooled estimates. Conclusions: ML models using mobile and wearable sensor data can achieve diagnostic performance in the range of established clinical screening tools for ASD, supporting their use as an adjunct within stepped-diagnostic pathways rather than as standalone diagnostic tools. Most included studies recruited prediagnosed convenience samples, and small-study effects were detected, so the estimates are an upper bound. The 3-level GLMM framework accommodates the nested data structures routine in digital health research. Trial Registration: OSF Registries osf.io/ajwzb; https://osf.io/ajwzb <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/d58ffd8966a0c2f90f6e94f87d7efdbf" />
 
@@ -3242,7 +3746,7 @@ NIH chief Jay Bhattacharya announced that the agency would propose a policy requ
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-DC-27-011.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-DC-27-011.html`
 
 Notice NOT-DC-27-011 from the NIH Guide for Grants and Contracts
 
@@ -3250,7 +3754,7 @@ Notice NOT-DC-27-011 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-003.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-003.html`
 
 Notice NOT-GM-27-003 from the NIH Guide for Grants and Contracts
 
@@ -3258,7 +3762,7 @@ Notice NOT-GM-27-003 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-004.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-004.html`
 
 Notice NOT-NS-27-004 from the NIH Guide for Grants and Contracts
 
@@ -3266,7 +3770,7 @@ Notice NOT-NS-27-004 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-MD-27-002.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-MD-27-002.html`
 
 Notice NOT-MD-27-002 from the NIH Guide for Grants and Contracts
 
@@ -3274,7 +3778,7 @@ Notice NOT-MD-27-002 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-005.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-005.html`
 
 Notice NOT-GM-27-005 from the NIH Guide for Grants and Contracts
 
@@ -3282,7 +3786,7 @@ Notice NOT-GM-27-005 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-005.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-005.html`
 
 Notice NOT-MH-27-005 from the NIH Guide for Grants and Contracts
 
@@ -3290,7 +3794,7 @@ Notice NOT-MH-27-005 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-006.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-MH-27-006.html`
 
 Notice NOT-MH-27-006 from the NIH Guide for Grants and Contracts
 
@@ -3314,7 +3818,7 @@ Notice NOT-MH-27-006 from the NIH Guide for Grants and Contracts
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
 - Reading value: `59` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e94281`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e94281`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Intraoperative hypothermia (IOH) is a common perioperative complication associated with increased risks of surgical site infection, coagulopathy, adverse cardiovascular events, and prolonged hospital stay. Prediction models have emerged as promising tools for early identification of high-risk patients; however, their predictive performance has not been systematically quantified, and most existing models are derived from retrospective single-center data with limited external validation. &lt;strong&gt;Objective:&lt;/strong&gt; This study quantitatively assessed the accuracy of prediction models for IOH risk. &lt;strong&gt;Methods:&lt;/strong&gt; We systematically searched PubMed, Embase, Web of Science, Scopus, and Cochrane Library from database inception to April 20, 2026, for original studies in which prediction models were constructed or validated for IOH, defined as a core temperature of less than 36 °C. Two researchers independently screened studies, extracted data, and assessed risk of bias using the Prediction Model Risk of Bias Assessment Tool (PROBAST), with disagreements resolved by consensus. The certainty of evidence was rated using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. Random-effects meta-analyses were performed using the Hartung-Knapp-Sidik-Jonkman method to pool the C-index, sensitivity, and specificity for training, internal validation, and external validation datasets. Additionally, subgroup analyses by model type and surgery type were conducted. &lt;strong&gt;Results:&lt;/strong&gt; Overall, 28 studies involving 60,796 patients across various surgical specialties (eg, abdominal and joint replacement) were included. In the training set, the pooled C-index was 0.84 (95% CI 0.81-0.87; 95% prediction interval [PI] 0.69-0.99; GRADE: moderate), sensitivity was 0.79 (95% CI 0.73-0.85), and specificity was 0.79 (95% CI 0.74-0.83). In the overall validation set, the pooled C-index was 0.82 (95% CI 0.79-0.85; 95% PI 0.68-0.96; GRADE: moderate), sensitivity was 0.82 (95% CI 0.76-0.86), and specificity was 0.74 (95% CI 0.65-0.81). In internal validation, the pooled C-index was 0.84 (95% CI 0.81-0.88; GRADE: moderate), sensitivity was 0.82 (95% CI 0.76-0.86), and specificity was 0.74 (95% CI 0.65-0.81). In external validation, the pooled C-index was 0.76 (95% CI 0.71-0.82; GRADE: moderate), with sensitivity ranging from 0.68 to 0.84 and specificity from 0.58 to 0.75. Common predictors included age, BMI, baseline temperature, room temperature, American Society of Anesthesiologists (ASA) grade, and operation duration. &lt;strong&gt;Conclusions:&lt;/strong&gt; This is the first systematic review quantifying the performance of prediction models, including machine learning–based models, for IOH. Although the models demonstrate relatively high discriminative performance, external validation performance is significantly inferior to internal validation performance, suggesting both the risk of overoptimistic estimates from internal validation and the limited transportability of current models. Methodological limitations, including retrospective designs, small single-center samples, inclusion of intraoperative predictors, lack of calibration assessment, substantial heterogeneity, and low certainty of evidence, should be considered. Current evidence therefore fails to support unrestricted clinical application of these models. Future research should prioritize prospective, multicenter external validation across diverse geographic settings, along with standardized reporting. &lt;strong&gt;Trial Registration:&lt;/strong&gt; PROSPERO CRD42025633244; https://www.crd.york.ac.uk/PROSPERO/view/CRD42025633244 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/168ec6869bc8845c16328a823e8fd183" />
 
@@ -3338,7 +3842,7 @@ Enterocolitis following treatment with ciltacabtagene autoleucel highlights the 
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
 - Reading value: `56` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e102551`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e102551`
 
 Background: Accurate preoperative assessment of pelvic lymph node metastasis (PLNM) is important for treatment planning and prognostic stratification in prostate cancer. Histopathologic assessment following extended pelvic lymph node dissection remains the reference standard for nodal staging, but extended pelvic lymph node dissection is invasive and associated with procedure-related morbidity. Imaging-based AI models may provide a noninvasive means of preoperative nodal risk stratification. Objective: This study aimed to systematically evaluate the diagnostic performance of imaging-based AI models for the preoperative prediction of PLNM in prostate cancer. Methods: A systematic review and diagnostic test accuracy meta-analysis was conducted in accordance with the PRISMA-DTA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy Studies) statement. The review protocol was registered in PROSPERO (International Prospective Register of Systematic Reviews; CRD420251274214). PubMed, Embase, Web of Science, and the Cochrane Library were searched from inception to January 2026, supplemented by backward and forward citation searching. Risk of bias and applicability were assessed using a modified Quality Assessment of Diagnostic Accuracy Studies-2 (QUADAS-2) tool incorporating selected Prediction Model Risk of Bias Assessment Tool (PROBAST) elements. The primary analysis used internal validation results reported at the patient level; results reported at the lymph node level were examined in a sensitivity analysis. Sensitivity and specificity were pooled using a bivariate random-effects model and summarized with a hierarchical summary receiver operating characteristic curve. For 3 geographically independent external cohorts with extractable 2×2 data, sensitivity and specificity were pooled separately using random-effects models. Posttest probabilities were estimated with Fagan nomograms at a pretest probability of 20%. Exploratory subgroup analyses were performed to examine potential sources of heterogeneity. Results: Fourteen studies were included. The primary analysis comprised 11 studies reporting patient-level results from internal validation. Pooled sensitivity and specificity were 0.86 (95% CI 0.72‐0.94) and 0.76 (95% CI 0.60‐0.87), respectively. In the 3 geographically independent external cohorts, pooled sensitivity and specificity were 0.87 (95% CI 0.53‐0.98) and 0.72 (95% CI 0.61‐0.81), respectively. At a pretest probability of 20%, a positive model result increased the posttest probability of PLNM to 48% in the primary analysis and 44% in the external cohorts, whereas a negative result reduced the posttest probability to 4% in both analyses. Including 2 studies reporting results at the lymph node level in the sensitivity analysis yielded pooled sensitivity of 0.89 (95% CI 0.77‐0.95) and specificity of 0.75 (95% CI 0.60‐0.86). Leave-one-out analyses showed that the pooled estimates were not materially altered by the exclusion of any single study. The Deeks funnel plot asymmetry test did not indicate significant asymmetry (=.60). Conclusions: Imaging-based AI models may have value as adjunctive tools for preoperative PLNM risk stratification, but their generalizability remains uncertain. Further prospective multicenter validation is needed before routine clinical use. Trial Registration: PROSPERO CRD420251274214; https://www.crd.york.ac.uk/PROSPERO/view/CRD420251274214 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/cf449098929ef379b7c77002e5bb8783" />
 
@@ -3346,7 +3850,7 @@ Background: Accurate preoperative assessment of pelvic lymph node metastasis (PL
 
 - Source: `jmir_ai` · published `2026-12-04` · freshness `fresh`
 - Reading value: `56` · status: `scored`
-- Event: `new` · identity: `url:https://ai.jmir.org/2026/1/e94670/`
+- Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e94670/`
 
 Background: The future of health care points toward a shift to human-AI assemblages, in which clinical workflow stages traditionally performed by health care professionals are distributed across human and AI actors. Public attitudes toward these assemblages matter because AI involvement in patient-facing clinical workflows may increase efficiency but potentially compromise patient perceptions. There is a critical gap in our understanding of how public sentiment shifts when AI, rather than a human clinician, assumes control of different stages—triage, diagnosis, and treatment planning—within the same care continuum. Objective: This study examines how public attitudes are affected by the clinical workflow stage at which AI, rather than a human, is assigned responsibility, and whether these patterns differ across 2 emergency department (ED) scenarios differing in perceived severity: heart attack and food poisoning. Methods: We conducted a mixed factorial vignette experiment with a survey of 470 participants from the United States. Participants evaluated 2 hypothetical ED scenarios that differed in perceived severity: a heart attack scenario perceived as more severe, and a food poisoning scenario perceived as less severe. In both scenarios, each clinical stage was independently performed by either a human actor or an AI actor. Linear mixed-effects models assessed the effects of AI assignment at each clinical stage, clinical scenario, and their interactions on perceived trust, perceived patient-provider interaction, intention to follow treatment, and desire for future interaction. Results: AI delegation at triage reduced trust (b=−0.47, SE 0.11; &lt;.001), perceived patient-provider interaction (b=−0.46, SE 0.11; &lt;.001), and desire for future interaction (b=−0.45, SE 0.12; &lt;.001). AI delegation at treatment also reduced perceived patient-provider interaction (b=−0.23, SE 0.11; =.04), whereas no other main effects of AI assignment at diagnosis or treatment were statistically significant (&gt;.05). Intention to follow treatment was higher in the heart attack scenario than in the food poisoning scenario (b=0.26, SE 0.08; =.001). The association between AI use and intention to follow treatment differed between the heart attack and food poisoning scenarios at the diagnosis (b=−0.2, SE 0.08; =.01) and treatment (b=−0.16, SE 0.08; =.04) stages but not at triage (b=0.04, SE 0.08; =.65). Conclusions: Our study contributes a workflow-stage perspective to research on public responses to AI in health care by experimentally varying whether humans or AI systems are responsible for triage, diagnosis, and treatment planning within a multistage ED process. Our findings offer evidence-based implications for policymakers, health care providers, designers, and AI developers by highlighting the importance of considering where AI is positioned within clinical workflows and how its role is communicated to patients. The study further underscores the need for targeted policy and educational initiatives to support the responsible integration of AI in patient care and to promote trust and treatment compliance. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/3c6b1ab8536053ea2ca3a015e1fca630" />
 
@@ -3354,7 +3858,7 @@ Background: The future of health care points toward a shift to human-AI assembla
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-007.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-007.html`
 
 Notice NOT-CA-27-007 from the NIH Guide for Grants and Contracts
 
@@ -3362,7 +3866,7 @@ Notice NOT-CA-27-007 from the NIH Guide for Grants and Contracts
 
 - Source: `nih_funding` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-002.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-GM-27-002.html`
 
 Notice NOT-GM-27-002 from the NIH Guide for Grants and Contracts
 
@@ -3373,14 +3877,6 @@ Notice NOT-GM-27-002 from the NIH Guide for Grants and Contracts
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03560-y`
 
 Clinical AI is still predominantly built model-first, with workflow treated as a downstream implementation problem. We suggest that workflow should be a primary design object across the AI lifecycle, and name two failure mechanisms: workflow debt, hidden assumptions about clinical work embedded during development, and workflow drift, post-deployment loss of impact as care delivery evolves while model performance holds. We propose how to specify, measure, and govern both.
-
-### [Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task](https://pushqueue.dev/)
-
-- Source: `hn_ai_health_signals` · published `2026-12-04` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://pushqueue.dev/`
-
-Hacker News community signal; score 10.
 
 ### [STAT+: FDA approves first drug for CNS lymphoma](https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss)
 
@@ -3482,7 +3978,7 @@ It is widely recognised that digital health solutions will be an integral elemen
 
 - Source: `crunchbase_news_feed` · published `2026-12-04` · freshness `fresh`
 - Reading value: `25` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/`
 
 This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.
 
@@ -3506,7 +4002,7 @@ Adolescents worldwide turn to general-purpose generative artificial intelligence
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e117729`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e117729`
 
 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/dd3b8d2e0ce0511820bc625e6f1dda4d" />
 
@@ -3522,7 +4018,7 @@ Electrocardiography (ECG) and photoplethysmography (PPG) have been in use since 
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `24` · status: `needs_review`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/`
 
 <p><a href="https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/"><img width="1024" height="735" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-04-at-6.12.25-AM-1024x735.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-04-at-6.12.25-AM-1024x735.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-04-at-6.12.25-AM-300x215.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-04-at-6.12.25-AM-768x551.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-04-at-6.12.25-AM.png 1500w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview at HLTH, Dyania Health Founder and CEO Eirini Schlosser offered examples such as predicting when patients need aortic valves replaced. She also discussed collaborations with Nvidia and Cleveland Clinic.</p> <p>The post <a href="https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/">Unlocking Patient Insights With Predictive AI</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3530,7 +4026,7 @@ Electrocardiography (ECG) and photoplethysmography (PPG) have been in use since 
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
 - Reading value: `54` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e100932`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e100932`
 
 Background: Digital interventions for addiction have demonstrated effectiveness and scalability. Yet their implementation remains uneven within social services, where the responsibility for nonemergency addiction care often resides. Limited research has also examined how social workers interpret and engage with these technologies in practice. Objective: This study examined social workers’ evaluations of digital interventions for addiction. It compared their general attitudes with their situated professional judgments, explored variations across clinical contexts, and identified practitioner typologies of technology frames. Methods: A mixed methods study of Swedish social workers’ attitudes toward digital interventions, guided by the technology frames theory, was conducted. Participants were recruited through convenience and snowball sampling, and a cross-sectional survey (N=169) was administered between January and June 2023. The survey included the ATiPP (Attitudes toward Telemedicine in Psychiatry and Psychotherapy) scale (nature of technology) and case vignettes in which practitioners rated the perceived value (technology strategy) and appropriateness (technology in use) of digital interventions across 3 clinical cases and 3 intervention scenarios. Qualitative data comprised open-ended responses and 10 semistructured interviews. Quantitative analyses included practitioner typologies based on median splits of the 3 frame domains. Correlations between domains was also examined, and strategy-use gaps and attitude-situated incongruence was assessed. Repeated-measures ANOVA examined differences across cases and scenarios. Interviews were analyzed using the framework method, and the 2 strands were integrated during interpretation. Results: Practitioners reported moderately positive general attitudes (3.81/5) and rated both value (6.18/10) and appropriateness (5.95/10) above the scale midpoints. Value and appropriateness were highly correlated (=0.97, 95% CI 0.96-0.98) and differed only slightly (mean difference=0.23, 95% CI 0.15‐0.32; =0.44), with the mean difference falling within the prespecified equivalence bound of ±0.5. General attitudes and situated evaluations were less strongly correlated (=0.66, 95% CI 0.56-0.73). Four practitioner typologies were identified: holistic adopters (n=70, 41.4%), system skeptics (n=58, 34.3%), selective adopters (n=24, 14.2%), and efficiency supporters (n=17, 10.1%). Appropriateness varied across clinical cases (η²G=0.04), with little variation across intervention scenarios (η²G=0.001). Qualitatively, digital interventions were viewed as valuable in principle but context dependent in practice and were positioned as complementary to face-to-face care. Conclusions: Social workers tended to see the value and appropriateness of digital interventions as closely linked. Incongruence emerged between general attitudes and situated judgments and across cases with varying demands. As such, attitudes and judgements can diverge within the same individual, and successful implementation depends on how well digital tools fit professional practice, care values, and case-specific demands. Methodologically, theory-driven classification outperforms similarity-based clustering for studying configurational constructs, as clustering can obscure meaningful configurations. More broadly, supporting the integration of digital interventions may depend less on improving attitudes and more on supporting practitioners’ clinical judgment while allowing flexibility in how these tools are used. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/5740f41faba83ccc430be309d881e2e0" />
 
@@ -3538,7 +4034,7 @@ Background: Digital interventions for addiction have demonstrated effectiveness 
 
 - Source: `crunchbase_news_feed` · published `2026-12-04` · freshness `fresh`
 - Reading value: `9` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/`
 
 Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?
 
