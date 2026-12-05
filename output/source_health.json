@@ -5,20 +5,20 @@
     "llm_triage": {
       "counts": {
         "failed": 1,
-        "ineligible": 231,
-        "insufficient_material": 13,
-        "needs_review": 26,
-        "scored": 167
+        "ineligible": 209,
+        "insufficient_material": 25,
+        "needs_review": 28,
+        "scored": 178
       },
       "model": "deepseek-flash",
       "policy_version": "79c20b05dbd582fa",
-      "retained_during_source_outage": 4,
-      "selected": 16,
+      "retained_during_source_outage": 1,
+      "selected": 17,
       "status": "warning"
     }
   },
-  "generated_at": "2026-12-04T19:03:48+00:00",
-  "loaded_source_count": 24,
+  "generated_at": "2026-12-05T02:55:06+00:00",
+  "loaded_source_count": 25,
   "schema_version": "1.0",
   "source_count": 26,
   "sources": [
@@ -26,18 +26,18 @@
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 9131,
-          "content_type": "application/rss+xml",
-          "elapsed_ms": 130,
+          "bytes_read": 0,
+          "content_type": "text/plain",
+          "elapsed_ms": 178,
           "error_code": null,
           "final_url": "https://www.medtechdive.com/feeds/news/",
-          "http_status": 200,
+          "http_status": 304,
           "kind": "rss_fetch",
-          "response_kind": "feed"
+          "response_kind": "not_modified"
         },
         {
           "kind": "dive_brief",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "dive_brief",
@@ -81,13 +81,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 2579,
+      "elapsed_ms": 739,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 10,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": true,
       "role": "primary",
@@ -99,9 +99,9 @@
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 61072,
+          "bytes_read": 57829,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 179,
+          "elapsed_ms": 152,
           "error_code": null,
           "final_url": "https://www.statnews.com/feed/",
           "http_status": 200,
@@ -114,13 +114,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 183,
+      "elapsed_ms": 154,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 20,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -132,28 +132,34 @@
       "checks": [
         {
           "attempt": 1,
-          "content_type": "text/html",
-          "elapsed_ms": 117,
-          "error_code": "http_error",
+          "bytes_read": 140271,
+          "content_type": "application/rss+xml",
+          "elapsed_ms": 165,
+          "error_code": null,
           "final_url": "https://news.crunchbase.com/feed/",
-          "http_status": 403,
-          "kind": "rss_fetch"
+          "http_status": 200,
+          "kind": "rss_fetch",
+          "response_kind": "feed"
+        },
+        {
+          "count": 10,
+          "kind": "rss_atom"
         }
       ],
-      "consecutive_failures": 3,
-      "elapsed_ms": 122,
+      "consecutive_failures": 0,
+      "elapsed_ms": 169,
       "enabled": true,
-      "error": "RSS http_error after 1 attempt(s)",
-      "generated_at": "2026-12-04T19:03:48+00:00",
-      "item_count": 0,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-02T07:59:50+00:00",
-      "recovered": false,
+      "error": "",
+      "generated_at": "2026-12-05T02:55:06+00:00",
+      "item_count": 10,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": true,
       "required": false,
       "role": "supplemental",
       "source_id": "crunchbase_news_feed",
       "source_kind": "rss",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "checks": [
@@ -166,7 +172,7 @@
       "elapsed_ms": 0,
       "enabled": false,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 0,
       "last_success_at": null,
       "recovered": false,
@@ -182,7 +188,7 @@
           "attempt": 1,
           "bytes_read": 0,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 189,
+          "elapsed_ms": 132,
           "error_code": null,
           "final_url": "https://www.apple.com/newsroom/rss-feed.rss",
           "http_status": 304,
@@ -195,13 +201,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 191,
+      "elapsed_ms": 135,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 20,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -215,7 +221,7 @@
           "attempt": 1,
           "bytes_read": 30037,
           "content_type": "application/xml",
-          "elapsed_ms": 250,
+          "elapsed_ms": 81,
           "error_code": null,
           "final_url": "https://blog.google/rss/",
           "http_status": 200,
@@ -228,13 +234,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 252,
+      "elapsed_ms": 82,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 20,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -245,32 +251,32 @@
     {
       "checks": [
         {
-          "count": 0,
+          "count": 3,
           "kind": "hn_firebase"
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 7093,
+      "elapsed_ms": 7022,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
-      "item_count": 0,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
+      "item_count": 3,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "hn_ai_health_signals",
       "source_kind": "hacker_news",
-      "status": "ok_no_updates"
+      "status": "ok"
     },
     {
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 74106,
+          "bytes_read": 74315,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 169,
+          "elapsed_ms": 38,
           "error_code": null,
           "final_url": "https://medcitynews.com/feed/",
           "http_status": 200,
@@ -283,13 +289,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 175,
+      "elapsed_ms": 42,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 30,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -301,9 +307,19 @@
       "checks": [
         {
           "attempt": 1,
+          "content_type": "text/plain",
+          "elapsed_ms": 21,
+          "error_code": "http_error",
+          "final_url": "https://www.nature.com/npjdigitalmed.rss",
+          "http_status": 304,
+          "kind": "rss_fetch",
+          "retry_delay_seconds": 5.958
+        },
+        {
+          "attempt": 2,
           "bytes_read": 15564,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 999,
+          "elapsed_ms": 13,
           "error_code": null,
           "final_url": "https://www.nature.com/npjdigitalmed.rss",
           "http_status": 200,
@@ -312,23 +328,23 @@
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
@@ -348,13 +364,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 7659,
+      "elapsed_ms": 5994,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 8,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -366,9 +382,19 @@
       "checks": [
         {
           "attempt": 1,
+          "content_type": "text/plain",
+          "elapsed_ms": 75,
+          "error_code": "http_error",
+          "final_url": "https://www.nature.com/nm.rss",
+          "http_status": 304,
+          "kind": "rss_fetch",
+          "retry_delay_seconds": 5.094
+        },
+        {
+          "attempt": 2,
           "bytes_read": 17234,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 981,
+          "elapsed_ms": 19,
           "error_code": null,
           "final_url": "https://www.nature.com/nm.rss",
           "http_status": 200,
@@ -377,11 +403,11 @@
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
@@ -413,13 +439,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 18823,
+      "elapsed_ms": 27974,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 8,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -433,7 +459,7 @@
           "attempt": 1,
           "bytes_read": 554224,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 2181,
+          "elapsed_ms": 106,
           "error_code": null,
           "final_url": "https://news.mit.edu/topic/mithealth-rss.xml",
           "http_status": 200,
@@ -446,13 +472,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 2191,
+      "elapsed_ms": 114,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 50,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -466,7 +492,7 @@
           "attempt": 1,
           "bytes_read": 0,
           "content_type": "text/plain",
-          "elapsed_ms": 273,
+          "elapsed_ms": 16,
           "error_code": null,
           "final_url": "https://ouraring.com/blog/feed/",
           "http_status": 304,
@@ -479,13 +505,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 294,
+      "elapsed_ms": 28,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 12,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -499,7 +525,7 @@
           "attempt": 1,
           "bytes_read": 15635,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 115,
+          "elapsed_ms": 49,
           "error_code": null,
           "final_url": "https://www.medicaldevice-network.com/feed/",
           "http_status": 200,
@@ -512,13 +538,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 117,
+      "elapsed_ms": 50,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 10,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -530,9 +556,9 @@
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 31966,
+          "bytes_read": 33899,
           "content_type": "application/rdf+xml",
-          "elapsed_ms": 342,
+          "elapsed_ms": 300,
           "error_code": null,
           "final_url": "https://www.jmir.org/feed/rss",
           "http_status": 200,
@@ -545,13 +571,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 343,
+      "elapsed_ms": 301,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 10,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -563,9 +589,9 @@
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 36379,
+          "bytes_read": 38079,
           "content_type": "application/rdf+xml",
-          "elapsed_ms": 277,
+          "elapsed_ms": 279,
           "error_code": null,
           "final_url": "https://ai.jmir.org/feed/rss",
           "http_status": 200,
@@ -578,13 +604,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 278,
+      "elapsed_ms": 280,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 10,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -596,9 +622,19 @@
       "checks": [
         {
           "attempt": 1,
+          "content_type": "text/plain",
+          "elapsed_ms": 19,
+          "error_code": "http_error",
+          "final_url": "https://www.nature.com/natbiomedeng.rss",
+          "http_status": 304,
+          "kind": "rss_fetch",
+          "retry_delay_seconds": 5.357
+        },
+        {
+          "attempt": 2,
           "bytes_read": 20229,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 916,
+          "elapsed_ms": 15,
           "error_code": null,
           "final_url": "https://www.nature.com/natbiomedeng.rss",
           "http_status": 200,
@@ -607,15 +643,15 @@
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
-          "status": "ok"
+          "status": "cached"
         },
         {
           "kind": "article_metadata",
@@ -639,13 +675,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 5354,
+      "elapsed_ms": 5392,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 8,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -657,28 +693,34 @@
       "checks": [
         {
           "attempt": 1,
-          "content_type": "text/html",
-          "elapsed_ms": 165,
-          "error_code": "http_error",
+          "bytes_read": 6070,
+          "content_type": "text/xml",
+          "elapsed_ms": 67,
+          "error_code": null,
           "final_url": "https://grants.nih.gov/grants/guide/newsfeed/fundingopps.xml",
-          "http_status": 403,
-          "kind": "rss_fetch"
+          "http_status": 200,
+          "kind": "rss_fetch",
+          "response_kind": "feed"
+        },
+        {
+          "count": 13,
+          "kind": "rss_atom"
         }
       ],
-      "consecutive_failures": 1,
-      "elapsed_ms": 165,
+      "consecutive_failures": 0,
+      "elapsed_ms": 67,
       "enabled": true,
-      "error": "RSS http_error after 1 attempt(s)",
-      "generated_at": "2026-12-04T19:03:48+00:00",
-      "item_count": 0,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T08:17:35+00:00",
-      "recovered": false,
+      "error": "",
+      "generated_at": "2026-12-05T02:55:06+00:00",
+      "item_count": 13,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": true,
       "required": false,
       "role": "supplemental",
       "source_id": "nih_funding",
       "source_kind": "rss",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "checks": [
@@ -686,7 +728,7 @@
           "attempt": 1,
           "bytes_read": 6052,
           "content_type": "application/rss+xml",
-          "elapsed_ms": 751,
+          "elapsed_ms": 28,
           "error_code": null,
           "final_url": "https://www.ema.europa.eu/en/regulatory-and-procedural-guideline.xml",
           "http_status": 200,
@@ -699,13 +741,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 752,
+      "elapsed_ms": 28,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 5,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -719,7 +761,7 @@
           "attempt": 1,
           "bytes_read": 41363,
           "content_type": "application/atom+xml",
-          "elapsed_ms": 244,
+          "elapsed_ms": 252,
           "error_code": null,
           "final_url": "https://mhealth.jmir.org/feed/atom",
           "http_status": 200,
@@ -732,13 +774,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 246,
+      "elapsed_ms": 253,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 10,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -750,9 +792,9 @@
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 34319,
+          "bytes_read": 33837,
           "content_type": "application/atom+xml",
-          "elapsed_ms": 383,
+          "elapsed_ms": 259,
           "error_code": null,
           "final_url": "https://medinform.jmir.org/feed/atom",
           "http_status": 200,
@@ -765,13 +807,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 384,
+      "elapsed_ms": 260,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 10,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
@@ -789,14 +831,14 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 7341,
+      "elapsed_ms": 2504,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 30,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
-      "recovered": true,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "nejm_abstracts",
@@ -807,20 +849,20 @@
       "checks": [
         {
           "count": 30,
-          "hit_count": 75,
+          "hit_count": 78,
           "kind": "europe_pmc",
           "query": "ISSN:0140-6736 AND HAS_ABSTRACT:Y AND FIRST_PDATE:[2026-09-06 TO 2026-12-05] sort_date:y"
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 870,
+      "elapsed_ms": 21634,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 30,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
-      "recovered": true,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "lancet_abstracts",
@@ -837,14 +879,14 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 7283,
+      "elapsed_ms": 21534,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 30,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
-      "recovered": true,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "jama_abstracts",
@@ -861,14 +903,14 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 6698,
+      "elapsed_ms": 4033,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 30,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
-      "recovered": true,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "annals_internal_abstracts",
@@ -885,14 +927,14 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 6933,
+      "elapsed_ms": 12864,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 30,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
-      "recovered": true,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
+      "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "bmj_abstracts",
@@ -903,114 +945,28 @@
       "checks": [
         {
           "attempt": 1,
-          "bytes_read": 15730,
-          "content_type": "application/rss+xml",
-          "elapsed_ms": 118,
-          "error_code": null,
-          "final_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-          "http_status": 200,
-          "kind": "rss_fetch",
-          "response_kind": "feed"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "unavailable"
-        },
-        {
-          "kind": "fda_release",
-          "status": "cached"
-        },
-        {
-          "kind": "fda_release",
-          "status": "cached"
-        },
-        {
-          "count": 20,
-          "kind": "rss_atom"
+          "content_type": "text/plain",
+          "elapsed_ms": 121,
+          "error_code": "http_error",
+          "final_url": "https://www.fda.gov/apology_objects/abuse-detection-apology.html",
+          "http_status": 404,
+          "kind": "rss_fetch"
         }
       ],
-      "consecutive_failures": 0,
-      "elapsed_ms": 1514,
+      "consecutive_failures": 1,
+      "elapsed_ms": 121,
       "enabled": true,
-      "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
-      "item_count": 20,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
+      "error": "RSS http_error after 1 attempt(s)",
+      "generated_at": "2026-12-05T02:55:06+00:00",
+      "item_count": 0,
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
       "last_success_at": "2026-12-04T19:03:48+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",
       "source_id": "fda_press",
       "source_kind": "rss",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "checks": [
@@ -1019,13 +975,13 @@
         }
       ],
       "consecutive_failures": 0,
-      "elapsed_ms": 738,
+      "elapsed_ms": 123,
       "enabled": true,
       "error": "",
-      "generated_at": "2026-12-04T19:03:48+00:00",
+      "generated_at": "2026-12-05T02:55:06+00:00",
       "item_count": 23,
-      "last_checked_at": "2026-12-04T19:03:48+00:00",
-      "last_success_at": "2026-12-04T19:03:48+00:00",
+      "last_checked_at": "2026-12-05T02:55:06+00:00",
+      "last_success_at": "2026-12-05T02:55:06+00:00",
       "recovered": false,
       "required": false,
       "role": "supplemental",

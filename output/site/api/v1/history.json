@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T19:03:48+00:00",
+  "generated_at": "2026-12-05T02:55:06+00:00",
   "as_of": "2026-12-05",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -258,6 +258,135 @@
       "historical": true
     },
     {
+      "id": "pmid:43132082",
+      "t": "围手术期氯胺酮预防慢性术后疼痛：一项多中心随机对照临床试验。",
+      "te": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
+      "s": "背景 慢性术后疼痛是一种常见且使人衰弱的手术并发症。氯胺酮是世界卫生组织列出的基本药物，是一种N-甲基-D-天冬氨酸受体拮抗剂，具有独特的麻醉和镇痛特性，目前广泛用于大型手术的多模态围手术期镇痛，但具有剂量限制的拟态副作用。小型试验的荟萃分析表明，它可能会阻止急性术后疼痛发展为慢性术后疼痛。我们的目的是确定围手术期氯胺酮预防大手术后慢性术后疼痛的有效性和安全性。方法 ROCKet（用氯胺酮减轻慢性术后疼痛）试验是一项多中心、安慰剂对照、优效性随机试验，在澳大利亚、新西兰和香港的 36 家急症护理医院进行。",
+      "se": "Background Chronic post-surgical pain is a common and debilitating surgical complication. Ketamine, a WHO-listed essential medicine, is an N-methyl-D-aspartate receptor antagonist with unique anaesthetic and analgesic properties, now widely used in multimodal perioperative analgesia for major surgery but with dose-limiting psychomimetic side-effects. Meta-analysis of small trials suggests it might prevent progression of acute postoperative pain to chronic post-surgical pain. We aimed to determine the effectiveness and safety of perioperative ketamine to prevent chronic post-surgical pain after major surgery. Methods The ROCKet (Reduction of Chronic Post-Surgical Pain with Ketamine) trial was a multicentre, placebo-controlled, superiority randomised trial conducted in 36 acute care hospitals in Australia, Aotearoa New Zealand, and Hong Kong.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)01764-2",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43132082",
+        "upstream_id": "43132082"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 79,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-05T02:55:49+00:00",
+        "input_hash": "95f15c7ca73f11f929eb57785912403ae7ae09d9ddd323ceface18d7676cbd99",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 9,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这是针对围术期氯胺酮预防慢性术后疼痛的大样本多中心安慰剂对照试验，明确给出阴性主结果及致幻副作用增加、提前停药比例，可帮助研究者重新评估该干预的临床价值与试验设计（样本量、终点定义、耐受性）。限制在于摘要仅报告3个月终点，长期或亚组获益未知。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "22683e3f-1f6b-4d20-97e8-09d13b2609f9",
+              "seconds": 1.27,
+              "usage": {
+                "completion_tokens": 156,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 1044,
+                "prompt_tokens": 1940,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 2096
+              }
+            },
+            "support": "Perioperative intravenous ketamine does not significantly reduce the overall incidence of chronic post-surgical pain at 3 months postoperatively in patients undergoing major noncardiac surgery.",
+            "total": 81
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 9,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "7200ab62-714a-4ae1-a41e-3eb3e05e5bbc",
+              "seconds": 1.51,
+              "usage": {
+                "completion_tokens": 214,
+                "prompt_cache_hit_tokens": 1792,
+                "prompt_cache_miss_tokens": 148,
+                "prompt_tokens": 1940,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1792
+                },
+                "total_tokens": 2154
+              }
+            },
+            "support": "Perioperative intravenous ketamine does not significantly reduce the overall incidence of chronic post-surgical pain at 3 months postoperatively in patients undergoing major noncardiac surgery.",
+            "total": 78
+          }
+        ],
+        "score": 79,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "2 天前",
+      "date": "2026-12-03",
+      "reasons": {
+        "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
+      },
+      "historical": true
+    },
+    {
       "id": "url:https://www.nature.com/articles/s41551-026-01847-9",
       "t": "主动、个性化和反事实指导的术中护理的基础模型",
       "te": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
@@ -388,11 +517,138 @@
       "historical": true
     },
     {
+      "id": "pmid:43126528",
+      "t": "长期运动对非永久性心房颤动 (NEXAF) 患者心律失常负担的影响：随机对照试验。",
+      "te": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+      "s": "目的 评估长期运动干预（结合监督和电子健康）对非永久性房颤患者房颤负担和生活质量的影响。在 12 个月的随访中，与常规护理组相比，运动组的峰值摄氧量有所提高（2.1（95% 置信区间 (CI) 1.2 至 2.9）mL/kg/min，P < 0.001），表明对干预有显着的心血管反应。两组总体 AFEQT 评分较基线至 12 个月均有改善，组间无显着差异（调整后平均差 1.2 分，95% CI -1.8 至 4.2，P=0.43）。",
+      "se": "Objective To evaluate the effect of a long term exercise intervention (combined supervised and e-health based) on atrial fibrillation burden and quality of life in patients with non-permanent atrial fibrillation. At 12 month follow-up, the exercise group had improved their peak oxygen uptake compared to the usual care group (2.1 (95% confidence interval (CI) 1.2 to 2.9) mL/kg/min, P < 0.001) suggesting a significant cardiovascular response to the intervention. The overall AFEQT score improved in both groups from baseline to 12 months, with no significant difference between groups (adjusted mean difference 1.2 points, 95% CI -1.8 to 4.2, P=0.43).",
+      "u": "https://doi.org/10.1136/bmj-2026-091648",
+      "image": "",
+      "src": "The BMJ · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "updated",
+      "provenance": {
+        "observed_in_sources": [
+          "bmj_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "bmj_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43126528",
+        "upstream_id": "43126528"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-05T02:55:51+00:00",
+        "input_hash": "01420940572c0da9bcf9ded9d9269bd89be9d8e717eb4ffd4c840929e3dc6f7a",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "3ac45e7e-36f6-4b6e-b774-d4bd19b96ddd",
+              "seconds": 1.15,
+              "usage": {
+                "completion_tokens": 161,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 342,
+                "prompt_tokens": 1238,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1399
+              }
+            },
+            "support": "In patients with non-permanent atrial fibrillation, a long term exercise intervention resulted in a reduction in total atrial fibrillation burden over one year, with no additional benefit on patient r",
+            "total": 71
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该研究使用植入式心脏监测器客观测量，显示12个月运动干预可降低房颤负荷，但未改善生活质量，为运动作为房颤非药物干预提供了随机对照证据，并提醒以负荷为终点与以患者报告结局为终点的差异。摘要未给出具体负荷变化数值及安全性细节，需读全文核实。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "d5542f56-56e5-4c4e-aa54-0b0231b4e9ad",
+              "seconds": 1.13,
+              "usage": {
+                "completion_tokens": 163,
+                "prompt_cache_hit_tokens": 1024,
+                "prompt_cache_miss_tokens": 214,
+                "prompt_tokens": 1238,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1024
+                },
+                "total_tokens": 1401
+              }
+            },
+            "support": "In patients with non-permanent atrial fibrillation, a long term exercise intervention resulted in a reduction in total atrial fibrillation burden over one year, with no additional benefit on patient r",
+            "total": 72
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "3 天前",
+      "date": "2026-12-02",
+      "reasons": {
+        "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
+      },
+      "historical": true
+    },
+    {
       "id": "pmid:43123667",
       "t": "9 至 10 岁与 11 至 12 岁开始接种 HPV 疫苗：集群随机临床试验。",
       "te": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
-      "s": "人乳头瘤病毒 (HPV) 相关癌症会导致显着的发病率和死亡率，但 HPV 疫苗在美国并未得到充分利用。建议在 11 至 12 岁时常规接种疫苗，但也可以在 9 岁时开始接种。关于提早开始治疗是否会增加 13 岁之前完成 2 剂系列的时间存在争议。确定在 9 至 10 岁时开始接种 HPV 疫苗系列的政策与在 11 至 12 岁时开始接种 HPV 疫苗系列的政策是否会导致完成疫苗系列的年龄提前。 2021 年 10 月至 2026 年 4 月期间，在加利福尼亚州和科罗拉多州的 31 个儿科诊所进行了一项整群随机临床试验，纳入了 62 246 名患者。最后一次随访日期是2026年4月29日。",
-      "se": "Human papillomavirus (HPV)-related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years. To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion. A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026.",
+      "s": "重要性 人乳头瘤病毒 (HPV) 相关癌症会导致显着的发病率和死亡率，但 HPV 疫苗在美国并未得到充分利用。建议在 11 至 12 岁时常规接种疫苗，但也可以在 9 岁时开始接种。关于提早开始治疗是否会增加 13 岁之前完成 2 剂系列的时间存在争议。目的 确定在 9 至 10 岁时开始接种 HPV 疫苗系列的政策与在 11 至 12 岁时开始接种 HPV 疫苗系列的政策是否会导致完成疫苗系列的年龄提前。设计、设置和参与者 2021 年 10 月至 2026 年 4 月期间，在加利福尼亚州和科罗拉多州的 31 个儿科诊所进行了一项整群随机临床试验，其中包括 62 246 名患者。最后一次随访日期是2026年4月29日。",
+      "se": "Importance Human papillomavirus (HPV)-related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years. Objective To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion. Design, setting, and participants A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026.",
       "u": "https://doi.org/10.1001/jama.2026.25893",
       "image": "",
       "src": "JAMA · 摘要索引",
@@ -415,7 +671,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -427,47 +683,47 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 74,
+      "rel": 73,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-03T12:39:25+00:00",
-        "input_hash": "4728c92df61f24cd6de3725debe2ea03c2a9fd6801903787f7b2fb41b1e399d7",
+        "evaluated_at": "2026-12-05T02:55:49+00:00",
+        "input_hash": "3b69746c3d585743c859feb56e0856f263c6b7073b126c50d4dd5760f6ff40e9",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "这项集群随机试验在62,246名患者中提供了明确证据：把HPV疫苗接种启动年龄提前到9–10岁，可使两剂系列更早完成、13岁前完成率更高；研究设计和效应量可供研究设计、疫苗政策与实施服务参考。局限在于仅覆盖加州和科罗拉多两个州的儿科诊所，且中位完成年龄的IQR上限不可估计，外推需谨慎。",
+        "reason": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。",
         "reviews": [
           {
             "audiences": [
               "research"
             ],
             "axes": {
-              "evidence": 8,
+              "evidence": 7,
               "novelty": 6,
               "relevance": 7,
               "significance": 7,
               "usefulness": 7
             },
             "kind": "research",
-            "reason": "这项集群随机试验在62,246名患者中提供了明确证据：把HPV疫苗接种启动年龄提前到9–10岁，可使两剂系列更早完成、13岁前完成率更高；研究设计和效应量可供研究设计、疫苗政策与实施服务参考。局限在于仅覆盖加州和科罗拉多两个州的儿科诊所，且中位完成年龄的IQR上限不可估计，外推需谨慎。",
+            "reason": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "bd9fc219-ad82-4436-99a9-59e042884bab",
-              "seconds": 1.81,
+              "request_id": "e5a4fa44-d9eb-4eef-aee2-962fe89090bc",
+              "seconds": 1.66,
               "usage": {
-                "completion_tokens": 180,
+                "completion_tokens": 165,
                 "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 776,
-                "prompt_tokens": 1672,
+                "prompt_cache_miss_tokens": 796,
+                "prompt_tokens": 1692,
                 "prompt_tokens_details": {
                   "cached_tokens": 896
                 },
-                "total_tokens": 1852
+                "total_tokens": 1857
               }
             },
-            "support": "A total of 62 246 patients participated (mean age, 8 [SD, 1.4] years; 51.2% male and 48.5% female) at 31 pediatric practices.",
-            "total": 71
+            "support": "A policy to initiate HPV vaccination at 9 to 10 years of age vs 11 to 12 years resulted in earlier age at vaccine series completion and a higher rate of completion by age 13 years.",
+            "total": 68
           },
           {
             "audiences": [
@@ -481,27 +737,27 @@
               "usefulness": 8
             },
             "kind": "research",
-            "reason": "这项大型整群随机试验提供了具体证据：将HPV疫苗接种启动年龄提前至9–10岁的政策可让2剂系列完成时间提前约1.1年，并提高13岁前完成率（61.7% vs 45.1%），可直接用于评估接种起始年龄政策和诊所流程改进；局限在于仅纳入加州和科罗拉多州31家儿科诊所，中位完成年龄置信区间上限无法估计，外推需谨慎。",
+            "reason": "这项集群随机试验在31家儿科诊所、逾6万名患者中显示，将HPV疫苗接种起始年龄提前至9–10岁，可使2剂程序完成年龄提前约1.1年、13岁前完成率提高16.5个百分点，为接种政策以及诊所层面的实施研究提供了直接证据；主要限制在于结果依赖于实践层面的政策与培训，IQR上限不可估计，且外推需考虑地区与人群构成。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "c3a80872-9657-47b9-a9f8-540e0505c2b1",
-              "seconds": 1.46,
+              "request_id": "07fec5ab-e2d2-4824-93f5-efde25c347fa",
+              "seconds": 1.21,
               "usage": {
-                "completion_tokens": 177,
+                "completion_tokens": 181,
                 "prompt_cache_hit_tokens": 1536,
-                "prompt_cache_miss_tokens": 136,
-                "prompt_tokens": 1672,
+                "prompt_cache_miss_tokens": 156,
+                "prompt_tokens": 1692,
                 "prompt_tokens_details": {
                   "cached_tokens": 1536
                 },
-                "total_tokens": 1849
+                "total_tokens": 1873
               }
             },
-            "support": "A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients.",
+            "support": "A policy to initiate HPV vaccination at 9 to 10 years of age vs 11 to 12 years resulted in earlier age at vaccine series completion and a higher rate of completion by age 13 years.",
             "total": 78
           }
         ],
-        "score": 74,
+        "score": 73,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
@@ -510,7 +766,7 @@
       "when": "3 天前",
       "date": "2026-12-02",
       "reasons": {
-        "research": "这项集群随机试验在62,246名患者中提供了明确证据：把HPV疫苗接种启动年龄提前到9–10岁，可使两剂系列更早完成、13岁前完成率更高；研究设计和效应量可供研究设计、疫苗政策与实施服务参考。局限在于仅覆盖加州和科罗拉多两个州的儿科诊所，且中位完成年龄的IQR上限不可估计，外推需谨慎。"
+        "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
       },
       "historical": true
     },
@@ -668,7 +924,7 @@
         ]
       },
       "stages": [],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "annals_internal_abstracts"
@@ -795,7 +1051,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -922,7 +1178,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -1180,7 +1436,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1311,7 +1567,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1439,7 +1695,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1566,7 +1822,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -2206,7 +2462,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -2333,7 +2589,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -2462,7 +2718,7 @@
         "design",
         "data"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "bmj_abstracts"
@@ -2590,7 +2846,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -5489,19 +5745,21 @@
     {
       "date": "2026-12-03",
       "item_ids": [
+        "pmid:43132082",
         "url:https://www.nature.com/articles/s41591-026-04764-1",
         "url:https://mhealth.jmir.org/2026/1/e95253"
       ],
-      "minutes": 2
+      "minutes": 3
     },
     {
       "date": "2026-12-02",
       "item_ids": [
         "url:https://www.nature.com/articles/s41551-026-01847-9",
         "pmid:43123667",
+        "pmid:43126528",
         "pmid:43123572"
       ],
-      "minutes": 3
+      "minutes": 4
     },
     {
       "date": "2026-12-01",
