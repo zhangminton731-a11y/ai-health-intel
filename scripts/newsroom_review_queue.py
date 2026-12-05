@@ -7,11 +7,11 @@ import json
 from pathlib import Path
 import re
 import sys
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'engine/src'))
-from sih_ref.core import freshness_gate, text, write_json_atomic
+from sih_ref.core import freshness_gate, publication_url_key, text, write_json_atomic
 from sih_ref.editorial import VERSION, material
 
 LANES = {'consumer': '消费健康科技', 'medical': '医药研发与临床'}
@@ -69,14 +69,6 @@ def parse_url(value):
     return None
 
 
-def canonical(url):
-    if not url:
-        return ''
-    query = sorted((k, v) for k, v in parse_qsl(url.query, keep_blank_values=True)
-                   if not k.lower().startswith('utm_') and k.lower() not in {'fbclid', 'gclid', 'mc_cid', 'mc_eid'})
-    return urlunsplit(('https', url.netloc.lower().removeprefix('www.'), url.path.rstrip('/') or '/', urlencode(query), ''))
-
-
 def route(item, source, url, title, summary):
     host = url.hostname.removeprefix('www.')
     if (source.get('kind') in {'europe_pmc', 'hacker_news'} or
@@ -120,7 +112,8 @@ def verified_events(config_dir, as_of):
                 entry = {k: event[k] for k in ('lane', 'title', 'source', 'url', 'published_at', 'event_date')}
                 entry.update(state='verified', event_id=event['id'], in_daily=folder == 'editions')
                 for url in [event['url'], *(event.get('evidence') or [])]:
-                    if key := canonical(parse_url(url)):
+                    if parsed := parse_url(url):
+                        key = publication_url_key(parsed)
                         verified.setdefault(key, entry)
     return verified
 
@@ -143,7 +136,7 @@ def build_queue(items, health, sources, config_dir, collect_outcome):
         if not url or not content['title']:
             stats['missing_link_or_title'] += 1
             continue
-        key = canonical(url)
+        key = publication_url_key(url)
         if key in verified:
             stats['already_verified_matches'] += 1
             continue

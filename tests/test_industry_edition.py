@@ -16,6 +16,18 @@ class IndustryEditionTests(unittest.TestCase):
     def setUp(self):
         self.edition = json.loads((ROOT / 'config/editions/2026-11-25.json').read_text(encoding='utf-8'))
 
+    def test_tracking_query_cannot_turn_a_release_into_a_new_event(self):
+        batch = json.loads((ROOT / 'config/editions/2026-12-05.json').read_text(encoding='utf-8'))
+        event = batch['events'][0]
+        repeated = dict(event, id='tracked-copy', url=event['url']+'?utm_source=retake')
+        repeated['evidence'] = [repeated['url']]
+        batch['events'] = [event, repeated]
+        with self.assertRaisesRegex(ValueError, '重复'):
+            records(batch)
+        distinct_url = event['url'] + '?view=concurrent-disclosure'
+        repeated.update(url=distinct_url, evidence=[distinct_url])
+        self.assertEqual(len(records(batch)), 2)
+
     def test_source_admission_rejects_forged_primary_source(self):
         batch = json.loads((ROOT / 'config/editions/2026-12-05.json').read_text(encoding='utf-8'))
         self.assertEqual(len(records(batch)), 5)

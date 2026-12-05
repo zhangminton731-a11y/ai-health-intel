@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from sih_ref.core import publication_url_key
 from sih_ref.editorial import combine, material, project, validate_review
 
 
@@ -82,7 +83,7 @@ def records(edition, *, max_items=5, max_age=2):
             raise ValueError(f'事件双评未通过: {event["id"]}')
         row['editorial'] = judgment
         rows.append(project(row, {}, day))
-    if len({row['item_id'] for row in rows}) != len(rows) or len({row['url'] for row in rows}) != len(rows):
+    if len({row['item_id'] for row in rows}) != len(rows) or len({publication_url_key(urlsplit(row['url'])) for row in rows}) != len(rows):
         raise ValueError('同一期存在重复事件或原文')
     return sorted(rows, key=lambda row: -row['editorial']['score'])
 
@@ -92,6 +93,7 @@ def load(as_of, generated_at):
         return None
     batches = {}
     published_ids = set()
+    published_urls = set()
     for path in sorted(DIRECTORY.glob('????-??-??.json')):
         if path.stem > as_of.isoformat():
             continue
@@ -102,9 +104,11 @@ def load(as_of, generated_at):
         if datetime.fromisoformat(edition['updated_at']).astimezone(CST).date() > as_of:
             raise ValueError('日报修订时间晚于当前批次')
         ids = {row['item_id'] for row in rows}
-        if published_ids & ids:
+        urls = {publication_url_key(urlsplit(row['url'])) for row in rows}
+        if published_ids & ids or published_urls & urls:
             raise ValueError('已出刊事件应在原期号更正')
         published_ids.update(ids)
+        published_urls.update(urls)
         batches[path.stem] = (edition, rows)
     day = as_of.isoformat()
     if day not in batches:
@@ -117,7 +121,7 @@ def load(as_of, generated_at):
 def newsroom_rows(batches, as_of):
     """Reusable feed records, with daily editions taking precedence for a shared event."""
     rows = {row['item_id']: row for _, items in batches.values() for row in items}
-    urls = {row['url']: row['item_id'] for row in rows.values()}
+    urls = {publication_url_key(urlsplit(row['url'])): row['item_id'] for row in rows.values()}
     for path in sorted(NEWSROOM.glob('????-??-??.json')):
         if path.stem > as_of.isoformat():
             continue
@@ -130,9 +134,10 @@ def newsroom_rows(batches, as_of):
                 if (row['url'], row['published_at']) != (rows[item_id]['url'], rows[item_id]['published_at']):
                     raise ValueError(f'同一事件的原文记录不一致: {item_id}')
                 continue
-            if row['url'] in urls:
+            key = publication_url_key(urlsplit(row['url']))
+            if key in urls:
                 raise ValueError(f'同一原文被重复收录: {item_id}')
-            urls[row['url']] = item_id
+            urls[key] = item_id
             rows[item_id] = row
     return list(rows.values())
 
