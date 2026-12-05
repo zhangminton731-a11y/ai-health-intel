@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T18:04:42+08:00",
+  "updated_at": "2026-12-05T18:05:44+08:00",
   "revisions": [],
   "events": [
     {
@@ -498,6 +498,63 @@
           ],
           "reason": "医院付费采购明确到人群和接口，后续可观察项目是否写入正式合同并完成验收。",
           "support": "自合同签订之日起2个月内完成系统建设、接口联调"
+        }
+      ]
+    },
+    {
+      "id": "legion-health-series-a-2026-12-01",
+      "lane": "consumer",
+      "kind": "industry",
+      "stage": "closed",
+      "topic": "business",
+      "region": "美国",
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "source": "Legion Health",
+      "source_tier": "T2",
+      "source_type": "企业披露",
+      "title": "线上精神科平台 Legion Health 获 1,700 万美元 A 轮融资",
+      "original_title": "Legion Health raises $17M Series A to make high-quality psychiatric care more accessible",
+      "summary": "Legion Health 12 月 1 日披露完成 1,700 万美元 A 轮融资，Nava Ventures 领投，Y Combinator 和 Alumni Ventures 等参投。",
+      "why": "这笔钱投向线上精神科服务和自研交付平台。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
+      "source_excerpt": "a $17 million Series A led by Nava Ventures",
+      "url": "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
+      "evidence": [
+        "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
+        "https://x.com/ArthurMacwaters/status/2127892630881304817",
+        "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 8,
+            "novelty": 9,
+            "evidence": 9,
+            "relevance": 9,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "这笔钱投向线上精神科服务和自研交付平台。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
+          "support": "a $17 million Series A led by Nava Ventures"
+        },
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 8,
+            "novelty": 8,
+            "evidence": 9,
+            "relevance": 9,
+            "usefulness": 8
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "融资改变线上精神科平台的扩张能力，监管原文给出续配试点的具体可用边界。",
+          "support": "a $17 million Series A led by Nava Ventures"
         }
       ]
     }

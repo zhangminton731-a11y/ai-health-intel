@@ -102,5 +102,13 @@
     "publisher": "苏州市政府采购网",
     "scope": "政府采购招标、结果及合同公告，以栏目对应原文为准",
     "verified": "2026-12-05"
+  },
+  "legionhealth.com": {
+    "paths": [
+      "/blog/"
+    ],
+    "publisher": "Legion Health",
+    "scope": "公司新闻原发；创始人X与犹他监管按披露对象分别核验",
+    "verified": "2026-12-05"
   }
 }
