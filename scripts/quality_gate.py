@@ -5,7 +5,6 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timezone, timedelta
-from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -140,12 +139,12 @@ def validate(output: Path, now: datetime | None = None) -> list[str]:
                     problems.append('产业事件、阶段或摘要与核验稿不一致')
             if payload.get('newsroom') and any(iid not in edition['item_ids'] for date_group in editions for iid in date_group['item_ids']):
                 problems.append('栏目补录动态进入日报日期目录')
-            for day, (_, rows) in industry.items():
+            page = (output / 'site/index.html').read_text(encoding='utf-8')
+            stylesheet = re.search(r'href="(assets/site\.[a-f0-9]+\.css)"', page)
+            for day, (report_edition, rows) in industry.items():
                 report = (output / 'site/reports' / day / 'index.html').read_text(encoding='utf-8')
-                if (f'奇点日报 · {day}' not in report or
-                        any(escape(row['url']) not in report or escape(row['reader_event']['summary']) not in report or
-                            escape(row['reader_event']['why']) not in report for row in rows)):
-                    problems.append('日报正文与核验稿不一致')
+                if not stylesheet or report != industry_edition.report_html(report_edition, rows, stylesheet[1]):
+                    problems.append(f'日报正文与核验稿不一致: {day}')
         else:
             if 'dailyIssues' in payload and payload.get('dailyIds') != (editions[0]['item_ids'] if editions else []):problems.append('最新日报与目录不一致')
             if feeds['briefing'].get('edition_date') != (editions[0]['date'] if editions else None):problems.append('日报日期与接口不一致')

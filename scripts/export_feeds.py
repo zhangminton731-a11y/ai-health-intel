@@ -25,9 +25,13 @@ def export_feeds(site: Path, payload: dict, health: dict, briefing: str, skill: 
         **({'reader_event': i['readerEvent']} if 'readerEvent' in i else {}),
     } for i in payload['items'] if i['freshness'] == 'fresh' and i['tier'] != 'archive']
     common = {'schema_version': '1.0', 'generated_at': payload['generatedAt'], 'as_of': payload['asOf']}
+    issue = payload.get('publicationIssue') or {}
+    newsroom_health = ({'date': issue['date'], 'status': issue['review_status'],
+                        'published_count': len(issue['item_ids']), 'last_published_date': issue.get('last_published_date')}
+                       if 'review_status' in issue else {})
     for name, data in {
         'items': {**common, 'count': len(items), 'items': items},
-        'health': {**common, 'daily_status': health.get('daily_status', 'unknown'), 'sources': health.get('sources', []), 'coverage':payload.get('coverage', {}), 'editorial': health.get('extensions', {}).get('llm_triage', {})},
+        'health': {**common, 'daily_status': health.get('daily_status', 'unknown'), 'sources': health.get('sources', []), 'coverage':payload.get('coverage', {}), 'newsroom': newsroom_health, 'editorial': health.get('extensions', {}).get('llm_triage', {})},
         'briefing': {**common, 'item_ids': payload.get('dailyIds', payload['top']), 'editions': payload.get('dailyIssues', []), 'edition_date': (payload.get('dailyIssues') or [{}])[0].get('date'), 'text': briefing, 'publication': payload.get('publicationIssue'),
                      **({'published_editions': payload['publishedIssues'], 'edition_date': payload['asOf']} if 'publishedIssues' in payload else {})},
     }.items():

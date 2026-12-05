@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T17:49:16+08:00",
+  "revisions": [],
+  "events": [
+    {
+      "id": "oura-counsel-hsr-2026-12-03",
+      "lane": "consumer",
+      "kind": "industry",
+      "stage": "waiting_period_ended",
+      "topic": "services",
+      "region": "美国",
+      "event_date": "2026-12-03",
+      "published_at": "2026-12-03",
+      "source": "美国 FTC",
+      "source_tier": "T1",
+      "source_type": "官方机构",
+      "title": "Oura 收购 Counsel Health 的美国反垄断等待期提前结束",
+      "original_title": "Early Termination Notice: 20270292",
+      "summary": "美国 FTC 记录显示，Oura 收购 Counsel Health 的 HSR 等待期于 12 月 3 日提前终止。双方尚未公开宣布交割。",
+      "why": "Oura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。",
+      "source_excerpt": "Early Termination Granted",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270292",
+      "evidence": [
+        "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270292",
+        "https://ouraring.com/blog/oura-to-acquire-counsel-health/"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 9,
+            "novelty": 9,
+            "evidence": 10,
+            "relevance": 10,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "Oura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。",
+          "support": "Early Termination Granted"
+        },
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 9,
+            "novelty": 9,
+            "evidence": 10,
+            "relevance": 9,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "等待期明确缩短了并购流程，下一步核对交割和医生服务的开放安排。",
+          "support": "Early Termination Granted"
+        }
+      ]
+    },
+    {
+      "id": "fabric-plushcare-2026-12-04",
+      "lane": "consumer",
+      "kind": "industry",
+      "stage": "closed",
+      "topic": "services",
+      "region": "美国",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-04",
+      "source": "Fabric",
+      "source_tier": "T2",
+      "source_type": "企业披露",
+      "title": "Fabric 收购 PlushCare，将远程家庭医生服务纳入医疗平台",
+      "original_title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
+      "summary": "Fabric 12 月 4 日称已收购美国远程初级保健机构 PlushCare，交易价格未披露。",
+      "why": "Fabric 表示 PlushCare 将保留品牌并继续由医生提供服务，平台同时获得 240 多名临床人员所在的团队。",
+      "source_excerpt": "it has acquired PlushCare, the national virtual primary care practice",
+      "url": "https://www.fabrichealth.com/press/fabric-acquires-plushcare",
+      "evidence": [
+        "https://www.fabrichealth.com/press/fabric-acquires-plushcare"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 9,
+            "novelty": 9,
+            "evidence": 9,
+            "relevance": 9,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "Fabric 原有面向雇主、健康计划和医疗系统的服务，现在可以整合 PlushCare 的医生网络及线上初级保健能力。",
+          "support": "it has acquired PlushCare, the national virtual primary care practice"
+        },
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 9,
+            "novelty": 9,
+            "evidence": 9,
+            "relevance": 10,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "医疗平台并入可直接提供护理的医生团队，保留患者熟悉的品牌。",
+          "support": "it has acquired PlushCare, the national virtual primary care practice"
+        }
+      ]
+    },
+    {
+      "id": "omdia-wearables-q3-2026",
+      "lane": "consumer",
+      "kind": "industry",
+      "stage": "market_update",
+      "topic": "wearables",
+      "region": "全球",
+      "event_date": "2026-12-03",
+      "published_at": "2026-12-03",
+      "source": "Omdia",
+      "source_tier": "T2",
+      "source_type": "原始市场数据",
+      "title": "无屏款占基础手环出货两成，Fitbit Air 单季估计出货 110 万台",
+      "original_title": "Omdia: Global wearable band shipments rebound in 3Q26 as ASPs hit record highs",
+      "summary": "Omdia 估计 2026 年三季度全球腕戴设备出货 5,620 万台，同比增长 2.9%。无屏型号首次占基础手环出货的 20%，Fitbit Air 约出货 110 万台。",
+      "why": "Omdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。",
+      "source_excerpt": "screenless bands accounted for 20% of basic band shipments for the first time",
+      "url": "https://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs",
+      "evidence": [
+        "https://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 8,
+            "novelty": 9,
+            "evidence": 9,
+            "relevance": 9,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "Omdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。",
+          "support": "screenless bands accounted for 20% of basic band shipments for the first time"
+        },
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 8,
+            "novelty": 8,
+            "evidence": 9,
+            "relevance": 9,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "无屏类型及均价同时变化，能帮助厂商判断下一代手环的价格带。",
+          "support": "screenless bands accounted for 20% of basic band shipments for the first time"
+        }
+      ]
+    },
+    {
+      "id": "genentech-fda-gazyva-sle-2026-12-04",
+      "lane": "medical",
+      "kind": "product",
+      "stage": "fda_approved",
+      "topic": "approval",
+      "region": "美国",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-04",
+      "source": "基因泰克",
+      "source_tier": "T2",
+      "source_type": "企业披露",
+      "title": "罗氏称 Gazyva 在美国获批用于成人中重度系统性红斑狼疮",
+      "original_title": "FDA Approves Genentech’s Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus",
+      "summary": "罗氏旗下基因泰克 12 月 4 日公布，美国 FDA 已批准 Gazyva 用于正在接受标准治疗的成人中重度系统性红斑狼疮患者。",
+      "why": "此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。",
+      "source_excerpt": "for the treatment of moderate-to-severe systemic lupus erythematosus",
+      "url": "https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
+      "evidence": [
+        "https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste",
+        "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+        "https://www.gene.com/download/pdf/gazyva_prescribing.pdf"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "product",
+          "axes": {
+            "significance": 9,
+            "novelty": 9,
+            "evidence": 8,
+            "relevance": 9,
+            "usefulness": 9
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。",
+          "support": "for the treatment of moderate-to-severe systemic lupus erythematosus"
+        },
+        {
+          "kind": "product",
+          "axes": {
+            "significance": 8,
+            "novelty": 9,
+            "evidence": 9,
+            "relevance": 9,
+            "usefulness": 8
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "新适应症扩大美国市场的适用人群，值得追踪支付和准入安排。",
+          "support": "for the treatment of moderate-to-severe systemic lupus erythematosus"
+        }
+      ]
+    },
+    {
+      "id": "charles-river-frontage-credit-2026-12-04",
+      "lane": "medical",
+      "kind": "industry",
+      "stage": "signed",
+      "topic": "business",
+      "region": "美国／中国香港",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-04",
+      "source": "Charles River／SEC 8-K",
+      "source_tier": "T1",
+      "source_type": "企业披露",
+      "title": "Charles River 为方达资产交易修订授信，额外 5 亿美元有交割条件",
+      "original_title": "Charles River Laboratories International, Inc. Form 8-K",
+      "summary": "Charles River 12 月 4 日签署信贷修订协议，拟购方达控股的生物分析及 DMPK 业务按期交割后，循环信贷额度才会从 20 亿升至 25 亿美元。",
+      "why": "这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。",
+      "source_excerpt": "increases the revolving commitments thereunder by $500.00 million",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm",
+      "evidence": [
+        "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm"
+      ],
+      "verification": "passed",
+      "reviews": [
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 8,
+            "novelty": 8,
+            "evidence": 10,
+            "relevance": 9,
+            "usefulness": 8
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。",
+          "support": "increases the revolving commitments thereunder by $500.00 million"
+        },
+        {
+          "kind": "industry",
+          "axes": {
+            "significance": 8,
+            "novelty": 8,
+            "evidence": 10,
+            "relevance": 9,
+            "usefulness": 8
+          },
+          "audiences": [
+            "industry"
+          ],
+          "reason": "公开授信把拟收购与实际融资承诺分开，交割条件仍值得追踪。",
+          "support": "increases the revolving commitments thereunder by $500.00 million"
+        }
+      ]
+    }
+  ]
+}

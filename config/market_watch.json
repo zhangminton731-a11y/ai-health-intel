@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "signals": [
+    {
+      "label": "出货",
+      "date": "2026-12-03",
+      "title": "无屏型号占基础手环两成出货",
+      "detail": "Omdia 的三季度出货估算覆盖基础手环。智能手表、戒指和零售销量各有不同口径。",
+      "source": "Omdia",
+      "url": "https://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs"
+    },
+    {
+      "label": "使用",
+      "date": "2026-12-01",
+      "title": "Amazfit 与 COROS 在 Strava 平台增长最快",
+      "detail": "范围限于 Strava 公布的平台手表品牌数据。全球份额和具体增幅仍缺数据。",
+      "source": "Strava",
+      "url": "https://press.strava.com/en-gb/articles/fads-out-future-proofing-in-stravas-13th-year-in-sport-trend-report-reveals-strength-training-is-booming-as-gen-z-focuses-on-long-term-health"
+    },
+    {
+      "label": "交易",
+      "date": "2026-12-02",
+      "title": "Dexcom 董事按预设计划卖出 1,100 股",
+      "detail": "12 月 1 日执行，12 月 2 日申报。交易依据 8 月 24 日预先订立的计划，管理层近期判断仍缺直接证据。",
+      "source": "SEC Form 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000215/xslF345X06/wk-form4_1796249298.xml",
+      "support": "https://www.sec.gov/Archives/edgar/data/1093557/000195917326008450/xsl144X01/primary_doc.xml"
+    }
+  ]
+}

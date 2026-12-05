@@ -9,12 +9,28 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / 'scripts'), str(ROOT / 'engine/src')]
-from industry_edition import active_news, newsroom_rows, overlay, public_issue, records, STAGES
+from industry_edition import active_news, load, newsroom_rows, overlay, public_issue, records, STAGES
 
 
 class IndustryEditionTests(unittest.TestCase):
     def setUp(self):
         self.edition = json.loads((ROOT / 'config/editions/2026-11-25.json').read_text(encoding='utf-8'))
+
+    def test_source_admission_rejects_forged_primary_source(self):
+        batch = json.loads((ROOT / 'config/editions/2026-12-05.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(records(batch)), 5)
+        event = batch['events'][0]
+        event['url'] = 'https://example.invalid/unreachable'
+        event['evidence'] = [event['url']]
+        with self.assertRaisesRegex(ValueError, '信源审定'):
+            records(batch)
+
+    def test_missing_editorial_batch_differs_from_verified_empty(self):
+        actual = load(date(2026, 12, 6), '2026-12-05T23:17:00Z')
+        pending = public_issue(*actual['2026-12-06'])
+        self.assertEqual(pending['review_status'], 'awaiting_review')
+        self.assertEqual(pending['last_published_date'], '2026-12-05')
+        self.assertEqual(public_issue(dict(self.edition, events=[]), [])['review_status'], 'verified_empty')
 
     def test_unverified_or_academic_item_cannot_enter_any_current_projection(self):
         baseline = [{'item_id': 'paper', 'reading_tier': 'must_read', 'freshness_gate': 'fresh'}]

@@ -1,0 +1,98 @@
+{
+  "www.sec.gov": {
+    "paths": [
+      "/Archives/edgar/data/"
+    ],
+    "publisher": "美国 SEC EDGAR",
+    "verified": "2026-12-05",
+    "scope": "上市公司交易披露与附件"
+  },
+  "www.ftc.gov": {
+    "paths": [
+      "/legal-library/browse/early-termination-notices/"
+    ],
+    "publisher": "美国联邦贸易委员会",
+    "verified": "2026-12-05",
+    "scope": "HSR 等待期公告，人工回读"
+  },
+  "www.fabrichealth.com": {
+    "paths": [
+      "/press/"
+    ],
+    "publisher": "Fabric",
+    "verified": "2026-12-05",
+    "scope": "公司新闻稿，人工回读与两次试抓"
+  },
+  "omdia.tech.informa.com": {
+    "paths": [
+      "/pr/"
+    ],
+    "publisher": "Omdia",
+    "verified": "2026-12-05",
+    "scope": "原始行业统计及估算"
+  },
+  "www.genesis.ml": {
+    "paths": [
+      "/news/"
+    ],
+    "publisher": "Genesis Molecular AI",
+    "verified": "2026-12-05",
+    "scope": "公司原始交易和合作披露"
+  },
+  "www.gene.com": {
+    "paths": [
+      "/media/press-releases/"
+    ],
+    "publisher": "Genentech",
+    "verified": "2026-12-05",
+    "scope": "公司药品准入披露与已完成事项"
+  },
+  "www.huameihaolian.com": {
+    "paths": [
+      "/h-nd-"
+    ],
+    "publisher": "华美浩联",
+    "verified": "2026-12-05",
+    "scope": "公司融资披露，人工回读"
+  },
+  "www.biointellisense.com": {
+    "paths": [
+      "/biointellisense-"
+    ],
+    "publisher": "BioIntelliSense",
+    "verified": "2026-12-05",
+    "scope": "公司产品上市安排与监管公告，另核 FDA"
+  },
+  "static.cninfo.com.cn": {
+    "paths": [
+      "/finalpage/"
+    ],
+    "publisher": "巨潮资讯",
+    "verified": "2026-12-05",
+    "scope": "交易所公司公告原件"
+  },
+  "www.fda.gov": {
+    "paths": [
+      "/drugs/"
+    ],
+    "publisher": "美国 FDA",
+    "verified": "2026-12-05",
+    "scope": "药品批准和标签更新"
+  },
+  "www.globenewswire.com": {
+    "paths": [
+      "/news-release/2026/12/04/3415888/"
+    ],
+    "publisher": "Bay Alarm Medical 发行稿",
+    "scope": "发行商具名稿，当事方购物页交叉核对，仅此稿",
+    "verified": "2026-12-05"
+  },
+  "press.strava.com": {
+    "paths": [
+      "/en-gb/articles/"
+    ],
+    "publisher": "Strava",
+    "scope": "原始新闻稿与平台统计",
+    "verified": "2026-12-05"
+  }
+}

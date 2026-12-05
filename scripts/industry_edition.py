@@ -10,6 +10,8 @@ from sih_ref.editorial import combine, material, project, validate_review
 
 DIRECTORY = Path(__file__).resolve().parents[1] / 'config/editions'
 NEWSROOM = DIRECTORY.parent / 'newsroom'
+SOURCE_REGISTRY = DIRECTORY.parent / 'newsroom_sources.json'
+REVIEWED_SOURCES_FROM = date(2026, 12, 5)
 NEWS_DAYS = 10
 START = date(2026, 11, 25)
 CST = timezone(timedelta(hours=8))
@@ -20,17 +22,19 @@ TOPICS = {
     'medical': {'business': '融资与交易', 'policy': '政策与支付', 'approval': '获批与上市',
                 'research': '研发商业化', 'adoption': '机构采用', 'opinion': '行业观点'},
 }
-SOURCE_TYPES = {'官方机构', '企业披露', '原始访谈'}
+SOURCE_TYPES = {'官方机构', '企业披露', '原始访谈', '原始市场数据'}
 STAGES = {
     'product': {'concept': '概念展示', 'announced': '正式发布', 'presale': '预售',
                 'on_sale': '实售', 'available': '已开放', 'paid_pilot': '付费试点',
-                'cleared': '获准上市', 'fda_approved': 'FDA 已批准', 'roadmap': '上市安排'},
+                'cleared': '获准上市', 'fda_approved': 'FDA 已批准',
+                'fda_accelerated': 'FDA 加速批准', 'roadmap': '上市安排'},
     'policy': {'consultation': '征求意见', 'filing': '信息申报', 'list_announced': '公布名单',
                'announced': '政策公布', 'notices_issued': '各省发文', 'pilot': '试点启动',
                'award': '中标公告', 'scheduled': '实施日期已公布',
                'effective': '正式实施', 'expanded': '推广'},
     'industry': {'signed': '已签约', 'closed': '已完成', 'announced': '已宣布',
-                 'launched': '合作已启动'},
+                 'launched': '合作已启动', 'waiting_period_ended': '监管等待期结束',
+                 'market_update': '市场数据'},
     'opinion': {'published': '行业观点'},
 }
 
@@ -48,6 +52,8 @@ def records(edition, *, max_items=5, max_age=2):
             any(not day <= revision_day <= update_day for revision_day in revision_days) or
             revision_days != sorted(revision_days) or any(not revision['note'].strip() for revision in revisions)):
         raise ValueError('日报更新时间与修订记录不一致')
+    source_registry = (json.loads(SOURCE_REGISTRY.read_text(encoding='utf-8'))
+                       if day >= REVIEWED_SOURCES_FROM and edition['events'] else {})
     rows = []
     for event in edition['events']:
         kind, stage = event['kind'], event['stage']
@@ -60,6 +66,13 @@ def records(edition, *, max_items=5, max_age=2):
                 not event['evidence'] or event['url'] not in event['evidence'] or
                 any(urlsplit(url).scheme != 'https' or not urlsplit(url).hostname for url in event['evidence'])):
             raise ValueError(f'事件证据、日期或阶段不合格: {event["id"]}')
+        if day >= REVIEWED_SOURCES_FROM:
+            primary_url = urlsplit(event['url'])
+            source = source_registry.get(primary_url.hostname, {})
+            if (primary_url.username or primary_url.password or primary_url.port is not None
+                    or not any(primary_url.path.startswith(prefix) for prefix in source.get('paths', []))
+                    or not source.get('verified')):
+                raise ValueError(f'原文尚未经信源审定: {event["id"]}')
         row = dict(item_id='event:'+event['id'], title=event['original_title'], summary=event['source_excerpt'],
                    url=event['url'], published_at=event['published_at'], source_id=event['source'],
                    event_type=event['stage'], provenance={'evidence_urls': event['evidence']}, reader_event=event)
@@ -95,7 +108,9 @@ def load(as_of, generated_at):
         batches[path.stem] = (edition, rows)
     day = as_of.isoformat()
     if day not in batches:
-        batches[day] = ({'date': day, 'updated_at': generated_at, 'events': []}, [])
+        last_published = max((key for key, (_, rows) in batches.items() if rows), default=None)
+        batches[day] = ({'date': day, 'updated_at': generated_at, 'events': [],
+                         'review_status': 'awaiting_review', 'last_published_date': last_published}, [])
     return batches
 
 
@@ -126,6 +141,18 @@ def active_news(rows, as_of):
     return [row for row in rows if 0 <= (as_of-date.fromisoformat(row['published_at'])).days <= NEWS_DAYS]
 
 
+def edition_status(edition, rows):
+    if rows:
+        return 'published'
+    return edition.get('review_status', 'verified_empty')
+
+
+def empty_message(edition, rows):
+    if edition_status(edition, rows) == 'awaiting_review':
+        return '本期稿件待核验，核验完成后更新。'
+    return '本期暂无通过核验和评分的产业事件。'
+
+
 def public_issue(edition, rows):
     lines = [f'奇点日报 · {edition["date"]}', '']
     for n, row in enumerate(rows):
@@ -134,8 +161,12 @@ def public_issue(edition, rows):
         lines += [prefix+LANES[event['lane']]+' · '+STAGES[event['kind']][event['stage']], event['title'],
                   event['summary'], event['why'], f'{event["source"]} · {row["published_at"]}', row['url'], '']
     if not rows:
-        lines.append('本期暂无通过核验和评分的产业事件。')
+        lines.append(empty_message(edition, rows))
+        if edition.get('last_published_date'):
+            lines.append(f'最近一期有稿日报：{edition["last_published_date"]}')
     return {'date': edition['date'], 'date_basis': 'publication', 'kind': 'industry_edition',
+            'review_status': edition_status(edition, rows),
+            'last_published_date': edition.get('last_published_date'),
             'updated_at': edition['updated_at'], 'item_ids': [row['item_id'] for row in rows],
             'headline_id': rows[0]['item_id'] if rows else None, 'minutes': 2 if len(rows) > 2 else 1,
             'revisions': edition.get('revisions', []),
@@ -149,7 +180,7 @@ def overlay(items, rows):
             for item in items if item['item_id'] not in ids] + rows
 
 
-def write_report(site, edition, rows, stylesheet):
+def report_html(edition, rows, stylesheet):
     def story(row, lead=False):
         event = row['reader_event']
         label = STAGES[event['kind']][event['stage']]
@@ -164,7 +195,10 @@ def write_report(site, edition, rows, stylesheet):
 
     day = edition['date']
     updated = datetime.fromisoformat(edition['updated_at']).astimezone(CST).strftime('%Y-%m-%d %H:%M:%S')
-    body = '<p>本期暂无通过核验和评分的产业事件。</p>'
+    body = f'<p>{escape(empty_message(edition, rows))}</p>'
+    previous = edition.get('last_published_date')
+    if previous:
+        body += f'<p><a href="../{previous}/">读 {previous} 日报 →</a></p>'
     if rows:
         body = story(rows[0], lead=True) + '<div class="edition-lanes">'
         for lane, label in LANES.items():
@@ -172,9 +206,7 @@ def write_report(site, edition, rows, stylesheet):
             body += f'<section><h2>{label}</h2>{stories or "<p>暂无其他达标事件</p>"}</section>'
         body += '</div>'
     revisions = ''.join(f'<li>{escape(row["date"])} · {escape(row["note"])}</li>' for row in edition.get('revisions', []))
-    path = site / 'reports' / day / 'index.html'
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
+    return (
         '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f'<title>奇点日报 · {day}</title><link rel="stylesheet" href="../../{stylesheet}"></head>'
@@ -182,4 +214,10 @@ def write_report(site, edition, rows, stylesheet):
         f'<p>更新于 {updated}（北京时间）</p>'
         f'<a class="text-link" href="../../#daily?date={day}">切换日期、复制与分享 →</a></header>{body}'
         + ('<h2>修订记录</h2><ul>'+revisions+'</ul>' if revisions else '') +
-        '</main></body></html>\n', encoding='utf-8')
+        '</main></body></html>\n')
+
+
+def write_report(site, edition, rows, stylesheet):
+    path = site / 'reports' / edition['date'] / 'index.html'
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(report_html(edition, rows, stylesheet), encoding='utf-8')
