@@ -2,14 +2,14 @@
   "checks": [
     {
       "attempt": 1,
-      "bytes_read": 470724,
+      "bytes_read": 0,
       "content_type": "text/xml",
-      "elapsed_ms": 251,
+      "elapsed_ms": 227,
       "error_code": null,
       "final_url": "https://news.samsung.com/global/feed",
-      "http_status": 200,
+      "http_status": 304,
       "kind": "rss_fetch",
-      "response_kind": "feed"
+      "response_kind": "not_modified"
     },
     {
       "count": 35,
@@ -17,13 +17,13 @@
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 253,
+  "elapsed_ms": 236,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-05T10:07:37+00:00",
+  "generated_at": "2026-12-05T13:20:53+00:00",
   "item_count": 35,
-  "last_checked_at": "2026-12-05T10:07:37+00:00",
-  "last_success_at": "2026-12-05T10:07:37+00:00",
+  "last_checked_at": "2026-12-05T13:20:53+00:00",
+  "last_success_at": "2026-12-05T13:20:53+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",

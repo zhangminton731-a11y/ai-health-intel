@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T10:07:37+00:00",
+  "generated_at": "2026-12-05T13:20:53+00:00",
   "as_of": "2026-12-05",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -292,7 +292,9 @@
         "observed_in_sources": [
           "lancet_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43132082",
         "upstream_id": "43132082"
@@ -1441,7 +1443,9 @@
         "observed_in_sources": [
           "lancet_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112883",
         "upstream_id": "43112883"
@@ -1572,7 +1576,9 @@
         "observed_in_sources": [
           "lancet_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112882",
         "upstream_id": "43112882"
@@ -1700,7 +1706,9 @@
         "observed_in_sources": [
           "lancet_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112877",
         "upstream_id": "43112877"
@@ -2467,7 +2475,9 @@
         "observed_in_sources": [
           "lancet_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43098155",
         "upstream_id": "43098155"

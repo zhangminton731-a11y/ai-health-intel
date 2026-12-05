@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-05
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 503
+> Daily status: **complete_with_warning** · sources 27/28 · items 484
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -148,13 +148,13 @@ Background: Inappropriate antibiotic use is a primary driver of antimicrobial re
 
 No items.
 
-## Archive · 486
+## Archive · 467
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
 - Source: `biointellisense_news` · published `2022-05-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/`
 
 <p>Houston-based Houston Methodist and BioIntelliSense, a continuous health monitoring and clinical intelligence company, today announced a new collaboration to advance cutting-edge remote monitoring and analytics technologies across the healthcare continuum,...</p> <p>The post <a href="https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/">Houston Methodist and BioIntelliSense Announce Strategic Collaboration</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -162,7 +162,7 @@ No items.
 
 - Source: `biointellisense_news` · published `2022-10-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-acquires-alertwatch-clinical-intelligence-engine/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-acquires-alertwatch-clinical-intelligence-engine/`
 
 <p>BioIntelliSense, a continuous health monitoring and clinical intelligence company, today announced its acquisition of AlertWatch®, an FDA-cleared, clinically proven patient monitoring solution. AlertWatch uniquely provides robust integration, data analysis and...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-acquires-alertwatch-clinical-intelligence-engine/">BioIntelliSense Acquires Alertwatch Clinical Intelligence Engine</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -170,7 +170,7 @@ No items.
 
 - Source: `biointellisense_news` · published `2022-11-29` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/ardent-health-services-and-biointellisense-launchcontinuous-inpatient-monitoring-initiative/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/ardent-health-services-and-biointellisense-launchcontinuous-inpatient-monitoring-initiative/`
 
 <p>Ardent Health Services and BioIntelliSense, today announced the launch of a new continuous patient monitoring initiative to empower clinicians with greater data-driven insights for patient care and to optimize clinical...</p> <p>The post <a href="https://www.biointellisense.com/ardent-health-services-and-biointellisense-launchcontinuous-inpatient-monitoring-initiative/">Ardent Health Services and BioIntelliSense Launch Continuous Inpatient Monitoring Initiative</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -178,7 +178,7 @@ No items.
 
 - Source: `biointellisense_news` · published `2024-04-24` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-announces-completion-of-houston-methodist-inpatient-expansion-of-the-biobutton/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-announces-completion-of-houston-methodist-inpatient-expansion-of-the-biobutton/`
 
 <p>The BioIntelliSense FDA-cleared BioButton® multiparameter wearable is now monitoring tens of thousands of patients across more than 2,600 non-ICU beds across Houston Methodist as part of the leading healthcare system’s...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-completion-of-houston-methodist-inpatient-expansion-of-the-biobutton/">BioIntelliSense Announces Completion of Houston Methodist Inpatient Expansion of the BioButton</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -186,7 +186,7 @@ No items.
 
 - Source: `biointellisense_news` · published `2024-10-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-announces-fda-clearance-of-the-biobutton-multi-patientwearable-and-biodashboard-system-for-continuous-patient-monitoring/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-announces-fda-clearance-of-the-biobutton-multi-patientwearable-and-biodashboard-system-for-continuous-patient-monitoring/`
 
 <p>BioIntelliSense, a continuous health monitoring and clinical intelligence company, announces FDA clearance of the rechargeable BioButton® Multi-Patient wearable and BioDashboard™ system to cost-effectively grow and scale hospital virtual care programs....</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-fda-clearance-of-the-biobutton-multi-patientwearable-and-biodashboard-system-for-continuous-patient-monitoring/">BioIntelliSense Announces FDA Clearance of the BioButton® Multi-Patient Wearable and BioDashboard™</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -194,7 +194,7 @@ No items.
 
 - Source: `biointellisense_news` · published `2025-02-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-partners-with-hicuity-health/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-partners-with-hicuity-health/`
 
 <p>The new partnership integrates the BioIntelliSense medical-grade BioButton® wearable and BioDashboard™ clinical intelligence solution with Hicuity Health’s robust patient monitoring services to scale virtual care programs from in-hospital to home....</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-partners-with-hicuity-health/">BioIntelliSense Partners with Hicuity Health</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -202,7 +202,7 @@ No items.
 
 - Source: `biointellisense_news` · published `2025-11-26` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/`
 
 <p>The large-scale study of nearly 12,000 hospitalized patients highlights continuous multiparameter vital sign monitoring resulted in significant positive impact on patient outcomes BioIntelliSense, a continuous health monitoring and clinical intelligence...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/">BioIntelliSense Announces Observational Study in Journal of Clinical Medicine</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -282,7 +282,7 @@ Professor James Collins discusses how collaboration has been central to his rese
 
 - Source: `biointellisense_news` · published `2026-02-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/houston-methodist-icu-transfer-study/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/houston-methodist-icu-transfer-study/`
 
 <p>New research from Houston Methodist published in the Journal of Clinical Medicine reveals the life-saving potential of continuous patient monitoring at scale. Houston Methodist studied 1,120 high-risk patients undergoing transfer...</p> <p>The post <a href="https://www.biointellisense.com/houston-methodist-icu-transfer-study/">Earlier Detection, Better Outcomes: Houston Methodist ICU Transfer Results with BioButton</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -314,7 +314,7 @@ Driven by overuse and misuse of antibiotics, drug-resistant infections are on th
 
 - Source: `biointellisense_news` · published `2026-02-13` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.biointellisense.com/solving-for-telemetry-overuse-in-patient-monitoring-with-biointellisense/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/solving-for-telemetry-overuse-in-patient-monitoring-with-biointellisense/`
 
 <p>Current challenges in patient monitoring Telemetry has become a standard tool in hospitals for monitoring patients who require continuous ECG monitoring, but evidence shows it’s widely overused. Up to 43%...</p> <p>The post <a href="https://www.biointellisense.com/solving-for-telemetry-overuse-in-patient-monitoring-with-biointellisense/">Solving for Telemetry Overuse in Patient Monitoring with BioIntelliSense</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -442,7 +442,7 @@ Researchers can now use custom-built microscopy and nanotechnology to tag and fo
 
 - Source: `fitbit_google_blog` · published `2026-06-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/`
+- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/May_AI_Recap_still.max-600x600.format-webp.webp">Here are Google’s latest AI updates from May 2026
 
@@ -466,7 +466,7 @@ Researchers developed an optical nanosensor to rapidly detect a key gut biomarke
 
 - Source: `fitbit_google_blog` · published `2026-06-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/buy-fitbit-air-pre-tax-health-savings/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/buy-fitbit-air-pre-tax-health-savings/`
 
 U.S. customers can use pre-tax HSA and FSA funds to buy the Google Fitbit Air to monitor daily health and wellness routines.
 
@@ -490,7 +490,7 @@ Cell biologist Whitney Henry and immunologist Harikesh Wong will receive four ye
 
 - Source: `fitbit_google_blog` · published `2026-07-10` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/bryson-dechambeau/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/bryson-dechambeau/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Bryson_DeChambeau_x_Google_Heal.max-600x600.format-webp.webp">Professional golfer Bryson DeChambeau partners with Google Health to track fitness metrics using Fitbit Air to bring data-driven athletic training to daily health routin…
 
@@ -514,7 +514,7 @@ The visionary PhysioNet platform launched 25 years ago, based on a system develo
 
 - Source: `fitbit_google_blog` · published `2026-08-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/`
+- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AIME_SIZZLE_THUMBNAIL.Aug10.max-600x600.format-webp.webp">Google introduces AMIE for real-time clinical video consultations in simulated settings.
 
@@ -522,7 +522,7 @@ The visionary PhysioNet platform launched 25 years ago, based on a system develo
 
 - Source: `fitbit_google_blog` · published `2026-08-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/abbott-google-health-partnership/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/abbott-google-health-partnership/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Health_Abbott_Flo_social.max-600x600.format-webp.webp">Google Health is teaming up with Abbott to give more holistic views of metabolic and women’s health.
 
@@ -530,7 +530,7 @@ The visionary PhysioNet platform launched 25 years ago, based on a system develo
 
 - Source: `fitbit_google_blog` · published `2026-08-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/pixel-watch-breathing-emergency-detection/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/pixel-watch-breathing-emergency-detection/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BED_social.max-600x600.format-webp.webp">Breathing emergency detection calls emergency services when you stop breathing so you can get potentially life-saving care.
 
@@ -538,7 +538,7 @@ The visionary PhysioNet platform launched 25 years ago, based on a system develo
 
 - Source: `fitbit_google_blog` · published `2026-08-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/pixel-watch-5/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/pixel-watch-5/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Active_Band_Olive_Flat_Lay_-_Ed.max-600x600.format-webp.webp">Google Pixel Watch 5 offers proactive alerts, low-latency Gemini AI features, and health tracking to keep you connected.
 
@@ -546,7 +546,7 @@ The visionary PhysioNet platform launched 25 years ago, based on a system develo
 
 - Source: `fitbit_google_blog` · published `2026-08-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/pixel-watch-health-guardian/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/pixel-watch-health-guardian/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HealthGuardian_social.max-600x600.format-webp.webp">A new level of proactive health and wellness is coming to your wrist.
 
@@ -562,7 +562,7 @@ A new study by MIT researchers shows that inhibiting caspase-1 can reduce the ri
 
 - Source: `fitbit_google_blog` · published `2026-08-27` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-special-edition-pokemon-sleep/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-special-edition-pokemon-sleep/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/pokemon_fitbit_herosocial.max-600x600.format-webp.webp">Level up your sleep routine with the Fitbit Air Special Edition Pokémon Sleep, which makes tracking your sleep more fun.
 
@@ -570,7 +570,7 @@ A new study by MIT researchers shows that inhibiting caspase-1 can reduce the ri
 
 - Source: `fitbit_google_blog` · published `2026-09-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health/`
+- Event: `seen` · identity: `url:https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/MR.BEAST_Resize_16x9.max-600x600.format-webp.webp">Google is kicking off a multi-year partnership with Jimmy Donaldson, better known as MrBeast, across Gemini and Google Health.
 
@@ -658,7 +658,7 @@ Patricia and James Poitras ’63 provide fellowships for graduate students and p
 
 - Source: `fitbit_google_blog` · published `2026-09-24` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/health-guardian-features-live/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/health-guardian-features-live/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleHealthUpdates_H22026_soci.max-600x600.format-webp.webp">Pixel Watch users can explore the new health and safety tools in the Google Health app.
 
@@ -698,7 +698,7 @@ In 1788, the Birmingham physician William Withering was consulted by an apotheca
 
 - Source: `fda_press` · published `2026-09-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees`
 
 The U.S. Food and Drug Administration today announced a broad, nationwide recruitment effort to expand the range of qualified voices and perspectives on its advisory committees— the independent bodies that inform some of the most consequential decisions in American public health. As part of an effort to broaden and strengthen participation on its advisory committees, the FDA is publishing two Federal Register notices: one seeking qualified scientific, technical, and professional voting members across all committees with current or anticipated vacancies, and a companion notice seeking consumer representatives to ensure the public’s voice is at the table. “FDA advisory committees bring together leading scientific minds to engage with the most difficult questions in public health. We are actively inviting people from across the country who are on the forefront of their fields — clinicians, researchers, and community voices who can bring the latest science, real-world experience, and fresh perspectives to the FDA’s deliberations,” said Acting FDA Commissioner of Food and Drugs, Kyle Diamantas, J.D. “These panels provide independent expertise and rigorous scrutiny as the FDA navigates complex and rapidly evolving areas of science. The Trump Administration is deeply committed to strengthening the partnership between the FDA and the nation’s brightest minds. Advisory committees are a cornerstone of the FDA’s science-based, transparent regulatory process. These committees and panels bring together scientific experts such as physicians, researchers, biostatisticians, along with patient advocates and consumer representatives to evaluate the evidence on drugs, vaccines, biologics, medical devices, and other FDA-regulated products — providing independent recommendations that help the FDA make well-informed decisions on behalf of the American public. The FDA is recruiting qualified candidates for vacancies spanning multiple scientific domains — from oncology and cardiovascular medicine to neurology, genetics, and medical devices. Interested candidates — whether applying as scientific experts or as consumer representatives — are encouraged to begin the process through the centralized FDA Advisory Committee Membership Nomination application portal. Nominees for scientific and technical voting member positions must demonstrate subject-matter expertise relevant to one or more FDA advisory committees, the ability to interpret complex scientific and technical information, an understanding of the public health significance of issues before the committee, and the capacity to provide objective, independent advice. Nominees for consumer representative positions should have demonstrated affiliation with or active participation in consumer or community-based organizations, and the ability to analyze technical data, discuss benefits and risks, and evaluate product safety and efficacy from a public perspective. The FDA will consider nominations for current and anticipated near-term vacancies and will accept nominations on a continuing basis. To receive first consideration for current and near-term vacancies, nominations for consumer representative positions should be submitted no later than November 15, 2026, and nominations for scientific, technical, professional, and other voting-member positions should be submitted no later than November 30, 2026. Nominations received after these dates will be considered as later vacancies arise. Self-nominations are accepted. Members are invited to serve for terms of up to four years. Media:FDA Request for Comment202-690-6343 Consumer:888-INFO-FDA ### The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, radiation-emitting electronic products, and for regulating tobacco products.
 
@@ -706,7 +706,7 @@ The U.S. Food and Drug Administration today announced a broad, nationwide recrui
 
 - Source: `fda_press` · published `2026-10-01` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children`
 
 The U.S. Food and Drug Administration today approved the Autus Size-Adjustable Valve, a surgically implanted pulmonary heart valve for pediatric patients with congenital pulmonary valve disease. This innovative device may reduce the need for repeat open-heart surgeries in children with heart defects, reflecting the Trump Administration’s commitment to bringing breakthrough medical technologies to market as quickly and safely as possible. The Autus Size-Adjustable Valve is the first heart valve designed to be expanded after surgery to keep pace with a child’s growth, and the first valve approved in the U.S. to use polymeric material rather than animal-derived tissue for its inner flaps (called leaflets). “For far too long, children with congenital heart defects who need pulmonary valve replacement have had very limited surgical options, and those options have historically required multiple open-heart surgeries as children grow,” said Acting FDA Commissioner Kyle Diamantas, J.D. “Today’s landmark approval is a historic turning point and reflects the Trump Administration and the FDA’s commitment to help bring innovative, life-changing devices to the patients who need them most.” Congenital heart defects are among the most common types of birth defects in the United States, affecting about 1 in every 100 births. Among these conditions are pulmonary valve abnormalities — including pulmonary valve stenosis, in which the valve is narrowed, and pulmonary valve atresia, in which the valve fails to form normally — both of which restrict blood flow from the heart to the lungs. According to the Centers for Disease Control and Prevention, pulmonary valve atresia and stenosis together affect around 4,200 babies in the United States each year. While treatment can improve blood flow and help repair these congenital defects, some children may be left with significant pulmonary regurgitation, or leakage of blood back through the pulmonary valve. Over time, this can weaken or enlarge the right ventricle and create a need for pulmonary valve replacement as the child grows. “For children born with congenital heart disease, valve replacement timing has always been a difficult decision — wait too long and you risk harm to the child, but intervene too early and they may need multiple open-heart surgeries as they grow,” said Michelle Tarver, M.D., Ph.D., director of the FDA’s Center for Devices and Radiological Health. “The Autus Size-Adjustable Valve gives doctors the option of far fewer trips to the operating room, which may result in better quality of life for these children and their families.” The Autus Size-Adjustable Valve can be initially implanted as small as approximately 13 millimeters in diameter — the right size for a toddler or preschool-aged child — and later widened using a small inflatable tube (balloon catheter) as the child grows, eventually reaching up to 22 millimeters, which is comparable to an adult-sized pulmonary valve. In addition, the Autus Size-Adjustable Valve uses polymeric material for its leaflets — the flaps inside the valve that open and close to control blood flow. Traditional valves use tissue derived from animals, which tends to harden and break down faster in children, often requiring earlier repeat surgery. One-year follow-up data suggest the Autus valve’s synthetic leaflets hold up well over time. This is the first time the FDA has approved a valve that uses polymeric leaflet material for any indication. The FDA’s approval is based on data from a clinical study, which enrolled 62 pediatric patients across 12 U.S. sites. At the six-month follow-up, the first 60 patients demonstrated acceptable hemodynamic performance, meaning blood flow through the right side of the heart was within acceptable limits, and there was no more than mild leakage back through the valve. All patients in the study had a successful procedure, with no deaths, blood clots requiring additional treatment, strokes or other clot-related complications. Three patients experienced a fracture in the valve frame and two patients had reduced movement of one of the valve leaflets (the flaps that open and close), but none of these events resulted in symptoms for the patients. Additionally, valve performance began deteriorating in two patients who started to outgrow it. Both patients had their valves successfully expanded without an invasive surgical procedure, but the experience is limited. Longer-term studies are being conducted to better understand these risks, and to collect more data to show that expansion can maintain a functional valve that may lead to fewer surgical procedures for patients. The Autus Size-Adjustable Valve is the first pediatric approval to come out of the FDA’s Total Product Life Cycle Advisory Program (TAP), a voluntary program for device developers intended to spur more rapid development of high-quality, safe, effective and innovative medical devices for all patients. The FDA previously granted the Autus Size-Adjustable Valve Breakthrough Device designation, which is meant to expedite the development and review of devices that provide for more effective treatment or diagnosis of life-threatening or irreversibly debilitating diseases or conditions. The Autus Size-Adjustable Valve was approved through the premarket approval pathway, the FDA’s most stringent type of medical device marketing application. The pathway is used for certain Class III devices, which generally pose the greatest risk. Before approving a device, the FDA reviews scientific evidence, including nonclinical and clinical data, to determine whether there is reasonable assurance that the device is safe and effective for its intended use and whether the benefits outweigh the known risks. Edwards Lifesciences received approval for the Autus Size-Adjustable Valve, developed by Autus Valve Technologies Inc. Media:FDA Request for Comment202-690-6343 Consumer:888-INFO-FDA The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, radiation-emitting electronic products, and for regulating tobacco products. ###
 
@@ -722,7 +722,7 @@ Medicare Improvement Fund Premium Rebate Frequently Asked Questions Q: What will
 
 - Source: `fda_press` · published `2026-10-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research`
 
 The U.S. Food and Drug Administration today announced a request for information (RFI) describing approaches the agency is considering for the design of early-phase clinical trials of ibogaine drug products and seeking public input on those approaches.
 
@@ -754,7 +754,7 @@ Transparency in Coverage Final Rules (CMS 9882-F) Introduction Consistent with t
 
 - Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/google-health-partnership-athletes-creators/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/google-health-partnership-athletes-creators/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Olive_Active_Lifestyle_Strength.max-600x600.format-webp.webp">See the athletes, creators, and wellness experts who are using Google Health to help make our technology better for everyone.
 
@@ -762,7 +762,7 @@ Transparency in Coverage Final Rules (CMS 9882-F) Introduction Consistent with t
 
 - Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Fitbit_Edge_thumb.max-600x600.format-webp.webp">Pre-order our newest fitness tracker and get access to our most advanced health tools — plus, a week of battery life from a single charge.
 
@@ -770,7 +770,7 @@ Transparency in Coverage Final Rules (CMS 9882-F) Introduction Consistent with t
 
 - Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/google-health-updates/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/google-health-updates/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google_health_fitbit_edge_blog.max-600x600.format-webp.webp">What’s new from Google Health: Explore the new Fitbit Edge, expanded workout tracking, and dedicated women's health insights.
 
@@ -778,7 +778,7 @@ Transparency in Coverage Final Rules (CMS 9882-F) Introduction Consistent with t
 
 - Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/fitbit-google-health-updates/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/fitbit-google-health-updates/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google_health_fitbit_air_metal_.max-600x600.format-webp.webp">Our most advanced wellness tools, premium metal bands, and deeper app partnerships bring everything you need directly to your wrist.
 
@@ -786,7 +786,7 @@ Transparency in Coverage Final Rules (CMS 9882-F) Introduction Consistent with t
 
 - Source: `fitbit_google_blog` · published `2026-10-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/products/google-health/commitment-womens-health-flo-health-partnership/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/products/google-health/commitment-womens-health-flo-health-partnership/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Redefining_Reproductive_Wellnes.max-600x600.format-webp.webp">Google Health announces new partnership and deeper commitment to women’s health with Flo Health.
 
@@ -826,7 +826,7 @@ Climate change and biodiversity loss are global environmental crises driving eme
 
 - Source: `fda_press` · published `2026-10-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer`
 
 FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer
 
@@ -834,7 +834,7 @@ FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Ca
 
 - Source: `fda_press` · published `2026-10-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease`
 
 The U.S. Food and Drug Administration, a division within the U.S. Department of Health and Human Services (HHS), today announced the Rare Disease Framework Initiative to reimagine the development of drugs and biologics for rare diseases.
 
@@ -858,7 +858,7 @@ Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consoli
 
 - Source: `fda_press` · published `2026-10-19` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and`
 
 The U.S. Food and Drug Administration today granted accelerated approval for a new use of the immunotherapy Jemperli (dostarlimab-gxly) that may allow some patients with locally advanced rectal cancer to avoid common treatments that can have a lasting impact on their daily life.
 
@@ -882,7 +882,7 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
 
 FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
 
@@ -890,7 +890,7 @@ FDA today approved Hibsago (bepirovirsen) injection, in combination with existin
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
 
 Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
 
@@ -898,7 +898,7 @@ Today, the U.S. Food and Drug Administration approved the first generic of Clima
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
 
 The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
 
@@ -906,7 +906,7 @@ The U.S. Food and Drug Administration today released final guidance establishing
 
 - Source: `samsung_newsroom` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/tailored-for-every-home-samsung-the-brief-goes-global-with-ai-powered-home-appliances`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/tailored-for-every-home-samsung-the-brief-goes-global-with-ai-powered-home-appliances`
 
 Samsung Electronics hosted “The Brief,” a series of home appliance tech seminars across five regions: the US, Europe, Latin America, Southwest Asia, and Southeast Asia. The event showcased AI-powered home appliance experiences reflecting each region’s living environment and consumer needs. Across the five regions, Samsung highlighted AI appliance technologies and how they are applied in […]
 
@@ -914,7 +914,7 @@ Samsung Electronics hosted “The Brief,” a series of home appliance tech semi
 
 - Source: `samsung_newsroom` · published `2026-10-21` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/infographic-80-years-of-jbl-from-studios-and-stages-to-everyday-life`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/infographic-80-years-of-jbl-from-studios-and-stages-to-everyday-life`
 
 The devices people use to listen to music and the ways they enjoy it have changed over time. How has JBL, the professional audio brand of HARMAN, a Samsung subsidiary, maintained its appeal amid these shifts? As JBL celebrates its 80th anniversary in 2026, the company’s history is closely intertwined with how people create and […]
 
@@ -922,7 +922,7 @@ The devices people use to listen to music and the ways they enjoy it have change
 
 - Source: `samsung_newsroom` · published `2026-10-21` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/photo-inside-samsungs-design-is-an-act-of-love-exhibition-at-seoul-design-week-2026`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/photo-inside-samsungs-design-is-an-act-of-love-exhibition-at-seoul-design-week-2026`
 
 Samsung Electronics opened its “Design is an Act of Love” exhibition on October 15 at Dongdaemun Design Plaza (DDP) in Seoul as part of Seoul Design Week 2026, one of Korea’s leading design events running through October 25. Samsung collaborated with Italian design education institution POLI.design and 14 teams of emerging Italian artists to present […]
 
@@ -938,7 +938,7 @@ Samsung Electronics opened its “Design is an Act of Love” exhibition on Octo
 
 - Source: `samsung_newsroom` · published `2026-10-21` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/discover-new-ways-to-live-smarter-samsung-electronics-launches-samsung-week-2026-in-63-countries`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/discover-new-ways-to-live-smarter-samsung-electronics-launches-samsung-week-2026-in-63-countries`
 
 To mark its founding, Samsung Electronics is holding its global Samsung Week 2026 promotion from October 12 to November 1 in 63 countries. Samsung Week is Samsung’s largest annual promotion for customers around the world. Now in its seventh year, the event is being held under the theme “Discover New Ways to Live Smarter.” During […]
 
@@ -946,7 +946,7 @@ To mark its founding, Samsung Electronics is holding its global Samsung Week 202
 
 - Source: `fda_press` · published `2026-10-22` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
 
 FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
@@ -962,7 +962,7 @@ Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P) Introduction Co
 
 - Source: `samsung_newsroom` · published `2026-10-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/inside-jbl-playback-gallery-80-years-of-sound-innovation`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/inside-jbl-playback-gallery-80-years-of-sound-innovation`
 
 To celebrate its 80th anniversary, JBL will host the JBL Playback Gallery at Project Space Line in Seoul from October 24 to 31. The exhibition traces the globally renowned audio brand’s evolution through eight decades of innovation, inviting visitors to explore its history firsthand. Throughout the year, HARMAN has showcased JBL’s iconic products from different […]
 
@@ -1010,7 +1010,7 @@ To celebrate its 80th anniversary, JBL will host the JBL Playback Gallery at Pro
 
 - Source: `samsung_newsroom` · published `2026-10-26` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/interview-sound-that-connects-80-years-of-audio-and-the-future-of-connected-experiences`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/interview-sound-that-connects-80-years-of-audio-and-the-future-of-connected-experiences`
 
 From concerts and cars to homes and headphones, high-quality sound enriches everyday experiences. For 80 years, JBL has evolved alongside changing listening habits while remaining deeply connected to music and culture. Meanwhile, Bowers & Wilkins has spent 60 years pursuing exceptional sound through precision engineering, craftsmanship, and an uncompromising commitment to reproducing the original performance. […]
 
@@ -1026,7 +1026,7 @@ Renal cell carcinoma (RCC) is the most common form of kidney cancer, with 435 00
 
 - Source: `samsung_newsroom` · published `2026-10-27` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on`
 
 Earbuds have become an everyday essential for listening to music, taking calls, exercising, and working. With all-day use increasingly common, comfort and awareness of one’s surroundings are now just as important as sound quality. To meet these needs, Samsung Electronics has launched Galaxy Buds On, its first open-ear earbuds. Combining a clip-on design with rich […]
 
@@ -1066,7 +1066,7 @@ Apple today announced the new iMac featuring the superfast M6, delivering even m
 
 - Source: `fitbit_google_blog` · published `2026-10-27` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-design/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-design/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FitEdge_Metal_Links_Matte_Black.max-600x600.format-webp.webp">With a reimagined screen, refined mechanics, and elevated style, Fitbit Edge looks as good as it performs, year after year.
 
@@ -1114,7 +1114,7 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 
 - Source: `samsung_newsroom` · published `2026-10-28` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-ranks-no-5-in-interbrands-best-global-brands-2026-for-seventh-consecutive-year`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-ranks-no-5-in-interbrands-best-global-brands-2026-for-seventh-consecutive-year`
 
 Samsung Electronics today announced that Interbrand, a global brand consultancy, ranked the company No. 5 on its annual “Best Global Brands” list for the seventh consecutive year, with a brand value of USD 105.2 billion. Samsung is the only company based in Asia to remain in the global top five each year since 2020. Interbrand’s […]
 
@@ -1130,7 +1130,7 @@ Professor Michael Yaffe and six MIT alumni are honored for their outstanding pro
 
 - Source: `samsung_newsroom` · published `2026-10-29` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results`
 
 Samsung Electronics today reported financial results for the third quarter ended Sept. 30, 2026. The Company posted KRW 195.3 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 14%. Operating profit reached KRW 107.4 trillion, making Samsung Electronics the world’s first tech company to exceed KRW 100 trillion in quarterly […]
 
@@ -1138,7 +1138,7 @@ Samsung Electronics today reported financial results for the third quarter ended
 
 - Source: `fda_press` · published `2026-10-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
 
 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
 
@@ -1146,7 +1146,7 @@ The U.S. Food and Drug Administration today granted accelerated approval for Voc
 
 - Source: `fitbit_google_blog` · published `2026-10-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Fitbit_Edge_thumb_OOMcorw.max-600x600.format-webp.webp">Shop the new Google Fitbit Edge featuring a bright, large display and physical side buttons for easy control. Upgrade your fitness tracker today.
 
@@ -1189,14 +1189,6 @@ Acute respiratory distress syndrome (ARDS) is a common cause of acute hypoxemic 
 - Event: `seen` · identity: `pmid:42969897`
 
 <h4>Background</h4>Intravascular ultrasound (IVUS)-guided percutaneous coronary intervention (PCI) improves clinical outcomes. Coronary computed tomographic angiography (CCTA) provides anatomical and physiological information before cardiac catheterization that may enable PCI planning. Data regarding the use of CCTA-guided PCI as compared with IVUS-guided PCI with respect to clinical outcomes are lacking.<h4>Methods</h4>In this investigator-initiated, international, open-label, randomized, noninferiority trial with blinded end-point adjudication, we randomly assigned patients with a clinical indication for revascularization, at least one epicardial lesion with a diameter stenosis of more than 70%, and a fractional flow reserve derived from CCTA of 0.80 or less in a 1:1 ratio to a CCTA-guided or IVUS-guided PCI strategy. The primary end point was target-vessel failure, defined as a composite of death from cardiac causes, target-vessel myocardial infarction, or ischemia-driven target-vessel revascularization, at 12 months. The noninferiority margin for the absolute risk difference was 4.5 percentage points, with a prespecified hierarchical testing strategy for superiority.<h4>Results</h4>A total of 1105 patients underwent randomization: 556 to the CCTA-guided PCI group and 549 to the IVUS-guided PCI group. The median age of the patients was 65 years, and 21.7% were women. At 12 months, target-vessel failure had occurred in 23 patients (4.1%) in the CCTA-guided PCI group and in 25 patients (4.6%) in the IVUS-guided PCI group (risk difference, -0.42 percentage points; 95% confidence interval, -2.82 to 1.99; P<0.001 for noninferiority; P = 0.73 for superiority). A total of 6 patients in the CCTA-guided PCI group and 9 patients in the IVUS-guided PCI group had clinical procedural complications.<h4>Conclusions</h4>A CCTA-guided PCI strategy was noninferior to IVUS-guided PCI with respect to target-vessel failure at 12 months. (Funded by GE HealthCare and Heartflow; P4 ClinicalTrials.gov number, NCT05253677.).
-
-### [Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial.](https://doi.org/10.1016/s0140-6736(26)01418-2)
-
-- Source: `lancet_abstracts` · published `2026-11-01` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43020097`
-
-<h4>Background</h4>Mortality among infants with severe HIV-associated pneumonia remains high globally. The EMPIRICAL trial evaluated whether empirical tuberculosis treatment (eTB-T) improves survival compared with the currently recommended microbiologically and clinically guided strategy.<h4>Methods</h4>This multicentre, open-label, group-sequential designed, 2×2 factorial, randomised, controlled, superiority trial was conducted in 19 hospitals across Côte d'Ivoire, Malawi, Mozambique, Uganda, Zambia, and Zimbabwe. Infants aged 28-365 days admitted with severe HIV-associated pneumonia, without a current tuberculosis diagnosis or contact, were centrally and individually randomly assigned (1:1:1:1) using a secure web-based system stratified by site and severity. A computer-generated block randomisation schedule was used, with fixed blocks of eight allocations (two allocations to each factorial treatment group) within each stratum. Participants received standard of care (SoC) comprising treatment for bacterial (WHO-recommended antibiotics) and Pneumocystis jirovecii (cotrimoxazole and steroids) pneumonia, SoC plus 15 days of oral valganciclovir (16 mg/kg per 12 h), or SoC plus 6 months of tuberculosis treatment (isoniazid, rifampicin, pyrazinamide, and ethambutol for 2 months, plus isoniazid and rifampicin for 4 subsequent months), or both interventions combined. Here, we report the comparison between the eTB-T (ie, SoC plus tuberculosis treatment and SoC plus oral valganciclovir plus tuberculosis treatment) and non-eTB-T (ie, SoC or SoC plus 15 days of oral valganciclovir) groups. Nasopharyngeal aspirates, stools for Xpert MTB/RIF Ultra testing, and urine for tuberculosis lipoarabinomannan assay were collected at recruitment. In the non-eTB-T groups, tuberculosis treatment was initiated if microbiological results collected at recruitment yielded positive results or if, during follow-up, the treating clinician suspected tuberculosis on clinical grounds, including radiological findings, in accordance with routine clinical practice and guidelines. The primary endpoint was all-cause mortality (at 15 days and 360 days). Survival was estimated using flexible parametric models with covariate-adjusted conditional estimates; missing data were imputed by chained equations. The trial is registered with ClinicalTrials.gov (NCT03915366) and is now complete.<h4>Findings</h4>Between March 15, 2020, and Jan 31, 2024, 563 participants were enrolled; 558 were analysed after excluding five patients who did not meet eligibility criteria. 276 participants were allocated to the eTB-T groups (n=140 eTB-T and n=136 valganciclovir plus eTB-T) and 282 to the non-eTB-T groups (n=142 SoC and n=140 valganciclovir). 17 (6%) of 276 in the eTB-T groups and 20 (7%) of 282 in the non-eTB-T groups were lost to follow-up. Median age was 4·4 months (IQR 3·2-7·4) and 274 (49%) of participants were female and 284 (51%) were male. In the non-eTB-T groups, 130 (46%) of 282 participants eventually initiated tuberculosis treatment at a median of 4·0 days (IQR 3·0-15·0) after recruitment due to positive microbiological findings in 55 (20%) cases (53 confirmed by tuberculosis lipoarabinomannan assay and two by nasopharyngeal aspirates Xpert MTB/RIF) or clinical decision in 75 (27%) cases. There was no evidence of interaction between valganciclovir and eTB-T (adjusted hazard ratio 1·19, 95% CI 0·73-1·95; p<sub>heterogeneity</sub>=0·4836). At 12 months, 132 (48%) of 276 participants in eTB-T groups and 121 (43%) of 282 participants in non-eTB-T groups died. In the eTB-T groups, the adjusted hazard ratio for death was 1·12 (95% CI 0·87-1·43; p=0·3868). At 15 days, the odds ratio was 1·24 (95% CI 0·83-1·84; p=0·2950). Serious adverse events did not differ between groups (1·19, 0·82-1·73; p=0·3523). There were no treatment-related deaths. The most common adverse events were elevation of transaminases (72 [26%] cases in the eTB-T groups and 74 [26%] in the non-eTB-T group), anaemia (163 [59%] cases in the eTB-T groups and 169 [60%] in the non-eTB-T groups), and infectious disease requiring antimicrobial treatment (161 [58%] cases in the eTB-T groups and 176 [62%] in the non-eTB-T groups).<h4>Interpretation</h4>In contrast to empirical treatment with valganciclovir, there was no evidence that eTB-T was superior to a clinically and microbiologically guided strategy in reducing all-cause mortality among infants with HIV-associated pneumonia. However, the high proportion of infants who eventually initiated tuberculosis treatment during follow-up in the non-eTB-T groups might have reduced the contrast between strategies and attenuated the ability to detect differences in outcomes.<h4>Funding</h4>European and Developing Countries Clinical Trials Partnership.
 
 ### [Giant-Cell Arteritis.](https://doi.org/10.1056/nejmra2605238)
 
@@ -1250,7 +1242,7 @@ Apple today announced financial results for its fiscal 2026 fourth quarter ended
 
 - Source: `fda_press` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
 
 The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
@@ -1266,7 +1258,7 @@ The MIT professors collaborated to identify the first AI-discovered antibiotic, 
 
 - Source: `samsung_newsroom` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-champions-young-olympians-at-dakar-2026-first-ever-olympic-event-on-african-continent`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-champions-young-olympians-at-dakar-2026-first-ever-olympic-event-on-african-continent`
 
 Samsung Electronics, a Worldwide Olympic and Paralympic Partner, today announced that it is bringing Galaxy technology and athlete-centered programming to the Youth Olympic Games Dakar 2026 to enrich the experience of young athletes during an important stage in their Olympic journeys. Taking place in Senegal from Oct. 31 to Nov. 13, Dakar 2026 is bringing […]
 
@@ -1282,7 +1274,7 @@ Samsung Electronics, a Worldwide Olympic and Paralympic Partner, today announced
 
 - Source: `fitbit_google_blog` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/`
+- Event: `seen` · identity: `url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp">Here are Google’s latest AI updates from October 2026
 
@@ -1290,7 +1282,7 @@ Samsung Electronics, a Worldwide Olympic and Paralympic Partner, today announced
 
 - Source: `samsung_newsroom` · published `2026-11-03` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/video-inside-the-tech-samsung-micro-rgb-tv`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/video-inside-the-tech-samsung-micro-rgb-tv`
 
 The TV is often the centerpiece of the living room, and when it comes to big screens, every detail counts. Meet Samsung Micro RGB TV, with microscopic RGB LEDs under 100 μm creating a world of vivid, precise color. With a powerful AI engine that upgrades your favorite content and a Glare-Free, anti-fingerprint surface for […]
 
@@ -1358,14 +1350,6 @@ The TV is often the centerpiece of the living room, and when it comes to big scr
 
 <h4>Clinical impact ratings</h4>GIM/FP/GP: [Formula: see text] Endocrinology: [Formula: see text].
 
-### [Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry.](https://doi.org/10.1016/s0140-6736(26)02104-5)
-
-- Source: `lancet_abstracts` · published `2026-11-03` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42976899`
-
-<h4>Background</h4>Percutaneous coronary intervention (PCI) with drug-eluting stents has been widely used to treat patients with left main coronary artery disease; however, long-term comparative outcomes versus coronary artery bypass grafting (CABG) in real-world populations remain poorly characterised. We aimed to compare long-term all-cause mortality after PCI or CABG in Asian patients with unprotected left main coronary artery disease.<h4>Methods</h4>We analysed prospectively collected data from the multicentre IRIS-MAIN registry, conducted at 46 hospitals in South Korea, India, Japan, Indonesia, and Malaysia. The registry enrolled adults aged 18 years or older with unprotected left main coronary artery disease (defined as a stenosis diameter of ≥50% as visually estimated on angiography), who had been treated with PCI, CABG, or medical therapy alone. The primary outcome was all-cause mortality. We used a target trial emulation framework to compare the long-term risk of all-cause mortality between PCI with drug-eluting stents and isolated CABG. We used propensity-score overlap weighting to adjust for measured baseline covariates. The IRIS-MAIN Registry study is registered with ClinicalTrials.gov (NCT01341327).<h4>Findings</h4>Between Jan 1, 2003, and Dec 31, 2024, 6900 patients were enrolled in the IRIS-MAIN registry, of whom 5379 (78·0%) underwent coronary revascularisation through either PCI with drug-eluting stents (3836 [71·3%]) or CABG (1543 [28·7%]) and were included in the analysis. The median duration of follow-up for all patients was 10·0 years (IQR 5·0-16·7). In the overlap-weighted population, no statistically detectable difference in 10-year weighted Kaplan-Meier rates of all-cause mortality was observed between PCI and CABG (24·0% vs 22·9%; overlap-weighted hazard ratio 1·00 [95% CI 0·87-1·14]; p=0·99). The confidence interval does not exclude a mortality benefit or harm with either strategy.<h4>Interpretation</h4>In this non-randomised registry analysis of patients with left main coronary artery disease, there was no statistically detectable difference in all-cause mortality between PCI and CABG. For patients considered suitable for either strategy, multidisciplinary Heart Team discussion might help patients and clinicians weigh potential trade-offs in the choice between PCI and CABG. These findings are observational and cannot establish causal treatment effects or equivalence in survival.<h4>Funding</h4>The CardioVascular Research Foundation (South Korea).
-
 ### [Measles.](https://doi.org/10.7326/annals-26-03912)
 
 - Source: `annals_internal_abstracts` · published `2026-11-03` · freshness `stale`
@@ -1386,7 +1370,7 @@ Apple announced expanded language support for the redesigned Health app, bringin
 
 - Source: `samsung_newsroom` · published `2026-11-03` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-partners-with-englesson-to-integrate-tv-technology-into-swedish-furniture-design`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-partners-with-englesson-to-integrate-tv-technology-into-swedish-furniture-design`
 
 Samsung Electronics has partnered with Swedish furniture manufacturer Englesson to introduce a new collection of TV furniture that blends advanced display technology with classic Scandinavian design. Featuring motorized lift mechanisms, the collection offers flexible screen positioning and concealment options, giving users greater freedom in home interior design. The TV-Lift Slim Swivel 55-inch model features a […]
 
@@ -1402,7 +1386,7 @@ Samsung Electronics has partnered with Swedish furniture manufacturer Englesson 
 
 - Source: `samsung_newsroom` · published `2026-11-03` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/upgraded-sleep-apnea-feature-now-available-on-galaxy-ring-following-regulatory-approvals-from-us-fda-and-korea-mfds`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/upgraded-sleep-apnea-feature-now-available-on-galaxy-ring-following-regulatory-approvals-from-us-fda-and-korea-mfds`
 
 Samsung Electronics today announced that its updated Sleep Apnea feature is now available on Galaxy Watch and Ring. Following United States Food and Drug Administration (FDA) clearance in July, the updated feature has also received approval from Korea’s Ministry of Food and Drug Safety (MFDS). With this update, Samsung becomes the first company in the world […]
 
@@ -1462,27 +1446,11 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 
 <h4>Objective</h4>To assess the effect of ventilation with a laryngeal mask airway (LMA) compared with endotracheal tube (ETT) on perioperative respiratory adverse events (PRAEs) in children undergoing adenotonsillectomy.<h4>Design</h4>Multicentre, randomised, parallel group trial.<h4>Setting</h4>Four tertiary hospitals in China, 2023-24.<h4>Participants</h4>400 children aged ≥2 years and <7 years who were scheduled for adenotonsillectomy under general anaesthesia.<h4>Interventions</h4>Participants were randomised 1:1 to receive ventilation with a laryngeal mask airway (n=200) or an endotracheal tube (n=200) during adenotonsillectomy.<h4>Main outcome measure</h4>The primary outcome was the proportion of participants who developed any perioperative respiratory adverse event (PRAE): laryngospasm, bronchospasm, desaturation, airway obstruction, severe cough, or stridor in the intention-to-treat population.<h4>Results</h4>400 children (mean age 4.7 (standard deviation 1.0) years; 155 (38.7%) girls) were enrolled between 24 May 2023 and 4 April 2024, with last follow-up on 4 May 2024. LMA was converted to ETT in three participants. Overall, 22.5% (45/200) participants in the LMA group experienced PRAEs versus 57.5% (115/200) in the ETT group (absolute risk difference -35.0 percentage points, 95% confidence interval -43.5 to -25.7; P<0.001). The LMA group had fewer PRAEs in both the intraoperative (9.0% (18/200) <i>v</i> 17.5% (35/200); -8.5, -15.2 to -1.8; P=0.01) and the postoperative period (16.5% (33/200) <i>v</i> 49.5% (99/200); -33.0, -41.2 to -24.0; P<0.001). The LMA group also had a lower proportion of participants with laryngospasm (0.0% <i>v</i> 3.0%; P=0.03), desaturation (15.0% <i>v</i> 28.0%; P=0.002), airway obstruction (3.5% <i>v</i> 12.5%; P<0.001), and severe cough (10.5% <i>v</i> 42.0%; P<0.001). Neither group experienced serious adverse events.<h4>Conclusion</h4>Ventilation with an LMA by experienced anaesthesiologists resulted in fewer perioperative respiratory adverse events than ventilation with an ETT in children undergoing adenotonsillectomy.<h4>Trial registration</h4>Chictr.org.cn ChiCTR2300071399.
 
-### [Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.](https://doi.org/10.1016/s0140-6736(26)01818-0)
-
-- Source: `lancet_abstracts` · published `2026-11-04` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42982076`
-
-<h4>Background</h4>The comparative effectiveness of conservative kidney management and dialysis in older people (aged ≥80 years regardless of frailty and comorbidity or aged 65-79 years if frailty or multimorbidity are present) living with kidney failure is unknown. We aimed to assess the relative effectiveness of preparing for responsive management-a protocolised version of conservative kidney management-and preparing for renal dialysis.<h4>Methods</h4>Prepare for Kidney Care was a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial conducted in 31 kidney centres in England, Wales, Scotland, and Northern Ireland. Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m<sup>2</sup>, confirmed by at least one additional reading in the 12 months preceding consent that was not due to acute kidney injury, and were either aged 80 years or older, or aged 65-79 years with a WHO performance status of at least 3 or a Davies comorbidity score of at least 2. Eligible participants were randomly assigned (1:1) to prepare for responsive management-a patient-centred approach focused on slowing disease progression, active symptom management, and preserving quality of life without the use of dialysis or kidney transplantation-or to prepare for renal dialysis. Randomisation was stratified by centre and minimised by age; a centralised system ensured allocation concealment until randomisation had taken place. The primary outcome was the mean difference in quality-adjusted life-years (QALYs), combining length and health-related quality of life from the patient-reported EQ-5D-5L scale, including all follow-up from randomisation to Aug 31, 2025. The primary outcome was analysed by intention to treat in the full analysis set, which included all randomly assigned participants, with missing EQ-5D-5L values for living participants imputed. Harms (hospital admissions and dialysis access complications) and adverse events (deaths and hospital admissions, by cause) were assessed in the full analysis set. The trial was registered with ISRCTN, 17133653 (completed).<h4>Findings</h4>From July 1, 2017, to Aug 31, 2024, 6120 patients were screened across 31 kidney centres in the UK, 445 (7%) of whom were eligible and agreed to be randomly assigned. 228 (51%) of 445 participants were randomly assigned to prepare for responsive management and 217 (49%) of 445 participants were randomly assigned to prepare for renal dialysis. Median age was 82 years (IQR 80 to 86) and 137 (31%) of 445 participants were female. After a mean follow-up duration of 4·5 years (SD 2·1), mean QALYs were 1·354 (95% CI 1·201 to 1·508) in the prepare for responsive management group and 1·472 (1·288 to 1·655) in the prepare for renal dialysis group (adjusted mean difference -0·147 [95% CI -0·350 to 0·056] p=0·16). Specific harms outcomes were not prespecified, but hospital admission rates were similar in the two groups and dialysis access complications were significantly lower in the prepare for responsive management group (adjusted incident rate ratio 0·41 [95% CI 0·19 to 0·88]), based on 74 events in 36 participants across both groups. There were 667 serious adverse events in the prepare for responsive management group (157 [69%] of 228 participants died, with 510 hospital admissions) and 578 in the prepare for renal dialysis group (136 [63%] of 217 participants died, with 442 hospital admissions). None of these serious adverse events met the criteria for expedited reporting.<h4>Interpretation</h4>Among older people living with kidney failure and frailty or multimorbidity, we found no evidence that either preparing for responsive management or preparing for renal dialysis was superior in terms of QALYs over a mean follow-up duration of 4·5 years. This trial provides novel comparative information for clinical decision making.<h4>Funding</h4>National Institute for Health Research Health Technology Assessment programme.
-
-### [Retinoblastoma.](https://doi.org/10.1016/s0140-6736(26)01382-6)
-
-- Source: `lancet_abstracts` · published `2026-11-04` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42982077`
-
-Retinoblastoma, the most common primary intraocular malignancy of childhood, represents a substantial global health equity concern, exemplifying profound disparities in global burden and outcome despite being a largely curable cancer. Retinoblastoma is thought to arise from cone photoreceptor precursor cells of the developing retina, mainly driven by biallelic inactivation of the RB1 tumour suppressor gene. Fewer than 2% of cases have no detectable RB1 pathogenic variant; approximately half of these cases instead show high-level amplification of the MYCN oncogene. Diagnosis and monitoring currently rely on clinical examination and multimodal imaging. Emerging molecular diagnostic approaches such as aqueous humour liquid biopsy hold promise for minimally invasive tumour characterisation and real-time disease monitoring. Management has shifted towards eye-preserving strategies, with intra-arterial, intravitreal, and intracameral chemotherapy showing efficacy and safety. The global burden and mortality of retinoblastoma remains highest in regions with a low sociodemographic index, highlighting the need for continued interdisciplinary, equity-focused efforts to ensure timely diagnosis and accessible, high-quality care worldwide. This Seminar reviews the advances in retinoblastoma biology, diagnosis, treatment, survivorship, and global efforts to reduce inequities.
-
 ### [Samsung Launches SmartPlan in Singapore With Flexible Payments and Extended Product Care](https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care)
 
 - Source: `samsung_newsroom` · published `2026-11-04` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care`
 
 Samsung Electronics Singapore has launched Samsung SmartPlan, a program that brings together flexible monthly payments, extended coverage, and after-sales care services. The service covers a range of eligible Samsung products, including smartphones and tablets, televisions, and home appliances. SmartPlan combines the cost of an eligible product and its selected care package into fixed monthly payments, […]
 
@@ -1490,23 +1458,15 @@ Samsung Electronics Singapore has launched Samsung SmartPlan, a program that bri
 
 - Source: `samsung_newsroom` · published `2026-11-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/beyond-the-medal-samsung-helps-young-athletes-explore-what-comes-next-at-dakar-2026`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/beyond-the-medal-samsung-helps-young-athletes-explore-what-comes-next-at-dakar-2026`
 
 The Youth Olympic Games Dakar 2026 are under way in Senegal from October 31 to November 13, bringing together some 2,700 young athletes across 25 sports for the first Olympic event ever held on the African continent. As a Worldwide Olympic and Paralympic Partner, Samsung Electronics is supporting the Games with Galaxy technology — from […]
-
-### [Eating disorders.](https://doi.org/10.1016/s0140-6736(26)01326-7)
-
-- Source: `lancet_abstracts` · published `2026-11-05` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42987891`
-
-The eating and feeding disorders are serious psychiatric disorders at the mind-body interface, often with an exceptionally high burden for affected individuals, their families and supporters, and wider society. In anorexia nervosa, high acute medical risk and patients' ambivalence about treatment can make a challenging combination that can impede engagement. First-line treatments for eating disorders are mainly psychological, with medications playing an adjunctive role. Novel biological and technology-based interventions are only slowly emerging. Compared with other psychiatric disorders, research into these disorders is seriously underfunded. Many uncertainties regarding their aetiology, maintenance, and treatment remain. Controversies mainly concern the treatment and care of those with the most severe and longstanding forms of illness. Advances in knowledge are most likely to arise from longitudinal studies combining multimodal assessments, using big data to develop better mechanistic understanding, and greater use of flexible trial designs to allow development of more personalised and precise interventions.
 
 ### [FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma](http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma)
 
 - Source: `fda_press` · published `2026-11-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
 
 The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
@@ -1538,17 +1498,9 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 
 - Source: `samsung_newsroom` · published `2026-11-06` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness`
 
 Samsung Electronics employees across India celebrated Diwali, the festival of lights, with colorful decorations, traditional festivities, and activities that brought colleagues together. Celebrations took place at the company’s R&D centers, Design Center, manufacturing plants, corporate offices, and customer service teams, showcasing the local traditions and fostering a sense of community among employees. At Samsung India’s […]
-
-### [Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial.](https://doi.org/10.1016/s0140-6736(26)00976-1)
-
-- Source: `lancet_abstracts` · published `2026-11-07` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42998670`
-
-<h4>Background</h4>Acute myocardial infarction complicated by cardiogenic shock (AMI-CS) can compromise the administration and absorption of oral P2Y<sub>12</sub> inhibitors and carries high ischaemic and mortality risks. This trial assessed whether intravenous cangrelor was non-inferior to crushed oral ticagrelor for short-term clinical outcomes and whether it provided faster and more consistent platelet inhibition in patients with AMI-CS.<h4>Methods</h4>DAPT-SHOCK-AMI was a double-blind trial conducted at 29 hospitals across five European countries (Czech Republic, France, Germany, Poland, and Slovakia). Patients older than 18 years with AMI-CS were randomly assigned (1:1 ratio, stratified by centre, age, sex, presence or absence of ST-segment elevation, and mechanical ventilation) to cangrelor (30 μg/kg bolus followed by an infusion of 4 μg/kg per min for at least 2 h) or crushed ticagrelor (180 mg loading dose). The primary laboratory endpoint was a platelet reactivity index of less than 50% at the end of primary percutaneous coronary intervention. The primary clinical endpoint was death, myocardial infarction, or ischaemic stroke at 30 days. The primary clinical endpoint was analysed for non-inferiority with a prespecified margin of 1 percentage point among all randomly assigned patients who received study treatment. The study is registered with ClinicalTrials.gov (NCT03551964) and EudraCT (2018-002161-19); recruitment and 1-year follow-up are complete, and 5-year follow-up is ongoing.<h4>Findings</h4>Between Aug 1, 2018, and Jan 19, 2024, 605 patients (137 [23%] were female) were randomly assigned to cangrelor (n=298) or ticagrelor (n=307); no surviving patients were lost to the 1-year follow-up. The primary laboratory endpoint was analysed in 56 (19%) patients in the cangrelor group and 68 (22%) in the ticagrelor group, and was achieved in 56 (100%) of 56 patients receiving cangrelor and 15 (22%) of 68 receiving ticagrelor (p<0·0001). The 30-day primary clinical endpoint occurred in 112 (38%) of 298 patients receiving cangrelor and 126 (41%) of 307 receiving ticagrelor; non-inferiority was not demonstrated (difference -4 percentage points [90% CI -10 to 3]; P<sub>non-inferiority</sub>=0·13). Major bleeding at 30 days occurred in 19 (6%) of 298 patients receiving cangrelor and 16 (5%) of 307 receiving ticagrelor.<h4>Interpretation</h4>To our knowledge, this is the first randomised trial to compare P2Y<sub>12</sub> inhibitor strategies specifically in patients with AMI-CS. Cangrelor achieved effective platelet inhibition more frequently than crushed ticagrelor at the end of primary percutaneous coronary intervention. Non-inferiority of cangrelor versus crushed ticagrelor was not demonstrated for the primary 30-day clinical endpoint. These trial findings can inform future trials of P2Y<sub>12</sub> inhibition strategies in patients with AMI-CS.<h4>Funding</h4>Czech Republic Ministry of Health, Charles University (Czech Republic), and NextGenerationEU.
 
 ### [Discontinuing Statins in Older Adults without Cardiovascular Disease.](https://doi.org/10.1056/nejmoa2606634)
 
@@ -1654,27 +1606,11 @@ Samsung Electronics employees across India celebrated Diwali, the festival of li
 
 <h4>Background</h4>Angiopoietin-like protein 4 (ANGPTL4) inhibits lipoprotein lipase and regulates triglyceride-rich lipoprotein metabolism. MAR001 is a monoclonal antibody against ANGPTL4 that is being evaluated for lowering triglyceride levels.<h4>Methods</h4>We conducted a two-part, phase 2b, double-blind, randomized, placebo-controlled trial. In part A, the focus of this report, we enrolled adults who had a nonfasting triglyceride level of at least 175 mg per deciliter and a remnant cholesterol level of at least 35 mg per deciliter at initial screening, followed by a fasting triglyceride level of at least 150 mg per deciliter and a remnant cholesterol level of at least 30 mg per deciliter on confirmatory screening. Participants were randomly assigned in a 1:1:1:1 ratio to receive MAR001 at a dose of 300, 450, or 900 mg or matching placebo subcutaneously every 4 weeks for 24 weeks. The primary end point was the percent change from baseline in the fasting triglyceride level at week 12, reported as the difference between each MAR001 dose group and the placebo group (placebo-adjusted change).<h4>Results</h4>A total of 236 participants were enrolled in the trial, with 177 assigned to receive MAR001 and 59 to receive placebo; a total of 235 participants received at least one dose of MAR001 or placebo and were included in the primary efficacy analyses. The mean age of the participants was 60.4 years, and 39% were women. The median triglyceride level at baseline was 249.5 mg per deciliter (interquartile range, 210.0 to 313.0). At week 12, in an intention-to-treat analysis, the placebo-adjusted least-squares mean percent changes in the fasting triglyceride level were -39.1 percentage points, -40.5 percentage points, and -45.3 percentage points for the 300-mg, 450-mg, and 900-mg doses, respectively (P<0.001 for all comparisons). Adverse events occurred in 123 of 177 participants (69%) in the pooled MAR001 group and in 45 of 58 participants (78%) in the placebo group.<h4>Conclusions</h4>Inhibition of ANGPTL4 with MAR001 significantly reduced fasting triglyceride levels at 12 weeks. (Funded by Marea Therapeutics; TYDAL-TIMI 78 ClinicalTrials.gov number, NCT07028749.).
 
-### [Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.](https://doi.org/10.1016/s0140-6736(26)02140-9)
-
-- Source: `lancet_abstracts` · published `2026-11-09` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43003106`
-
-<h4>Background</h4>Survodutide, a glucagon receptor and GLP-1 receptor dual agonist, improved markers of cardiometabolic health in people with obesity, but cardiovascular safety for this new class remains to be established.<h4>Methods</h4>SYNCHRONIZE-CVOT was a global, phase 3, randomised, double-blind, parallel-group, placebo-controlled, multicentre, event-driven, cardiovascular safety trial conducted at 524 clinical sites in 34 countries. We included participants aged 18 years or older with a BMI of 27 kg/m<sup>2</sup> or greater and established cardiovascular disease or at least two obesity complications or risk factors for cardiovascular disease; participants with chronic kidney disease were eligible if they also had a BMI of 30 kg/m<sup>2</sup> or greater. Participants were randomly assigned by interactive response technology (1:1:1) to once-weekly subcutaneous survodutide (up-titrated to 3·6 mg or 6·0 mg) or placebo. The primary endpoint was a composite of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event (targeting 189 primary endpoint events). We assessed the non-inferiority of pooled survodutide compared with placebo with a margin of 1·65 for the upper limit of the two-sided 95% CI of the hazard ratio (HR). Efficacy and safety analyses included all randomly assigned participants who received at least one dose of survodutide or placebo. The primary analysis was performed according to the treatment-regimen estimand, which assessed treatment effects regardless of any early discontinuation of survodutide or placebo, temporary stop, the use of protocol-prohibited obesity medications, or a prolonged dose-escalation period. This completed trial is registered with ClinicalTrials.gov, NCT06077864.<h4>Findings</h4>From Nov 20, 2023, to Nov 8, 2024, we screened 7753 participants, of whom 5530 (71·3%) participants were recruited and randomly assigned to treatment. 23 (0·4%) participants were not treated; 1836 (33·3%) of 5507 participants received survodutide 3·6 mg, 1835 (33·3%) received 6·0 mg, and 1836 (33·3%) received placebo; 2194 (39·8%) were female, 3313 (60·2%) were male, and 4332 (78·7%) were White. Median time in study was 22·0 months (IQR 20·1-23·7). 1029 (56·0%) in the survodutide 3·6 mg group, 1039 (56·6%) in the survodutide 6·0 mg group, and 1083 (59·0%) in the placebo group remained on treatment until study closeout. The primary endpoint occurred in 136 (3·7%) of 3671 participants in the survodutide group and in 76 (4·1%) 1836 participants in the placebo group (HR 0·89 [95% CI 0·67-1·18; p<0·0001 for non-inferiority). Adverse events occurred in 1708 (93·0%) of 1836 participants with survodutide 3·6 mg, 1708 (93·1%) of 1835 with survodutide 6·0 mg, and 1571 (85·6%) of 1836 with placebo. Gastrointestinal adverse events were more frequent with survodutide than in the placebo group (nausea occurred in 882 [48·0%] of 1836 participants in the 3·6 mg group and 900 [49·0%] of 1835 in the 6·0 mg group vs 223 [12·1%] of 1836 in the placebo group, and vomiting occurred in 582 [31·7%] participants in the 3·6 mg group and 623 [34·0%] in the 6·0 mg group vs 89 [4·8%] in the placebo group). Gastrointestinal adverse events leading to treatment discontinuations occurred in 354 (19·3%) participants in the survodutide 3·6 mg group, 381 (20·8%) in the survodutide 6·0 mg, and 34 (1·9%) in the placebo group. Serious adverse events occurred at similar rates across treatment groups (413 [22·5%] in the survodutide 3·6 mg group, 381 [20·8%] in the survodutide 6·0 mg, and 439 [23·9%] in the placebo group). Fatal adverse events were similar across treatment groups (16 [0·9%] in the survodutide 3·6 mg group, 16 [0·9%] in the survodutide 6·0 mg, and 11 [0·6%] in the placebo group) and were primarily due to cardiac disorders (six [0·3%] in the survodutide 3·6 mg group, seven [0·4%] in the survodutide 6·0 mg, and six [0·3%] in the placebo group).<h4>Interpretation</h4>In participants with obesity with established cardiovascular disease or chronic kidney disease or at increased risk of cardiovascular disease, survodutide was not associated with increased risk for the primary composite endpoint of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event compared with placebo. This cardiovascular safety trial provides clinicians with reassuring data that treatment with survodutide, a novel glucagon receptor-GLP-1 receptor dual agonist, is not associated with increased cardiovascular risk.<h4>Funding</h4>Boehringer Ingelheim.
-
-### [Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study.](https://doi.org/10.1016/s0140-6736(26)02043-x)
-
-- Source: `lancet_abstracts` · published `2026-11-09` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43003105`
-
-<h4>Background</h4>Efinopegdutide is a pharmacologically distinct once-weekly GLP-1-glucagon receptor co-agonist with a relative receptor potency balance of approximately 2:1 under development for metabolic dysfunction-associated steatohepatitis (MASH). We aimed to investigate the efficacy and safety of efinopegdutide in adults with non-cirrhotic MASH.<h4>Methods</h4>We did a phase 2b, randomised, placebo-controlled, double-blind study conducted at 176 academic and community centres in 26 countries. We included adults (aged ≥18 years) with biopsy-confirmed MASH and stage 2 or stage 3 fibrosis. Eligible participants were randomly assigned (1:1:1:1:1) to receive either efinopegdutide (4 mg, 7 mg, or 10 mg), placebo, or open-label semaglutide 2·4 mg, all administered subcutaneously once weekly. Randomisation was performed centrally. The primary endpoint was MASH resolution without worsening of fibrosis at week 52. The key secondary histological endpoint was fibrosis improvement of at least one stage without worsening of steatohepatitis. Missing end-of-treatment biopsies were considered as failure for the primary analysis. This study is registered with EU CT, 2022-502647-35-00, and ClinicalTrials.gov, NCT05877547, and is complete.<h4>Findings</h4>Between June 23, 2023, and Dec 29, 2025, we screened 1704 participants. We randomly assigned 386 (23%) participants, of whom 381 (99%; 194 [51%] women and 187 [49%] men) received at least one dose of study intervention and were included in the analysis. Baseline characteristics were similar across groups; 239 (63%) of 381 participants had F2 fibrosis and 142 (37%) had F3 fibrosis; the mean age of participants was 53 years (SD 13). At week 52, MASH resolution without worsening of fibrosis occurred in 31 (56%) of 55 participants in the 4 mg efinopegdutide group, 31 (63%) of 49 participants in the 7 mg efinopegdutide group, and 35 (61%) of 57 participants in the 10 mg efinopegdutide group versus seven (13%) of 53 participants in the placebo group (difference vs placebo 43·0 percentage points [95% CI 25·7 to 57·8; p<0·0001] for 4 mg, 49·5 percentage points [31·4 to 64·2; p<0·0001] for 7 mg, and 47·8 percentage points [30·7 to 62·0; p<0·0001] for 10 mg); 26 (53%) of 49 participants receiving semaglutide met this endpoint. For the key secondary endpoint, fibrosis improvement of at least one stage without worsening of steatohepatitis occurred in 32 (43%) of 75 participants in the efinopegdutide 4 mg group, 39 (52%) of 75 participants in the 7 mg efinopegdutide group, and 26 (34%) of 77 participants in the efinopegdutide 10 mg group versus 16 (21%) of 77 participants receiving placebo (difference vs placebo 21·7 percentage points [7·1 to 35·7; p=0·0038] in the efinopegdutide 4 mg group, 30·4 percentage points [15·4 to 44·3; p<0·0001] in the efinopegdutide 7 mg group, and 13·0 percentage points [-1·2 to 26·8; p=0·072] in the efinopegdutide 10 mg group); 16 (25%) of 65 participants receiving semaglutide met this endpoint. The most frequently reported adverse events with efinopegdutide were gastrointestinal, with the highest rates among participants receiving efinopegdutide 10 mg. Adverse events leading to discontinuation of study intervention occurred more frequently among participants receiving efinopegdutide 10 mg (nine [11%] of 79 participants) compared with the other doses of efinopegdutide (range 3-4%) or placebo (one [1%]).<h4>Interpretation</h4>Treatment with efinopegdutide resulted in a significantly greater proportion of participants with MASH resolution without worsening of fibrosis compared with placebo. The 7 mg dose showed the most favourable benefit-risk profile, improving fibrosis by at least one stage without worsening steatohepatitis in approximately half of participants after 1 year of treatment. These findings support the potential utility of efinopegdutide as a once-weekly GLP-1-glucagon receptor co-agonist in MASH.<h4>Funding</h4>Merck Sharp & Dohme, a subsidiary of Merck & Co.
-
 ### [FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk](http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk)
 
 - Source: `fda_press` · published `2026-11-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
 
 FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
@@ -1714,17 +1650,9 @@ Rural Health Transformation Program: Year 2 Awards The Centers for Medicare & Me
 
 - Source: `samsung_newsroom` · published `2026-11-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-celebrates-100000-smart-signage-flip-displays-sold-in-germany`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-celebrates-100000-smart-signage-flip-displays-sold-in-germany`
 
 Samsung Electronics has marked a major milestone with the sale of its 100,000th Smart Signage Flip interactive display in Germany. At a ceremony on Nov. 4, 2026, Samsung presented the 100,000th unit — the latest-generation Smart Signage Flip WMFX — to Berufsbildungswerk (bbw) Südhessen, a vocational education and training institution in Karben near Frankfurt. The […]
-
-### [A blended digital parenting intervention for the prevention of sexual violence, exploitative sex, and maltreatment of children at scale in Tanzania: a cluster-randomised, controlled trial.](https://doi.org/10.1016/s0140-6736(26)01819-2)
-
-- Source: `lancet_abstracts` · published `2026-11-10` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43008768`
-
-<h4>Background</h4>Childhood sexual, physical, and verbal violence are global public health priorities, affecting 1 billion children each year. ParentApp integrates sexual violence prevention into WHO-UNICEF's open-access Parenting for Lifelong Health programme, using innovative blended digital delivery. We aimed to test the efficacy of ParentApp in preventing sexual violence and maltreatment against adolescent-aged children and improving preventive mechanisms such as family mental health and adolescent-caregiver relationships.<h4>Methods</h4>This cluster-randomised, controlled trial was conducted in 80 Tanzanian sub-wards. Participants were primary caregivers aged 18 years and older and their adolescents (aged 10-17 years). Sub-wards were randomly assigned (1:1) to receive either ParentApp (intervention group) or a control WASHApp programme. Clusters were randomly assigned in blocks of six, stratified by urban versus rural location. Statisticians carrying out randomisation and data analysts were masked; it was not possible to mask participants or researchers. Intervention groups received a low-cost Android phone installed with ParentApp, a 12-module offline-first app, with one in-person orientation session and remote support via WhatsApp group chats, at a delivery cost of US$6 per family at scale, or $10 with 20% smartphone provision. Control groups received a low-cost Android phone installed with WASHApp, a 12-module offline-first app for water, sanitation, and hygiene, with one in-person orientation session. The primary outcomes were adolescent sexual violence victimisation and maltreatment and high-risk situations for sexual violence, assessed in all participants irrespective of uptake and engagement at 5 months and 18 months post-baseline. The trial was registered on March 14, 2023, with OSF (https://osf.io/t9fxz) and is completed.<h4>Findings</h4>Between May 11 and Oct 9, 2023, 2692 caregiver-adolescent dyads were screened for study eligibility; 2396 adolescents (1217 [50·8%] female and 1179 [49·2%] male) and 2396 caregivers (1795 [74·9%] female and 601 [25·1%] male) were recruited. 2145 (89·5%) adolescents and 2252 (94·0%) caregivers were retained in the study and included in analyses at 18 months. Adolescent girls in ParentApp clusters had a substantial reduction in past-month sexual violence victimisation compared with those in control clusters (incidence rate ratio [IRR] 0·43 [95% CI 0·21-0·86]; p=0·018), with no effect for boys (1·21 [0·59-2·43]; p=0·60). Past-month maltreatment (physical abuse, verbal abuse, and neglect) was lower in ParentApp clusters than in control clusters (adolescent report IRR 0·92 [0·88-0·96]; p<0·0001, caregiver report 0·87 [0·82-0·92]; p<0·0001). Past-month exposure to high-risk situations for sexual violence was lower in ParentApp clusters than in control clusters (adolescent girls IRR 0·87 [0·77-0·97]; p=0·012, adolescent boys 0·85 [0·79-0·91]; p<0·0001, caregiver report 0·81 [0·75-0·88]; p<0·0001). There were no reported adverse events.<h4>Interpretation</h4>A low-cost blended digital parenting programme in countries such as Tanzania could simultaneously reduce childhood sexual violence (for girls) and maltreatment and sexual violence risk situations (for girls and boys).<h4>Funding</h4>UK Research and Innovation Global Challenges Research Fund, The Oak Foundation, The LEGO Foundation, The European Research Council, and an anonymous donor.
 
 ### [Apple TV introduces new Sign Language interpretation feature](https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature/)
 
@@ -1762,7 +1690,7 @@ Today Apple Arcade welcomes Football Manager 27 Touch, plus four new games for e
 
 - Source: `fitbit_google_blog` · published `2026-11-10` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/step-by-step-workouts-watch/`
+- Event: `seen` · identity: `url:https://blog.google/products-and-platforms/devices/pixel/step-by-step-workouts-watch/`
 
 <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Step-by-step_workouts_roll_out_.max-600x600.format-webp.webp">Get live workout guidance on your Pixel Watch with Google. Follow custom routines and track reps directly on your wrist. See how it works.
 
@@ -1782,19 +1710,11 @@ Today Apple Arcade welcomes Football Manager 27 Touch, plus four new games for e
 
 Optimizing health and management of medical conditions before conception can improve the likelihood of becoming pregnant and of an uncomplicated pregnancy. This article reviews best practices in preconception medical care for cisgender pregnancy-capable women desiring conception to optimize their fertility, improve their perinatal well-being, and decrease the likelihood of pregnancy complications. Given that almost half of all pregnancies in the United States are unintended or mistimed, internal medicine physicians are well positioned to proactively provide reproductive counseling and care.
 
-### [Reframing disease elimination: an update from the Lancet Commission on chronic obstructive pulmonary disease.](https://doi.org/10.1016/s0140-6736(26)01947-1)
-
-- Source: `lancet_abstracts` · published `2026-11-10` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43008767`
-
-Chronic obstructive pulmonary disease (COPD) remains a leading cause of morbidity and mortality worldwide, with increasing global burden driven by population growth and ageing, persistent harmful exposures, and substantial health inequities. The Lancet Commission on COPD articulated an ambitious vision for disease elimination with prevention, early detection, and intervention. This Review revisits that vision, assesses progress since 2022, and calls for a broader commitment to lifelong lung health as an update of the Commission. Across seven sections, this Review advances a unified framework integrating the biology of lung development and ageing, precision medicine, patient-centred outcomes, and regulatory reform. COPD is not a single, uniform disease; rather, a biologically complex condition shaped by genetic, developmental, environmental, infectious, and behavioural factors across the entire life course. Effective prevention and care should therefore move beyond the detection and treatment of late physiological impairment toward earlier disease recognition, biological stratification, and interventions to preserve lung health, reduce symptoms, and prevent morbidity and premature mortality. The Review charts a path from reactive, late-stage management toward proactive, equitable, precision-based prevention and care. The central premise is unequivocal: the global burden of COPD can be substantially reduced. Success should be measured not only by gains in lung function and survival but also by improvements in daily functioning, quality of life, and wellbeing. In this expanded vision, COPD is no longer viewed solely as a chronic disease to be managed but as a preventable and modifiable condition within a broader commitment to lifelong lung health.
-
 ### [Samsung Gallery Makes It Easier To Access Photos and Videos Across Galaxy Devices](https://news.samsung.com/global/samsung-gallery-makes-it-easier-to-access-photos-and-videos-across-galaxy-devices)
 
 - Source: `samsung_newsroom` · published `2026-11-10` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-gallery-makes-it-easier-to-access-photos-and-videos-across-galaxy-devices`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-gallery-makes-it-easier-to-access-photos-and-videos-across-galaxy-devices`
 
 As people capture, store, and revisit memories across multiple devices like mobile phones and tablets, keeping those moments safe and easily accessible has become increasingly important. To help meet this growing need, Samsung Electronics offers a Gallery sync service in collaboration with Google. Samsung Gallery sync with Google storage gives you access to photos and […]
 
@@ -1842,17 +1762,9 @@ As people capture, store, and revisit memories across multiple devices like mobi
 
 - Source: `samsung_newsroom` · published `2026-11-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-and-ioc-back-young-innovators-at-africas-first-olympic-games`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-and-ioc-back-young-innovators-at-africas-first-olympic-games`
 
 Samsung Electronics and the International Olympic Committee (IOC) are spotlighting young innovators from Samsung Solve for Tomorrow (SFT) programme at the Youth Olympic Games Dakar 2026, the first Olympic Games to be held in Africa. The innovators are sharing solutions they have developed to address social challenges in their communities. Launched in 2010, Solve for […]
-
-### [Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.](https://doi.org/10.1016/s0140-6736(26)01953-7)
-
-- Source: `lancet_abstracts` · published `2026-11-11` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43014326`
-
-<h4>Background</h4>Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss.<h4>Methods</h4>COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m<sup>2</sup>). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trevogrumab 400 mg, or trevogrumab 400 mg and garetosmab 10 mg/kg. Trevogrumab was administered subcutaneously weekly and garetosmab was administered intravenously every 4 weeks. Part A also included a subsequent semaglutide withdrawal period, at which point participants (randomly assigned at baseline 1:1 within each group) received either trevogrumab 400 mg or placebo for an additional 26 weeks. In part B, participants were treated with semaglutide for 52 weeks and randomly assigned (1:2:2) to concomitant treatment with placebo, trevogrumab 25 mg, or trevogrumab 75 mg. Groups were stratified according to sex, BMI (<35 kg/m<sup>2</sup>vs ≥35 kg/m<sup>2</sup>), and participation in an exploratory MRI substudy assessing thigh muscle volume. Study participants, the principal investigators, and study site personnel were masked to all randomisation assignments throughout the study. Primary endpoints were percent change in lean mass, fat mass, and bodyweight from baseline to week 26 (part A) or week 52 (part B). Efficacy and safety analyses were done in all randomly assigned participants who received at least one dose of a study drug (efficacy, as randomly assigned; safety, as treated). COURAGE is registered with ClinicalTrials.gov, NCT06299098, and is currently active, not recruiting.<h4>Findings</h4>975 participants were enrolled between June 21, 2024, and April 14, 2025. Mean age was 49·0 years (SD 13·2) and mean BMI was 36·7 kg/m<sup>2</sup> (SD 5·0); 627 (64%) of 975 participants were female and 348 (36%) were male. In part A (n=605, of whom n=599 received at least one dose of study drug), a substantial decrease in lean mass was observed in the semaglutide plus placebo group at week 26 (-6·6% [95% CI -7·4 to -5·7]); the estimated treatment difference (ETD) versus semaglutide plus placebo was +3·1% (95% CI 1·9 to 4·3) with semaglutide plus trevogrumab 200 mg, +2·7% (1·5 to 4·0) with semaglutide plus trevogrumab 400 mg, and +4·5% (3·1 to 5·9) with semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg. In part B (n=376), lean mass percent change from baseline to week 52 for semaglutide plus placebo was -7·3% (-8·8 to -5·8); the ETD versus semaglutide plus placebo was +1·5% (-0·3 to 3·3) for semaglutide plus trevogrumab 25 mg, and +3·1% (1·3 to 4·9) for semaglutide plus trevogrumab 75 mg. Change from baseline in fat mass in part A was -15·6% (-17·4 to -13·9) in the semaglutide plus placebo group; the ETD was significant in the semaglutide plus trevogrumab 400 mg group (-3·4% [-5·9 to -0·9]) and the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-11·7% [-14·4 to -9·0]) in part A. No other groups in part A nor any in part B had significantly different changes in fat mass compared with semaglutide plus placebo. Percent change in bodyweight in part A was -10·6 (-11·6 to -9·7) in the semaglutide plus placebo group; the ETD was significant for the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-2·7 [-4·1 to -1·2]). No other groups in part A nor any in part B had significantly different changes in bodyweight compared with semaglutide plus placebo. Semaglutide plus trevogrumab (25 mg, 75 mg, 200 mg, or 400 mg) was generally well tolerated with a safety profile similar to semaglutide plus placebo; however, semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg had a high incidence of serious adverse events (14 [9%] of 149) and treatment discontinuations (48 [32%] of 149). Gastrointestinal adverse events were the most commonly reported, and they occurred with similar incidence across treatment groups. Muscle spasms occurred more frequently in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (61 [41%] of 149) compared with the semaglutide plus trevogrumab 200 mg or 400 mg groups (23 [8%] of 299) and semaglutide plus placebo groups (seven [5%] of 151). Most adverse events were mild to moderate in severity. Two deaths occurred during the study, both in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group; a causal association between treatment and these events was not identified.<h4>Interpretation</h4>This study establishes proof of concept for GDF8 inhibition by trevogrumab alone as a generally well tolerated strategy to preserve lean mass during GLP-1 receptor agonist-induced weight loss. Although the addition of ActA inhibition by garetosmab further improved body composition and weight loss, the combination did not have favourable safety and tolerability. Further study is required to understand whether improved body composition during weight loss might preserve physical function and overall metabolic health.<h4>Funding</h4>Regeneron Pharmaceuticals, Inc.
 
 ### [Effect of intensive blood pressure control on cognitive outcomes and brain structures in adults with type 2 diabetes: prespecified analysis of secondary outcomes of BPROAD randomised controlled trial.](https://doi.org/10.1136/bmj-2026-101209)
 
@@ -1866,7 +1778,7 @@ Samsung Electronics and the International Olympic Committee (IOC) are spotlighti
 
 - Source: `samsung_newsroom` · published `2026-11-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs`
 
 Choosing the right TV is a long-term decision that involves several factors — including screen size, picture quality, brightness, viewing environment, and preferred content. Advances in TV technology have expanded the options available, from OLED, QLED, and Neo QLED to the latest Micro RGB. AI capabilities now go beyond picture and sound optimization to support […]
 
@@ -1878,19 +1790,11 @@ Choosing the right TV is a long-term decision that involves several factors — 
 
 <h4>Importance</h4>Effective therapy remains lacking for patients with advanced esophageal squamous cell carcinoma (ESCC) whose disease progressed after standard treatment. Izalontamab brengitecan, an epidermal growth factor receptor and human epidermal growth factor receptor 3 bispecific antibody-drug conjugate with a topoisomerase I inhibitor, Ed-04, has shown clinical activity in ESCC in a phase 1b study.<h4>Objective</h4>To evaluate the efficacy and safety of izalontamab brengitecan compared with chemotherapy in patients with advanced ESCC who progressed after first-line programmed cell death 1 protein (PD-1)/programmed cell death 1 ligand 1 (PD-L1) inhibitor plus platinum-containing chemotherapy.<h4>Design, setting, and participants</h4>This phase 3, open-label, randomized clinical trial was conducted across 80 hospitals in China. Patients with recurrent or metastatic ESCC that had progressed with first-line PD-1/PD-L1 inhibitor plus platinum-containing chemotherapy were enrolled. Between March 19, 2024, and August 1, 2025 (final follow-up, October 17, 2025), a total of 704 patients were screened, and 497 were enrolled and randomized.<h4>Interventions</h4>Patients were randomly assigned (1:1) to receive either izalontamab brengitecan (n = 249; 2.5 mg/kg on days 1 and 8 every 3 weeks) or physician-selected chemotherapy (n = 248; irinotecan, paclitaxel, or docetaxel) every 3 weeks.<h4>Main outcomes and measures</h4>The dual primary end points were progression-free survival (PFS) assessed by blinded independent central review according to Response Evaluation Criteria in Solid Tumors version 1.1 and overall survival (OS).<h4>Results</h4>Of 497 patients who underwent randomization (median age, 61.0 years [range, 34-76]; 448 male patients [90.1%]), 493 received study treatment. At this interim analysis, izalontamab brengitecan demonstrated statistically significant improvement in both PFS and OS. Median PFS by blinded independent central review was 4.17 months (95% CI, 3.61-4.53 months) with izalontamab brengitecan vs 1.97 months (95% CI, 1.61-2.73 months) with chemotherapy (hazard ratio, 0.50; 95% CI, 0.40-0.63; log-rank P < .001). Median OS was 9.79 months (95% CI, 7.89-11.01 months) with izalontamab brengitecan vs 7.20 months (95% CI, 6.18-7.82 months) with chemotherapy (hazard ratio, 0.63; 95% CI, 0.48-0.82; log-rank P < .001). Grade 3 or higher treatment-related adverse events occurred in 212 of 249 patients (85.1%) with izalontamab brengitecan and 147 of 248 patients (59.3%) with chemotherapy and were predominantly hematologic.<h4>Conclusions and relevance</h4>Izalontamab brengitecan significantly improved PFS and OS vs chemotherapy in patients with recurrent or metastatic ESCC whose disease had progressed after first-line treatment. These findings support izalontamab brengitecan as a new second-line treatment for this population in China.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT06304974.
 
-### [Lynch syndrome.](https://doi.org/10.1016/s0140-6736(26)01600-4)
-
-- Source: `lancet_abstracts` · published `2026-11-12` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43020098`
-
-Lynch syndrome is the most common inherited cancer predisposition syndrome, affecting approximately one in 350-450 individuals, yet the majority of carriers remain undiagnosed, representing a substantial and preventable public health burden. Caused by germline pathogenic variants in DNA mismatch repair (MMR) genes, Lynch syndrome confers markedly elevated and heterogeneous risks of colorectal, endometrial, and multiple extracolonic cancers. Advances in molecular diagnostics, particularly universal tumour testing for MMR deficiency, have transformed case identification and enabled targeted germline testing and cascade screening of relatives at risk. Despite these advances, implementation remains inconsistent, with substantial attrition across diagnostic pathways and inequities in access to care. Preventive strategies-including colonoscopic surveillance, aspirin chemoprevention, and risk-reducing surgery-are effective but require gene-specific and individualised application. Therapeutically, the immunogenic biology of MMR-deficient tumours has positioned Lynch syndrome at the forefront of precision oncology, with immune checkpoint inhibitors delivering substantial benefit and emerging vaccine strategies offering promise for cancer interception. In this Review, we provide an integrated overview of Lynch syndrome across the continuum of care, highlighting advances in biology, diagnosis, prevention, and treatment, while emphasising the crucial need to align scientific progress with equitable and effective health-system delivery.
-
 ### [Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World](https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world)
 
 - Source: `samsung_newsroom` · published `2026-11-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world`
 
 Samsung Electronics today announced the upcoming launch of the full lineup of intelligent eyewear, delivering a smarter way to see the world through intuitive, hands-free AI assistance. Set for release in the U.S. and South Korea on Dec. 10 with pre-orders beginning today, the collection combines Samsung’s mobile engineering expertise with 30 distinctive designs from […]
 
@@ -1954,7 +1858,7 @@ Researchers now hope to investigate whether increasing the flow of cerebrospinal
 
 - Source: `samsung_newsroom` · published `2026-11-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsungs-latest-products-recognized-by-consumer-technology-association-ahead-of-ces-2027`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsungs-latest-products-recognized-by-consumer-technology-association-ahead-of-ces-2027`
 
 Samsung Electronics, a global leader in technology, today announced that a range of its products and services have been recognized by the Consumer Technology Association (CTA)® as part of the CES Innovation Awards® 2027 program, doubling the number of Best of Innovation winners from 2026. The CES Innovation Awards celebrate excellence in design and engineering […]
 
@@ -2002,7 +1906,7 @@ Fiscal Year 2026 Improper Payments The Centers for Medicare & Medicaid Services 
 
 - Source: `samsung_newsroom` · published `2026-11-16` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/inside-dakar-2026-how-galaxy-innovation-shaped-the-athlete-experience`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/inside-dakar-2026-how-galaxy-innovation-shaped-the-athlete-experience`
 
 The Youth Olympic Games Dakar 2026 opened in Senegal on October 31, giving young athletes a defining stage to test their limits and grow on and off the field. As a Worldwide Olympic and Paralympic Partner, Samsung Electronics has been a constant force behind that journey — bringing Galaxy technology to medal ceremonies, competition venues, […]
 
@@ -2058,7 +1962,7 @@ Background: Mobile health (mHealth) apps for weight and glycemic control support
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
 
 FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
 
@@ -2066,7 +1970,7 @@ FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help p
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
 
 FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
 
@@ -2094,14 +1998,6 @@ Formula 1® returns to the U.S. this weekend for the FORMULA 1® HEINEKEN LAS VE
 
 Medicare Shared Savings Program Accountable Care Organizations Performance Year 2025 Financial and Quality Results Medicare Shared Savings Program (Shared Savings Program) Accountable Care Organizations (ACOs) are critical in helping Make America Healthy Again — by supporting high-quality, coordinated care that addresses prevention, chronic illness and the root causes of disease. The Shared Savings Program’s unique design means ACOs are held accountable for saving money and improving healthcare quality, delivering a win for both patients and the Medicare Trust Funds. The Shared Savings Program is one of the largest programs in the country that aims to reduce overall costs of care while ensuring Medicare beneficiaries receive high-quality care. For Performance Year (PY) 2025, ACOs in the Shared Savings Program achieved the highest rates of shared savings since the inception of the program. Out of 472 ACOs, 80% of ACOs, representing 84% of the 10.9 million assigned beneficiaries, are earning performance payments totaling $4.9 billion, and Medicare saved $2.5 billion relative to benchmarks. PY 2025 had the highest share of ACOs receiving performance payments and the highest amount of savings for ACOs and Medicare since the inception of the Shared Savings Program. Financial Results ACOs had higher gross per capita savings in PY 2025 compared to PY 2024, $690 vs $643, respectively. However, ACOs had lower net per capita savings in PY 2025 compared to PY 2024, $234 vs $241. The decrease in net per capita savings represents more ACOs moving into two-sided risk tracks (a 4 percentage point increase between PY 2024 and PY 2025), and ACOs participating in two-sided tracks are eligible for higher shared savings rates and, therefore, can retain more of the savings they earned. Gross per capita savings are the savings shared by ACOs and Medicare, whereas net per capita savings represent the savings for Medicare only. Low revenue ACOs continue to outperform high revenue ACOs, generating $300 vs $169 net per capita savings. Typically, low revenue ACOs are physician-led ACOs or are comprised of federally qualified health centers and/or rural health centers, while high revenue ACOs are hospital-led. Additionally, ACOs composed predominantly of primary care clinicians had higher performance compared to ACOs with fewer primary care clinicians, with $417 vs $208 in net per capita savings. In its first PY (PY 2025), the 24 ACOs participating in the CMS Innovation Center’s ACO Primary Care Flex (ACO PC Flex) model generated $652 in gross per capita savings and $186 in net per capita savings. Notably, 92% of PC Flex ACOs (22 of 24) earned shared savings, compared with ~80% of all Shared Savings Program ACOs. The difference between gross and net per capita savings reflects, in part, that 88% of PC Flex ACOs participate under the ENHANCED track, which offers the highest shared savings rate, and that 33% of PC Flex ACOs are new ACOs. The ACO PC Flex model has a Prospective Primary Care (PPC) Payment option to shift payment for primary care away from fee-for-service, visit-based payment to a flexible, predictable revenue stream. PC Flex ACOs also performed well on quality measures, comparable to similar Shared Savings Program ACOs. Twenty-nine eligible ACOs received advance investment payments (AIPs), intended to provide advanced shared savings for upfront investments to build the infrastructure needed to succeed in the Shared Savings Program and address beneficiary needs. Twenty-five AIP ACOs shared in savings totaling $46 million, and as part of this financial reconciliation cycle, we will recoup $22 million of these advance payments from AIP ACOs that earned shared savings. ACOs that achieved savings had lower utilization compared to their benchmark across many categories of utilization including hospital discharges, Emergency Department (ED) Visits, number of Skilled Nursing Facility (SNF) stays, and SNF Utilization Days. Thirteen ACOs owed shared losses totaling $23 million. Quality Results All ACOs reported the new Alternative Payment Model (APM) Performance Pathway (APP) Plus quality measure set in PY 2025 and met quality reporting requirements under the Shared Savings Program. Adoption of all-payer digital quality measures (electronic clinical quality measures [eCQMs]) and Merit-based Incentive Payment System (MIPS) clinical quality measures (CQMs) also increased from PY 2024. CMS continues to encourage ACOs to move toward reporting digital quality measures using electronically stored and transmitted health information, leveraging interoperability, reducing burden, and improving efficiency. Medicare Clinical Quality Measures for ACOs participating in the Medicare Shared Savings Program (Medicare CQMs) became the most commonly reported collection type in PY 2025. Additionally, 264 ACOs reported at least one Medicare CQM in PY 2025, compared to 64 ACOs in PY 2024. ACOs that reported Medicare CQMs in both PYs 2024 and 2025 showed significant improvement on measures of controlling blood pressure, glycemic status assessments, and rates of depression screening with a follow-up plan. Shared Savings Program ACOs helped more patients improve markers of good health, such as controlled blood pressure and diabetes management, compared to 2024. Among ACOs that reported quality measures as eCQMs, the mean percentage of beneficiaries with adequately controlled high blood pressure increased significantly from PY 2024 to PY 2025 (from 71.21% to 73.86%). Among ACOs that reported eCQMs, the mean percentage of beneficiaries with poorly controlled diabetes (glycemic status assessment greater than 9%) declined significantly from PY 2024 to PY 2025 (from 28.36% to 24.63%). Nearly all ACOs outperformed similar types of physician groups on quality measures: ACOs performed significantly better than comparable physician groups on eCQMs for Screening for Depression and Follow-up Plan (55.03% among ACOs versus 50.64% among comparable MIPS groups) and Controlling High Blood Pressure (73.86% among ACOs versus 70.38% among comparable MIPS groups). ACOs have performed consistently better than comparable physician groups on the patient experience survey measure, Getting Timely Care, Appointments, and Information for every year that the survey has been fielded since 2019. Calendar Year 2027 Physician Fee Schedule Final Rule Updates The Trump Administration is committed to ensuring that ACOs’ participation in the Shared Savings Program promotes better chronic disease management and prevention, more efficient use of resources and innovation, and drives increased savings for the Medicare Trust Funds. To advance these goals, in the Calendar Year (CY) 2027 Medicare Physician Fee Schedule (PFS) Final Rule released on Nov. 4, 2026, and effective Jan. 1, 2027, CMS finalized policies that will strengthen incentives for ACOs to join and remain in the program, expand accountable care relationships for beneficiaries, improve the accuracy of financial benchmarks and beneficiary assignment, reduce administrative burden, and advance digital quality measurement and interoperability. Among these policies, the creation of a new growth adjustment to the historical benchmark will create a financial incentive for ACOs to recruit providers who are new to Medicare shared savings initiatives and serve beneficiaries who have not previously participated in accountable care relationships. These policies also provide opportunities to increase shared savings payments; ACOs in level E of the BASIC track will see their shared savings rate increase from 50% to 60%, and ACOs that already generate strong savings through the prior savings adjustment will have opportunities to increase shared savings payments with the prior savings adjustment’s scaling factor increasing from 50% to 75%. Additionally, starting Jan. 1, 2027, ACO-participating clinicians will have the option to receive higher payment for office visits with additional complexity, recognizing the added investments ACOs make in care coordination and giving clinicians a direct, meaningful financial incentive to join or remain in an ACO. CMS is also updating our beneficiary assignment policies to expand the number of beneficiaries eligible for the Shared Savings Program, while reducing gaming opportunities. Additionally, CMS is finalizing changes to the quality reporting requirements to: extend availability of a MIPS CQM collection type and extend the associated MIPS CQM reporting incentive, extend the use of flat benchmarks to score Medicare CQMs, revise the Shared Savings Program quality reporting requirement to allow ACOs to exclude ACO Participant TIN(s) from the ACO’s quality data submission under certain circumstances, revise the definition of a beneficiary eligible for Medicare CQMs to align with an ACO’s assigned beneficiary population, establish the Medicare eCQMs collection type to further support ACOs in the transition to dQM reporting, revise the Shared Savings Program scoring policy for excluded measures or measures that lack a benchmark, halt plans for ACOs to report more quality measures, and simplify Shared Savings Program certified electronic health record technology (CEHRT) use requirements. Lastly, Shared Savings Program ACOs, for the first time, will have the option to reduce or eliminate beneficiary cost sharing for certain Part B services, giving ACOs a direct, tangible benefit to offer the patients they serve and strengthening the beneficiary engagement case for healthcare providers joining or starting an ACO. For more information on the Medicare Shared Savings Program, visit: https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/sharedsavingsprogram . To view the CY 2027 PFS final rule, visit: https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other . To view the CY 2027 PFS final rule Medicare Shared Savings Program Fact Sheet, visit: https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-final-rule-cms-1848-f-medicare-shared-savings . ### CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
 
-### [Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.](https://doi.org/10.1016/s0140-6736(26)01806-4)
-
-- Source: `lancet_abstracts` · published `2026-11-17` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43044617`
-
-<h4>Background</h4>Functional loss of B-cell maturation antigen (BCMA) is a recognised mechanism of relapse after BCMA-directed chimeric antigen receptor (CAR) T-cell therapy in patients with relapsed or refractory multiple myeloma. Targeting multiple tumour antigens simultaneously with a single CAR has the potential to mitigate antigen escape and prolong disease responses. Transmembrane activator and CAML interactor (TACI) and BCMA are both highly expressed on most myeloma cells and bind to the same natural ligand-a proliferation-inducing ligand (APRIL). We designed TriPRIL, a CAR that uses an engineered trimeric form of APRIL, to target both BCMA and TACI. We aimed to establish the safety, tolerability, preliminary efficacy, and recommended phase 2 dose of autologous TriPRIL CAR T cells.<h4>Methods</h4>In this first-in-human, open-label, dose-escalation and dose-expansion, phase 1 study, we evaluated TriPRIL in patients with relapsed or refractory multiple myeloma at Massachusetts General Hospital (Boston, MA, USA). Eligible patients had received at least three previous lines of therapy or had triple-class refractory disease. Previous CAR T-cell therapy and bispecific antibody therapy exposure were permitted. Patients received 3 days of lymphodepletion with intravenous cyclophosphamide (300 mg/m<sup>2</sup>) and intravenous fludarabine (30 mg/m<sup>2</sup>) daily on days -5, -4, and -3 before intravenous TriPRIL infusion on day 0. In the dose escalation phase, patients received 1·0 × 10<sup>8</sup> or 3·0 × 10<sup>8</sup> TriPRIL CAR T cells to establish the recommended phase 2 dose, which was further evaluated in the dose expansion phase. The primary endpoint was the incidence of study-related adverse events (graded according to Common Terminology Criteria for Adverse Events version 5) and dose-limiting toxicities in all patients who received an infusion of TriPRIL CAR T cells, until study completion at 24 months or progressive disease. The data cutoff date was March 24, 2026, when all infused patients had completed at least one assessment of disease response. This trial was registered at ClinicalTrials.gov (NCT05020444), has fully accrued, and is ongoing.<h4>Findings</h4>Between Sept 17, 2021, and Jan 27, 2026, 16 patients were enrolled and underwent leukapheresis, with 15 patients subsequently receiving a TriPRIL cell infusion. Ten (67%) of 15 infused patients were female, five (33%)were male, and the median age was 69 years (IQR 65-75). Nine (60%) of 15 infused patients had previously received BCMA-directed CAR T-cell therapy, and four (27%) had previously received a BCMA-directed or GPRC5D-directed bispecific T-cell engager. Six patients were treated with 1·0 × 10<sup>8</sup> CAR T cells, and nine were treated with 3·0 × 10<sup>8</sup> CAR T cells; there were no dose-limiting toxicities at either dose. The most common adverse events were neutropenia (14 [93%] of 15 patients), nausea (12 [80%]), hypogammaglobulinaemia (eight [53%]), fatigue (seven [47%]), and fever (seven [47%]). Non-haematological adverse events grade 3 or worse occurred in five (33%) patients and all resolved. Cytokine release syndrome (grade 1 or 2 only) occurred in 13 (87%, 95% CI 60-98) infused patients. One (7%, 0-32) patient had grade 2 immune effector cell-associated neurotoxicity syndrome, and one (7%, 0-32) had grade 2 immune effector cell-associated haemophagocytic lymphohistiocytosis-like syndrome; both of these patients had received 3·0 × 10<sup>8</sup> CAR T cells, and both conditions resolved with corticosteroids. Infections occurred in six (40%, 16-68) infused patients, with a grade 3 infection in one patient (7%, 0-32). There were no treatment-related deaths. The recommended phase 2 dose of CAR T cells was set as 3·0 × 10<sup>8</sup> cells.<h4>Interpretation</h4>TriPRIL showed a favourable safety profile and warrants further investigation in patients with relapsed or refractory multiple myeloma, including those previously treated with BCMA-directed CAR T-cell therapy. The study findings support further development of this dual-targeted, natural ligand-based CAR T-cell approach.<h4>Funding</h4>Mass General Brigham and V Foundation.
-
 ### [Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.](https://doi.org/10.1001/jama.2026.19759)
 
 - Source: `jama_abstracts` · published `2026-11-17` · freshness `stale`
@@ -2122,7 +2018,7 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 - Source: `fda_press` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
 
 FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
@@ -2162,7 +2058,7 @@ Background: When trying to intervene early to prevent manic episodes, clinicians
 
 - Source: `samsung_newsroom` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program`
 
 Samsung has launched the One UI 9.5 beta program, giving users an early look at One UI 9.5 ahead of its official debut. The One UI 9.5 beta introduces more precise camera controls, personalized health insights, improved accessibility features, and stronger privacy protections for everyday use. Enhanced Pro and Pro video modes put finer settings […]
 
@@ -2214,37 +2110,13 @@ Background: Mobile health (mHealth) apps for menstrual cycle and fertility track
 
 <h4>Importance</h4>Chronic traumatic encephalopathy (CTE) is a neurodegenerative disease that cannot accurately be diagnosed during life due to the absence of in vivo biomarkers for CTE neuropathology.<h4>Objective</h4>To evaluate plasma endogenously cleaved microtubule-binding region tau (eMTBR-tau) as a candidate biomarker for CTE tau tangle neuropathology.<h4>Design, setting, and participants</h4>This case series included 21 former American-style football players who completed a blood draw as part of participation in clinical research at Boston University beginning April 17, 2008, and who subsequently died, donated their brain, and had completed autopsy by October 9, 2026.<h4>Exposures</h4>Plasma eMTBR-tau nucleic acid-linked immunosandwich assay single-plex immunoassay and plasma phosphorylated tau 217 (p-tau217) (SP-X n = 20; Elecsys n = 1).<h4>Main outcomes and measures</h4>CTE status and stage. Cumulative neuropathologic tau burden scores ranged from 0 to 33 (higher scores indicate tau burden; 0, no tau burden).<h4>Results</h4>Among 21 male brain donors (median age at blood draw, CTE positive: 68 years [IQR, 61-77]; CTE negative: 49 years [IQR, 47-56]), 18 had a neuropathologic diagnosis of CTE. Of these participants, 16 had a diagnosis of high-stage CTE (stage IV = 8, stage III = 8); and 2, of low-stage CTE (stage II = 1, stage I = 1). Five CTE-positive participants had intermediate or high Alzheimer disease neuropathologic change (ADNC). Plasma eMTBR-tau concentration was significantly higher in CTE-positive participants (median, 0.019 pg/mL [IQR, 0.004-0.030]) compared with CTE-negative participants (0.001 pg/mL [IQR, 0.001-0.001]; β = 1.61 [95% CI, 0.51-2.70]). Plasma eMTBR-tau concentrations were highest among CTE-positive participants with comorbid ADNC (0.082 pg/mL [IQR, 0.059-0.131]) and intermediate among those with high-stage CTE without ADNC (n = 11; median, 0.009 pg/mL [IQR, 0.004-0.021]). Plasma eMTBR-tau concentration was significantly higher in high-stage CTE (median, 0.021 pg/mL [IQR, 0.006-0.038]) compared with low-stage CTE (median, 0.001 pg/mL [IQR, 0.001-0.002]; β = 1.79 [95% CI, 0.45-3.13]) or no CTE (median, 0.001 pg/mL [IQR, 0.001-0.001]; β = 1.78 [95% CI, 0.85-2.71]). Differences remained significant after exclusion of 5 cases with comorbid ADNC. Plasma eMTBR-tau concentration was associated with higher cumulative neuropathologic tau burden score across 11 brain regions (β = 0.71 [95% CI, 0.38-1.05]). Plasma p-tau217 concentration was positively associated with eMTBR-tau (β = 0.68 [95% CI, 0.32-1.04]) but was not associated with CTE. P-tau217 concentrations were in the negative range (n = 11) or intermediate range (n = 5) for participants without ADNC copathology. Four participants with ADNC had p-tau217 concentrations in the positive range; and 1, in the intermediate range.<h4>Conclusions and relevance</h4>Participants with high-stage CTE had higher concentrations of plasma eMTBR-tau than those with low-stage or no CTE; concentrations were highest among those with CTE and comorbid ADNC. Plasma eMTBR-tau may represent a feasible biomarker candidate for high-stage CTE tau tangle neuropathology. Larger autopsy and clinical validation studies are needed to establish overall diagnostic accuracy and specificity of plasma eMTBR-tau for CTE neuropathology, in addition to the associated prognostic and clinical implications.
 
-### [Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).](https://doi.org/10.1016/s0140-6736(26)01551-5)
-
-- Source: `lancet_abstracts` · published `2026-11-19` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43057276`
-
-<h4>Background</h4>Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024.<h4>Methods</h4>Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024). Using 3198 Natsal-4 probability sample participants (assigned female at birth, aged 16-54 years, and reported vaginal sex ever), we estimated weighted prevalences of key health indicators of reproductive autonomy: reporting no effective contraception use, hormonal contraception use, abortion, unplanned or ambivalent pregnancy, infertility, help-seeking for infertility, and fertility intentions, and compared these with Natsal-3. Age-adjusted regression assessed changes between Natsal-3 and Natsal-4 by sociodemographic subgroups. Using Natsal-4 combined probability and non-probability samples (N=7053), we examined associations with age, education, area-level deprivation, ethnicity, and country of birth.<h4>Findings</h4>In Natsal-4, 18·5% (95% CI 16·6-20·7) of women at risk of unintended pregnancy reported not using any effective contraception, and 41·9% (33·8-50·6) of past-year pregnancies were scored as unplanned or ambivalent. The prevalence of ever having had an abortion increased from Natsal-3 to Natsal-4 (from 16·0% to 20·7%, age-adjusted odds ratio [OR] 1·35, 95% CI 1·18-1·55), whereas overall prevalences of other indicators were stable. Subgroup analyses showed declining overall hormonal contraception use in those younger than 35 years (eg, from 64·6% to 50·3% for those aged 16-24 years, OR 0·55, 95% CI 0·39-0·79). The proportion of those aged 16-44 years reporting definitely not wanting children more than doubled from Natsal-3 to Natsal-4 (from 7·7% to 16·6%; adjusted OR 1·66, 95% CI 1·28-2·16), driven by women younger than 35 years. In Natsal-4, women with below degree-level education, living in more deprived areas, or of Black, African, Caribbean, or Black British ethnicity were more likely to report no effective contraception use and ever having had an abortion. Women living outside the most affluent areas or reporting below degree-level education were less likely to seek help for infertility.<h4>Interpretation</h4>The increase in women not intending to have children has major demographic implications and, alongside the persistent unmet need for effective contraception, underscores the importance of high-quality, easily accessible contraceptive services. The paucity of improvement in women's reproductive health in Britain and its entrenched inequalities demand person-centred, culturally competent policies and integrated services that uphold reproductive autonomy.<h4>Funding</h4>The Wellcome Trust, the Economic and Social Research Council, and the National Institute for Health and Care Research.
-
 ### [Samsung TV Plus Brings 2026 MAMA AWARDS to K-pop Fans Around the World](https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world)
 
 - Source: `samsung_newsroom` · published `2026-11-19` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world`
 
 Samsung Electronics is once again connecting K-pop fans worldwide by livestreaming 2026 MAMA AWARDS. Through a partnership with CJ ENM, a leading Korean entertainment company, Samsung TV Plus will broadcast the entire two-day event, with CHAPTER 1 taking place on November 20 and CHAPTER 2 on November 21. 2026 MAMA AWARDS will air live on […]
-
-### [Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.](https://doi.org/10.1016/s0140-6736(26)01562-x)
-
-- Source: `lancet_abstracts` · published `2026-11-19` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43057277`
-
-<h4>Background</h4>The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa.<h4>Methods</h4>This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (intervention group) or no SMV (control group). All study villages received national standard malaria control interventions. In the intervention group, residents who were aged 5 months and older, willing to comply with trial procedures, and could provide written informed consent (from parents or guardians for children aged <18 years plus assent for children aged 12-17 years) were eligible for vaccination. The intervention was delivered as three monthly doses of 5 μg (participants aged <15 years) or 10 μg (participants aged ≥15 years) R21 plus 50 μg of Matrix-M. The primary outcome was malaria prevalence at peak transmission, defined as the proportion of participants with Plasmodium falciparum infection assessed by quantitative PCR. This trial is registered with ClinicalTrials.gov (NCT06578572) and the Pan-African Clinical Trials Registry (PACTR202404544467702), and is ongoing.<h4>Findings</h4>The intervention was delivered between May 30, and Aug 21, 2024. A cross-sectional survey to estimate the primary endpoint was conducted between Nov 18 and Dec 6, 2024. The population available for vaccination varied across the three rounds. In The Gambia, among 4311 total residents in intervention villages, 2565 (59·5%) received three vaccine doses; in Burkina Faso, among 6235 total residents in intervention villages, 4072 (65·3%) received three vaccine doses. SMV with R21 reduced the odds of malaria infection by 70% (adjusted odds ratio 0·30 [95% CI 0·20-0·44]; p<0·0001) in The Gambia and by 25% (0·75 [95% CI 0·58-0·98]; p=0·036) in Burkina Faso. In The Gambia, prevalence decreased across all age groups, whereas in Burkina Faso the largest effect was observed in children younger than 5 years. The vaccine was safe and well tolerated. 651 adverse events were reported in 581 (13·5%) vaccine recipients in The Gambia, and 795 adverse events were reported in 705 (11·3%) vaccine recipients in Burkina Faso. Among 69 serious adverse events reported overall, only one was considered related to vaccination (febrile convulsions in a female participant aged 8 years after the second dose in The Gambia).<h4>Interpretation</h4>SMV with R21 reduced malaria prevalence in both settings. It could become an additional strategy for malaria control in endemic areas of seasonal transmission. In low-to-moderate transmission settings, the vaccine could accelerate progress towards elimination; in high-transmission areas it could further reduce the malaria burden.<h4>Funding</h4>UK Medical Research Council and the UK Foreign, Commonwealth & Development Office.
-
-### [Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.](https://doi.org/10.1016/s0140-6736(26)01485-6)
-
-- Source: `lancet_abstracts` · published `2026-11-19` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43057279`
-
-Spontaneous coronary artery dissection (SCAD) is an increasingly recognised cause of acute coronary syndromes, characterised by spontaneous separation of the layers of the coronary arterial wall. It predominantly affects younger women, and recent registry and imaging studies indicate that SCAD is more common than previously appreciated, challenging its historical classification as a rare condition. Clinically, SCAD is associated with a substantial early risk of adverse events, particularly in the first weeks after the index dissection. Given the high frequency of spontaneous healing, conservative management is preferred for most patients, whereas revascularisation is generally reserved for ongoing ischaemia or haemodynamic compromise. However, evidence to guide both pharmacological and interventional management remains scarce. This Review summarises current evidence on SCAD epidemiology, underlying mechanisms including genetic susceptibility, diagnostic approaches, management principles, implications for reproductive and women's health, and research priorities to improve outcomes for affected patients.
 
 ### [Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Medicare Cost Plan Program (CMS-4214-P2)](https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug)
 
@@ -2282,7 +2154,7 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 
 - Source: `samsung_newsroom` · published `2026-11-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5`
 
 Samsung Electronics today announced new leadership for the next phase of the Company’s growth and to strengthen its future competitiveness on the semiconductor business. Sang Joon Hwang was promoted to President and will become the Head of Memory Business, while Sangyeun Cho was also promoted to President and will lead the System LSI Business. Jong […]
 
@@ -2298,7 +2170,7 @@ Samsung Electronics today announced new leadership for the next phase of the Com
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
 
 The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
 
@@ -2306,7 +2178,7 @@ The FDA today approved Wilserdly (giredestrant), used alone after surgery in adu
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
 
 The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
@@ -2330,7 +2202,7 @@ The U.S. Food and Drug Administration today approved the first medicine for trea
 
 - Source: `samsung_newsroom` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor`
 
 Samsung Electronics today announced the launch of the 27-inch Odyssey G6 (G60H), the world’s first gaming monitor to support a refresh rate of up to 1,100Hz in HD. The monitor also features Dual Mode, which allows players to choose between HD at up to 1,100Hz and QHD at up to 600Hz to suit their game and […]
 
@@ -2338,7 +2210,7 @@ Samsung Electronics today announced the launch of the 27-inch Odyssey G6 (G60H),
 
 - Source: `samsung_newsroom` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings`
 
 Samsung Electronics launched Galaxy SmartTag3, a compact tracker that helps locate personal belongings or pets. Weighing just 9.15 g — approximately 33% lighter and 35% smaller by volume than its predecessor — Galaxy SmartTag3 offers improved portability and battery life of up to 550 days under standard usage or 790 days in Power Saving Mode. […]
 
@@ -2357,14 +2229,6 @@ Background: Dietary habits are strongly associated with a wide range of health o
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01788-3`
 
 No summary supplied by the source.
-
-### [Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).](https://doi.org/10.1016/s0140-6736(26)01554-0)
-
-- Source: `lancet_abstracts` · published `2026-11-24` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43078110`
-
-<h4>Background</h4>Human papillomavirus (HPV) vaccination and cervical screening have substantially reduced overall cervical cancer risk, but differences in uptake must be quantified to inform equitable access. This study aimed to provide population-level evidence of the impact of HPV vaccination on HPV types 16 and 18 (hereafter HPV-16/18) prevalence in England, Scotland, and Wales (hereafter Britain), and uptake of cervical cancer prevention interventions (ie, vaccination and screening), 15 years after the introduction of the vaccination programme in 2008.<h4>Methods</h4>We conducted the National Surveys of Sexual Attitudes and Lifestyles (Natsal), which are nationally representative, cross-sectional population surveys with individual-level data and HPV testing of biosamples. Data from Natsal-2 (1999-2001; before the vaccination programme was introduced, and included urine biosamples), Natsal-3 (2010-12; early in the vaccination programme, and included urine biosamples), and Natsal-4 (2022-24; after the vaccination programme was established, and included vaginal swab and urine biosamples) were analysed. Age-adjusted prevalence ratios (aPRs) for HPV-16/18 infection were estimated among women eligible for routine vaccination (born from Sept 1, 1995) compared with same-aged women before the vaccination programme was introduced. Combined Natsal-4 probability and non-probability data assessed factors associated with self-reported HPV vaccination and cervical screening.<h4>Findings</h4>Among 10 418 Natsal-4 women (aged 16-59 years), 1059 women in the probability sample group (aged 18-44 years) provided usable biosamples (Natsal-2 n=1849; Natsal-3 n=2407). HPV-16/18 prevalence was 86% lower (aPR 0·14, 95% CI 0·02-0·84) among those aged 18-29 years in Natsal-4 (1·6%, 95% CI 0·3-8·2) than in Natsal-2 (8·7%, 95% CI 6·7-11·3). All HPV-16/18 infections reported in Natsal-4 occurred in unvaccinated women. Of 733 routine vaccination-eligible women, 23·0% (95% CI 19·4-27·0) reported being unvaccinated. Among 3530 women (aged 25-59 years) eligible for cervical screening, 5·3% (95% CI 4·4-6·3) reported never attending screening. Non-uptake of vaccination and screening was higher among minority ethnic groups, religious groups, and those born outside the UK. Prevalence of high-risk, non-vaccine-preventable HPV (HPV 35, 39, 51, 56, and 59) infections was 4·9% (95% CI 3·7-6·4) in the total population, without any statistically significant differences between these subgroups. Women with higher-risk sexual behaviours were more likely to both be vaccinated and attend for screening.<h4>Interpretation</h4>Britain's HPV vaccination programme has driven a dramatic decline in HPV-16/18 prevalence and WHO cervical cancer elimination targets might be achievable overall if this is sustained. However, women from minority ethnic groups, religious groups, and those not born in the UK are less likely to be vaccinated and screened while remaining at risk. It is crucial to improve the reach of prevention interventions to more equitably reduce cervical cancer morbidity and mortality.<h4>Funding</h4>Wellcome Trust, Economic and Social Research Council, and the National Institute for Health Research.
 
 ### [Less Versus More Intensive Strategies for Follow-up of Small Pulmonary Nodules : A Cluster Randomized Pragmatic Clinical Trial.](https://doi.org/10.7326/annals-25-05646)
 
@@ -2390,14 +2254,6 @@ No summary supplied by the source.
 
 <h4>Importance</h4>Early resuscitation with intravenous fluids is recommended for patients with sepsis.<h4>Objective</h4>To determine the effect of liberal vs more conservative fluid resuscitation strategies in the ambulance on mortality among patients with suspected sepsis.<h4>Design, setting, and participants</h4>Multicenter, 2 × 2 factorial randomized clinical trial conducted by 4 paramedic services and their destination hospitals in Ontario, Canada. Participants were adults with suspected sepsis, defined as suspected infection, fever (≥38.0 °C), and hypotension (systolic blood pressure [SBP] <100 mm Hg), and obtainable intravenous access. Patients were enrolled between March 23, 2020, and August 20, 2025, with last follow-up in December 2025.<h4>Intervention</h4>Patients were randomized to receive liberal fluids (up to 2 L of normal saline regardless of subsequent SBP) or usual care (fluids only when SBP <90 mm Hg and stopped when SBP ≥100 mm Hg) during prehospital care and until transfer of care in the emergency department. (Patients were additionally randomized to receive ceftriaxone vs placebo; analysis of which is reported separately.).<h4>Main outcomes and measures</h4>The primary outcome was hospital mortality, defined as death prior to hospital discharge up to day 90. There were 17 secondary outcomes, including all-cause mortality at 90 days, hospitalization, intensive care unit admission, mechanical ventilation, vasopressor therapy, dialysis, and total fluids infused within 24 hours of hospital arrival.<h4>Results</h4>Among 1686 randomized patients, 1669 were eligible and 1646 were included in the primary outcome analysis (830 in the liberal fluids group and 816 in the usual fluids group). The median age of patients was 76 (IQR, 63-85) years and 938 (57.0%) were male. Most patients in both groups received a fluid bolus (826/848 [97.4%] in the liberal fluids group; 700/821 [85.3%] in the usual fluids group) during transport, but patients in the liberal fluids group received a larger volume (median, 1500 mL [IQR, 1000-2000 mL]) vs 500 mL [IQR, 175-800 mL] in the usual fluids group; difference, 910.1 mL [95% CI, 857.3-962.9 mL]). Hospital mortality was 149/830 (18.0%) in the liberal fluids group and 149/816 (18.3%) in the usual fluids group (risk ratio, 0.98 [95% CI, 0.80-1.20]; unadjusted risk difference, -0.3 [95% CI, -4.0 to 3.4]; P = .82). Among the 17 secondary outcomes, all were similar between groups. Adverse events, including pulmonary edema during transport, were infrequent in both groups.<h4>Conclusions and relevance</h4>A more liberal fluid resuscitation strategy for the prehospital management of patients with suspected sepsis did not reduce mortality compared with more restrictive usual care.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT03068741.
 
-### [Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).](https://doi.org/10.1016/s0140-6736(26)01766-6)
-
-- Source: `lancet_abstracts` · published `2026-11-24` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43078112`
-
-<h4>Background</h4>Contemporary data on sexual behaviour are needed to inform and evaluate sexual and reproductive health strategies and services and understand societal shifts. In this assessment of the National Surveys of Sexual Attitudes and Lifestyles (Natsal), we aimed to provide up-to-date prevalence estimates and examine changes in key sexual behaviours in Britain reported between 1990 and 2024.<h4>Methods</h4>The Natsal study is repeat cross-sectional probability-sample surveys of the British population, undertaken approximately decennially since 1990. Natsal-4 (2022-24) used interviewer-administered and self-completion questionnaires, among two probability samples: an address-based sample and a probability panel. Data were weighted to broadly align with Britain's sociodemographic structure. In Natsal-4, prevalence of sexual experiences, partner numbers, frequency of sex, and online behaviours are presented by age and gender among participants aged 16-59 years, with changes in prevalence across Natsal surveys presented by age and gender among participants aged 16-44 years.<h4>Findings</h4>Of 6719 Natsal-4 participants (aged 16-59 years), 89·4% (95% CI 88·3-90·4) reported ever having sex (median five lifetime partners for both women and men). In the past year, 77·0% (95% CI 75·6-78·4) reported having had sex, and 65·5% (63·9-67·0) reported one sexual partner. Reporting at least one new partner in the past year was highest among participants aged 16-24 years (21·7% [95% CI 17·3-26·8] in women, 30·1% [24·5-36·4] in men). Pornography use and sexting (sending or receiving sexual images) in the past year were more common among men (80·7% [95% CI 78·6-82·6] and 26·0% [23·9-28·3], respectively) than among women (36·6% [34·7-38·5] and 22·2% [20·5-23·9], respectively); both were higher among younger age groups. The proportion of 16-24-year-olds who reported never having had sex increased from 18·9% (95% CI 17·0-20·9) in Natsal-3 (2010-12) to 37·7% (36·2-43·1) in Natsal-4 (2022-24) among women; and 18·2% (16·2-20·4) to 28·4% (23·1-34·5) among men. Reporting of same-sex sex increased among 16-44-year-olds from 6·8% (95% CI 6·1-7·6) in 2010-12 to 14·0% (12·4-15·7) in 2022-24 among women, and from 4·0% (3·3-4·7) to 12·3% (10·4-14·5) among men. Among 16-44-year-olds, we found a decline in average frequency of sex from four times per month in Natsal-1 (1990) to twice per month in Natsal-4 (2022-24).<h4>Interpretation</h4>Sexual behaviour in Britain has shifted markedly since 1990, including a recent decline in sexual experience among young people and increased reporting of same-sex attraction and behaviour across all age groups. Sexual and reproductive health policies and services remain essential and must adapt to shifting needs and new areas of risk and vulnerability, including safe engagement in online sexual activity.<h4>Funding</h4>Wellcome Trust, the UK Economic and Social Research Council, and the UK National Institute for Health Research.
-
 ### [Progress in Reducing the Black-White Mortality Gap From 1993 to 2023 in the United States: An Analysis of the National Mortality Database.](https://doi.org/10.7326/annals-26-01235)
 
 - Source: `annals_internal_abstracts` · published `2026-11-24` · freshness `stale`
@@ -2414,27 +2270,11 @@ No summary supplied by the source.
 
 <h4>Background</h4>Previous reviews on prostate cancer screening relied on ongoing trials of invitations to screening with prostate-specific antigen (PSA), which may lack sufficient follow-up for mortality and overdiagnosis. Other screening tests with higher specificity may improve the benefit-harm profile.<h4>Purpose</h4>To examine benefits and harms of screening versus no screening or usual care.<h4>Data sources</h4>MEDLINE, Embase, and Cochrane Central Register of Controlled Trials (2014 to 28 January 2026); reviews and included studies for studies published before 2014.<h4>Study selection</h4>Paired reviewers identified randomized controlled trials (RCTs) and prospective nonrandomized studies. Benefit outcomes relied on data reported by age when possible.<h4>Data extraction</h4>Paired reviewers extracted data and assessed risk of bias. Random-effects meta-analysis was conducted with investigation of heterogeneity; assessment of certainty of evidence used the GRADE (Grading of Recommendations Assessment, Development and Evaluation) approach with decision thresholds as the targets of certainty.<h4>Data synthesis</h4>Thirteen RCTs (<i>n</i> = 792 034; 8 from a multisite European trial, and 1 for harms only) and 3 uncontrolled cohort studies (<i>n</i> = 5593; all for harms) were included. All RCTs compared invitations to PSA-based screening versus no invitation. At 20 years' follow-up, among 1000 men who were invited to multiple rounds of PSA-based screening every 2 to 4 years starting at age 55 to 69 years (mean, 62 years), there was likely a reduction in prostate cancer mortality (≥2 fewer) and metastatic cancer incidence (≥6 fewer) at the expense of prostate cancer overdiagnosis (≥20 cases) and false positives (≥150 cases) (all moderate certainty). Findings for ages 50 to 54 years were less certain. An invitation to 1 round of screening or to start screening at age 70 to 74 years may not lead to important benefit or harm (low to moderate certainty).<h4>Limitation</h4>Findings may differ for populations at elevated risk.<h4>Conclusion</h4>There was low- to very-low-certainty evidence of no important benefit for a 1-time invitation to PSA screening. Moderate-certainty evidence showed benefit with multiple invitations to PSA-based screening starting at age 55 to 69 years, although with harm from overdiagnosis and false positives.<h4>Primary funding source</h4>Public Health Agency of Canada. (PROSPERO: CRD420250651056).
 
-### [Sexual wellbeing in Britain: findings from the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4).](https://doi.org/10.1016/s0140-6736(26)01713-7)
-
-- Source: `lancet_abstracts` · published `2026-11-24` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43078113`
-
-<h4>Background</h4>Sexual wellbeing is an individual state of feeling respected, safe, and comfortable with sex and sexuality, and having self-esteem, agency, and support in one's sexual life. It is related to, but distinct from, sexual function and sexual health. The epidemiology of sexual wellbeing in a general population is not well understood. We aimed to examine inequalities in low sexual wellbeing, and discover associations with sexual behaviour, sexual and reproductive health experiences, and general and mental health. We sought to understand which individual items within our validated 13-item measure of sexual wellbeing (the Natsal-SW) are most strongly associated with key sexual health behaviours and indicators.<h4>Methods</h4>We conducted the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4), which is a large nationally representative cross-sectional study of people aged 16-59 years who are resident in Britain (data used here collected between Sept 20, 2022, and Dec 3, 2023). 4160 participants reporting sexual experience ever completed the Natsal-SW; standardised score range 0-52, low selected as ≤33, and high as ≥48. Focusing attention on those with most need, we used age-adjusted logistic regressions to examine associations with low sexual wellbeing.<h4>Findings</h4>The weighted prevalence of current low sexual wellbeing was similar in women (14·3% [95% CI 12·6-16·3]) and men (13·7% [11·7-15·9]), but high sexual wellbeing was slightly less prevalent in women than men (20·7% [95% CI 18·7- 22·8] vs 24·4% [21·8- 27·1]; p=0·024). Nine items on Natsal-SW differed by gender; notably women were more likely to report feeling upset with others about past sexual events, and men to report feeling ashamed about sexual thoughts. The odds of low sexual wellbeing were greater among young people (aged 16-24 years), individuals from sexual and gender minorities, individuals reporting lower income and, among women only, educational level. Low sexual wellbeing was associated with reporting first sex after age 25 years, symptoms of sexually-transmitted infections and less frequent sex in the past month, at least four partners, distressing sexual problems, and sexual violence in the past year, and at least one same-sex partner in the past 5 years. Low sexual wellbeing was associated with currently screening positive for depression (Patient Health Questionnaire-2-item) and anxiety (Generalised Anxiety Disorder-2-item) symptoms and low mental wellbeing, particularly among men. Associations between key sexual health and behaviour indicators, and low sexual wellbeing, remained after adjustment for mental health.<h4>Interpretation</h4>Low sexual wellbeing is unequally distributed, and patterns of association differ notably from sexual health. These data support future inclusion of sexual wellbeing in population health policy and intervention.<h4>Funding</h4>Wellcome Trust, the UK Economic and Social Research Council, and the UK National Institute for Health and Care Research.
-
-### [Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).](https://doi.org/10.1016/s0140-6736(26)01605-3)
-
-- Source: `lancet_abstracts` · published `2026-11-24` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43078111`
-
-<h4>Background</h4>Sexually transmitted infection (STI) diagnoses have increased in Britain since 2010, alongside major changes to sexual health policy, services, and disruptions owing to the COVID-19 pandemic. Meanwhile, sexual activity has decreased at population level, and more people report same-sex behaviours. To understand implications for HIV and STI control, we examined the general population prevalence of three STIs, sexual behaviours associated with STIs, and uptake of sexual health services, including HIV and chlamydia testing.<h4>Methods</h4>We conducted the fourth National Surveys of Sexual Attitudes and Lifestyles (Natsal-4) between Sept 20, 2022, and April 5, 2024. In this analysis, we used cross-sectional data from 5949 sexually experienced (who reported ever having sex) participants aged 16-59 years in Britain from the probability sample surveys. We estimated weighted prevalences for STIs using biosamples (vaginal swabs or urine samples; n=2721), self-reported STI-associated behaviours (including a composite of ≥4 partners, condomless sex with ≥2 partners in the past year, or overlapping partners in the past 5 years), and sexual health service uptake. Comparisons were made between groups defined by partners' sex and over time by comparing with Natsal-3 (2010-12).<h4>Findings</h4>In Natsal-4, overall prevalence of Chlamydia trachomatis, Neisseria gonorrhoeae, and Trichomonas vaginalis was less than 1·0%. C trachomatis prevalence was highest in women aged 16-24 years (4·0%, 95% CI 1·3-11·7). STI-associated behaviours (composite) were most prevalent in young people (aged 16-24 years) with only opposite-sex partners (women 26·5%, 95% CI 20·2-33·9; men 29·4%, 22·5-37·6), women reporting sex with women and men (WSWM; 60·0%, 49·0-70·1), and men reporting sex with men (MSM; 57·1%, 48·6-65·3). Among those with only opposite-sex partners, past-year uptake was higher in women than men for sexual health service use (women 8·3%, 7·2-9·6; men 3·9%, 3·0-5·1), HIV testing (women 5·8%, 4·9-7·0; men 2·8%, 2·1-3·7), and chlamydia testing (women 8·4%, 7·1-10·1; men 4·7%, 3·4-6·4). Among participants reporting STI-associated behaviours, apart from MSM (47·3%, 36·1-58·8), the majority of people who reported STI-associated behaviours had not taken up services (eg, for sexual health services in participants with opposite-sex partners: women 73·8%, 67·8-79·1; men 84·9%, 79·4-89·4; WSWM 68·6%, 54.1-80.2). Between Natsal-3 and Natsal-4, HIV testing increased in MSM, sexual health service use decreased in young men with only opposite-sex partners, and chlamydia testing markedly declined (eg, in all women aged 16-24 years: Natsal-3 54·2%, 51·4-57·0; Natsal-4 17·8%, 12·7-24·5).<h4>Interpretation</h4>Many people remain at behavioural risk for STIs, particularly young people, WSWM, and MSM. Most people with STI-associated behaviours had not used sexual health services in the past year. Declining chlamydia testing and high prevalence in young women might cause reproductive harm. Universal sexual health services remain essential.<h4>Funding</h4>Wellcome Trust, Economic and Social Research Council, and the National Institute for Health and Care Research.
-
 ### [[Video] [Voices of Galaxy] Meet the Physician From Mexico Whose Galaxy Watch Helped Him Care for His Mother — and Himself](https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself)
 
 - Source: `samsung_newsroom` · published `2026-11-25` · freshness `fresh`
 - Reading value: `13` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself`
 
 For emergency physician Dr. José Elías Ortega, 37, his smartwatch was once simply used for counting steps, managing notifications, and keeping time. But a few years ago, his Galaxy Watch helped him make a critical decision while he was visiting his mother, who lives alone. One morning after a night shift at the hospital, Dr. […]
 
@@ -2442,7 +2282,7 @@ For emergency physician Dr. José Elías Ortega, 37, his smartwatch was once sim
 
 - Source: `samsung_newsroom` · published `2026-11-25` · freshness `fresh`
 - Reading value: `15` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings`
 
 Samsung Electronics released Galaxy SmartTag3, a compact tracker that helps users locate valuables and care for their pets. As SmartThings expands beyond home device control to pets’ outdoor activities and everyday care, Galaxy SmartTag3 brings new connected experiences to the ecosystem. Pet owners often wonder what their pets are doing when they’re apart. This has […]
 
@@ -2506,7 +2346,7 @@ Background: Nutritional problems are common during colorectal cancer (CRC) treat
 
 - Source: `samsung_newsroom` · published `2026-11-26` · freshness `fresh`
 - Reading value: `10` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app`
 
 The holidays are a time for giving back, and for Galaxy users, one of the easiest ways to take part may already be on their phone. The Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP), gives the global Galaxy user community a simple way to support the UN’s 17 […]
 
@@ -2794,7 +2634,7 @@ Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT m
 
 - Source: `samsung_newsroom` · published `2026-12-01` · freshness `fresh`
 - Reading value: `8` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards`
 
 Samsung Electronics today announced that FläktGroup, a Samsung company, received the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards. It is an awards program led and managed by Microsoft’s Global Supply Chain organization, recognizing supplier innovation that delivers measurable impact through greater efficiency and scalability. The annual Microsoft Supplier Prestige Awards honor suppliers for […]
 
@@ -3050,7 +2890,7 @@ No summary supplied by the source.
 
 - Source: `biointellisense_news` · published `2026-12-02` · freshness `fresh`
 - Reading value: `49` · status: `scored`
-- Event: `new` · identity: `url:https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/`
+- Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/`
 
 <p>Rechargeable, reusable chest-worn wearable captures nine physiological and biometric parameters on a single device and delivers them into the BioDashboard<sup>®</sup> clinical intelligence platform health systems already use today</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/">BioIntelliSense Receives FDA Clearance for BioButton&lt;sup&gt;®&lt;/sup&gt; Pro System, Adding Continuous Single-Lead ECG Plus SpO&lt;sub&gt;2&lt;/sub&gt;</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
 
@@ -3186,7 +3026,7 @@ List of centrally authorised products with safety-related changes to the product
 
 - Source: `samsung_newsroom` · published `2026-12-02` · freshness `fresh`
 - Reading value: `8` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland`
 
 Samsung Electronics today announced the launch of Samsung Newsroom Denmark and Samsung Newsroom Finland to serve as the official news sources of the company for media and consumers in each country. Both newsrooms join existing Samsung Newsrooms in Norway and Sweden, strengthening the company’s communication across the Nordic region. Samsung Newsroom Denmark and Finland will […]
 
@@ -3234,7 +3074,7 @@ A 5-year study confirms the lasting impact of Wolbachia in one city, showing how
 
 - Source: `samsung_newsroom` · published `2026-12-03` · freshness `fresh`
 - Reading value: `8` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs`
 
 Home to the artistic legacy of the Habsburgs, Kunsthistorisches Museum Vienna houses masterpieces that have endured for centuries. Featuring works by Bruegel, Vermeer, Raphael, Rembrandt, and Caravaggio, the museum’s collection captures the essence of European art history. Samsung Art Store has partnered with the museum to bring 43 renowned works to Samsung Art TVs. Glare […]
 
@@ -3242,7 +3082,7 @@ Home to the artistic legacy of the Habsburgs, Kunsthistorisches Museum Vienna ho
 
 - Source: `samsung_newsroom` · published `2026-12-03` · freshness `fresh`
 - Reading value: `7` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look`
 
 Samsung Electronics will host “The First Look” ahead of CES® 2027, the world’s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX) Division and showcase a wide range of innovative new products. Now in its second year, “The First Look” is Samsung’s standalone event that kicks off […]
 
@@ -3402,7 +3242,7 @@ HASTS doctoral student Thea Applebaum Licht researches the institutional, financ
 
 - Source: `fda_press` · published `2026-12-03` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
 
 FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
 
@@ -3636,7 +3476,7 @@ Boston Scientific has received Food and Drug Administration approval for its Sei
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://github.com/needlestack/lest-c64`
 
-Hacker News community signal; score 120.
+Hacker News community signal; score 124.
 
 ### [Deaths of two young marathoners raise new research questions about rhabdomyolysis](https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss)
 
@@ -4037,6 +3877,14 @@ Background: Digital interventions for addiction have demonstrated effectiveness 
 - Event: `seen` · identity: `url:https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/`
 
 Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?
+
+### [Smoking cannabis probably causes cancer, says World Health Organization](https://www.theguardian.com/society/2026/dec/04/smoking-cannabis-probably-causes-cancer-says-world-health-organization)
+
+- Source: `hn_ai_health_signals` · published `2026-12-05` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.theguardian.com/society/2026/dec/04/smoking-cannabis-probably-causes-cancer-says-world-health-organization`
+
+Hacker News community signal; score 14.
 
 ---
 
