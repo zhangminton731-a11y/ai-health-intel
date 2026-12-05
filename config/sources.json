@@ -49,7 +49,7 @@
       "kind": "rss",
       "enabled": true,
       "required": false,
-      "url": "https://blog.google/rss/",
+      "url": "https://blog.google/products-and-platforms/products/google-health/rss/",
       "max_results": 100
     },
     {
@@ -114,6 +114,22 @@
       "required": false,
       "url": "https://ouraring.com/blog/feed/",
       "max_results": 100
+    },
+    {
+      "id": "samsung_newsroom",
+      "kind": "rss",
+      "enabled": true,
+      "required": false,
+      "url": "https://news.samsung.com/global/feed",
+      "max_results": 35
+    },
+    {
+      "id": "biointellisense_news",
+      "kind": "rss",
+      "enabled": true,
+      "required": false,
+      "url": "https://www.biointellisense.com/category/news/feed/",
+      "max_results": 15
     },
     {
       "id": "medical_device_network",

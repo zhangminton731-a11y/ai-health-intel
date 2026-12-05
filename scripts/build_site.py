@@ -60,6 +60,8 @@ SOURCE_META = {
     "nature_medicine": ("Nature Medicine", "期刊论文", "期刊论文", 3),
     "mit_health": ("MIT News · Health", "研究机构", "研究机构", 3),
     "oura_blog": ("Oura", "企业发布", "企业发布", 2),
+    "samsung_newsroom": ("三星全球新闻中心", "企业发布", "企业发布", 2),
+    "biointellisense_news": ("BioIntelliSense", "企业发布", "企业发布", 2),
     "medical_device_network": ("Medical Device Network", "专业媒体", "专业媒体", 2),
     "hn_ai_health_signals": ("Hacker News", "社区线索", "社区线索", 1),
 }
@@ -358,6 +360,11 @@ def build(*, as_of: date | None = None) -> None:
         daily_ids = published_ids[as_of]
         briefing = published[as_of]['text']
 
+    watch_file = ROOT / "config" / "market_watch.json"
+    market_watch = json.loads(watch_file.read_text(encoding='utf-8')) if newsroom and watch_file.exists() else {}
+    if market_watch and not 0 <= (build_date - date.fromisoformat(market_watch['date'])).days <= industry_edition.NEWS_DAYS:
+        market_watch = {}
+
     site_data = {
         "editorialPolicyVersion": VERSION,
         "archiveMonths": export_archives(OUTPUT, profile, tr, build_data),
@@ -368,6 +375,7 @@ def build(*, as_of: date | None = None) -> None:
         "publicationIssue": published[as_of] if published else build_publication(data, build_date),
         **({"publishedIssues": list(published.values()), "publishedArchiveItems": curated_history} if published else {}),
         **({"newsroom": {"days": industry_edition.NEWS_DAYS, "topics": industry_edition.TOPICS}} if newsroom else {}),
+        "marketWatch": market_watch,
         "historyItems": history_data, "historyIssues": history_issues, "policyTimeline": policy,
         "status": STATUS_CN.get(status, status), "statusRaw": status,
         "nSrc": n_src, "nItems": len(data), "nCurrent": len(current_items),

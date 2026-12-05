@@ -12,7 +12,7 @@ from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Iterable, Mapping, Sequence
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 
 PUBLIC_ITEM_FIELDS = (
@@ -59,6 +59,15 @@ def normalize_url(value: Any) -> str:
     host = parts.netloc.lower()
     path = re.sub(r"/{2,}", "/", parts.path or "/")
     return urlunsplit((scheme, host, path, parts.query, ""))
+
+
+def publication_url_key(url):
+    """Deduplicate publication links without discarding content-selecting parameters."""
+    query = sorted((key, value) for key, value in parse_qsl(url.query, keep_blank_values=True)
+                   if not key.lower().startswith('utm_')
+                   and key.lower() not in {'fbclid', 'gclid', 'mc_cid', 'mc_eid'})
+    return urlunsplit(('https', url.netloc.lower().removeprefix('www.'),
+                       url.path.rstrip('/') or '/', urlencode(query), ''))
 
 
 def _clean_identifier(value: Any) -> str:

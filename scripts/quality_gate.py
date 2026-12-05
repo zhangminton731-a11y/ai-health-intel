@@ -5,7 +5,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timezone, timedelta
-from html import escape
+from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -98,6 +98,10 @@ def validate(output: Path, now: datetime | None = None) -> list[str]:
         if set(i['id'] for i in feeds['items']['items'])!=set(current):problems.append('API 与网页推荐池不一致')
         for item in feeds['items']['items']:
             page_item=current.get(item['id'],{})
+            if (item['url'], item['title'], item['published_at'], item['summary']) != (
+                    page_item.get('u'), page_item.get('t') or page_item.get('te'), page_item.get('date'),
+                    page_item.get('s') or page_item.get('se')):
+                problems.append('条目 API 原文、标题、日期或摘要与网页不一致')
             if (item.get('sections',[])!=page_item.get('sections',[]) or
                 item.get('categories',{})!=page_item.get('categories',{}) or
                 item.get('research_stages',[])!=page_item.get('stages',[]) or
@@ -126,6 +130,10 @@ def validate(output: Path, now: datetime | None = None) -> list[str]:
                     feeds['briefing'].get('edition_date') != edition['date'] or
                     payload.get('publishedIssues') != published or feeds['briefing'].get('published_editions') != published):
                 problems.append('产业日报、期号或归档与核验稿不一致')
+            if feeds['health'].get('newsroom') != {
+                    'date': edition['date'], 'status': edition['review_status'],
+                    'published_count': len(edition['item_ids']), 'last_published_date': edition['last_published_date']}:
+                problems.append('健康接口与日报核验状态不一致')
             for iid, item in current.items():
                 if 'reader_event' not in by_id.get(iid, {}):
                     problems.append('产业动态包含未经复核的记录')
@@ -140,12 +148,12 @@ def validate(output: Path, now: datetime | None = None) -> list[str]:
                     problems.append('产业事件、阶段或摘要与核验稿不一致')
             if payload.get('newsroom') and any(iid not in edition['item_ids'] for date_group in editions for iid in date_group['item_ids']):
                 problems.append('栏目补录动态进入日报日期目录')
-            for day, (_, rows) in industry.items():
+            page = (output / 'site/index.html').read_text(encoding='utf-8')
+            stylesheet = re.search(r'href="(assets/site\.[a-f0-9]+\.css)"', page)
+            for day, (report_edition, rows) in industry.items():
                 report = (output / 'site/reports' / day / 'index.html').read_text(encoding='utf-8')
-                if (f'奇点日报 · {day}' not in report or
-                        any(escape(row['url']) not in report or escape(row['reader_event']['summary']) not in report or
-                            escape(row['reader_event']['why']) not in report for row in rows)):
-                    problems.append('日报正文与核验稿不一致')
+                if not stylesheet or report != industry_edition.report_html(report_edition, rows, stylesheet[1]):
+                    problems.append(f'日报正文与核验稿不一致: {day}')
         else:
             if 'dailyIssues' in payload and payload.get('dailyIds') != (editions[0]['item_ids'] if editions else []):problems.append('最新日报与目录不一致')
             if feeds['briefing'].get('edition_date') != (editions[0]['date'] if editions else None):problems.append('日报日期与接口不一致')
@@ -199,7 +207,24 @@ def validate(output: Path, now: datetime | None = None) -> list[str]:
                 if item['u']!=original.get('url') or item['date']!=original.get('published_at'):problems.append('历史原文或日期不一致')
                 if not 0<=(as_of-date.fromisoformat(item['date'])).days<=20:problems.append('历史日期越界')
             if json.loads((output/'site/api/v1/policies.json').read_text(encoding='utf-8'))!=payload['policyTimeline']:problems.append('政策接口与网页不一致')
-        if {x.findtext('guid') for x in rss.findall('./channel/item')}!=set(current):problems.append('RSS 与网页推荐池不一致')
+        entries = rss.findall('./channel/item')
+        guids = [entry.findtext('guid') for entry in entries]
+        if set(guids) != set(current):
+            problems.append('RSS 与网页推荐池不一致')
+        if len(set(guids)) != len(guids):
+            problems.append('RSS 包含重复条目')
+        for entry, guid in zip(entries, guids):
+            if guid not in current:
+                continue
+            item = current[guid]
+            source_date = format_datetime(datetime.fromisoformat(item['date']).replace(tzinfo=timezone.utc))
+            summary = item['s'] or item['se']
+            event = item.get('readerEvent')
+            if event:
+                summary += '\n' + event['why']
+            if (entry.findtext('link'), entry.findtext('title'), entry.findtext('pubDate'), entry.findtext('description')) != (
+                    item['u'], item['t'] or item['te'], source_date, summary):
+                problems.append(f'RSS 原文、标题、日期或摘要与网页不一致: {guid}')
         if len(payload['items'])!=len(items):problems.append('事实池与页面总量不一致')
     except (ValueError,KeyError,TypeError,AttributeError,OSError,ET.ParseError) as exc:
         problems.append(f'产物结构异常: {type(exc).__name__}')

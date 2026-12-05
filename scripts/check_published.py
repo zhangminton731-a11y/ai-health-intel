@@ -28,6 +28,9 @@ def problems(health: dict, now: datetime) -> list[str]:
         issues.append('距上次成功采集超过 36 小时，或时间异常')
     if local.hour >= 9 and stamp.astimezone(CST).date() < local.date():
         issues.append('今天的早间更新尚未上线')
+    newsroom = health.get('newsroom') or {}
+    if local.hour >= 9 and newsroom.get('date') == local.date().isoformat() and newsroom.get('status') == 'awaiting_review':
+        issues.append('今日日报待核验')
     sources = [s for s in health.get('sources', []) if s.get('enabled')]
     sources_ok = bool(sources) and all(s.get('status') in {'ok', 'ok_no_updates'} for s in sources)
     counts = health.get('editorial', {}).get('counts', {})

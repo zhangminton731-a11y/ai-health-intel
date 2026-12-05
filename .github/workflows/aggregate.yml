@@ -66,6 +66,38 @@ jobs:
           name: source-health-${{ github.run_id }}-${{ github.run_attempt }}
           path: output/source_health.json
           retention-days: 14
+      - name: Build newsroom review queue
+        id: newsroom_queue
+        if: always() && !cancelled() && steps.collect.outcome != 'skipped'
+        continue-on-error: true
+        env:
+          COLLECT_OUTCOME: ${{ steps.collect.outcome }}
+        run: |
+          python scripts/newsroom_review_queue.py \
+            --artifact-dir "$RUNNER_TEMP/newsroom-review" --collect-outcome "$COLLECT_OUTCOME"
+      - name: Record newsroom queue generation failure
+        if: always() && !cancelled() && steps.newsroom_queue.outcome == 'failure'
+        continue-on-error: true
+        env:
+          COLLECT_OUTCOME: ${{ steps.collect.outcome }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/newsroom-review"
+          printf '{"queue_status":"failed","collection_step":"%s","run_id":"%s","run_attempt":"%s"}\n' \
+            "$COLLECT_OUTCOME" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$RUNNER_TEMP/newsroom-review/queue-failure.json"
+          echo '::warning::Newsroom review queue generation failed. See the run log and review artifact.'
+      - name: Retain newsroom review queue
+        id: newsroom_artifact
+        if: always() && !cancelled() && steps.newsroom_queue.outcome != 'skipped'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: newsroom-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/newsroom-review/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Record newsroom artifact upload failure
+        if: always() && !cancelled() && steps.newsroom_artifact.outcome == 'failure'
+        run: echo '::warning::Newsroom review artifact could not be retained. See the upload step log.'
       - name: Build Chinese site, briefing and feeds
         run: python scripts/build_site.py
       - name: Validate entire publication batch
