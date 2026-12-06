@@ -38,10 +38,13 @@ class IndustryEditionTests(unittest.TestCase):
             records(batch)
 
     def test_missing_editorial_batch_differs_from_verified_empty(self):
-        actual = load(date(2026, 12, 6), '2026-12-05T23:17:00Z')
-        pending = public_issue(*actual['2026-12-06'])
+        with TemporaryDirectory() as directory, patch('industry_edition.DIRECTORY', Path(directory)):
+            previous = Path(directory) / '2026-11-25.json'
+            previous.write_text(json.dumps(self.edition), encoding='utf-8')
+            actual = load(date(2026, 11, 26), '2026-11-25T23:17:00Z')
+        pending = public_issue(*actual['2026-11-26'])
         self.assertEqual(pending['review_status'], 'awaiting_review')
-        self.assertEqual(pending['last_published_date'], '2026-12-05')
+        self.assertEqual(pending['last_published_date'], '2026-11-25')
         self.assertEqual(public_issue(dict(self.edition, events=[]), [])['review_status'], 'verified_empty')
 
     def test_unverified_or_academic_item_cannot_enter_any_current_projection(self):
