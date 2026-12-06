@@ -142,5 +142,13 @@
     "publisher": "华为终端",
     "scope": "WATCH Air 官网产品和购买证据，开售日期另核同期来源",
     "verified": "2026-12-06"
+  },
+  "rss.globenewswire.com": {
+    "paths": [
+      "/news-release/2026/12/04/3415851/"
+    ],
+    "publisher": "Crescent Biopharma（发行人原稿）",
+    "scope": "同一发行完成公告的 HTML 阅读入口",
+    "verified": "2026-12-06"
   }
 }
