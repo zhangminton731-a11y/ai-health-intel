@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T02:21:06+00:00",
+  "generated_at": "2026-12-06T02:58:38+00:00",
   "as_of": "2026-12-06",
-  "count": 15,
+  "count": 19,
   "items": [
     {
       "id": "event:oura-counsel-hsr-2026-12-03",
@@ -444,6 +444,364 @@
         "why": "Omdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。",
         "topic": "wearables",
         "stage_label": "市场数据"
+      }
+    },
+    {
+      "id": "event:cn-nmpa-cgt-review-2026-12-04",
+      "title": "国家药监局将符合条件的细胞与基因治疗药品纳入临床试验申请 30 日通道",
+      "original_title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+      "summary": "国家药监局 12 月 4 日公布并实施第 115 号公告，将符合条件的细胞与基因治疗药品纳入创新药临床试验申请的 30 日审评审批通道。",
+      "url": "https://yjj.sh.gov.cn/qtgzwj/20261204/00198c070d9d48a6a2df5fa18724a415.html",
+      "source": "国家药监局（上海药监局全文）",
+      "source_type": "官方机构",
+      "published_at": "2026-12-04",
+      "topics": [
+        "regulation"
+      ],
+      "event_type": "effective",
+      "provenance": {
+        "evidence_urls": [
+          "https://yjj.sh.gov.cn/qtgzwj/20261204/00198c070d9d48a6a2df5fa18724a415.html",
+          "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "regulation"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "对纳入专项、因已上市药品生产工艺优化发生重大变更且需要注册核查检验的补充申请，审评时限由 200 个工作日缩至 130 个工作日。"
+      },
+      "reading_value_score": 97,
+      "editorial": {
+        "status": "scored",
+        "score": 97,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "policy",
+            "axes": {
+              "significance": 10,
+              "novelty": 10,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 99,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "对纳入专项、因已上市药品生产工艺优化发生重大变更且需要注册核查检验的补充申请，审评时限由 200 个工作日缩至 130 个工作日。",
+            "support": "审评时限由200个工作日缩短为130个工作日"
+          },
+          {
+            "kind": "policy",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 10
+            },
+            "total": 96,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "给研发部门明确了临床试验申请加快的适用条件，也给符合专项条件的上市后工艺变更缩短了审评时间。",
+            "support": "审评时限由200个工作日缩短为130个工作日"
+          }
+        ],
+        "reason": "给研发部门明确了临床试验申请加快的适用条件，也给符合专项条件的上市后工艺变更缩短了审评时间。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "cn-nmpa-cgt-review-2026-12-04",
+        "lane": "medical",
+        "region": "中国",
+        "event_date": "2026-12-04",
+        "stage": "effective",
+        "why": "对纳入专项、因已上市药品生产工艺优化发生重大变更且需要注册核查检验的补充申请，审评时限由 200 个工作日缩至 130 个工作日。",
+        "topic": "policy",
+        "stage_label": "正式实施"
+      }
+    },
+    {
+      "id": "event:fujian-retail-pharmacy-medical-account-list-2026-12-04",
+      "title": "福建发布药店医保个账清单，2027 年元旦起试行",
+      "original_title": "福建省医疗保障局关于建立定点零售药店职工医保个人账户支付白名单制度的通知",
+      "summary": "福建省医保局 12 月 4 日公开通知，自 2027 年 1 月 1 日起，全省定点零售药店按统一清单管理职工医保个人账户支付。",
+      "url": "https://ybj.fj.gov.cn/zfxxgkzl/fdzdgknr/zcwj/202612/t20261204_7258953.htm",
+      "source": "福建省医疗保障局",
+      "source_type": "官方机构",
+      "published_at": "2026-12-04",
+      "topics": [
+        "hospital"
+      ],
+      "event_type": "scheduled",
+      "provenance": {
+        "evidence_urls": [
+          "https://ybj.fj.gov.cn/zfxxgkzl/fdzdgknr/zcwj/202612/t20261204_7258953.htm"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "regulation"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "符合条件的血压计、血糖仪等在正面清单内，以生活功能为主、医疗属性不强的智能手表、手环和戒指列入负面清单。"
+      },
+      "reading_value_score": 95,
+      "editorial": {
+        "status": "scored",
+        "score": 95,
+        "selected": true,
+        "source_tier": "T1",
+        "threshold": 70,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "policy",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 10
+            },
+            "total": 96,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "符合条件的血压计、血糖仪等在正面清单内，以生活功能为主、医疗属性不强的智能手表、手环和戒指列入负面清单。",
+            "support": "本通知自2027年1月1日起试行，有效期10年"
+          },
+          {
+            "kind": "policy",
+            "axes": {
+              "significance": 9,
+              "novelty": 9,
+              "evidence": 10,
+              "relevance": 10,
+              "usefulness": 9
+            },
+            "total": 95,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "定点药店要按全省统一清单结算，家用设备厂商和参保人都能直接查到适用范围与试行时间。",
+            "support": "本通知自2027年1月1日起试行，有效期10年"
+          }
+        ],
+        "reason": "定点药店要按全省统一清单结算，家用设备厂商和参保人都能直接查到适用范围与试行时间。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "fujian-retail-pharmacy-medical-account-list-2026-12-04",
+        "lane": "consumer",
+        "region": "中国福建",
+        "event_date": "2026-12-03",
+        "stage": "scheduled",
+        "why": "符合条件的血压计、血糖仪等在正面清单内，以生活功能为主、医疗属性不强的智能手表、手环和戒指列入负面清单。",
+        "topic": "home",
+        "stage_label": "实施日期已公布"
+      }
+    },
+    {
+      "id": "event:crescent-biopharma-offering-close-2026-12-04",
+      "title": "Crescent Biopharma 完成约 2.875 亿美元公开增发",
+      "original_title": "Crescent Biopharma Announces Closing of $287.5 Million Public Offering of Ordinary Shares, Including Full Exercise of Underwriters’ Option to Purchase Additional Shares",
+      "summary": "Crescent Biopharma 12 月 4 日披露已完成承销公开发行，每股 22 美元，含承销商全额行使超额配售权，扣费前募资约 2.875 亿美元。",
+      "url": "https://investors.crescentbiopharma.com/node/10696/pdf",
+      "source": "Crescent Biopharma",
+      "source_type": "企业披露",
+      "published_at": "2026-12-04",
+      "topics": [],
+      "event_type": "closed",
+      "provenance": {
+        "evidence_urls": [
+          "https://investors.crescentbiopharma.com/node/10696/pdf",
+          "https://www.sec.gov/Archives/edgar/data/1253689/000162828026077305/crescent-prospectussupplem.htm"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "公司在招股补充文件中预计，净募资与现有现金可支持预计运营进入 2029 年，并计划投入三项候选药物的临床开发等工作。"
+      },
+      "reading_value_score": 87,
+      "editorial": {
+        "status": "scored",
+        "score": 87,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 9,
+              "novelty": 8,
+              "evidence": 10,
+              "relevance": 9,
+              "usefulness": 9
+            },
+            "total": 90,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "公司在招股补充文件中预计，净募资与现有现金可支持预计运营进入 2029 年，并计划投入三项候选药物的临床开发等工作。",
+            "support": "were approximately $287.5 million"
+          },
+          {
+            "kind": "industry",
+            "axes": {
+              "significance": 8,
+              "novelty": 8,
+              "evidence": 10,
+              "relevance": 8,
+              "usefulness": 8
+            },
+            "total": 84,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "交割与最终募资可从发行方和法定发行文件核对，可跟踪新增资本计划投入的研发管线。",
+            "support": "were approximately $287.5 million"
+          }
+        ],
+        "reason": "交割与最终募资可从发行方和法定发行文件核对，可跟踪新增资本计划投入的研发管线。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "crescent-biopharma-offering-close-2026-12-04",
+        "lane": "medical",
+        "region": "美国",
+        "event_date": "2026-12-04",
+        "stage": "closed",
+        "why": "公司在招股补充文件中预计，净募资与现有现金可支持预计运营进入 2029 年，并计划投入三项候选药物的临床开发等工作。",
+        "topic": "business",
+        "stage_label": "已完成"
+      }
+    },
+    {
+      "id": "event:huawei-watch-air-cn-on-sale-2026-12-04",
+      "title": "华为 WATCH Air 在中国开售，2,499 元起",
+      "original_title": "HUAWEI WATCH Air",
+      "summary": "华为 WATCH Air 12 月 4 日在中国开售，官网标价 2,499 元起。厂商公布的机身厚度为 6.9 毫米，未计传感器区域，机身约 27 克。",
+      "url": "https://consumer.huawei.com/cn/wearables/watch-air/",
+      "source": "华为官网／首销报道",
+      "source_type": "企业披露",
+      "published_at": "2026-12-04",
+      "topics": [
+        "consumer"
+      ],
+      "event_type": "on_sale",
+      "provenance": {
+        "evidence_urls": [
+          "https://consumer.huawei.com/cn/wearables/watch-air/",
+          "https://www.ithome.com/1/036/745.htm",
+          "https://www.ithome.com/1/037/126.htm"
+        ]
+      },
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "products"
+        ]
+      },
+      "research_stages": [],
+      "recommendation_reasons": {
+        "industry": "这款表把轻薄设计和睡眠监测放在同一款产品上，值得关注有夜间佩戴需求的用户是否更愿意持续戴表。"
+      },
+      "reading_value_score": 82,
+      "editorial": {
+        "status": "scored",
+        "score": 82,
+        "selected": true,
+        "source_tier": "T2",
+        "threshold": 76,
+        "audiences": [
+          "industry"
+        ],
+        "reviews": [
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 7,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 82,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "这款表把轻薄设计和睡眠监测放在同一款产品上，值得关注有夜间佩戴需求的用户是否更愿意持续戴表。",
+            "support": "AI 解析每日身体状态准备度与健康趋势"
+          },
+          {
+            "kind": "product",
+            "axes": {
+              "significance": 8,
+              "novelty": 7,
+              "evidence": 9,
+              "relevance": 9,
+              "usefulness": 8
+            },
+            "total": 82,
+            "audiences": [
+              "industry"
+            ],
+            "reason": "官网显示可购买，薄型机身是可核实的佩戴形态变化，连续佩戴效果尚待实测。",
+            "support": "AI 解析每日身体状态准备度与健康趋势"
+          }
+        ],
+        "reason": "这款表把轻薄设计和睡眠监测放在同一款产品上，值得关注有夜间佩戴需求的用户是否更愿意持续戴表。",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa"
+      },
+      "reader_event": {
+        "id": "huawei-watch-air-cn-on-sale-2026-12-04",
+        "lane": "consumer",
+        "region": "中国大陆",
+        "event_date": "2026-12-04",
+        "stage": "on_sale",
+        "why": "这款表把轻薄设计和睡眠监测放在同一款产品上，值得关注有夜间佩戴需求的用户是否更愿意持续戴表。",
+        "topic": "wearables",
+        "stage_label": "实售"
       }
     },
     {
