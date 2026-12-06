@@ -16,6 +16,14 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 ## Scan · 14
 
+### [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.](https://doi.org/10.1016/s0140-6736(26)02337-8)
+
+- Source: `lancet_abstracts` · published `2026-12-04` · freshness `fresh`
+- Reading value: `80` · status: `scored`
+- Event: `updated` · identity: `pmid:43139048`
+
+<h4>Background</h4>SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis.<h4>Methods</h4>In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled. Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m<sup>2</sup> plus platinum-based chemotherapy (carboplatin [area under the curve 5] or cisplatin 75 mg/m<sup>2</sup>) for 4-6 cycles, followed by pemetrexed maintenance. All treatments were given intravenously on day 1 of each 3-week cycle. Randomisation was performed using an interactive web response system, stratified by brain metastases and previous treatment with a third-generation EGFR-TKI. The primary endpoint was progression-free survival assessed by blinded independent review committee (IRC) in the intention-to-treat population. No imputation was performed for missing efficacy or safety data. This study is registered with ClinicalTrials.gov (NCT06927986), has completed enrolment, and is ongoing for treatment and follow-up.<h4>Findings</h4>Between April 17, 2025, and Feb 10, 2026, 399 patients were randomly assigned to SYS6010 (n=199) or chemotherapy (n=200) and were included in the intention-to-treat population. 389 (98%) received study treatment (197 in the SYS6010 group and 192 in the chemotherapy group) and were included in the safety population. 243 (61%) patients were female and 156 (39%) male. With a median follow-up of 8·3 months (95% CI 7·9-8·8), the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001), meeting the prespecified boundary (p=0·011). Treatment-related adverse events of grade 3 or worse occurred in 129 (65%) of 197 patients in the SYS6010 group and 66 (34%) of 192 patients in the chemotherapy group; the most common were neutropenia (76 [39%] of 197 patients vs 23 [12%] of 192 patients), leukopenia (63 [32%] vs 18 [9%]), and thrombocytopenia (58 [29%] vs 19 [10%]). Treatment-related death was reported in one (<1%) patient in the chemotherapy group, with no deaths attributed to SYS6010.<h4>Interpretation</h4>SYS6010 demonstrated a statistically significant and clinically meaningful improvement in progression-free survival compared with chemotherapy in patients with EGFR-TKI-resistant, EGFR-mutated advanced NSCLC, thereby offering a potential new option for this population.<h4>Funding</h4>CSPC Megalith Biopharmaceutical and the Innovative Drug Research and Development-National Science and Technology Major Project.
+
 ### [Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.](https://doi.org/10.1016/s0140-6736(26)01483-2)
 
 - Source: `lancet_abstracts` · published `2026-11-26` · freshness `fresh`
@@ -87,14 +95,6 @@ Modern anaesthesiology draws on a wide range of interventions to support surgica
 - Event: `seen` · identity: `pmid:43112597`
 
 <h4>Background</h4>Mobile applications using artificial intelligence to assess skin lesions are increasingly accessible to the public, yet their performance as skin cancer screening tools remains uncertain.<h4>Objective</h4>To evaluate mobile applications for identifying premalignant and malignant skin lesions, specifically melanoma, basal cell carcinoma, and squamous cell carcinoma.<h4>Design</h4>Cross-sectional diagnostic test accuracy study.<h4>Setting</h4>Dermatology clinics at Northwestern University and Memorial Sloan Kettering Cancer Center. Applications were identified from the Google Play Store and Apple App Store in November 2024.<h4>Participants</h4>193 patients, each with 1 histopathologically confirmed skin lesion.<h4>Measurements</h4>Ten applications available as of April 2026 were evaluated using 2 clinical images per patient, each inputted independently by 2 operators. Primary outcomes were patient-level sensitivity and specificity for premalignant and malignant versus benign lesions and melanoma versus nonmelanoma. A patient was positive if at least 1 of 4 assessments was positive.<h4>Results</h4>For premalignant and malignant lesions, sensitivity ranged from 42.2% to 96.4% and specificity ranged from 0.0% to 80.0%. Two of 10 applications achieved sensitivity of 90% or greater, 1 achieved specificity of 80% or greater, and none achieved both. For melanoma, sensitivity ranged from 0% to 100%. Two applications achieved 100% sensitivity but only 13.9% and 14.5% specificity; none achieved both thresholds.<h4>Limitations</h4>Images were clinically acquired, and some applications evaluated photographs of printed clinical images. Darker skin types were underrepresented. Applications were identified in November 2024, and this study does not account for newer applications or updates.<h4>Conclusion</h4>Artificial intelligence-based skin cancer applications available as of April 2026 did not demonstrate sensitivity and specificity adequate for reliable screening or triage. Negative application results may not rule out concerning lesions.<h4>Primary funding source</h4>National Cancer Institute.
-
-### [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.](https://doi.org/10.1016/s0140-6736(26)02337-8)
-
-- Source: `lancet_abstracts` · published `2026-12-04` · freshness `fresh`
-- Reading value: `74` · status: `scored`
-- Event: `seen` · identity: `pmid:43139048`
-
-SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled. Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m2 plus platinum-based chemotherapy (carboplatin [area under the curve 5] or cisplatin 75 mg/m2) for 4-6 cycles, followed by pemetrexed maintenance. All treatments were given intravenously on day 1 of each 3-week cycle. Randomisation was performed using an interactive web response system, stratified by brain metastases and previous treatment with a third-generation EGFR-TKI. The primary endpoint was progression-free survival assessed by blinded independent review committee (IRC) in the intention-to-treat population. No imputation was performed for missing efficacy or safety data. This study is registered with ClinicalTrials.gov (NCT06927986), has completed enrolment, and is ongoing for treatment and follow-up. Between April 17, 2025, and Feb 10, 2026, 399 patients were randomly assigned to SYS6010 (n=199) or chemotherapy (n=200) and were included in the intention-to-treat population. 389 (98%) received study treatment (197 in the SYS6010 group and 192 in the chemotherapy group) and were included in the safety population. 243 (61%) patients were female and 156 (39%) male. With a median follow-up of 8·3 months (95% CI 7·9-8·8), the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001), meeting the prespecified boundary (p=0·011). Treatment-related adverse events of grade 3 or worse occurred in 129 (65%) of 197 patients in the SYS6010 group and 66 (34%) of 192 patients in the chemotherapy group; the most common were neutropenia (76 [39%] of 197 patients vs 23 [12%] of 192 patients), leukopenia (63 [32%] vs 18 [9%]), and thrombocytopenia (58 [29%] vs 19 [10%]). Treatment-related death was reported in one (<1%) patient in the chemotherapy group, with no deaths attributed to SYS6010. SYS6010 demonstrated a statistically significant and clinically meaningful improvement in progression-free survival compared with chemotherapy in patients with EGFR-TKI-resistant, EGFR-mutated advanced NSCLC, thereby offering a potential new option for this population. CSPC Megalith Biopharmaceutical and the Innovative Drug Research and Development-National Science and Technology Major Project.
 
 ### [HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.25893)
 
@@ -3478,14 +3478,6 @@ Autonomous artificial intelligence (AI) systems are moving from drug discovery i
 
 Hyper-speed growth of artificial intelligence, pancreatic cancer breakthroughs and big wins for vaccines, to name but a few — here is our selection of advances that moved medicine forward in 2026.
 
-### [Open access Comorbidity Informed Synthetic Breast Cancer Cohort from South Korea Cancer Public Library Database](https://www.nature.com/articles/s41746-026-03503-7)
-
-- Source: `npj_digital_medicine` · published `2026-12-03` · freshness `fresh`
-- Reading value: `52` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03503-7`
-
-Comorbidities influence breast cancer outcomes, yet controlled-access datasets essential for prognostic modelling remain restricted by data governance requirements. Synthetic data offer an alternative but require validation for preservation of clinical predictive structures. The Comorbidity Informed Synthetic Breast Cancer Cohort (CSBC) was generated from South Korea’s Cancer Public Staging Database and evaluated for fidelity, privacy, and downstream utility. Synthetic data were generated using a tabular transformer generative adversarial network across three strategies and evaluated using train-on-synthetic, test-on-real and train-on-real, test-on-real settings. In binary prediction, AUROC and Brier score ranges were 0.839–0.854 and 0.050–0.058 with class-specific synthetic-data training, versus 0.796–0.828 and 0.041–0.045 with real-data training. In survival estimation, corresponding C-index and time-dependent Brier score ranges were 0.724–0.838 and 0.073–0.126, versus 0.693–0.837 and 0.042–0.044 with real-data training. No exact record duplication was observed. CSBC may facilitate reproducible prognostic modeling without disclosure of real data.
-
 ### [Providers Need a Tool to Better Project Operational Costs Through Multiple Data Sources](https://medcitynews.com/2026/12/providers-need-a-tool-to-better-project-operational-costs-through-multiple-data-sources/)
 
 - Source: `medcity_news` · published `2026-12-03` · freshness `fresh`
@@ -4034,25 +4026,33 @@ Silicon Valley's best investors have decided they can back Europe from Californi
 
 - Source: `hn_ai_health_signals` · published `2026-12-05` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://www.vulncheck.com/blog/openemr-under-siege`
+- Event: `updated` · identity: `url:https://www.vulncheck.com/blog/openemr-under-siege`
 
-Hacker News community signal; score 134.
+Hacker News community signal; score 142.
 
 ### [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com/)
 
 - Source: `hn_ai_health_signals` · published `2026-12-05` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://d20bench.com/`
+- Event: `updated` · identity: `url:https://d20bench.com/`
 
-Hacker News community signal; score 24.
+Hacker News community signal; score 27.
+
+### [Investigating the dynamic relationship between anxiety and spatial memory using autonomous ecological momentary assessment](https://www.nature.com/articles/s41746-026-03493-6)
+
+- Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
+- Reading value: `53` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03493-6`
+
+Anxiety has been extensively studied in relation to memory, yet its dynamic association with spatial episodic memory in naturalistic clinical settings remains largely unexplored. We developed an anxiety-spatial-memory EMA protocol (asm-EMA) and deployed it in 30 epilepsy patients undergoing inpatient EEG monitoring, delivering combined momentary anxiety ratings and a validated spatial memory task pseudo-randomly every 90–150 min across multiple days. Subject-level asm-EMA average and session-to-session variability correlated with standard neuropsychological assessments, supporting the clinical validity of the protocol. Momentary anxiety was not associated with reduced spatial memory accuracy. Higher within-person STAI-6 was associated with faster retrieval responses, but this association was attenuated after accounting for prior task exposure, suggesting that response-time effects may partly reflect task familiarity. Temporal analyses identified both gradual hospital-day change and short-term carry-over across anxiety, pain, and spatial memory measures. STAI-6 anxiety and spatial memory showed stronger hospital-day trends, whereas VAS anxiety showed the clearest carry-over from one session to the next. The asm-EMA protocol provides a feasible, autonomous framework for capturing moment-to-moment anxiety-memory dynamics in naturalistic settings.
 
 ### [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
 
 - Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key`
+- Event: `updated` · identity: `url:https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key`
 
-Hacker News community signal; score 3.
+Hacker News community signal; score 84.
 
 ---
 

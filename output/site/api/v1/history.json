@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T03:01:02+00:00",
+  "generated_at": "2026-12-06T13:30:18+00:00",
   "as_of": "2026-12-06",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -8,8 +8,8 @@
       "id": "pmid:43139048",
       "t": "SYS6010 与化疗治疗 EGFR 酪氨酸激酶抑制剂耐药、EGFR 突变的晚期非小细胞肺癌 (SYNSTAR01)：一项在中国进行的多中心、开放标签、随机 3 期试验的中期分析。",
       "te": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
-      "s": "SYS6010 是一种靶向 EGFR 的抗体药物偶联物，在早期研究中已显示出对非小细胞肺癌 (NSCLC) 有前景的抗肿瘤活性。 SYNSTAR01 旨在评估 SYS6010 与化疗对接受 EGFR 酪氨酸激酶抑制剂 (TKI) 治疗后病情进展的 EGFR 突变晚期 NSCLC 患者的疗效。在此我们报告预先指定的中期分析。这项在中国 65 家医院进行的开放标签、随机、3 期试验纳入了年龄为 18-75 岁、经病理证实携带 EGFR 突变且在 EGFR-TKI 治疗后出现疾病进展的局部晚期或转移性 NSCLC 患者。",
-      "se": "SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled.",
+      "s": "背景 SYS6010是一种EGFR靶向抗体药物偶联物，在早期研究中已显示出对非小细胞肺癌（NSCLC）有希望的抗肿瘤活性。 SYNSTAR01 旨在评估 SYS6010 与化疗对接受 EGFR 酪氨酸激酶抑制剂 (TKI) 治疗后病情进展的 EGFR 突变晚期 NSCLC 患者的疗效。在此我们报告预先指定的中期分析。方法 在这项在中国 65 家医院进行的开放标签、随机、3 期试验中，纳入了年龄为 18-75 岁、经病理证实携带 EGFR 突变且在 EGFR-TKI 治疗后出现疾病进展的局部晚期或转移性 NSCLC 患者。",
+      "se": "Background SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. Methods In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled.",
       "u": "https://doi.org/10.1016/s0140-6736(26)02337-8",
       "image": "",
       "src": "The Lancet · 摘要索引",
@@ -19,7 +19,8 @@
       "sourceType": "期刊论文",
       "topics": [
         "hospital",
-        "research"
+        "research",
+        "business"
       ],
       "sections": [
         "research"
@@ -33,7 +34,7 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -45,81 +46,81 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 74,
+      "rel": 80,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-06T02:21:49+00:00",
-        "input_hash": "c7d779d7ad58120db9b02d4b53a9f8163ce7e315e8104a3786c3c2608eab12dd",
+        "evaluated_at": "2026-12-06T13:31:14+00:00",
+        "input_hash": "553cc2499d3c0aa8b9f1fcfa8dd59dd77d4796ecc0939ff51117c02fab39703d",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "这项开放标签3期试验的中期分析显示，在EGFR-TKI耐药人群中，EGFR靶向ADC相比化疗显著延长了IRC评估的PFS（10.1个月对5.7个月，HR 0.36），为ADC用于该耐药场景提供了随机对照证据；但开放标签设计、随访仅8.3个月、OS尚未成熟，且3级及以上不良事件发生率更高，解释获益时须权衡。",
+        "reason": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。",
         "reviews": [
           {
             "audiences": [
               "research"
             ],
             "axes": {
-              "evidence": 7,
+              "evidence": 8,
               "novelty": 7,
               "relevance": 8,
               "significance": 8,
               "usefulness": 7
             },
             "kind": "research",
-            "reason": "这项开放标签3期试验的中期分析显示，在EGFR-TKI耐药人群中，EGFR靶向ADC相比化疗显著延长了IRC评估的PFS（10.1个月对5.7个月，HR 0.36），为ADC用于该耐药场景提供了随机对照证据；但开放标签设计、随访仅8.3个月、OS尚未成熟，且3级及以上不良事件发生率更高，解释获益时须权衡。",
+            "reason": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "c6e3f76f-dc4d-4a6c-8bfb-fe54d88f14cd",
-              "seconds": 1.47,
+              "request_id": "ea20de87-fd68-4f3a-895f-cc6709664048",
+              "seconds": 1.48,
               "usage": {
-                "completion_tokens": 217,
+                "completion_tokens": 204,
                 "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 916,
-                "prompt_tokens": 1684,
+                "prompt_cache_miss_tokens": 776,
+                "prompt_tokens": 1544,
                 "prompt_tokens_details": {
                   "cached_tokens": 768
                 },
-                "total_tokens": 1901
+                "total_tokens": 1748
               }
             },
-            "support": "the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001)",
-            "total": 74
+            "support": "the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p",
+            "total": 77
           },
           {
             "audiences": [
               "research"
             ],
             "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
+              "evidence": 8,
+              "novelty": 8,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 8
             },
             "kind": "research",
-            "reason": "这项III期中期分析报告，在EGFR-TKI耐药、EGFR突变晚期NSCLC中，EGFR ADC对比化疗显著延长PFS（10.1 vs 5.7个月，HR 0.36），为ADC用于该人群提供关键随机证据；限制在于开放标签、随访较短（8.3个月）、OS未报告、3级及以上不良事件明显更高，研究者可借鉴其设计、对照与安全性权衡。",
+            "reason": "针对EGFR-TKI耐药、EGFR突变晚期NSCLC的III期随机对照中期分析，报告PFS显著获益（HR 0·36），为ADC在这一人群的后续确证、适应人群与对照设计提供直接参照；但为开放标签、中期分析且OS数据未成熟，结论限于PFS。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "2d432ff1-8e76-466e-bf66-b097275730de",
-              "seconds": 1.92,
+              "request_id": "003eedff-b49b-46e6-87ab-63feef666212",
+              "seconds": 1.46,
               "usage": {
-                "completion_tokens": 218,
-                "prompt_cache_hit_tokens": 1536,
-                "prompt_cache_miss_tokens": 148,
-                "prompt_tokens": 1684,
+                "completion_tokens": 188,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 136,
+                "prompt_tokens": 1544,
                 "prompt_tokens_details": {
-                  "cached_tokens": 1536
+                  "cached_tokens": 1408
                 },
-                "total_tokens": 1902
+                "total_tokens": 1732
               }
             },
-            "support": "the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001)",
-            "total": 74
+            "support": "the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p",
+            "total": 84
           }
         ],
-        "score": 74,
+        "score": 80,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
@@ -128,7 +129,7 @@
       "when": "2 天前",
       "date": "2026-12-04",
       "reasons": {
-        "research": "这项开放标签3期试验的中期分析显示，在EGFR-TKI耐药人群中，EGFR靶向ADC相比化疗显著延长了IRC评估的PFS（10.1个月对5.7个月，HR 0.36），为ADC用于该耐药场景提供了随机对照证据；但开放标签设计、随访仅8.3个月、OS尚未成熟，且3级及以上不良事件发生率更高，解释获益时须权衡。"
+        "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
       },
       "historical": true
     },
