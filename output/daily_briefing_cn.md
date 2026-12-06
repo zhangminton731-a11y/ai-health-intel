@@ -19,7 +19,7 @@ Crescent Biopharma 完成约 2.875 亿美元公开增发
 Crescent Biopharma 12 月 4 日披露已完成承销公开发行，每股 22 美元，含承销商全额行使超额配售权，扣费前募资约 2.875 亿美元。
 公司在招股补充文件中预计，净募资与现有现金可支持预计运营进入 2029 年，并计划投入三项候选药物的临床开发等工作。
 Crescent Biopharma · 2026-12-04
-https://investors.crescentbiopharma.com/node/10696/pdf
+https://rss.globenewswire.com/news-release/2026/12/04/3415851/0/en/crescent-biopharma-announces-closing-of-287-5-million-public-offering-of-ordinary-shares-including-full-exercise-of-underwriters-option-to-purchase-additional-shares.html
 
 消费健康科技 · 实售
 华为 WATCH Air 在中国开售，2,499 元起

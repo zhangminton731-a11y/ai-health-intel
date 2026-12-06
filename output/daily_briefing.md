@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-06
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 504
+> Daily status: **complete_with_warning** · sources 28/28 · items 505
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -132,7 +132,7 @@ Background: Inappropriate antibiotic use is a primary driver of antimicrobial re
 
 No items.
 
-## Archive · 489
+## Archive · 490
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -682,7 +682,7 @@ In 1788, the Birmingham physician William Withering was consulted by an apotheca
 
 - Source: `fda_press` · published `2026-09-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees`
 
 The U.S. Food and Drug Administration today announced a broad, nationwide recruitment effort to expand the range of qualified voices and perspectives on its advisory committees— the independent bodies that inform some of the most consequential decisions in American public health. As part of an effort to broaden and strengthen participation on its advisory committees, the FDA is publishing two Federal Register notices: one seeking qualified scientific, technical, and professional voting members across all committees with current or anticipated vacancies, and a companion notice seeking consumer representatives to ensure the public’s voice is at the table. “FDA advisory committees bring together leading scientific minds to engage with the most difficult questions in public health. We are actively inviting people from across the country who are on the forefront of their fields — clinicians, researchers, and community voices who can bring the latest science, real-world experience, and fresh perspectives to the FDA’s deliberations,” said Acting FDA Commissioner of Food and Drugs, Kyle Diamantas, J.D. “These panels provide independent expertise and rigorous scrutiny as the FDA navigates complex and rapidly evolving areas of science. The Trump Administration is deeply committed to strengthening the partnership between the FDA and the nation’s brightest minds. Advisory committees are a cornerstone of the FDA’s science-based, transparent regulatory process. These committees and panels bring together scientific experts such as physicians, researchers, biostatisticians, along with patient advocates and consumer representatives to evaluate the evidence on drugs, vaccines, biologics, medical devices, and other FDA-regulated products — providing independent recommendations that help the FDA make well-informed decisions on behalf of the American public. The FDA is recruiting qualified candidates for vacancies spanning multiple scientific domains — from oncology and cardiovascular medicine to neurology, genetics, and medical devices. Interested candidates — whether applying as scientific experts or as consumer representatives — are encouraged to begin the process through the centralized FDA Advisory Committee Membership Nomination application portal. Nominees for scientific and technical voting member positions must demonstrate subject-matter expertise relevant to one or more FDA advisory committees, the ability to interpret complex scientific and technical information, an understanding of the public health significance of issues before the committee, and the capacity to provide objective, independent advice. Nominees for consumer representative positions should have demonstrated affiliation with or active participation in consumer or community-based organizations, and the ability to analyze technical data, discuss benefits and risks, and evaluate product safety and efficacy from a public perspective. The FDA will consider nominations for current and anticipated near-term vacancies and will accept nominations on a continuing basis. To receive first consideration for current and near-term vacancies, nominations for consumer representative positions should be submitted no later than November 15, 2026, and nominations for scientific, technical, professional, and other voting-member positions should be submitted no later than November 30, 2026. Nominations received after these dates will be considered as later vacancies arise. Self-nominations are accepted. Members are invited to serve for terms of up to four years. Media:FDA Request for Comment202-690-6343 Consumer:888-INFO-FDA ### The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, radiation-emitting electronic products, and for regulating tobacco products.
 
@@ -690,7 +690,7 @@ The U.S. Food and Drug Administration today announced a broad, nationwide recrui
 
 - Source: `fda_press` · published `2026-10-01` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children`
 
 The U.S. Food and Drug Administration today approved the Autus Size-Adjustable Valve, a surgically implanted pulmonary heart valve for pediatric patients with congenital pulmonary valve disease. This innovative device may reduce the need for repeat open-heart surgeries in children with heart defects, reflecting the Trump Administration’s commitment to bringing breakthrough medical technologies to market as quickly and safely as possible. The Autus Size-Adjustable Valve is the first heart valve designed to be expanded after surgery to keep pace with a child’s growth, and the first valve approved in the U.S. to use polymeric material rather than animal-derived tissue for its inner flaps (called leaflets). “For far too long, children with congenital heart defects who need pulmonary valve replacement have had very limited surgical options, and those options have historically required multiple open-heart surgeries as children grow,” said Acting FDA Commissioner Kyle Diamantas, J.D. “Today’s landmark approval is a historic turning point and reflects the Trump Administration and the FDA’s commitment to help bring innovative, life-changing devices to the patients who need them most.” Congenital heart defects are among the most common types of birth defects in the United States, affecting about 1 in every 100 births. Among these conditions are pulmonary valve abnormalities — including pulmonary valve stenosis, in which the valve is narrowed, and pulmonary valve atresia, in which the valve fails to form normally — both of which restrict blood flow from the heart to the lungs. According to the Centers for Disease Control and Prevention, pulmonary valve atresia and stenosis together affect around 4,200 babies in the United States each year. While treatment can improve blood flow and help repair these congenital defects, some children may be left with significant pulmonary regurgitation, or leakage of blood back through the pulmonary valve. Over time, this can weaken or enlarge the right ventricle and create a need for pulmonary valve replacement as the child grows. “For children born with congenital heart disease, valve replacement timing has always been a difficult decision — wait too long and you risk harm to the child, but intervene too early and they may need multiple open-heart surgeries as they grow,” said Michelle Tarver, M.D., Ph.D., director of the FDA’s Center for Devices and Radiological Health. “The Autus Size-Adjustable Valve gives doctors the option of far fewer trips to the operating room, which may result in better quality of life for these children and their families.” The Autus Size-Adjustable Valve can be initially implanted as small as approximately 13 millimeters in diameter — the right size for a toddler or preschool-aged child — and later widened using a small inflatable tube (balloon catheter) as the child grows, eventually reaching up to 22 millimeters, which is comparable to an adult-sized pulmonary valve. In addition, the Autus Size-Adjustable Valve uses polymeric material for its leaflets — the flaps inside the valve that open and close to control blood flow. Traditional valves use tissue derived from animals, which tends to harden and break down faster in children, often requiring earlier repeat surgery. One-year follow-up data suggest the Autus valve’s synthetic leaflets hold up well over time. This is the first time the FDA has approved a valve that uses polymeric leaflet material for any indication. The FDA’s approval is based on data from a clinical study, which enrolled 62 pediatric patients across 12 U.S. sites. At the six-month follow-up, the first 60 patients demonstrated acceptable hemodynamic performance, meaning blood flow through the right side of the heart was within acceptable limits, and there was no more than mild leakage back through the valve. All patients in the study had a successful procedure, with no deaths, blood clots requiring additional treatment, strokes or other clot-related complications. Three patients experienced a fracture in the valve frame and two patients had reduced movement of one of the valve leaflets (the flaps that open and close), but none of these events resulted in symptoms for the patients. Additionally, valve performance began deteriorating in two patients who started to outgrow it. Both patients had their valves successfully expanded without an invasive surgical procedure, but the experience is limited. Longer-term studies are being conducted to better understand these risks, and to collect more data to show that expansion can maintain a functional valve that may lead to fewer surgical procedures for patients. The Autus Size-Adjustable Valve is the first pediatric approval to come out of the FDA’s Total Product Life Cycle Advisory Program (TAP), a voluntary program for device developers intended to spur more rapid development of high-quality, safe, effective and innovative medical devices for all patients. The FDA previously granted the Autus Size-Adjustable Valve Breakthrough Device designation, which is meant to expedite the development and review of devices that provide for more effective treatment or diagnosis of life-threatening or irreversibly debilitating diseases or conditions. The Autus Size-Adjustable Valve was approved through the premarket approval pathway, the FDA’s most stringent type of medical device marketing application. The pathway is used for certain Class III devices, which generally pose the greatest risk. Before approving a device, the FDA reviews scientific evidence, including nonclinical and clinical data, to determine whether there is reasonable assurance that the device is safe and effective for its intended use and whether the benefits outweigh the known risks. Edwards Lifesciences received approval for the Autus Size-Adjustable Valve, developed by Autus Valve Technologies Inc. Media:FDA Request for Comment202-690-6343 Consumer:888-INFO-FDA The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, radiation-emitting electronic products, and for regulating tobacco products. ###
 
@@ -706,7 +706,7 @@ Medicare Improvement Fund Premium Rebate Frequently Asked Questions Q: What will
 
 - Source: `fda_press` · published `2026-10-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research`
 
 The U.S. Food and Drug Administration today announced a request for information (RFI) describing approaches the agency is considering for the design of early-phase clinical trials of ibogaine drug products and seeking public input on those approaches.
 
@@ -810,7 +810,7 @@ Climate change and biodiversity loss are global environmental crises driving eme
 
 - Source: `fda_press` · published `2026-10-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer`
 
 FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer
 
@@ -818,7 +818,7 @@ FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Ca
 
 - Source: `fda_press` · published `2026-10-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease`
 
 The U.S. Food and Drug Administration, a division within the U.S. Department of Health and Human Services (HHS), today announced the Rare Disease Framework Initiative to reimagine the development of drugs and biologics for rare diseases.
 
@@ -842,7 +842,7 @@ Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consoli
 
 - Source: `fda_press` · published `2026-10-19` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and`
 
 The U.S. Food and Drug Administration today granted accelerated approval for a new use of the immunotherapy Jemperli (dostarlimab-gxly) that may allow some patients with locally advanced rectal cancer to avoid common treatments that can have a lasting impact on their daily life.
 
@@ -866,7 +866,7 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
 
 FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
 
@@ -874,7 +874,7 @@ FDA today approved Hibsago (bepirovirsen) injection, in combination with existin
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
 
 Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
 
@@ -882,7 +882,7 @@ Today, the U.S. Food and Drug Administration approved the first generic of Clima
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
 
 The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
 
@@ -930,7 +930,7 @@ To mark its founding, Samsung Electronics is holding its global Samsung Week 202
 
 - Source: `fda_press` · published `2026-10-22` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
 
 FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
@@ -1122,7 +1122,7 @@ Samsung Electronics today reported financial results for the third quarter ended
 
 - Source: `fda_press` · published `2026-10-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
 
 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
 
@@ -1226,7 +1226,7 @@ Apple today announced financial results for its fiscal 2026 fourth quarter ended
 
 - Source: `fda_press` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
 
 The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
@@ -1482,7 +1482,7 @@ The eating and feeding disorders are serious psychiatric disorders at the mind-b
 
 - Source: `fda_press` · published `2026-11-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
 
 The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
@@ -1650,7 +1650,7 @@ Samsung Electronics employees across India celebrated Diwali, the festival of li
 
 - Source: `fda_press` · published `2026-11-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
 
 FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
@@ -2034,7 +2034,7 @@ Background: Mobile health (mHealth) apps for weight and glycemic control support
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
 
 FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
 
@@ -2042,7 +2042,7 @@ FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help p
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
 
 FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
 
@@ -2098,7 +2098,7 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 - Source: `fda_press` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
 
 FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
@@ -2274,7 +2274,7 @@ Samsung Electronics today announced new leadership for the next phase of the Com
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
 
 The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
 
@@ -2282,7 +2282,7 @@ The FDA today approved Wilserdly (giredestrant), used alone after surgery in adu
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
 
 The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
@@ -3402,7 +3402,7 @@ HASTS doctoral student Thea Applebaum Licht researches the institutional, financ
 
 - Source: `fda_press` · published `2026-12-03` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
 
 FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
 
@@ -4042,9 +4042,17 @@ Hacker News community signal; score 134.
 
 - Source: `hn_ai_health_signals` · published `2026-12-05` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://d20bench.com/`
+- Event: `seen` · identity: `url:https://d20bench.com/`
 
 Hacker News community signal; score 24.
+
+### [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+
+- Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key`
+
+Hacker News community signal; score 3.
 
 ---
 
