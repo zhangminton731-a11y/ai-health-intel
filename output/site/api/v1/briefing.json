@@ -1,57 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T13:20:53+00:00",
-  "as_of": "2026-12-05",
-  "item_ids": [
-    "event:oura-counsel-hsr-2026-12-03",
-    "event:fabric-plushcare-2026-12-04",
-    "event:genentech-fda-gazyva-sle-2026-12-04",
-    "event:charles-river-frontage-credit-2026-12-04",
-    "event:omdia-wearables-q3-2026"
-  ],
-  "editions": [
-    {
-      "date": "2026-12-04",
-      "item_ids": [
-        "event:fabric-plushcare-2026-12-04",
-        "event:genentech-fda-gazyva-sle-2026-12-04",
-        "event:charles-river-frontage-credit-2026-12-04"
-      ],
-      "minutes": 1
-    },
-    {
-      "date": "2026-12-03",
-      "item_ids": [
-        "event:oura-counsel-hsr-2026-12-03",
-        "event:omdia-wearables-q3-2026"
-      ],
-      "minutes": 1
-    }
-  ],
-  "edition_date": "2026-12-05",
-  "text": "奇点日报 · 2026-12-05\n\n头条 · 消费健康科技 · 监管等待期结束\nOura 收购 Counsel Health 的美国反垄断等待期提前结束\n美国 FTC 记录显示，Oura 收购 Counsel Health 的 HSR 等待期于 12 月 3 日提前终止。双方尚未公开宣布交割。\nOura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。\n美国 FTC · 2026-12-03\nhttps://www.ftc.gov/legal-library/browse/early-termination-notices/20270292\n\n消费健康科技 · 已完成\nFabric 收购 PlushCare，将远程家庭医生服务纳入医疗平台\nFabric 12 月 4 日称已收购美国远程初级保健机构 PlushCare，交易价格未披露。\nFabric 表示 PlushCare 将保留品牌并继续由医生提供服务，平台同时获得 240 多名临床人员所在的团队。\nFabric · 2026-12-04\nhttps://www.fabrichealth.com/press/fabric-acquires-plushcare\n\n医药研发与临床 · FDA 已批准\n罗氏称 Gazyva 在美国获批用于成人中重度系统性红斑狼疮\n罗氏旗下基因泰克 12 月 4 日公布，美国 FDA 已批准 Gazyva 用于正在接受标准治疗的成人中重度系统性红斑狼疮患者。\n此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。\n基因泰克 · 2026-12-04\nhttps://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste\n\n医药研发与临床 · 已签约\nCharles River 为方达资产交易修订授信，额外 5 亿美元有交割条件\nCharles River 12 月 4 日签署信贷修订协议，拟购方达控股的生物分析及 DMPK 业务按期交割后，循环信贷额度才会从 20 亿升至 25 亿美元。\n这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。\nCharles River／SEC 8-K · 2026-12-04\nhttps://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm\n\n消费健康科技 · 市场数据\n无屏款占基础手环出货两成，Fitbit Air 单季估计出货 110 万台\nOmdia 估计 2026 年三季度全球腕戴设备出货 5,620 万台，同比增长 2.9%。无屏型号首次占基础手环出货的 20%，Fitbit Air 约出货 110 万台。\nOmdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。\nOmdia · 2026-12-03\nhttps://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs\n\n",
+  "generated_at": "2026-12-06T02:21:06+00:00",
+  "as_of": "2026-12-06",
+  "item_ids": [],
+  "editions": [],
+  "edition_date": "2026-12-06",
+  "text": "奇点日报 · 2026-12-06\n\n本期稿件待核验，核验完成后更新。\n最近一期有稿日报：2026-12-05\n",
   "publication": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "date_basis": "publication",
     "kind": "industry_edition",
-    "review_status": "published",
-    "last_published_date": null,
-    "updated_at": "2026-12-05T18:04:42+08:00",
-    "item_ids": [
-      "event:oura-counsel-hsr-2026-12-03",
-      "event:fabric-plushcare-2026-12-04",
-      "event:genentech-fda-gazyva-sle-2026-12-04",
-      "event:charles-river-frontage-credit-2026-12-04",
-      "event:omdia-wearables-q3-2026"
-    ],
-    "headline_id": "event:oura-counsel-hsr-2026-12-03",
-    "minutes": 2,
+    "review_status": "awaiting_review",
+    "last_published_date": "2026-12-05",
+    "updated_at": "2026-12-06T02:21:06+00:00",
+    "item_ids": [],
+    "headline_id": null,
+    "minutes": 1,
     "revisions": [],
-    "source_dates": [
-      "2026-12-03",
-      "2026-12-04"
-    ],
-    "text": "奇点日报 · 2026-12-05\n\n头条 · 消费健康科技 · 监管等待期结束\nOura 收购 Counsel Health 的美国反垄断等待期提前结束\n美国 FTC 记录显示，Oura 收购 Counsel Health 的 HSR 等待期于 12 月 3 日提前终止。双方尚未公开宣布交割。\nOura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。\n美国 FTC · 2026-12-03\nhttps://www.ftc.gov/legal-library/browse/early-termination-notices/20270292\n\n消费健康科技 · 已完成\nFabric 收购 PlushCare，将远程家庭医生服务纳入医疗平台\nFabric 12 月 4 日称已收购美国远程初级保健机构 PlushCare，交易价格未披露。\nFabric 表示 PlushCare 将保留品牌并继续由医生提供服务，平台同时获得 240 多名临床人员所在的团队。\nFabric · 2026-12-04\nhttps://www.fabrichealth.com/press/fabric-acquires-plushcare\n\n医药研发与临床 · FDA 已批准\n罗氏称 Gazyva 在美国获批用于成人中重度系统性红斑狼疮\n罗氏旗下基因泰克 12 月 4 日公布，美国 FDA 已批准 Gazyva 用于正在接受标准治疗的成人中重度系统性红斑狼疮患者。\n此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。\n基因泰克 · 2026-12-04\nhttps://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste\n\n医药研发与临床 · 已签约\nCharles River 为方达资产交易修订授信，额外 5 亿美元有交割条件\nCharles River 12 月 4 日签署信贷修订协议，拟购方达控股的生物分析及 DMPK 业务按期交割后，循环信贷额度才会从 20 亿升至 25 亿美元。\n这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。\nCharles River／SEC 8-K · 2026-12-04\nhttps://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm\n\n消费健康科技 · 市场数据\n无屏款占基础手环出货两成，Fitbit Air 单季估计出货 110 万台\nOmdia 估计 2026 年三季度全球腕戴设备出货 5,620 万台，同比增长 2.9%。无屏型号首次占基础手环出货的 20%，Fitbit Air 约出货 110 万台。\nOmdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。\nOmdia · 2026-12-03\nhttps://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs\n\n"
+    "source_dates": [],
+    "text": "奇点日报 · 2026-12-06\n\n本期稿件待核验，核验完成后更新。\n最近一期有稿日报：2026-12-05\n"
   },
   "published_editions": [
     {
@@ -99,6 +66,20 @@
         "2026-12-04"
       ],
       "text": "奇点日报 · 2026-12-05\n\n头条 · 消费健康科技 · 监管等待期结束\nOura 收购 Counsel Health 的美国反垄断等待期提前结束\n美国 FTC 记录显示，Oura 收购 Counsel Health 的 HSR 等待期于 12 月 3 日提前终止。双方尚未公开宣布交割。\nOura Labs 已提供双方合作的医生服务体验。接下来值得看的是，交割后服务会开放给哪些用户。\n美国 FTC · 2026-12-03\nhttps://www.ftc.gov/legal-library/browse/early-termination-notices/20270292\n\n消费健康科技 · 已完成\nFabric 收购 PlushCare，将远程家庭医生服务纳入医疗平台\nFabric 12 月 4 日称已收购美国远程初级保健机构 PlushCare，交易价格未披露。\nFabric 表示 PlushCare 将保留品牌并继续由医生提供服务，平台同时获得 240 多名临床人员所在的团队。\nFabric · 2026-12-04\nhttps://www.fabrichealth.com/press/fabric-acquires-plushcare\n\n医药研发与临床 · FDA 已批准\n罗氏称 Gazyva 在美国获批用于成人中重度系统性红斑狼疮\n罗氏旗下基因泰克 12 月 4 日公布，美国 FDA 已批准 Gazyva 用于正在接受标准治疗的成人中重度系统性红斑狼疮患者。\n此前覆盖活动性狼疮肾炎的药物进入更广泛的系统性红斑狼疮市场，实际医保理赔范围仍需看各支付方。\n基因泰克 · 2026-12-04\nhttps://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste\n\n医药研发与临床 · 已签约\nCharles River 为方达资产交易修订授信，额外 5 亿美元有交割条件\nCharles River 12 月 4 日签署信贷修订协议，拟购方达控股的生物分析及 DMPK 业务按期交割后，循环信贷额度才会从 20 亿升至 25 亿美元。\n这份公开文件给出了收购的融资安排，研发外包客户可以据此区分已完成的融资动作和仍待交割的资产交易。\nCharles River／SEC 8-K · 2026-12-04\nhttps://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm\n\n消费健康科技 · 市场数据\n无屏款占基础手环出货两成，Fitbit Air 单季估计出货 110 万台\nOmdia 估计 2026 年三季度全球腕戴设备出货 5,620 万台，同比增长 2.9%。无屏型号首次占基础手环出货的 20%，Fitbit Air 约出货 110 万台。\nOmdia 估计无屏手环均价为 128 美元，基础手环整体均价为 64 美元。这个差异给健康追踪硬件的定价与产品形态提供了参考。\nOmdia · 2026-12-03\nhttps://omdia.tech.informa.com/pr/2026/dec/global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs\n\n"
+    },
+    {
+      "date": "2026-12-06",
+      "date_basis": "publication",
+      "kind": "industry_edition",
+      "review_status": "awaiting_review",
+      "last_published_date": "2026-12-05",
+      "updated_at": "2026-12-06T02:21:06+00:00",
+      "item_ids": [],
+      "headline_id": null,
+      "minutes": 1,
+      "revisions": [],
+      "source_dates": [],
+      "text": "奇点日报 · 2026-12-06\n\n本期稿件待核验，核验完成后更新。\n最近一期有稿日报：2026-12-05\n"
     }
   ]
 }

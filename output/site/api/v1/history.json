@@ -1,9 +1,137 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T13:20:53+00:00",
-  "as_of": "2026-12-05",
+  "generated_at": "2026-12-06T02:21:06+00:00",
+  "as_of": "2026-12-06",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "pmid:43139048",
+      "t": "SYS6010 与化疗治疗 EGFR 酪氨酸激酶抑制剂耐药、EGFR 突变的晚期非小细胞肺癌 (SYNSTAR01)：一项在中国进行的多中心、开放标签、随机 3 期试验的中期分析。",
+      "te": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+      "s": "SYS6010 是一种靶向 EGFR 的抗体药物偶联物，在早期研究中已显示出对非小细胞肺癌 (NSCLC) 有前景的抗肿瘤活性。 SYNSTAR01 旨在评估 SYS6010 与化疗对接受 EGFR 酪氨酸激酶抑制剂 (TKI) 治疗后病情进展的 EGFR 突变晚期 NSCLC 患者的疗效。在此我们报告预先指定的中期分析。这项在中国 65 家医院进行的开放标签、随机、3 期试验纳入了年龄为 18-75 岁、经病理证实携带 EGFR 突变且在 EGFR-TKI 治疗后出现疾病进展的局部晚期或转移性 NSCLC 患者。",
+      "se": "SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02337-8",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43139048",
+        "upstream_id": "43139048"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 74,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-06T02:21:49+00:00",
+        "input_hash": "c7d779d7ad58120db9b02d4b53a9f8163ce7e315e8104a3786c3c2608eab12dd",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项开放标签3期试验的中期分析显示，在EGFR-TKI耐药人群中，EGFR靶向ADC相比化疗显著延长了IRC评估的PFS（10.1个月对5.7个月，HR 0.36），为ADC用于该耐药场景提供了随机对照证据；但开放标签设计、随访仅8.3个月、OS尚未成熟，且3级及以上不良事件发生率更高，解释获益时须权衡。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项开放标签3期试验的中期分析显示，在EGFR-TKI耐药人群中，EGFR靶向ADC相比化疗显著延长了IRC评估的PFS（10.1个月对5.7个月，HR 0.36），为ADC用于该耐药场景提供了随机对照证据；但开放标签设计、随访仅8.3个月、OS尚未成熟，且3级及以上不良事件发生率更高，解释获益时须权衡。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c6e3f76f-dc4d-4a6c-8bfb-fe54d88f14cd",
+              "seconds": 1.47,
+              "usage": {
+                "completion_tokens": 217,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 916,
+                "prompt_tokens": 1684,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1901
+              }
+            },
+            "support": "the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001)",
+            "total": 74
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项III期中期分析报告，在EGFR-TKI耐药、EGFR突变晚期NSCLC中，EGFR ADC对比化疗显著延长PFS（10.1 vs 5.7个月，HR 0.36），为ADC用于该人群提供关键随机证据；限制在于开放标签、随访较短（8.3个月）、OS未报告、3级及以上不良事件明显更高，研究者可借鉴其设计、对照与安全性权衡。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "2d432ff1-8e76-466e-bf66-b097275730de",
+              "seconds": 1.92,
+              "usage": {
+                "completion_tokens": 218,
+                "prompt_cache_hit_tokens": 1536,
+                "prompt_cache_miss_tokens": 148,
+                "prompt_tokens": 1684,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1536
+                },
+                "total_tokens": 1902
+              }
+            },
+            "support": "the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001)",
+            "total": 74
+          }
+        ],
+        "score": 74,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "2 天前",
+      "date": "2026-12-04",
+      "reasons": {
+        "research": "这项开放标签3期试验的中期分析显示，在EGFR-TKI耐药人群中，EGFR靶向ADC相比化疗显著延长了IRC评估的PFS（10.1个月对5.7个月，HR 0.36），为ADC用于该耐药场景提供了随机对照证据；但开放标签设计、随访仅8.3个月、OS尚未成熟，且3级及以上不良事件发生率更高，解释获益时须权衡。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41591-026-04764-1",
       "t": "在全市部署沃尔巴克氏菌后，在高流行环境中长期控制登革热",
@@ -123,7 +251,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -250,7 +378,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -287,14 +415,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43132082",
         "upstream_id": "43132082"
@@ -381,7 +507,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -511,7 +637,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -638,7 +764,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -765,7 +891,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -892,7 +1018,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -1018,7 +1144,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -1145,7 +1271,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -1272,7 +1398,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -1401,7 +1527,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -1438,14 +1564,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112883",
         "upstream_id": "43112883"
@@ -1532,7 +1656,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -1571,14 +1695,12 @@
         "analysis",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112882",
         "upstream_id": "43112882"
@@ -1665,7 +1787,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -1701,14 +1823,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112877",
         "upstream_id": "43112877"
@@ -1795,7 +1915,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -1922,7 +2042,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -2051,7 +2171,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
@@ -2176,7 +2296,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
@@ -2304,7 +2424,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
@@ -2433,7 +2553,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
@@ -2470,14 +2590,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-05T10:07:37+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43098155",
         "upstream_id": "43098155"
@@ -2564,7 +2682,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
@@ -2691,7 +2809,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。"
@@ -2820,7 +2938,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。"
@@ -2948,7 +3066,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。"
@@ -3072,7 +3190,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。"
@@ -3194,7 +3312,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。"
@@ -3324,7 +3442,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。"
@@ -3453,7 +3571,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。"
@@ -3584,7 +3702,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。"
@@ -3713,7 +3831,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。"
@@ -3842,7 +3960,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。"
@@ -3971,7 +4089,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。"
@@ -4100,7 +4218,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "该回顾性多中心队列显示，基于影像报告与临床数据的XGBoost模型在1/3/5年胰腺癌预测上AUC约0.94–0.96，并优于指南分层；研究者可借鉴其利用既有文本报告建模、以时间分层评估及与放射科医生对照的设计，但需注意事件率仅1.8%、缺乏外部独立验证和前瞻性验证，不能据此推断临床获益。"
@@ -4224,7 +4342,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-11-23",
       "reasons": {
         "industry": "这是首个针对LGMD2I/R9的获批药物，直接改变该罕见病无药可用的临床与市场格局，产业读者可据此判断罕见病研发注册路径与准入机会；但材料仅证实审批动作，未披露疗效数据、对照设计与定价信息，实质获益幅度仍待查。"
@@ -4352,7 +4470,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "这项多中心随机优效性试验直接比较儿童青少年急性行为紊乱的两种肌注镇静药，阴性的主要结局与一例呼吸暂停不良事件为急诊用药选择和研究设计提供可复用证据；限制在于开放标签、仅约三分之二受试者在随机后30分钟内给药，且两组有效率均有限。"
@@ -4477,7 +4595,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "基于158例治疗队列的9例活检确诊报告，用载体整合、流式和TCR测序多模态刻画CAR+克隆浸润的细胞毒表型与十二指肠富集，为CAR-T胃肠道毒性机制和鉴别T细胞淋巴瘤提供可复用分析路径；但为单中心回顾性观察，样本小且无对照干预，机制仍属关联。"
@@ -4605,7 +4723,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "这是一项开放标签、整群随机对照试验，在冈比亚和布基纳法索两个传播强度不同的西非现场评估R21季节性群体接种，显示疟疾感染几率下降70%；研究者可借鉴其整群随机设计、跨传播强度现场与横断面终点的实施细节及局限，对全人群接种策略的因果判断需结合开放性、接种覆盖差异和单季调查解读。"
@@ -4730,7 +4848,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "Natsal两次全国概率抽样调查的对比提供了英国女性生殖健康自主权指标的可比趋势，揭示了避孕使用下降、不想要孩子比例翻倍及社会经济不平等，对理解人口与生殖健康服务需求有实质价值；但横截面设计只能提示关联，且需注意概率与非概率样本合并分析的限制。"
@@ -4858,7 +4976,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-19",
       "reasons": {
         "research": "大型多中心回顾性队列（约370万儿童、4500万人年、1536例脑瘤）量化了儿童医学影像累积脑部辐射剂量与脑瘤风险的剂量-反应关系，为儿科CT等检查的临床 justification 和剂量最小化提供了可引用的定量依据。限制是观察性设计、依赖剂量与诊断记录，不能直接证明因果，摘要也未给出具体风险估计值。"
@@ -4982,7 +5100,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-18",
       "reasons": {
         "industry": "FDA首次批准针对3型戈谢病神经系统症状的药物，填补了这一适应症的空白，属于明确的监管审批事件；产业读者可据此判断该罕见病领域的市场准入与未满足需求，但材料仅有批准动作，缺少疗效数据和试验设计细节。"
@@ -5107,7 +5225,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-17",
       "reasons": {
         "research": "该研究基于约21.9万人的长期纵向队列和约78.3万次记忆评估，把世代认知优势拆成“进入老年时水平更高”和“下降更慢”两部分，并对应临床损害与海马萎缩，为痴呆发病率下降提供了机制层面的证据。限制在于这是观察性队列，不能证明因果，也不能据此评估具体预防干预的效应。"
@@ -5235,7 +5353,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-17",
       "reasons": {
         "industry": "这是Medicare共享节余计划PY2025的官方结算与质量结果，并披露CY2027支付规则对ACO激励、基准调整、数字质量报告和Part B自付减免的最终政策；产业读者可据此判断责任医疗组织的付费阶段、风险轨道迁移和参与策略，但材料为CMS汇总口径，缺少ACO层面明细和因果设计。"
@@ -5359,7 +5477,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-17",
       "reasons": {
         "industry": "FDA 首次批准可延长婴儿期起病 NPC 患者生存期的药物，是明确的监管审批与市场准入事实，产业读者可据此判断罕见病治疗领域的新准入节点；但材料仅提供批准结论，未披露试验设计、样本量、效应幅度与安全性细节，疗效与商业价值判断受限。"
@@ -5487,271 +5605,22 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-16",
       "reasons": {
         "research": "这项3b期随机对照试验（RCT）首次为6至<12岁肥胖儿童提供司美格鲁肽治疗证据；主要结果（第68周BMI变化-13.5%对+2.7%）为儿科用药与临床决策提供参考。但摘要未给出不良事件、停药后体重反弹及生长发育等关键安全性细节，也缺少长期结局数据。"
       },
       "historical": true
-    },
-    {
-      "id": "pmid:43035098",
-      "t": "每周一次利布帕肽治疗中国超重或肥胖成人的减肥效果：GEMINI-1 随机临床试验。",
-      "te": "Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity: The GEMINI-1 Randomized Clinical Trial.",
-      "s": "重要性 肥胖是中国的一个主要健康问题；需要更多的药物治疗选择来进行长期体重管理。目的 评价每周一次皮下注射利布帕肽（一种葡萄糖依赖性促胰岛素多肽/胰高血糖素样肽 1 受体激动剂）对中国超重或肥胖非糖尿病成人减肥的有效性和安全性。设计、设置和参与者 这项多中心、随机、双盲、安慰剂对照 3 期临床试验在中国 55 个地点进行。从 2024 年 5 月到 6 月，体重指数为 28 或更高或 24 或更高且至少有 1 种体重相关合并症的非糖尿病成人被纳入研究，最终随访日期为 2025 年 6 月 20 日。",
-      "se": "Importance Obesity is a major health problem in China; more pharmacotherapy choices for long-term weight management are needed. Objective To evaluate the efficacy and safety of once-weekly subcutaneous ribupatide, a dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonist, for weight loss in adults in China with overweight or obesity without diabetes. Design, setting, and participants This multicenter, randomized, double-blind, placebo-controlled, phase 3 clinical trial was conducted at 55 sites in China. From May to June 2024, adults without diabetes who had a body mass index of 28 or greater or 24 or greater with at least 1 weight-related comorbidity were enrolled, with final follow-up on June 20, 2025.",
-      "u": "https://doi.org/10.1001/jama.2026.24796",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "consumer",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43035098",
-        "upstream_id": "43035098"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 73,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-23T09:22:19+00:00",
-        "input_hash": "19f4f6b16d0bd6f51d9beae7d8a39a6770f720ce8ee4bde8fc12820e70b80dcc",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "中国人群多中心3期随机双盲安慰剂对照试验，报告新型GIP/GLP-1双激动剂ribupatide三个剂量48周减重幅度及安慰剂校正差值，为研究者提供剂量效应、效应量估计和胃肠道耐受性信息；但摘要未给出安全性事件发生率、停药率及人群外推限制。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项3期、双盲、安慰剂对照试验在中国55个中心入组567例非糖尿病超重或肥胖成人，48周时最高剂量组安慰剂校正体重降幅达-16.3个百分点，为双靶点减重药物提供了直接临床证据；但摘要未给出具体胃肠道不良事件发生率、停药率及亚组数据，安全性判断受限。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "6d4f5ec1-4b50-40d7-860f-ce7a91c39b88",
-              "seconds": 1.9,
-              "usage": {
-                "completion_tokens": 201,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 213,
-                "prompt_tokens": 1493,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1694
-              }
-            },
-            "support": "Among 567 randomized participants (309 [54.5%] female; mean [SD] age was 34.4 [8.4] years, body weight was 93.0 [17.3] kg, and body mass index was 33.3 [4.5]), 514 (90.7%) completed the 48-week treatm",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "中国人群多中心3期随机双盲安慰剂对照试验，报告新型GIP/GLP-1双激动剂ribupatide三个剂量48周减重幅度及安慰剂校正差值，为研究者提供剂量效应、效应量估计和胃肠道耐受性信息；但摘要未给出安全性事件发生率、停药率及人群外推限制。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "777624a7-7666-4575-a234-c8e0b972a69d",
-              "seconds": 1.92,
-              "usage": {
-                "completion_tokens": 196,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 213,
-                "prompt_tokens": 1493,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1689
-              }
-            },
-            "support": "Among 567 randomized participants (309 [54.5%] female; mean [SD] age was 34.4 [8.4] years, body weight was 93.0 [17.3] kg, and body mass index was 33.3 [4.5]), 514 (90.7%) completed the 48-week treatm",
-            "total": 70
-          }
-        ],
-        "score": 73,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-15",
-      "reasons": {
-        "research": "中国人群多中心3期随机双盲安慰剂对照试验，报告新型GIP/GLP-1双激动剂ribupatide三个剂量48周减重幅度及安慰剂校正差值，为研究者提供剂量效应、效应量估计和胃肠道耐受性信息；但摘要未给出安全性事件发生率、停药率及人群外推限制。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43035096",
-      "t": "替泽帕肽治疗肥胖青少年：SURMOUNT-ADOLESCENTS 随机临床试验。",
-      "te": "Tirzepatide in Adolescents With Obesity: The SURMOUNT-ADOLESCENTS Randomized Clinical Trial.",
-      "s": "替泽帕肽是一种每周一次的葡萄糖依赖性促胰岛素多肽和胰高血糖素样肽 1 受体激动剂，已被批准用于成人肥胖症的肥胖管理，但有关其影响的重要信息在青少年中仍然有限。总体而言，79.6% 的替泽帕肽治疗参与者的 BMI 降低了至少 5%，而安慰剂组的参与者为 28.5%（风险差异，51.2 [95% CI, 36.3-66.1] 个百分点；P < .001）。",
-      "se": "Importance Information on the effects of tirzepatide, a once-weekly glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1 receptor agonist approved for obesity management in adults with obesity, remains limited in adolescents. Overall, 79.6% of tirzepatide-treated participants achieved BMI reduction of at least 5% compared with 28.5% of participants in the placebo group (risk difference, 51.2 [95% CI, 36.3-66.1] percentage points; P < .001).",
-      "u": "https://doi.org/10.1001/jama.2026.23420",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "consumer",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43035096",
-        "upstream_id": "43035096"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-23T09:22:20+00:00",
-        "input_hash": "48a11a74524af1c1a489d3fcfce1d2ea7b1496b63108dad9f339e2036a535fbb",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是替尔泊肽在青少年肥胖中的3期随机双盲试验，报告了72周BMI降低18.5%、对照升0.5%及不良事件框架，为儿科减重药物研究者和临床决策提供直接证据；但样本仅160例、摘要未给出安全性细节与停药/依从数据，限制外推与获益-风险判断。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "这是替尔泊肽在青少年肥胖中的3期随机双盲试验，报告了72周BMI降低18.5%、对照升0.5%及不良事件框架，为儿科减重药物研究者和临床决策提供直接证据；但样本仅160例、摘要未给出安全性细节与停药/依从数据，限制外推与获益-风险判断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "00ca8bda-d422-4d50-9b3d-a76c5ff3620b",
-              "seconds": 1.63,
-              "usage": {
-                "completion_tokens": 188,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 191,
-                "prompt_tokens": 1471,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1659
-              }
-            },
-            "support": "At week 72, tirzepatide was associated with 18.5% reduction in BMI, compared with 0.5% increase in BMI with placebo, demonstrating superiority over placebo (estimated treatment difference, -19.0 [95%",
-            "total": 69
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "这项3期随机双盲试验在青少年肥胖人群中报告替尔泊肽72周使BMI降低18.5%、对照为升高0.5%，为该药在青少年中的使用提供了直接随机证据，研究者可关注其减重幅度与停药后随访及安全性细节；但摘要未披露不良事件发生率、耐受性具体数字和统计效能等信息，仅能作摘要级判断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "984fef42-f4e4-462e-b35c-f98e4fd2ee31",
-              "seconds": 1.94,
-              "usage": {
-                "completion_tokens": 193,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 191,
-                "prompt_tokens": 1471,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1664
-              }
-            },
-            "support": "At week 72, tirzepatide was associated with 18.5% reduction in BMI, compared with 0.5% increase in BMI with placebo, demonstrating superiority over placebo (estimated treatment difference, -19.0 [95%",
-            "total": 73
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-15",
-      "reasons": {
-        "research": "这是替尔泊肽在青少年肥胖中的3期随机双盲试验，报告了72周BMI降低18.5%、对照升0.5%及不良事件框架，为儿科减重药物研究者和临床决策提供直接证据；但样本仅160例、摘要未给出安全性细节与停药/依从数据，限制外推与获益-风险判断。"
-      },
-      "historical": true
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-04",
+      "item_ids": [
+        "pmid:43139048"
+      ],
+      "minutes": 1
+    },
     {
       "date": "2026-12-03",
       "item_ids": [
@@ -5869,14 +5738,6 @@
         "pmid:43037562"
       ],
       "minutes": 1
-    },
-    {
-      "date": "2026-11-15",
-      "item_ids": [
-        "pmid:43035098",
-        "pmid:43035096"
-      ],
-      "minutes": 2
     }
   ]
 }
