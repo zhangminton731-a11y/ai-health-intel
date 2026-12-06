@@ -110,5 +110,37 @@
     "publisher": "Legion Health",
     "scope": "公司新闻原发；创始人X与犹他监管按披露对象分别核验",
     "verified": "2026-12-05"
+  },
+  "ybj.fj.gov.cn": {
+    "paths": [
+      "/zfxxgkzl/fdzdgknr/zcwj/"
+    ],
+    "publisher": "福建省医疗保障局",
+    "scope": "省级医保政策和规范性文件",
+    "verified": "2026-12-06"
+  },
+  "investors.crescentbiopharma.com": {
+    "paths": [
+      "/node/10696/"
+    ],
+    "publisher": "Crescent Biopharma",
+    "scope": "发行完成披露，另核验 SEC 招股补充文件",
+    "verified": "2026-12-06"
+  },
+  "yjj.sh.gov.cn": {
+    "paths": [
+      "/qtgzwj/"
+    ],
+    "publisher": "上海市药监局",
+    "scope": "国家药监局公报官方全文镜像及上海监管公告",
+    "verified": "2026-12-06"
+  },
+  "consumer.huawei.com": {
+    "paths": [
+      "/cn/wearables/watch-air/"
+    ],
+    "publisher": "华为终端",
+    "scope": "WATCH Air 官网产品和购买证据，开售日期另核同期来源",
+    "verified": "2026-12-06"
   }
 }
