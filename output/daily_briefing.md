@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2026-12-06
+# Scientific Information Brief · 2026-12-07
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 505
+> Daily status: **complete_with_warning** · sources 28/28 · items 506
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -14,23 +14,15 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 <h4>Background</h4>Treatment options remain limited for relapsed small-cell lung cancer (SCLC) after first-line platinum-based therapy. Risvutatug rezetecan, a B7-H3-directed antibody-drug conjugate, showed promising antitumour activity in the phase 1 ARTEMIS-001 trial. We therefore assessed the efficacy and safety of risvutatug rezetecan versus topotecan in patients with relapsed SCLC.<h4>Methods</h4>This multicentre, open-label, randomised, phase 3 controlled trial (ARTEMIS-008) was conducted at 57 hospitals in 20 provinces or municipalities in China. Adult patients with SCLC that had progressed or relapsed after first-line platinum-based therapy were randomly assigned (1:1) to receive either intravenous risvutatug rezetecan 8·0 mg/kg every 3 weeks or intravenous topotecan 1·2 mg/m<sup>2</sup> on days 1-5 of each 3-week cycle. Patients, treating investigators, and personnel administering study treatment were aware of treatment assignment. The primary endpoint was overall survival, analysed in the intention-to-treat population (all randomised patients). Safety was assessed in all randomised patients who received at least one dose of trial treatment. This trial is registered with ClinicalTrials.gov, NCT06498479.<h4>Findings</h4>Between July 4, 2024, and Nov 30, 2025, 461 patients were randomly assigned to risvutatug rezetecan (n=230) or topotecan (n=231). At the prespecified interim analysis (data cutoff June 6, 2026), median follow-up was 12·2 months (IQR 8·0-16·1). Median age was 62 years (IQR 57-69), 382 (83%) were male and 79 (17%) were female, 318 (69%) of 461 patients were current or former smokers, and 403 (87%) had extensive-stage disease at study entry. By data cutoff, 77 (33%) of 230 patients in the risvutatug rezetecan group and 121 (52%) of 231 patients in the topotecan group had died. Median overall survival was significantly longer with risvutatug rezetecan (18·5 months, 95% CI 14·3-not estimable) than with topotecan (10·3 months, 8·6-12·2; HR 0·46, 95% CI 0·35-0·62; p<0·0001). Grade 3 or higher treatment-related adverse events occurred in 140 (61%) of 230 patients in the risvutatug rezetecan group and 169 (78%) of 216 patients in the topotecan group. Treatment-related adverse events leading to dose reduction occurred in 47 (20%) patients in the risvutatug rezetecan group and 82 (38%) patients in the topotecan group; treatment-related adverse events leading to treatment discontinuation occurred in 21 (9%) patients in the risvutatug rezetecan group and nine (4%) patients in the topotecan group. Interstitial lung disease events occurred in 27 (12%) patients in the risvutatug rezetecan group and four (2%) patients in the topotecan group, including grade 3 events in nine (4%) patients in the risvutatug rezetecan group and two (1%) patients in the topotecan group; no grade 4 or 5 events were reported.<h4>Interpretation</h4>In patients with relapsed SCLC after first-line platinum-based therapy, risvutatug rezetecan significantly prolonged overall survival compared with topotecan, with a manageable safety profile, providing a new treatment option in this setting.<h4>Funding</h4>Shanghai Hansoh BioMedical.
 
-## Scan · 14
+## Scan · 13
 
 ### [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.](https://doi.org/10.1016/s0140-6736(26)02337-8)
 
 - Source: `lancet_abstracts` · published `2026-12-04` · freshness `fresh`
 - Reading value: `80` · status: `scored`
-- Event: `updated` · identity: `pmid:43139048`
+- Event: `seen` · identity: `pmid:43139048`
 
 <h4>Background</h4>SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis.<h4>Methods</h4>In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled. Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m<sup>2</sup> plus platinum-based chemotherapy (carboplatin [area under the curve 5] or cisplatin 75 mg/m<sup>2</sup>) for 4-6 cycles, followed by pemetrexed maintenance. All treatments were given intravenously on day 1 of each 3-week cycle. Randomisation was performed using an interactive web response system, stratified by brain metastases and previous treatment with a third-generation EGFR-TKI. The primary endpoint was progression-free survival assessed by blinded independent review committee (IRC) in the intention-to-treat population. No imputation was performed for missing efficacy or safety data. This study is registered with ClinicalTrials.gov (NCT06927986), has completed enrolment, and is ongoing for treatment and follow-up.<h4>Findings</h4>Between April 17, 2025, and Feb 10, 2026, 399 patients were randomly assigned to SYS6010 (n=199) or chemotherapy (n=200) and were included in the intention-to-treat population. 389 (98%) received study treatment (197 in the SYS6010 group and 192 in the chemotherapy group) and were included in the safety population. 243 (61%) patients were female and 156 (39%) male. With a median follow-up of 8·3 months (95% CI 7·9-8·8), the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001), meeting the prespecified boundary (p=0·011). Treatment-related adverse events of grade 3 or worse occurred in 129 (65%) of 197 patients in the SYS6010 group and 66 (34%) of 192 patients in the chemotherapy group; the most common were neutropenia (76 [39%] of 197 patients vs 23 [12%] of 192 patients), leukopenia (63 [32%] vs 18 [9%]), and thrombocytopenia (58 [29%] vs 19 [10%]). Treatment-related death was reported in one (<1%) patient in the chemotherapy group, with no deaths attributed to SYS6010.<h4>Interpretation</h4>SYS6010 demonstrated a statistically significant and clinically meaningful improvement in progression-free survival compared with chemotherapy in patients with EGFR-TKI-resistant, EGFR-mutated advanced NSCLC, thereby offering a potential new option for this population.<h4>Funding</h4>CSPC Megalith Biopharmaceutical and the Innovative Drug Research and Development-National Science and Technology Major Project.
-
-### [Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.](https://doi.org/10.1016/s0140-6736(26)01483-2)
-
-- Source: `lancet_abstracts` · published `2026-11-26` · freshness `fresh`
-- Reading value: `79` · status: `scored`
-- Event: `seen` · identity: `pmid:43098155`
-
-<h4>Background</h4>Adding novel androgen receptor pathway inhibitors (ARPIs) to standard of care improves outcomes for patients with metastatic hormone-sensitive prostate cancer (mHSPC), but whether benefits are consistent across patient subgroups remains uncertain. We aimed to assess whether ARPI effects vary according to participant or tumour characteristics, or by docetaxel use.<h4>Methods</h4>In this systematic review and meta-analysis (STOPCAP), we sought individual participant data for completed trials adding ARPIs to standard of care. Intention-to-treat, two-stage, common-effect meta-analysis of hazard ratios (HRs) were adjusted for a common set of covariates and docetaxel use. Main effects were based on overall survival. Interaction effects were based on progression-free survival (PFS) to maximise power, then overall survival whenever significant PFS interactions were found. Prostate cancer-specific survival (PCSS), exploratory competing risk analyses of causes of death, and 5-year absolute effects were estimated overall and for key subgroups.<h4>Findings</h4>Individual participant data were available from seven eligible trial comparisons (two comparisons from STAMPEDE, LATITUDE, PEACE-1, SWOG-S1216, ENZAMET, and TITAN) and 7778 participants (66% of total eligible). In the primary analysis of six trials (6467 participants and 3322 events), adding an ARPI improved overall survival (HR 0·66 [95% CI 0·62-0·710]; p<0·0001), with a 13% absolute improvement in 5-year survival. Similar results were observed for PFS. No evidence of effect variation was observed by ARPI class, docetaxel use, disease volume, Gleason score, performance status, or metastatic burden. ARPI effects on PFS varied by continuous age (interaction p=0·0005) and by age group (interaction p=0·0027), with patterns differing by ARPI class (biosynthesis versus receptor inhibitors: p=0·022) and similar results for overall survival. Based on individual participant data from three abiraterone trials (100% of eligible participants), effects on overall survival varied by age group (interaction p=0·0006), with an absolute 5-year improvement of about 15% for patients younger than 75 years but minimal benefit (about 1%) in those aged 75 years or older. Abiraterone improved 5-year PCSS across all age groups (11-18%), with a similar reduction in cumulative incidence of cancer deaths. However, in patients aged 75 years or older, abiraterone was associated with a 12% increase in 5-year cumulative incidence of non-cancer deaths. Based on limited individual participant data for receptor inhibitors (two trials; 35% of eligible participants), there was no clear evidence that effects on overall survival varied by age group (interaction p=0·078), and results from the STAMPEDE trial comparison of combined abiraterone and enzalutamide were similar.<h4>Interpretation</h4>Adding an ARPI to standard of care significantly improved overall survival for most patients with mHSPC. Although abiraterone improved cancer-specific survival for all, non-cancer mortality was increased among older patients. Further individual participant data are needed to fully assess the effects of androgen receptor inhibitors by age. Current data highlight the importance of considering age and comorbidities when selecting ARPI therapy.<h4>Funding</h4>UK Medical Research Council and Prostate Cancer UK.
 
 ### [Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.22301)
 
@@ -132,7 +124,7 @@ Background: Inappropriate antibiotic use is a primary driver of antimicrobial re
 
 No items.
 
-## Archive · 490
+## Archive · 492
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2488,32 +2480,40 @@ Myocardial injury with non-obstructive coronary arteries (MINOCA), formerly know
 
 ### [Application of Intelligent Digital Monitoring for Colorectal Cancer Nutrition: Systematic Review and Meta-Analysis](https://mhealth.jmir.org/2026/1/e91224)
 
-- Source: `jmir_mhealth` · published `2026-11-26` · freshness `fresh`
-- Reading value: `49` · status: `scored`
+- Source: `jmir_mhealth` · published `2026-11-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e91224`
 
 Background: Nutritional problems are common during colorectal cancer (CRC) treatment and recovery; digital technologies may extend nutrition care beyond clinical visits. Intermittent care may miss intake, symptoms, and nutritional status; prior reviews addressed broader digital health or mobile app interventions rather than monitoring-informed CRC nutrition management. Objective: This review evaluated intelligent digital monitoring–supported nutrition management with respect to anthropometric outcomes, nutritional status, dietary intake, quality of life, and nutrition-related biochemical markers in adults with CRC. Methods: We searched PubMed, Embase, Web of Science, Scopus, CENTRAL, ProQuest Dissertations and Theses Global, China National Knowledge Infrastructure, Wanfang Data, VIP Database, and SinoMed from inception through June 30, 2026. Eligible interventions required repeated nutrition-related data collection, digitally traceable recording or transmission, and data-informed feedback or action. We included randomized controlled trials (RCTs), nonrandomized comparative studies, prospective cohorts, and prospective single-arm studies. Risk of bias was assessed using Cochrane Risk of Bias 2 (RoB 2) and ROBINS-I (Risk of Bias in Non-Randomized Studies of Interventions) tools. Comparable RCTs were pooled using random-effects models; all other studies were synthesized narratively. Evidence certainty was assessed using the GRADE (Grading of Recommendations Assessment, Development, and Evaluation) approach. Results: Ultimately, 14 unique studies from 15 reports (2617 participants), including 7 RCTs, were included; 9 were conducted in China. All RCTs had some concerns; 5 of 7 nonrandomized studies had serious risk of bias. Body weight was synthesized narratively. Patient-Generated Subjective Global Assessment (PG-SGA) scores were lower than in controls (3 RCTs; n=244; mean difference [MD] −1.50, 95% CI −1.85 to −1.15; moderate certainty). Primary analysis showed higher energy intake (2 RCTs; n=138; MD 204.30 kcal/d, 95% CI 191.57 to 217.04; very low certainty), but this finding was not robust in a post hoc small-sample sensitivity analysis (95% CI −379.28 to 787.88; =.14). Effects were unclear for BMI (3 RCTs; n=305; MD 0.82 kg/m², 95% CI −0.27 to 1.90; low certainty), protein intake (2 RCTs; n=138; MD 20.16 g/d, 95% CI −37.39 to 77.72; ²=74%; very low certainty), quality of life (3 RCTs; n=188; MD 16.82, 95% CI −14.62 to 48.26; ²=95%; very low certainty), albumin (2 RCTs; n=188; MD 4.75 g/L, 95% CI −36.48 to 45.98; ²=98%; very low certainty), and hemoglobin (2 RCTs; n=188; MD 9.36 g/L, 95% CI −104.87 to 123.59; ²=95%; very low certainty). Conclusions: Intelligent digital monitoring–supported nutrition management may improve nutritional status, but effects on energy intake and other outcomes remain uncertain. Monitoring should complement, not replace, professional nutritional assessment and individualized care. Few trials, risk-of-bias concerns, heterogeneity, and geographic concentration limit conclusions; larger multicenter RCTs with standardized outcomes and defined monitoring-feedback components are needed. Trial Registration: PROSPERO CRD420251218785; https://www.crd.york.ac.uk/PROSPERO/view/CRD420251218785
 
 ### [Envudeucitinib in moderate-to-severe plaque psoriasis (ONWARD1 and ONWARD2): results from two replicate, multicentre, double-blinded, placebo-controlled and active comparator-controlled, phase 3 randomised controlled trials.](https://doi.org/10.1016/s0140-6736(26)01649-1)
 
-- Source: `lancet_abstracts` · published `2026-11-26` · freshness `fresh`
-- Reading value: `67` · status: `scored`
+- Source: `lancet_abstracts` · published `2026-11-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43098154`
 
 <h4>Background</h4>Safe and highly effective oral treatment options for patients with moderate-to-severe psoriasis are scarce. Here, we aimed to assess the efficacy and safety of envudeucitinib (ESK-001), an investigational next-generation, highly selective, oral, allosteric tyrosine kinase 2 inhibitor, in patients with moderate-to-severe plaque psoriasis.<h4>Methods</h4>ONWARD1 (NCT06586112) and ONWARD2 (NCT06588738) are completed, replicate, multicentre, randomised, double-blinded, placebo-controlled and active comparator-controlled, phase 3 trials that enrolled patients in 333 sites (eg, research and medical centres, private practices, and hospitals) across 19 countries. Adults with a diagnosis of plaque psoriasis for at least 6 months, body surface area of at least 10%, and Psoriasis Area Severity Index (PASI) of at least 12 were randomly assigned 2:1:1 to oral envudeucitinib 40 mg twice daily, placebo, or apremilast 30 mg twice daily for 24 weeks of treatment. At week 16, patients receiving placebo were transitioned to envudeucitinib. Coprimary endpoints were at least 75% improvement from baseline in Psoriasis Area Severity Index (PASI 75) and static Physician's Global Assessment (sPGA) of 0 or 1 at week 16 (envudeucitinib vs placebo). Secondary endpoints were assessed at weeks 16 and 24 (envudeucitinib vs placebo and/or apremilast). Safety assessments included adverse events and laboratory parameters.<h4>Findings</h4>From July 25, 2024, to Dec 18, 2025, 912 and 859 patients were randomly assigned to ONWARD1 and ONWARD2, respectively (envudeucitinib, n=459 and n=433; placebo, n=230 and n=211; apremilast, n=223 and n=215). In both trials, coprimary and all key secondary endpoints were met (all p<0·0001). At week 16, envudeucitinib resulted in statistically significant PASI 75 responses versus placebo (ONWARD1: 351 [76·5%] of 459 vs 43 [18·7%] of 230; ONWARD2: 305 [70·4%] of 433 vs 29 [13·7%] of 211; both p<0·0001) and sPGA of 0 or 1 responses versus placebo (ONWARD1: 280 [61·0%] of 459 vs 23 [10·0%] of 230; ONWARD2: 248 [57·3%] of 433 vs 12 [5·7%] of 211; both p<0·0001). Up to week 16, 525 (59·0%) of 890 receiving envudeucitinib, 166 (37·6%) of 441 receiving placebo, and 224 (51·1%) of 438 patients receiving apremilast had one or more treatment-emergent adverse event. Up to week 24, 566 (63·6%) of 890 and 248 (56·6%) of 438 patients originally randomly assigned to envudeucitinib or apremilast had one or more treatment-emergent adverse event. Treatment-emergent adverse events were mostly mild or moderate and responsive to standard therapies; headache (97 [10·9%] of 890), nasopharyngitis (93 [10·4%] of 890), acne (60 [6·7%] of 890), and upper respiratory tract infection (57 [6·4%] of 890) occurred in at least 5% of patients receiving envudeucitinib during the trials. Up to week 16, serious adverse events occurred in 19 (2·1%) of 890 patients receiving envudeucitinib, five (1·1%) of 441 patients receiving placebo, and five (1·1%) of 438 patients receiving apremilast.<h4>Interpretation</h4>Envudeucitinib improved both skin signs and patient-reported outcomes, and maintained favourable tolerability, supporting its role as a promising oral treatment for patients with moderate-to-severe plaque psoriasis.<h4>Funding</h4>Alumis.
 
+### [Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.](https://doi.org/10.1016/s0140-6736(26)01483-2)
+
+- Source: `lancet_abstracts` · published `2026-11-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43098155`
+
+<h4>Background</h4>Adding novel androgen receptor pathway inhibitors (ARPIs) to standard of care improves outcomes for patients with metastatic hormone-sensitive prostate cancer (mHSPC), but whether benefits are consistent across patient subgroups remains uncertain. We aimed to assess whether ARPI effects vary according to participant or tumour characteristics, or by docetaxel use.<h4>Methods</h4>In this systematic review and meta-analysis (STOPCAP), we sought individual participant data for completed trials adding ARPIs to standard of care. Intention-to-treat, two-stage, common-effect meta-analysis of hazard ratios (HRs) were adjusted for a common set of covariates and docetaxel use. Main effects were based on overall survival. Interaction effects were based on progression-free survival (PFS) to maximise power, then overall survival whenever significant PFS interactions were found. Prostate cancer-specific survival (PCSS), exploratory competing risk analyses of causes of death, and 5-year absolute effects were estimated overall and for key subgroups.<h4>Findings</h4>Individual participant data were available from seven eligible trial comparisons (two comparisons from STAMPEDE, LATITUDE, PEACE-1, SWOG-S1216, ENZAMET, and TITAN) and 7778 participants (66% of total eligible). In the primary analysis of six trials (6467 participants and 3322 events), adding an ARPI improved overall survival (HR 0·66 [95% CI 0·62-0·710]; p<0·0001), with a 13% absolute improvement in 5-year survival. Similar results were observed for PFS. No evidence of effect variation was observed by ARPI class, docetaxel use, disease volume, Gleason score, performance status, or metastatic burden. ARPI effects on PFS varied by continuous age (interaction p=0·0005) and by age group (interaction p=0·0027), with patterns differing by ARPI class (biosynthesis versus receptor inhibitors: p=0·022) and similar results for overall survival. Based on individual participant data from three abiraterone trials (100% of eligible participants), effects on overall survival varied by age group (interaction p=0·0006), with an absolute 5-year improvement of about 15% for patients younger than 75 years but minimal benefit (about 1%) in those aged 75 years or older. Abiraterone improved 5-year PCSS across all age groups (11-18%), with a similar reduction in cumulative incidence of cancer deaths. However, in patients aged 75 years or older, abiraterone was associated with a 12% increase in 5-year cumulative incidence of non-cancer deaths. Based on limited individual participant data for receptor inhibitors (two trials; 35% of eligible participants), there was no clear evidence that effects on overall survival varied by age group (interaction p=0·078), and results from the STAMPEDE trial comparison of combined abiraterone and enzalutamide were similar.<h4>Interpretation</h4>Adding an ARPI to standard of care significantly improved overall survival for most patients with mHSPC. Although abiraterone improved cancer-specific survival for all, non-cancer mortality was increased among older patients. Further individual participant data are needed to fully assess the effects of androgen receptor inhibitors by age. Current data highlight the importance of considering age and comorbidities when selecting ARPI therapy.<h4>Funding</h4>UK Medical Research Council and Prostate Cancer UK.
+
 ### [Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App](https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app)
 
-- Source: `samsung_newsroom` · published `2026-11-26` · freshness `fresh`
-- Reading value: `10` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-11-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app`
 
 The holidays are a time for giving back, and for Galaxy users, one of the easiest ways to take part may already be on their phone. The Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP), gives the global Galaxy user community a simple way to support the UN’s 17 […]
 
 ### [Wearables and Machine Learning Use for Activity of Daily Life and Fall Management in Older Adults: Systematic Review](https://ai.jmir.org/2026/1/e93640/)
 
-- Source: `jmir_ai` · published `2026-11-26` · freshness `fresh`
-- Reading value: `51` · status: `scored`
+- Source: `jmir_ai` · published `2026-11-26` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e93640/`
 
 Background: Population aging has increased interest in digital strategies that may support functional independence and safety in older adults. Consumer-grade wearable technologies combined with machine learning have been increasingly studied for monitoring activities of daily living, mobility assessment, fall-related applications, and other autonomy-relevant functions. Objective: This systematic review aimed to identify, appraise, and synthesize primary studies on consumer-grade wearable technologies combined with machine learning in older adults, focusing on application domains, methodological characteristics, validation strategies, and reported outcomes, and relevance to autonomy, daily functioning, mobility monitoring, and fall-related safety. Methods: We conducted a systematic review in accordance with the Cochrane handbook and PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines to synthesize evidence on the use of wearable technologies combined with AI, particularly machine learning methods, to support daily living and fall-related safety among older adults. The search was revised and conducted in PubMed/MEDLINE, Scopus, Institute of Electrical and Electronics Engineers Xplore, and the Association for Computing Machinery Digital Library from database inception through May 2026, with no date or language restrictions. Eligible reports were full primary studies, including conference proceedings when sufficient methodological detail and results were available for assessment. Search reporting was aligned with PRISMA-S (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Literature Search Extension). Results: Thirty studies were included. Most studies were observational or methodological and relied primarily on inertial sensing, with smartphone and mobile-sensing approaches contributing to specific subdomains. The main application domains were activities of daily living monitoring, gait and mobility assessment, cognitive/dementia-related monitoring, Parkinson-related monitoring, fall detection or fall-risk assessment, and frailty assessment. Classical machine learning models, such as support vector machines and random forests, and deep learning architectures, such as convolutional neural networks and long short-term memory networks, were commonly used. However, the evidence base was highly heterogeneous, frequently based on small samples, and rarely supported by external validation or clinically meaningful outcomes. Conclusions: Consumer-grade wearable technologies combined with machine learning appear technically promising for monitoring autonomy-relevant domains in older adults, including daily functioning, mobility, and fall-related applications. However, the current evidence remains exploratory and is limited by substantial methodological heterogeneity, small sample sizes, limited external validation, and infrequent reporting of clinically meaningful or patient-centered outcomes. Currently, the literature supports technical feasibility more clearly than robust real-world generalizability or routine clinical adoption. Future research should prioritize free-living evaluation, transparent reporting, external validation, interdisciplinary co-design, and patient-centered outcomes to strengthen real-world relevance. Trial Registration: PROSPERO CRD420251044449; https://www.crd.york.ac.uk/PROSPERO/view/CRD420251044449 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/b9ff2ce27cf022e14974413bc91d0cd5" />
@@ -2622,22 +2622,6 @@ This is a correction of the third author&#039;s affiliation.
 
 <p><a href="https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Great Ormond Street Hospital announced the launch of its Agentic Hospital program last week, in partnership with Hyland and Amazon Web Service. The program, billed as first-of-its-kind, aims to incorporate agentic AI into hospital workflows — a move which many US healthcare organizations may soon follow.</p> <p>The post <a href="https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/">How NHS in the UK is Leveraging Agentic AI </a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Imagine360 CEO: Alternative Health Plans Can Bend the Cost Curve by Addressing Unit Costs](https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/)
-
-- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
-- Reading value: `16` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/`
-
-<p><a href="https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/"><img width="1024" height="551" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-1024x551.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-1024x551.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-300x162.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-768x414.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM-1536x827.png 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.26.33-AM.png 1842w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview with MedCity News Reporter Marissa Plescia, Imagine360 CEO Jeff Bak talked about the company&#8217;s advisory service to help self-insured employers with healthcare purchase options. </p> <p>The post <a href="https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/">Imagine360 CEO: Alternative Health Plans Can Bend the Cost Curve by Addressing Unit Costs </a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows](https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/)
-
-- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
-- Reading value: `31` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/`
-
-<p><a href="https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2016/10/voice-300x200.jpg 300w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI&#8217;s Grok Voice, with the aim of doing more than just fielding calls and scheduling appointments. </p> <p>The post <a href="https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/">Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
 ### [Notice of Informational Webinar for RFA-LM-28-001: NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and SI (T15 Independent Clinical Trial Not Allowed)](http://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html)
 
 - Source: `nih_funding` · published `2026-11-30` · freshness `fresh`
@@ -2685,14 +2669,6 @@ Background: Large language models (LLMs) may support oncology patient education,
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e109837/`
 
 Background: Evidence that simultaneously quantifies local temperature-demand associations and evaluates short-term emergency-demand forecasts with strict temporal separation remains limited. Objective: This study aims to estimate short-lag temperature associations with emergency activity and to temporally evaluate direct 1‐ to 7-day forecasts, including whether weather information improves prediction. Methods: We analyzed 1096 consecutive days (2023‐2025) from a Hungarian multisite emergency care system. Poisson generalized linear models with heteroskedasticity- and autocorrelation-consistent standard errors were adjusted for weekdays, holidays, calendar time, and fine particulate matter with an aerodynamic diameter of 2.5 μm or less (PM). Benjamini-Hochberg false discovery rate correction was applied within each prespecified outcome-exposure family and across all 720 models; selected associations were reestimated using negative binomial models. Because death-count missingness was concentrated on weekends, mortality analyses were repeated on weekdays only. Ridge regression and random forest models using calendar, historical outcome, and forecast-origin weather features were compared with seasonal autoregressive integrated moving average with exogenous regressors (SARIMAX) and naive benchmarks. Models were selected by expanding-window validation in 2024 and evaluated once in 2025 using Diebold-Mariano tests and empirical 95% prediction intervals. Results: Mean total emergency activity was 544.4 contacts/day (SD 136.9). Maximum temperature ≥36 °C occurred on 17 days and was associated with 4.0% higher total activity (incidence rate ratio [IRR] 1.040, 95% CI 1.016‐1.066; family =.03; global =.02); the negative binomial estimates were similar. Pediatric activity was 14.5% higher 1 day after a heat alert (IRR 1.145, 95% CI 1.091‐1.200; global &lt;.001). No temperature-death association survived multiplicity correction in the all-days analysis; in the weekday-restricted analysis, 1 extreme-heat model survived correction across all 120 mortality models (level-3 heat alert at lag 2: IRR 1.214, 95% CI 1.105‐1.333; global =.006). Forecast-origin weather did not improve 2024 validation mean absolute error (MAE). In 2025, the selected random forest for total activity achieved a MAE of 34.94 and ² of 0.855 at 1 day and a MAE of 34.68 and ² of 0.853 at 7 days; differences from SARIMAX were nonsignificant (=.20 and .23). For death, SARIMAX had a lower MAE than the prespecified ridge model in the all-days evaluation at 1, 3, and 7 days (5.17 vs 5.64, 5.19 vs 5.78, and 5.17 vs 5.52; =.008, .004, and .045), but weekday-only comparisons were nonsignificant (=.40, .08, and .66). Prediction intervals were conservative, with coverage of 98.3% to 98.6% for total activity and 98.5% to 100% for death. Conclusions: Extreme heat was associated with service-specific increases, especially in pediatric emergency care, with activity estimates robust to broader multiplicity correction and negative binomial modeling. Mortality associations and death-forecast comparisons were sensitive to day-type restriction and remain exploratory. Historical weather did not improve prediction. Total-demand forecasts were stable across 1 to 7 days, but conservative intervals and model instability argue for prospective, multisite evaluation before operational use. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/574b966b28b0ce32be6bf25160a969b1" />
-
-### [This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness](https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/)
-
-- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
-- Reading value: `22` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/`
-
-<p><a href="https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/"><img width="1024" height="767" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-1024x767.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-1024x767.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-300x225.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM-768x575.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/Screenshot-2026-11-29-at-7.40.48-AM.png 1362w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview at HLTH, Clever Care Health Plan Chief Medical and Innovation Officer Dr. Magda Lenartowicz said the plan wants to provide culturally attuned care.</p> <p>The post <a href="https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/">This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [A validated digital prostate model for clinical decision support](https://www.nature.com/articles/s41551-026-01839-9)
 
@@ -3246,14 +3222,6 @@ Home to the artistic legacy of the Habsburgs, Kunsthistorisches Museum Vienna ho
 
 Samsung Electronics will host “The First Look” ahead of CES® 2027, the world’s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX) Division and showcase a wide range of innovative new products. Now in its second year, “The First Look” is Samsung’s standalone event that kicks off […]
 
-### [A GCIEM perspective on AI integration and competency development in medical education](https://www.nature.com/articles/s41746-026-03548-8)
-
-- Source: `npj_digital_medicine` · published `2026-12-03` · freshness `fresh`
-- Reading value: `30` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03548-8`
-
-Artificial intelligence (AI) is rapidly transforming medical education and clinical practice. From adaptive learning platforms to automated assessment systems, AI offers unprecedented opportunities to individualize training, enhance feedback, and improve the evaluation of learner competencies. Yet adoption remains variable across institutions, and significant challenges persist regarding governance, implementation, faculty preparedness, and the validity of AI-enabled educational assessments. This perspective, developed through the Global Consortium of Innovation and Engineering in Medicine (GCIEM), synthesizes emerging literature and cross-institutional experiences related to AI integration, competency development, governance, and assessment across the medical education continuum. We examine how AI is being incorporated into undergraduate medical education, graduate medical education, and continuing professional development, and discuss the competencies increasingly recognized as essential for AI-enabled clinical practice, including AI literacy, critical appraisal, human–AI collaboration, ethical reasoning, interdisciplinary teamwork, reflective practice, and implementation readiness. Drawing on experiences from GCIEM member institutions and evolving guidance from professional organizations, we highlight opportunities for greater alignment in AI-related curricula, competency frameworks, and assessment strategies. We conclude with a forward-looking agenda emphasizing ethical implementation, equity, faculty development, multi-institutional collaboration, and responsible innovation to ensure that AI enhances rather than replaces human judgment, professional accountability, and patient-centered care.
-
 ### [Abbott, Dexcom face narrower than expected Medicare coverage expansion](https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/)
 
 - Source: `medtech_dive_primary` · published `2026-12-03` · freshness `fresh`
@@ -3261,14 +3229,6 @@ Artificial intelligence (AI) is rapidly transforming medical education and clini
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/`
 
 <figure><div><img src="https://imgproxy.divecdn.com/BmE9ItavOTNSO-kMd9Dg7VvyW5oJlTnTvFTTtUz7yks/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUFA4MEVNLmpwZw==.webp"/></div></figure><p>The continuous glucose monitor coverage proposal is more restrictive than investors had hoped, analysts wrote, leading to a selloff of Dexcom and Abbott stocks.</p>
-
-### [About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds](https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-03` · freshness `fresh`
-- Reading value: `48` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss`
-
-Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the&#8230;
 
 ### [Apple reveals the winners of the 2026 App Store Awards](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/)
 
@@ -3526,14 +3486,6 @@ In this edition: Rapid growth in hospital use of generative AI, the FDA’s regu
 
 A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&#38;D spending for newly launched medicines.
 
-### [STAT+: Will states delay enforcement of Medicaid work requirements?](https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-03` · freshness `fresh`
-- Reading value: `31` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss`
-
-States are struggling with new Medicaid rules, and how to curb the measles crisis.
-
 ### [The Frontier Is Now Priced. Next Comes The Hard Part.](https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/)
 
 - Source: `crunchbase_news_feed` · published `2026-12-03` · freshness `fresh`
@@ -3541,14 +3493,6 @@ States are struggling with new Medicaid rules, and how to curb the measles crisi
 - Event: `seen` · identity: `url:https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/`
 
 Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive.
-
-### [TRL without SRL is not enough: why societal readiness is the missing condition for clinical AI deployment](https://www.nature.com/articles/s41746-026-03499-0)
-
-- Source: `npj_digital_medicine` · published `2026-12-03` · freshness `fresh`
-- Reading value: `40` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03499-0`
-
-Clinical AI advances technically but fails to reach patients. We argue this reflects a structural failure, not a pipeline lag: the field tracks Technology Readiness Level (TRL) while leaving Societal Readiness Level (SRL), trust, organisational capacity, governance, and regulation, systematically underdeveloped. A technology can reach TRL 9 at SRL 1. Clinical AI will not deploy until TRL and SRL are co-developed from inception.
 
 ### [VDyne raises $167M for head-to-head trial against Edwards device](https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/)
 
@@ -3562,9 +3506,9 @@ VDyne said Tuesday it has raised $167 million to advance its TriNova transcathet
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `10` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/`
 
-<p><a href="https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care.jpg" class="attachment-large size-large wp-post-image" alt="Mature woman discusses health issue with doctor during a telehealth appointment" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care-300x200.jpg 300w" sizes="(max-width: 724px) 100vw, 724px" /></a></p><p>In order to stay on pace with that predicted growth, here are four things that will likely be emphasized in 2027</p> <p>The post <a href="https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/">Access, Coverage, and Patient Experience: Telehealth Predictions for 2027</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care.jpg" class="attachment-large size-large wp-post-image" alt="Mature woman discusses health issue with doctor during a telehealth appointment" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>In order to stay on pace with that predicted growth, here are four things that will likely be emphasized in 2027</p> <p>The post <a href="https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/">Access, Coverage, and Patient Experience: Telehealth Predictions for 2027</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Accuracy and Safety of Therapeutic Exercise Recommendations and Programs Provided by Large Language Models: Systematic Review](https://www.jmir.org/article/view/jmir_v28i1e107244)
 
@@ -3610,9 +3554,9 @@ Companies at the intersection of biotech and AI have raised about $15 billion th
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `40` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/`
 
-<p><a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams.</p> <p>The post <a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/">Blackbird Health Raises $32M to Advance Pediatric Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams.</p> <p>The post <a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/">Blackbird Health Raises $32M to Advance Pediatric Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Boston Scientific wins FDA approval for IVL catheter to challenge J&J](https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/)
 
@@ -3634,9 +3578,9 @@ After two healthy athletes die, researchers have new questions about the rare mu
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/`
 
-<p><a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Ono Pharmaceutical’s BTK inhibitor Velexbru may now be used as a second-line treatment for primary central nervous system lymphoma (PCNSL). Regulatory approval of the drug gives Ono its third product for the U.S. market, joining two from its 2024 acquisition of Deciphera Pharmaceuticals. </p> <p>The post <a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/">Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Ono Pharmaceutical’s BTK inhibitor Velexbru may now be used as a second-line treatment for primary central nervous system lymphoma (PCNSL). Regulatory approval of the drug gives Ono its third product for the U.S. market, joining two from its 2024 acquisition of Deciphera Pharmaceuticals. </p> <p>The post <a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/">Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Don’t leave public health leaders isolated and exposed](https://www.nature.com/articles/s41591-026-04778-9)
 
@@ -3854,14 +3798,6 @@ Notice NOT-CA-27-007 from the NIH Guide for Grants and Contracts
 
 Notice NOT-GM-27-002 from the NIH Guide for Grants and Contracts
 
-### [Rethinking clinical workflows before AI](https://www.nature.com/articles/s41746-026-03560-y)
-
-- Source: `npj_digital_medicine` · published `2026-12-04` · freshness `fresh`
-- Reading value: `48` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03560-y`
-
-Clinical AI is still predominantly built model-first, with workflow treated as a downstream implementation problem. We suggest that workflow should be a primary design object across the AI lifecycle, and name two failure mechanisms: workflow debt, hidden assumptions about clinical work embedded during development, and workflow drift, post-deployment loss of impact as care delivery evolves while model performance holds. We propose how to specify, measure, and govern both.
-
 ### [STAT+: FDA approves first drug for CNS lymphoma](https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
@@ -4022,29 +3958,93 @@ Background: Digital interventions for addiction have demonstrated effectiveness 
 
 Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?
 
-### [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
+### [Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion)
 
-- Source: `hn_ai_health_signals` · published `2026-12-05` · freshness `fresh`
+- Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.vulncheck.com/blog/openemr-under-siege`
+- Event: `new` · identity: `url:https://ashutoshai.com/showcase/guides/local-family-medical-companion`
 
-Hacker News community signal; score 142.
+Hacker News community signal; score 79.
 
-### [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com/)
+### [CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug](https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/)
 
-- Source: `hn_ai_health_signals` · published `2026-12-05` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://d20bench.com/`
+- Source: `medcity_news` · published `2026-12-06` · freshness `fresh`
+- Reading value: `53` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/`
 
-Hacker News community signal; score 27.
+<p><a href="https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Cancer drug developer CatalYm plans multiple mid-stage studies for its cachexia drug candidate, visugromab. The antibody is designed to neutralize GDF-15, a protein that suppresses the immune system and drives the severe weight loss characteristic of cachexia. </p> <p>The post <a href="https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/">CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Ebola relief supply workers killed in Congo armed attack, WHO chief says](https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-06` · freshness `fresh`
+- Reading value: `43` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss`
+
+Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.
+
+### [Employer Group Releases New Toolkit to Strengthen PBM Contracts](https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/)
+
+- Source: `medcity_news` · published `2026-12-06` · freshness `fresh`
+- Reading value: `31` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/`
+
+<p><a href="https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs.jpg" class="attachment-large size-large wp-post-image" alt="close-up studio macro shot of various pills on US dollar bills." style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs-300x200.jpg 300w" sizes="(max-width: 724px) 100vw, 724px" /></a></p><p>The National Alliance of Healthcare Purchaser Coalitions released a toolkit to help employers evaluate PBMs and demand transparency.</p> <p>The post <a href="https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/">Employer Group Releases New Toolkit to Strengthen PBM Contracts</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Enhancing academic peer review through AI-human hybrid workflows](https://www.nature.com/articles/s41746-026-03489-2)
+
+- Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
+- Reading value: `41` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03489-2`
+
+High-quality peer review ensures originality, significance, and methodological rigor of published research. From rising manuscript volume to reviewer fatigue, this system is under great strain. Further, global peer review consumes over 100 million hours per year. While large language models have been proposed to address this issue, very little evidence on how well they preform is present. To fill this gap, we compared peer reviews generated by peer review software (Reviewer 3; R3), Google Gemini, and human experts. R3 and Google Gemini focused on methodology and reproducibility. Experts focused on applicability and implementation. R3 generated a mean of 2.05 ± 0.97 comments on statistical rigor, while expert reviewers generated 1.24 ± 0.63. Experts generated a mean of 0.85 ± 0.36 comments on applicability, whereas R3 generated 0.10 ± 0.30. Complementary strengths suggest that AI reviews could augment expert evaluations.
+
+### [From Registry to Bedside: development, validation and digital workflow translation of the GARY Score II for mortality prediction after TAVI](https://www.nature.com/articles/s41746-026-03504-6)
+
+- Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
+- Reading value: `65` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03504-6`
+
+We derived and validated a predictive model for in-hospital mortality in transcatheter aortic valve implantation (TAVI) patients (GARY Score II) and translated it into a decision-support application prepared for routine workflow integration, supporting both manual data entry and patient-specific data retrieval from an internal TAVI database, with planned automated data provision from the hospital information system. Established risk scores for TAVI were developed in surgical populations or earlier treatment eras, rarely incorporating patient-reported health status and are seldom embedded in routine digital clinical workflows. We analysed 20,683 patients from 88 centres undergoing TAVI between 2018 and 2022 in the German Aortic Valve Registry (GARY), randomly split 1:1 into derivation and validation cohorts and derived the GARY Score II for in-hospital mortality by multivariable logistic regression integrating routine clinical variables and the patient-reported EQ-5D index. Discrimination was moderate and stable (derivation AUC 0.775; validation AUC 0.745) and significantly exceeded established scores like FRANCE-2, logiAKL and STS (AUC 0.649, 0.669 and 0.673 respectively); calibration was adequate and decision-tree analysis defined four clinically interpretable risk categories. Using the GARY Score II, we translate registry evidence into patient-centred point-of-care digital decision support and establish a framework for prospective evaluation within the clinical TAVI workflow.
 
 ### [Investigating the dynamic relationship between anxiety and spatial memory using autonomous ecological momentary assessment](https://www.nature.com/articles/s41746-026-03493-6)
 
 - Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
 - Reading value: `53` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03493-6`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03493-6`
 
 Anxiety has been extensively studied in relation to memory, yet its dynamic association with spatial episodic memory in naturalistic clinical settings remains largely unexplored. We developed an anxiety-spatial-memory EMA protocol (asm-EMA) and deployed it in 30 epilepsy patients undergoing inpatient EEG monitoring, delivering combined momentary anxiety ratings and a validated spatial memory task pseudo-randomly every 90–150 min across multiple days. Subject-level asm-EMA average and session-to-session variability correlated with standard neuropsychological assessments, supporting the clinical validity of the protocol. Momentary anxiety was not associated with reduced spatial memory accuracy. Higher within-person STAI-6 was associated with faster retrieval responses, but this association was attenuated after accounting for prior task exposure, suggesting that response-time effects may partly reflect task familiarity. Temporal analyses identified both gradual hospital-day change and short-term carry-over across anxiety, pain, and spatial memory measures. STAI-6 anxiety and spatial memory showed stronger hospital-day trends, whereas VAS anxiety showed the clearest carry-over from one session to the next. The asm-EMA protocol provides a feasible, autonomous framework for capturing moment-to-moment anxiety-memory dynamics in naturalistic settings.
+
+### [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network)
+
+- Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://vectoral.com/blog/llm-honeypot-network`
+
+Hacker News community signal; score 71.
+
+### [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+
+- Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb`
+
+Hacker News community signal; score 766.
+
+### [Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO](https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-06` · freshness `fresh`
+- Reading value: `15` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss`
+
+Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's "not a hero."
+
+### [People, records, and pipelines: rethinking clinical AI monitoring](https://www.nature.com/articles/s41746-026-03550-0)
+
+- Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
+- Reading value: `47` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03550-0`
+
+Approaches to monitoring clinical AI have focused largely on model-level metrics. This Perspective argues that AI tool monitoring is fundamentally sociotechnical: it depends on the clinicians who use the tool and those who monitor it, the records that serve as its reference standard, and the local workflows that determine what the pipeline sees. We sketch directions across these three layers, drawing on mechanisms already established in clinical governance, such as procedure-based privileging and morbidity-and-mortality review.
 
 ### [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
 
@@ -4052,7 +4052,15 @@ Anxiety has been extensively studied in relation to memory, yet its dynamic asso
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key`
 
-Hacker News community signal; score 84.
+Hacker News community signal; score 109.
+
+### [The AI Era Calls for New Leadership Competencies](https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/)
+
+- Source: `medcity_news` · published `2026-12-06` · freshness `fresh`
+- Reading value: `10` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/`
+
+<p><a href="https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/"><img width="671" height="520" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way.jpg" class="attachment-large size-large wp-post-image" alt="Business guide to move to the right success direction, leadership to tell solution way, support, help or giving instruction concept, businessman with megaphone tell coworkers to walk the right way." style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way.jpg 671w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way-300x232.jpg 300w" sizes="(max-width: 671px) 100vw, 671px" /></a></p><p>AI will give leaders access to more information and answers than any generation before them. That makes the capacity to question those answers – not merely generate them – a core leadership competency.</p> <p>The post <a href="https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/">The AI Era Calls for New Leadership Competencies</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ---
 
