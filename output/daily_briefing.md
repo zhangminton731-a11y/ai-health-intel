@@ -14,7 +14,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 <h4>Background</h4>Treatment options remain limited for relapsed small-cell lung cancer (SCLC) after first-line platinum-based therapy. Risvutatug rezetecan, a B7-H3-directed antibody-drug conjugate, showed promising antitumour activity in the phase 1 ARTEMIS-001 trial. We therefore assessed the efficacy and safety of risvutatug rezetecan versus topotecan in patients with relapsed SCLC.<h4>Methods</h4>This multicentre, open-label, randomised, phase 3 controlled trial (ARTEMIS-008) was conducted at 57 hospitals in 20 provinces or municipalities in China. Adult patients with SCLC that had progressed or relapsed after first-line platinum-based therapy were randomly assigned (1:1) to receive either intravenous risvutatug rezetecan 8·0 mg/kg every 3 weeks or intravenous topotecan 1·2 mg/m<sup>2</sup> on days 1-5 of each 3-week cycle. Patients, treating investigators, and personnel administering study treatment were aware of treatment assignment. The primary endpoint was overall survival, analysed in the intention-to-treat population (all randomised patients). Safety was assessed in all randomised patients who received at least one dose of trial treatment. This trial is registered with ClinicalTrials.gov, NCT06498479.<h4>Findings</h4>Between July 4, 2024, and Nov 30, 2025, 461 patients were randomly assigned to risvutatug rezetecan (n=230) or topotecan (n=231). At the prespecified interim analysis (data cutoff June 6, 2026), median follow-up was 12·2 months (IQR 8·0-16·1). Median age was 62 years (IQR 57-69), 382 (83%) were male and 79 (17%) were female, 318 (69%) of 461 patients were current or former smokers, and 403 (87%) had extensive-stage disease at study entry. By data cutoff, 77 (33%) of 230 patients in the risvutatug rezetecan group and 121 (52%) of 231 patients in the topotecan group had died. Median overall survival was significantly longer with risvutatug rezetecan (18·5 months, 95% CI 14·3-not estimable) than with topotecan (10·3 months, 8·6-12·2; HR 0·46, 95% CI 0·35-0·62; p<0·0001). Grade 3 or higher treatment-related adverse events occurred in 140 (61%) of 230 patients in the risvutatug rezetecan group and 169 (78%) of 216 patients in the topotecan group. Treatment-related adverse events leading to dose reduction occurred in 47 (20%) patients in the risvutatug rezetecan group and 82 (38%) patients in the topotecan group; treatment-related adverse events leading to treatment discontinuation occurred in 21 (9%) patients in the risvutatug rezetecan group and nine (4%) patients in the topotecan group. Interstitial lung disease events occurred in 27 (12%) patients in the risvutatug rezetecan group and four (2%) patients in the topotecan group, including grade 3 events in nine (4%) patients in the risvutatug rezetecan group and two (1%) patients in the topotecan group; no grade 4 or 5 events were reported.<h4>Interpretation</h4>In patients with relapsed SCLC after first-line platinum-based therapy, risvutatug rezetecan significantly prolonged overall survival compared with topotecan, with a manageable safety profile, providing a new treatment option in this setting.<h4>Funding</h4>Shanghai Hansoh BioMedical.
 
-## Scan · 13
+## Scan · 12
 
 ### [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.](https://doi.org/10.1016/s0140-6736(26)02337-8)
 
@@ -39,14 +39,6 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 - Event: `seen` · identity: `pmid:42666092`
 
 <h4>Importance</h4>Proprotein convertase subtilisin-kexin type 9 (PCSK9) inhibition is recommended as second- or third-line lipid-lowering therapy after myocardial infarction (MI), resulting in prolonged periods of inadequate low-density lipoprotein cholesterol (LDL-C) control. Whether in-catheterization laboratory decision of PCSK9 inhibition, started before mechanical reperfusion, could improve LDL-C control and clinical outcomes at 1 year is unknown.<h4>Objective</h4>To evaluate evolocumab as first-line therapy vs standard care in patients with high-risk acute MI undergoing percutaneous coronary intervention (PCI).<h4>Design, setting, and participants</h4>This international, phase 4, prospective randomized, open, blinded end-point adjudication study was conducted at 48 sites in 6 countries. Adults with high-risk ST-elevation MI (STEMI; aged >55 years) or non-ST-elevation MI (NSTEMI) with 1 or more additional high-risk characteristics were enrolled beginning September 29, 2021, through May 22, 2025, with final follow-up on May 22, 2026.<h4>Interventions</h4>Patients were randomized 1:1 to receive evolocumab 140 mg subcutaneously every 2 weeks for 1 year (first injection before PCI) in addition to standard care (n = 1087) or standard care alone (n = 1074). Standard care included high-intensity oral lipid-lowering therapy with the optional PCSK9 inhibitor use per guideline indication in the control group.<h4>Main outcomes and measures</h4>The primary outcome was LDL-C less than 55 mg/dL and at least 50% reduction in LDL-C from baseline at 12 months. The main clinical end point was all-cause death or unplanned cardiovascular hospitalization at 12 months.<h4>Results</h4>Among 2161 randomized patients (mean age, 67 years; 1703 males [79%]; 1261 [58%] with STEMI; 900 [42%] with NSTEMI), the primary outcome was achieved in 792 of 970 patients (82%) with evolocumab vs 370 of 934 (40%) with standard care (adjusted odds ratio, 5.54 [95% CI, 4.50-6.82]; P < .001). At 6 weeks, median LDL-C was 16 mg/dL with evolocumab vs 56 mg/dL with standard care. The main clinical end point occurred in 159 of 1087 patients (14.6%) with evolocumab vs 165 of 1074 (15.4%) with standard care (adjusted odds ratio, 0.94 [95% CI, 0.73-1.19]; P = .59).<h4>Conclusions and relevance</h4>In patients with acute MI undergoing PCI, first-line evolocumab combined with high-intensity lipid-lowering therapy produced rapid and sustained LDL-C reduction, with more than 80% of patients reaching the guideline-recommended target at 1 year. However, no clinical benefit was detected during the first year of follow-up, arguing against clinically meaningful acute pleiotropic effects of PCSK9 inhibitors in addition to standard care.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT04951856.
-
-### [Long-term dengue control in a hyperendemic setting following a city-wide <i>Wolbachia</i> deployment](https://www.nature.com/articles/s41591-026-04764-1)
-
-- Source: `nature_medicine` · published `2026-12-03` · freshness `fresh`
-- Reading value: `79` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04764-1`
-
-Effective, sustainable, scalable interventions are needed to address escalating global dengue outbreaks. Introduction of the insect bacterium Wolbachia (wMel strain) into field populations of Aedes aegypti mosquitoes through short-term releases of Wolbachia-infected Ae. aegypti has been shown to reduce dengue incidence, but evidence on long-term impact following city-wide deployment is limited. We conducted a prospective enhanced surveillance study in Yogyakarta, Indonesia (the first dengue-endemic city to achieve sustained city-wide Wolbachia establishment), beginning 2 years after release was completed in January 2021. Here we show a large and sustained reduction in dengue transmission and case incidence up to 7 years post-release, using routine dengue notifications data, clinic-based virological surveillance, spatial analyses and population-level serology. Dengue incidence in Yogyakarta during the 5 years following city-wide deployment was reduced by 76% compared with untreated cities in Java, and lower than in any equivalent period in the preceding three decades. Dengue seroprevalence among children &lt;10 years declined from 72% pre-intervention (2015; n = 274) to 34% post-intervention (2023–2024; n = 1,821). Virologically confirmed cases in 2024 indicated residual local transmission with co-circulation of multiple serotypes during an unprecedented global epidemic. These findings demonstrate sustained dengue suppression, although not elimination, supporting Wolbachia as a key component of integrated dengue control strategies. A prospective surveillance study after Wolbachia deployment in Yogyakarta, Indonesia found a high frequency of Wolbachia in Aedes aegypti mosquitoes more than 7 years after release, and a twofold reduction of dengue seroprevalence in children compared with the pre-intervention period.
 
 ### [Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.](https://doi.org/10.1016/s0140-6736(26)01764-2)
 
@@ -124,7 +116,7 @@ Background: Inappropriate antibiotic use is a primary driver of antimicrobial re
 
 No items.
 
-## Archive · 492
+## Archive · 493
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2550,14 +2542,6 @@ EU Implementation Guide (IG) on veterinary medicines product data in the Union P
 
 When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona’s report “Harnessing Enterprise Value – The [&#8230;]
 
-### [AI Has Potential to Be Deflationary, But Is Currently Inflationary, Expert Says](https://medcitynews.com/2026/11/ai-has-potential-to-be-deflationary-but-is-currently-inflationary-expert-says/)
-
-- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
-- Reading value: `14` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/ai-has-potential-to-be-deflationary-but-is-currently-inflationary-expert-says/`
-
-<p><a href="https://medcitynews.com/2026/11/ai-has-potential-to-be-deflationary-but-is-currently-inflationary-expert-says/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>AI could lower healthcare costs but is currently contributing to inflation by prioritizing revenue over patient health, according to one expert at the HLTH conference.</p> <p>The post <a href="https://medcitynews.com/2026/11/ai-has-potential-to-be-deflationary-but-is-currently-inflationary-expert-says/">AI Has Potential to Be Deflationary, But Is Currently Inflationary, Expert Says</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
 ### [Apple Music Replay launches redesigned highlight reel and all-time view](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/)
 
 - Source: `apple_newsroom` · published `2026-11-30` · freshness `fresh`
@@ -2605,22 +2589,6 @@ This is a correction of the third author&#039;s affiliation.
 - Event: `seen` · identity: `pmid:43112881`
 
 <h4>Background</h4>Amlitelimab (SAR445229) is a fully human, non-depleting, anti-OX40 ligand (OX40L) monoclonal antibody that blocks OX40L during the inflammatory prequel, which is upstream of T-cell expansion and inflammatory cytokine production in atopic dermatitis. COAST-1 and COAST-2 were pivotal phase 3, replicate trials evaluating the efficacy and safety of amlitelimab monotherapy in moderate-to-severe atopic dermatitis.<h4>Methods</h4>COAST-1 and COAST-2 were 24-week, randomised, double-blind, placebo-controlled phase 3 trials conducted at 127 and 139 centres (hospitals and outpatient clinics) across 15 and 16 countries, respectively. Eligible participants were aged 12 years or older with a confirmed atopic dermatitis diagnosis (per American Academy of Dermatology Consensus Criteria) for at least 1 year before study entry and with moderate-to-severe disease defined by an Eczema Area and Severity Index (EASI) score of at least 16 points, validated Investigator Global Assessment for Atopic Dermatitis (vIGA-AD) score of 3 (moderate) or 4 (severe), at least 10% affected body surface area, and weekly average of daily Peak Pruritus Numerical Rating Scale scores of at least 4. Participants were randomly assigned 2:1:1 to receive subcutaneous amlitelimab every 4 weeks with a loading dose, every 12 weeks with a loading dose, or placebo for 24 weeks. Amlitelimab was given as a 500 mg loading dose followed by 250 mg subsequent doses for patients weighing more than 40 kg or as a 250 mg loading dose followed by 125 mg subsequent doses for patients weighing between 25 and 40 kg. Randomisation was stratified by age (adolescents 12-17 years; adults ≥18 years), and within adults by geographical region, baseline atopic dermatitis severity (vIGA-AD score of 3 or 4), and previous systemic therapy for atopic dermatitis. The primary endpoint for the USA and US reference countries (non-responder imputation) was the proportion of participants with a vIGA-AD score of 0 or 1 (clear skin or almost clear skin), with an improvement from baseline of 2 or more points at week 24. This endpoint, together with the proportion of participants with at least 75% improvement in EASI score (EASI-75) at week 24 were the coprimary endpoints for EU, EU reference countries, and Japan (treatment policy analysis). Efficacy analyses were conducted in the intention-to-treat population; safety analyses included all participants who received at least one dose of the study treatment. The complete trials were registered on ClinicalTrials.gov (COAST-1: NCT06130566; and COAST-2: NCT06181435).<h4>Findings</h4>COAST-1 enrolled 601 (320 [53%] male and 281 [47%] female) participants between Nov 22, 2023, and Feb 4, 2025: 298 to 4-weekly amlitelimab, 151 to 12-weekly amlitelimab, and 152 to placebo. COAST-2 enrolled 589 participants (321 [54%] male and 268 [46%] female) between Jan 18, 2024, and June 11, 2025: 292 to 4-weekly amlitelimab, 148 to 12-weekly amlitelimab, and 149 to placebo. The primary endpoint was met in both trials in the non-responder imputation analysis.In COAST-1, 63 (21%) and 34 (23%) participants in the 4-weekly and 12-weekly amlitelimab groups, respectively, had a vIGA-AD score of 0 or 1 at week 24 compared with 14 (9%) participants in the placebo group (percentage difference vs placebo: 10·9% [95% CI 4·4-17·4] for 4-weekly amlitelimab, p=0·0033; 12·7% [4·6-20·9] for 12-weekly amlitelimab, p=0·0029). In COAST-2, 74 (25%) and 38 (26%) participants in the 4-weekly and 12-weekly amlitelimab groups had a vIGA-AD score of 0 or 1 at week 24, respectively, compared with 22 (15%) participants in the placebo group (percentage difference vs placebo: 4-weekly amlitelimab 10·0% [95% CI 2·5-17·4], p=0·015; 12-weekly amlitelimab 10·9% [1·7-20·1], p=0·020). In the treatment policy analysis, the coprimary endpoints were met at week 24 in COAST-1: 79 (27%) of participants in the 4-weekly and 44 (29%) participants in the 12-weekly amlitelimab groups versus 16 (11%) participants in the placebo group had a vIGA-AD score of 0 or 1 (percentage difference vs placebo: 15·2 [8·23-22·23] for 4-weekly amlitelimab, p=0·0002; 18·1 [9·28-26·90] for 12-weekly amlitelimab; p<0·0001), and 137 (46%) and 76 (50%) versus 42 (28%) participants, respectively, had EASI-75 (percentage difference vs placebo: 16·8 [7·67-25·91] for 4-weekly amlitelimab, p=0·0006; 22·3 [11·69-32·82] for 12-weekly amlitelimab, p<0·0001). In COAST-2, the coprimary endpoints were not met: 84 (29%) and 41 (28%) participants in the 4-weekly and 12-weekly amlitelimab groups, respectively, had a vIGA-AD score of 0 or 1 at week 24 compared with 28 (19%) participants in the placebo group (percentage difference vs placebo: 9·4 [1·32 to 17·42] for 4-weekly amlitelimab, p=0·031; 9·0 [-0·70 to 18·61] for 12-weekly amlitelimab, p=0·068), and 145 (50%) of patients in the 4-weekly and 68 [46%] in the 12-weekly amlitelimab groups, respectively, had EASI-75 at week 24 versus 45 (30%) participants in the placebo group (percentage difference vs placebo: 18·9 [9·80 to 28·01] for 4-weekly amlitelimab, p=0·0001; 14·9 [4·17 to 25·72] for 12-weekly amlitelimab, p=0·0066). Incidences of treatment-emergent adverse events were generally similar across amlitelimab and placebo groups in both trials. The most common treatment-emergent adverse events (≥5% in any group) were atopic dermatitis, nasopharyngitis, and upper respiratory tract infection. The rate of treatment-emergent serious adverse events ranged from 1% to 2% in all the amlitelimab dosing groups and was 3% across the placebo groups. No deaths were reported.<h4>Interpretation</h4>Amlitelimab given every 4 weeks or 12 weeks showed improvements across efficacy endpoints over time and was well tolerated in participants with moderate-to-severe atopic dermatitis. No clinically meaningful differences were observed in efficacy and safety between the two dose regimens. These results suggest amlitelimab could address a high unmet need for patients with atopic dermatitis.<h4>Funding</h4>Sanofi.
-
-### [Health Systems Are Facing Legal Challenges In Training AI Models](https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/)
-
-- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
-- Reading value: `48` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/`
-
-<p><a href="https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"><img width="600" height="257" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-600x257.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-600x257.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-300x129.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013-768x329.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2020/10/GettyImages-1206961013.jpg 903w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities.</p> <p>The post <a href="https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/">Health Systems Are Facing Legal Challenges In Training AI Models</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [How NHS in the UK is Leveraging Agentic AI](https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/)
-
-- Source: `medcity_news` · published `2026-11-30` · freshness `fresh`
-- Reading value: `38` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/`
-
-<p><a href="https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2026/06/GettyImages-2226074175-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Great Ormond Street Hospital announced the launch of its Agentic Hospital program last week, in partnership with Hyland and Amazon Web Service. The program, billed as first-of-its-kind, aims to incorporate agentic AI into hospital workflows — a move which many US healthcare organizations may soon follow.</p> <p>The post <a href="https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/">How NHS in the UK is Leveraging Agentic AI </a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Notice of Informational Webinar for RFA-LM-28-001: NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and SI (T15 Independent Clinical Trial Not Allowed)](http://grants.nih.gov/grants/guide/notice-files/NOT-LM-27-002.html)
 
@@ -2934,14 +2902,6 @@ Antidepressant non-adherence is pervasive, driving relapse, hospitalization, sui
 
 <h4>Importance</h4>Respiratory syncytial virus (RSV) is a leading cause of acute respiratory tract infection and a contributor to morbidity and mortality.<h4>Objective</h4>To synthesize evidence from recent randomized clinical trials and observational studies reporting on the effectiveness and safety of RSV vaccines and monoclonal antibodies and the epidemiology of RSV in the US.<h4>Evidence review</h4>Databases including MEDLINE (PubMed), Embase, Cochrane CENTRAL, and Scopus were searched from August 1, 2025, through June 29, 2026, for studies evaluating the safety and effectiveness of US-licensed RSV vaccines or RSV monoclonal antibody products or describing RSV epidemiology. Data were extracted for older adults (≥60 years), adults, immunocompromised persons, infants, children, and individuals vaccinated during pregnancy. Reviewers assessed risk of bias (RoB) using Cochrane tools for randomized and observational studies.<h4>Findings</h4>A total of 75 eligible studies were identified, including 12 randomized clinical trials (RCTs), 33 observational studies with a comparator group, 16 observational studies without a comparator group, and 14 descriptive studies on RSV epidemiology. Among older adults, RSV vaccination was associated with a reduction in RSV-related hospitalization (vaccine effectiveness [VE], 83.3%; 95% CI, 42.9% to 96.9%). Point estimates for RSV VE against hospitalization and laboratory-confirmed RSV illness among older adults were significantly higher during the first season after vaccination compared with 12 to 18 months of follow-up in 1 study, although the difference was not significant when comparing VE after 1 season vs 2 seasons in another study. The VE for maternal vaccination (between 32-36 weeks' gestation) ranged from 51.0% (95% CI, -29.6% to 83.3%) to 70.0% (95% CI, 37.0% to 86.0%) against RSV-related infant hospitalization. Estimates for effectiveness of nirsevimab among infants varied by timing ranged from 63.6% (95% CI, 26.9% to 81.9%) to 93.0% (95% CI, 83.0% to 97.0%) for RSV-related hospitalization within 6 to 12 months. No cases of Guillain-Barré syndrome (GBS) were identified across 3 RCTs; among older adults, 1 self-controlled case series reported a possible increased risk of GBS during the 42 days following vaccination. None of the comparative studies included in this review found an association of RSV vaccination during pregnancy with preterm birth or other adverse pregnancy outcomes.<h4>Conclusions and relevance</h4>RSV immunizations were associated with reduced risk of severe RSV and RSV-related hospitalizations; evidence among older adults suggests that RSV VE may be lower in subsequent seasons. Reported adverse events of special interest (including GBS and preterm birth) were consistent with prior reviews. The results of this updated review are both consistent with previously reported evidence and provide new insight into several aspects of RSV immunizations.
 
-### [Sara Brenner again tapped to lead FDA as ‘acting’ commissioner](https://www.medtechdive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876015/)
-
-- Source: `medtech_dive_primary` · published `2026-12-01` · freshness `fresh`
-- Reading value: `48` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medtechdive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876015/`
-
-<figure><div><img src="https://imgproxy.divecdn.com/ZralPibwV2FS7gfl92V7anvyG-GCm_2yJ_lZgP4LM4k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yRENKUkI1LmpwZw==.webp"/></div></figure><p>The White House policy aide&rsquo;s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump&rsquo;s second term.</p>
-
 ### [Why Mental Health’s Next Investable Wave Will Be Care Infrastructure](https://medcitynews.com/2026/12/why-mental-healths-next-investable-wave-will-be-care-infrastructure/)
 
 - Source: `medcity_news` · published `2026-12-01` · freshness `fresh`
@@ -3005,22 +2965,6 @@ Abbott said Tuesday it has won Food and Drug Administration approval for a devic
 - Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e88801`
 
 <strong>Background:</strong> Ambient AI scribes are increasingly deployed to reduce documentation burden; however, their broader impact on the quality of care remains poorly understood. <strong>Objective:</strong> This study examined how ambient AI scribes influence health care quality across the Institute of Medicine’s (IOM’s) 6 domains: safety, effectiveness, patient-centeredness, timeliness, efficiency, and equity. <strong>Methods:</strong> We conducted a qualitative study using semistructured interviews with 15 physicians who piloted an ambient AI scribe in outpatient clinical settings within a large health system. Interviews explored perceived impacts on care delivery, workflow, and patient experience. Transcripts were analyzed using a hybrid inductive-deductive approach, with coding mapped to the IOM’s 6 domains framework. Thematic saturation was assessed iteratively. <strong>Results:</strong> Physicians perceived ambient AI scribes as improving multiple dimensions of care quality. Participants described perceived improvements in timeliness, including same-day referrals, faster follow-up actions, and improved clinic flow. Reported efficiency gains included reduced cognitive load and substantial reductions in after-hours documentation. Physicians perceived greater patient-centeredness through improved presence and engagement during encounters; however, these perceptions were based exclusively on physician observations and were not corroborated by patient feedback. Perceived safety and effectiveness benefits centered on more accurate and contemporaneous documentation; however, participants consistently identified hallucinations as a predictable feature of current AI scribe technology requiring vigilant human review. Physicians also described potential benefits for patients with communication challenges and in multilingual encounters, alongside concerns that documentation errors may disproportionately affect marginalized groups. <strong>Conclusions:</strong> Ambient AI scribes function as quality-of-care interventions rather than solely documentation tools, with perceived benefits across all 6 IOM domains. Future studies should focus on longitudinal evaluation of objective patient-level outcomes to determine whether these perceived benefits translate into sustained improvements in care delivery.
-
-### [Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial](https://www.nature.com/articles/s41591-026-04797-6)
-
-- Source: `nature_medicine` · published `2026-12-02` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04797-6`
-
-No summary supplied by the source.
-
-### [Berlin Heals raises $38m in Medtronic-led financing round](https://www.medicaldevice-network.com/news/berlin-heals-raises-38m-in-medtronic-led-financing-round/)
-
-- Source: `medical_device_network` · published `2026-12-02` · freshness `fresh`
-- Reading value: `47` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/berlin-heals-raises-38m-in-medtronic-led-financing-round/`
-
-<p>The immediate application of the funds will support Berlin Heals' trial evaluating its C-MIC device in HF patients.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/berlin-heals-raises-38m-in-medtronic-led-financing-round/">Berlin Heals raises $38m in Medtronic-led financing round</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [BioIntelliSense Receives FDA Clearance for BioButton® Pro System, Adding Continuous Single-Lead ECG Plus SpO2](https://www.biointellisense.com/biointellisense-receives-fda-clearance-for-biobutton-pro-system/)
 
@@ -3118,14 +3062,6 @@ A company that can run for a week without its founder is worth more than one tha
 
 Johnson & Johnson on Tuesday said it will invest more than $850 million to expand manufacturing and research and development in California and Puerto Rico. The commitments are part of a broader pledge J&J made in March to spend $55 billion over the next four years on U.S. manufacturing, research and development and technology. The strategy comes as medtech companies have committed funds to avoid tariffs. In October, BD struck a pact with the Trump administration to invest $19 billion in its U.S. manufacturing and supply chain in exchange for exemption from potential future Section 232 tariffs.
 
-### [J&J taps California, Puerto Rico for $850m medtech manufacturing sites](https://www.medicaldevice-network.com/news/jandj-medtech-us-manufactruing-expansion-califonia-puerto-rico/)
-
-- Source: `medical_device_network` · published `2026-12-02` · freshness `fresh`
-- Reading value: `52` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/jandj-medtech-us-manufactruing-expansion-califonia-puerto-rico/`
-
-<p>This expansion will see J&J MedTech expand its electrophysiology production capacity, which is one of the key tenets of its future growth.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/jandj-medtech-us-manufactruing-expansion-califonia-puerto-rico/">J&amp;J taps California, Puerto Rico for $850m medtech manufacturing sites </a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
 ### [List of centrally authorised products with safety-related changes to the product information](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx)
 
 - Source: `ema_guidance` · published `2026-12-02` · freshness `fresh`
@@ -3141,14 +3077,6 @@ List of centrally authorised products with safety-related changes to the product
 - Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e94694`
 
 <strong>Background:</strong> Doctor-patient communication plays a crucial role in enhancing the patient experience and promoting understanding and cooperation during diagnosis and treatment. However, the current health care system often struggles to identify patients’ needs and emotional changes in real time, thereby affecting the patient experience, treatment adherence, and medical safety. The deep integration of AI into health care provides new opportunities for improving patient-centered medical services. <strong>Objective:</strong> This study aimed to evaluate the performance of mainstream pretrained models in medical emotion recognition tasks and to construct a multimodal emotion fusion framework suitable for real-world doctor-patient conversations based on the most effective candidate models. The objectives included improving the accuracy and robustness of emotion prediction, enhancing cross-modal information fusion capability, and validating the feasibility and clinical applicability of the proposed method on in-situ clinical recordings. <strong>Methods:</strong> We systematically compared 5 representative pretrained models (hidden-unit BERT [HuBERT], waveform-based language model [WavLM], wav2vec 2.0, bidirectional encoder representations from transformers [BERT], and robustly optimized BERT pretraining approach [RoBERTa]) in medical scenarios. Based on the results, we propose a hybrid multimodal fusion framework built on HuBERT and RoBERTa, which integrates cross-modal multihead attention and a dynamic gating fusion strategy to jointly capture complementary acoustic and semantic features. Comparative experiments were performed to evaluate the performance of different models and fusion strategies. <strong>Results:</strong> The study used a final dataset of 4571 audio clips across 6 distinct emotion categories, comprising 3513 original self-collected utterances from hospital conversations and documentary recordings, training-set data augmentation and limited oversampling, and 846 additional samples from the publicly available Emotional Speech Dataset (ESD). Field validation was conducted using 8674 seconds (2.4 hours) of extended doctor-patient conversations recorded in hospital settings. The RoBERTa-HuBERT multimodal pretrained model achieved a prediction accuracy of 82.39% and an <i>F</i><sub>1</sub>-score of 82.40% on this dataset. Its performance across different emotion categories ranged from 63.64% to 90.84%, significantly outperforming traditional baseline models (55%-61%) and most unimodal models. The model demonstrated notable improvements in prediction stability, robustness, and generalization capability. In long-dialogue validation experiments, the model achieved an average accuracy of approximately 78%, suggesting stable performance and potential applicability in real-world clinical settings. <strong>Conclusions:</strong> This study reveals the complementary nature of audio and text modalities in speech emotion recognition, highlighting the critical role of the proposed fusion mechanism in enhancing model performance. The method enables real-time speech emotion recognition in clinical practice, providing significant insights for optimizing the patient experience, fostering doctor-patient trust, and advancing intelligent health care interaction systems.
-
-### [NAVIGANTIS snags FDA IDE to initiate pivotal endovascular robot study](https://www.medicaldevice-network.com/news/navigantis-snags-fda-ide-to-initiate-pivotal-endovascular-robot-study/)
-
-- Source: `medical_device_network` · published `2026-12-02` · freshness `fresh`
-- Reading value: `52` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/navigantis-snags-fda-ide-to-initiate-pivotal-endovascular-robot-study/`
-
-<p>NAVIGANTIS expects to begin enrolling patients in its pivotal trial in Q1 2027.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/navigantis-snags-fda-ide-to-initiate-pivotal-endovascular-robot-study/">NAVIGANTIS snags FDA IDE to initiate pivotal endovascular robot study</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools](https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/)
 
@@ -3253,14 +3181,6 @@ Background: Evidence-based nursing (EBN) is considered the gold standard in nurs
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/`
 
 <figure><div><img src="https://imgproxy.divecdn.com/HTplbbStIyBMdG6Esr8RPpL8neEzBluNGUR7X1RB95g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9SU05BXzIwMjYuSlBH.webp"/></div></figure><p>Aidoc and Radiology Partners shared study results at the prominent radiology conference, while Harrison.ai said it received breakthrough designation for a tool that can generate draft reports from images.</p>
-
-### [Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial](https://www.nature.com/articles/s41591-026-04815-7)
-
-- Source: `nature_medicine` · published `2026-12-03` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04815-7`
-
-No summary supplied by the source.
 
 ### [Autism.](https://doi.org/10.1016/s0140-6736(26)01545-x)
 
@@ -3454,38 +3374,6 @@ Hyper-speed growth of artificial intelligence, pancreatic cancer breakthroughs a
 
 Background: Large language model (LLM)–based chatbots may help disseminate scalable, evidence-informed health information during postearthquake crises, when health care infrastructure and professional consultation may be disrupted. However, the quality, readability, reliability, and short-term stability of AI-generated guidance across platforms, languages, and reasoning modes remain insufficiently characterized. Objective: This study aimed to (1) benchmark the patient-oriented information quality of responses generated by 4 mainstream LLMs (GPT-5.5, DeepSeek-V4, Gemini 3.1 Flash, and Doubao) to a standardized, expert-reviewed bank of 25 postearthquake health frequently asked questions (FAQs) using validated assessment instruments; (2) assess whether response quality differed across languages (Chinese vs English), generation modes (standard vs thinking), and temporal iterations (initial vs repeated queries); (3) evaluate readability using language-specific metrics; and (4) quantify interrater reliability using the intraclass correlation coefficient (ICC). The intended use case was general health information for earthquake survivors, caregivers, and displaced residents, with secondary relevance to community and public health communicators. Methods: An expert-reviewed bank of 25 postearthquake health FAQs was submitted to the aforementioned 4 platforms in English and Chinese under standard and platform-specific reasoning-enhanced (thinking) modes. In total, 600 single-turn responses were independently evaluated by 2 blinded disaster medicine experts using the Patient Education Materials Assessment Tool for Printable Materials, Global Quality Score, and modified DISCERN. Readability and short-term temporal stability were also assessed. Results: Pooled interrater reliability was excellent in the primary Chinese standard-mode round 1 subset (all pooled ICCs for the ICC[2,k] model &gt;0.90), and updated platform-stratified estimates were good to excellent across metrics (ICC[2,k] range 0.892-0.980). In the primary comparison (Chinese, standard mode, round 1), significant overall platform effects were observed for all evaluated quality metrics (&lt;.001 in all cases), with GPT-5.5 and Gemini 3.1 Flash generally ranking above Doubao and DeepSeek. Language effects were bidirectional: Chinese responses scored higher for understandability and actionability, whereas English responses scored higher for information reliability as measured using the mDISCERN. The reasoning-enhanced thinking mode did not consistently improve response quality. Instead, it decreased practical actionability across several platforms (eg, GPT-5.5; mean difference –0.62; &lt;.001), suggesting a potential trade-off between completeness and actionability. Temporal stability was generally acceptable at the group level, but individual-level variability remained nonnegligible; English outputs met equivalence criteria more often, whereas limits of agreement were metric and platform dependent. English responses from all platforms exceeded the recommended eighth-grade reading level. Conclusions: LLM-based chatbots may support postearthquake health communication, but their usefulness depends on platform, target language, mode configuration, and human oversight. Reasoning-enhanced modes may reduce the concise actionability needed for emergency instructions. Expert benchmarking should therefore precede public-facing use, and lay user comprehension, trust, and safety should be assessed before deployment. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/ede4762b25e01186ac5a8a04e5a22697" />
 
-### [Relief Cardiovascular secures $62m to develop heart failure device](https://www.medicaldevice-network.com/news/relief-62m-develop-heart-failure-device/)
-
-- Source: `medical_device_network` · published `2026-12-03` · freshness `fresh`
-- Reading value: `43` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/relief-62m-develop-heart-failure-device/`
-
-<p>Relief Cardiovascular has secured $62m in an oversubscribed Series B financing round to support the development of its device-based decongestion treatment in heart failure, the Relief System.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/relief-62m-develop-heart-failure-device/">Relief Cardiovascular secures $62m to develop heart failure device</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
-### [STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing](https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-03` · freshness `fresh`
-- Reading value: `44` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss`
-
-Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.
-
-### [STAT+: Hospital use of generative AI explodes, data show](https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-03` · freshness `fresh`
-- Reading value: `44` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss`
-
-In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update
-
-### [STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence](https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-03` · freshness `fresh`
-- Reading value: `43` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss`
-
-A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&#38;D spending for newly launched medicines.
-
 ### [The Frontier Is Now Priced. Next Comes The Hard Part.](https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/)
 
 - Source: `crunchbase_news_feed` · published `2026-12-03` · freshness `fresh`
@@ -3506,7 +3394,7 @@ VDyne said Tuesday it has raised $167 million to advance its TriNova transcathet
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `10` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/`
 
 <p><a href="https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care.jpg" class="attachment-large size-large wp-post-image" alt="Mature woman discusses health issue with doctor during a telehealth appointment" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/virtual-care-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>In order to stay on pace with that predicted growth, here are four things that will likely be emphasized in 2027</p> <p>The post <a href="https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/">Access, Coverage, and Patient Experience: Telehealth Predictions for 2027</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3554,7 +3442,7 @@ Companies at the intersection of biotech and AI have raised about $15 billion th
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `40` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/`
 
 <p><a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/11/GettyImages-1273041026.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams.</p> <p>The post <a href="https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/">Blackbird Health Raises $32M to Advance Pediatric Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3566,19 +3454,11 @@ Companies at the intersection of biotech and AI have raised about $15 billion th
 
 Boston Scientific has received Food and Drug Administration approval for its Seismiq 4CE coronary intravascular lithotripsy catheter in patients with severely calcified coronary artery disease. The approval, which Boston Scientific disclosed Wednesday, sets the company up to compete with Johnson & Johnson’s Shockwave devices. Seismiq is “a potentially underappreciated source of upside” for the company in 2027 and “an important emerging and incremental growth driver,” Leerink Partners analysts said in a note to investors.
 
-### [Deaths of two young marathoners raise new research questions about rhabdomyolysis](https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
-- Reading value: `38` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss`
-
-After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.
-
 ### [Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer](https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/)
 
 - Source: `medcity_news` · published `2026-12-04` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/`
 
 <p><a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Ono Pharmaceutical’s BTK inhibitor Velexbru may now be used as a second-line treatment for primary central nervous system lymphoma (PCNSL). Regulatory approval of the drug gives Ono its third product for the U.S. market, joining two from its 2024 acquisition of Deciphera Pharmaceuticals. </p> <p>The post <a href="https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/">Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3662,6 +3542,14 @@ Background: Autism spectrum disorder (ASD) is a lifelong neurodevelopmental cond
 
 Iatrogenic cranial nerve injury remains a major limitation in skull base and head and neck surgeries owing to close association of cranial nerves with pathologies. Despite advances in surgical techniques and neuromonitoring, nerve damage persists, affecting patient quality of life. Here we show that near infrared oxazine fluorophores designed for peripheral nerve visualization can selectively label cranial nerves in vivo. Our lead oxazine, LGW14-63 (NerveTrace 700, NT-700), showed high nerve-specific contrast, maintained signal-to-background ratios &gt;1.5 in both cranial and peripheral nerves for up to 24 h after administration, delineated nerves &lt;100 µm in diameter, and showed myelin-associated localization and human nerve cross-reactivity. Pharmacokinetic, biodistribution and toxicology profiles supported LGW14-63 (NT-700) translational evaluation. At a no observed adverse effect level dose of 20 mg kg−1, blood chemistry, haematology and histopathology showed no abnormalities associated with administration in rodents. Direct comparison of nerve visualization using LGW14-63 (NT-700) and clinically relevant fluorophores demonstrated robust cranial nerve-highlighting performance of LGW14-63 (NT-700), including in fields containing blood and tumours. These findings identify LGW14-63 (NT-700) as a candidate for intraoperative cranial nerve visualization and support its further translational development. A near infrared oxazine fluorophore with favourable pharmacokinetic, biodistribution and toxicology profiles can selectively label cranial nerves in vivo, offering a promising strategy for intraoperative cranial nerve visualization.
 
+### [NeuraNova raises $3.6m for brain monitoring platform](https://www.medicaldevice-network.com/news/neuranova-raises-3-m-for-brain-monitoring-platform/)
+
+- Source: `medical_device_network` · published `2026-12-04` · freshness `fresh`
+- Reading value: `42` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/neuranova-raises-3-m-for-brain-monitoring-platform/`
+
+<p>NeuraNova intends to pursue a larger equity financing round to expand clinical programmes, advance software and AI capabilities, and support future FDA submissions and potential additional clearances.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/neuranova-raises-3-m-for-brain-monitoring-platform/">NeuraNova raises $3.6m for brain monitoring platform</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
 ### [New NIH proposal would get research in public much earlier](https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
@@ -3726,22 +3614,6 @@ Notice NOT-MH-27-005 from the NIH Guide for Grants and Contracts
 
 Notice NOT-MH-27-006 from the NIH Guide for Grants and Contracts
 
-### [Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding](https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
-- Reading value: `28` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss`
-
-“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.
-
-### [Opinion: I’m an ICU physician. This flu season is particularly devastating](https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
-- Reading value: `19` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss`
-
-“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.
-
 ### [Performance of Prediction Models for Intraoperative Hypothermia: Systematic Review and Meta-Analysis](https://www.jmir.org/article/view/jmir_v28i1e94281)
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
@@ -3749,14 +3621,6 @@ Notice NOT-MH-27-006 from the NIH Guide for Grants and Contracts
 - Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e94281`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Intraoperative hypothermia (IOH) is a common perioperative complication associated with increased risks of surgical site infection, coagulopathy, adverse cardiovascular events, and prolonged hospital stay. Prediction models have emerged as promising tools for early identification of high-risk patients; however, their predictive performance has not been systematically quantified, and most existing models are derived from retrospective single-center data with limited external validation. &lt;strong&gt;Objective:&lt;/strong&gt; This study quantitatively assessed the accuracy of prediction models for IOH risk. &lt;strong&gt;Methods:&lt;/strong&gt; We systematically searched PubMed, Embase, Web of Science, Scopus, and Cochrane Library from database inception to April 20, 2026, for original studies in which prediction models were constructed or validated for IOH, defined as a core temperature of less than 36 °C. Two researchers independently screened studies, extracted data, and assessed risk of bias using the Prediction Model Risk of Bias Assessment Tool (PROBAST), with disagreements resolved by consensus. The certainty of evidence was rated using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. Random-effects meta-analyses were performed using the Hartung-Knapp-Sidik-Jonkman method to pool the C-index, sensitivity, and specificity for training, internal validation, and external validation datasets. Additionally, subgroup analyses by model type and surgery type were conducted. &lt;strong&gt;Results:&lt;/strong&gt; Overall, 28 studies involving 60,796 patients across various surgical specialties (eg, abdominal and joint replacement) were included. In the training set, the pooled C-index was 0.84 (95% CI 0.81-0.87; 95% prediction interval [PI] 0.69-0.99; GRADE: moderate), sensitivity was 0.79 (95% CI 0.73-0.85), and specificity was 0.79 (95% CI 0.74-0.83). In the overall validation set, the pooled C-index was 0.82 (95% CI 0.79-0.85; 95% PI 0.68-0.96; GRADE: moderate), sensitivity was 0.82 (95% CI 0.76-0.86), and specificity was 0.74 (95% CI 0.65-0.81). In internal validation, the pooled C-index was 0.84 (95% CI 0.81-0.88; GRADE: moderate), sensitivity was 0.82 (95% CI 0.76-0.86), and specificity was 0.74 (95% CI 0.65-0.81). In external validation, the pooled C-index was 0.76 (95% CI 0.71-0.82; GRADE: moderate), with sensitivity ranging from 0.68 to 0.84 and specificity from 0.58 to 0.75. Common predictors included age, BMI, baseline temperature, room temperature, American Society of Anesthesiologists (ASA) grade, and operation duration. &lt;strong&gt;Conclusions:&lt;/strong&gt; This is the first systematic review quantifying the performance of prediction models, including machine learning–based models, for IOH. Although the models demonstrate relatively high discriminative performance, external validation performance is significantly inferior to internal validation performance, suggesting both the risk of overoptimistic estimates from internal validation and the limited transportability of current models. Methodological limitations, including retrospective designs, small single-center samples, inclusion of intraoperative predictors, lack of calibration assessment, substantial heterogeneity, and low certainty of evidence, should be considered. Current evidence therefore fails to support unrestricted clinical application of these models. Future research should prioritize prospective, multicenter external validation across diverse geographic settings, along with standardized reporting. &lt;strong&gt;Trial Registration:&lt;/strong&gt; PROSPERO CRD42025633244; https://www.crd.york.ac.uk/PROSPERO/view/CRD42025633244 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/168ec6869bc8845c16328a823e8fd183" />
-
-### [Personalizable models of cardiac elasticity with physics-informed symbolic regression](https://www.nature.com/articles/s41746-026-03419-2)
-
-- Source: `npj_digital_medicine` · published `2026-12-04` · freshness `fresh`
-- Reading value: `49` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03419-2`
-
-Cardiac digital twins hold great promise for personalized medicine, but they currently depend on complex constitutive models of tissue mechanics that are often over-parameterized for the clinical context. To address this we introduce CHESRA (Cardiac Hyperelastic Evolutionary Symbolic Regression Algorithm), a penalized physics-informed machine learning framework that automatically derives simple strain energy functions from multiple experimental data sources. Using a normalizing loss function, CHESRA identified two new functions with only three and four parameters, respectively. These functions achieved high data fitting accuracy in experimental scenarios while enabling more consistent parameter estimation than state-of-the-art approaches, both in tissue benchmarks and 3D biventricular simulations. By combining biophysical constraints with data-driven discovery, CHESRA demonstrates how physics-informed learning can generate simple, personalizable models with potential application in cardiac digital twins and clinical decision-making.
 
 ### [Post-CAR T enterocolitis and the risks of living drugs](https://www.nature.com/articles/s41591-026-04769-w)
 
@@ -3822,14 +3686,6 @@ In a severe form of childhood epilepsy, every patient in a small trial saw at le
 
 Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack
 
-### [STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory](https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss`
-
-Psychedelics treatments may soon get a nod from the FDA. What happens next?
-
 ### [STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus](https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
@@ -3854,14 +3710,6 @@ Science advocates are pushing lawmakers to permanently block a White House propo
 
 From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.
 
-### [STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement](https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
-- Reading value: `26` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss`
-
-Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.
-
 ### [Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements](https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-04` · freshness `fresh`
@@ -3877,14 +3725,6 @@ The Supreme Court refused to grant an exception to school vaccination requiremen
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/the-links-between-menopause-and-declining-oral-health/`
 
 <p><a href="https://medcitynews.com/2026/12/the-links-between-menopause-and-declining-oral-health/"><img width="1024" height="641" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-03-at-9.43.45-AM-1024x641.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-03-at-9.43.45-AM-1024x641.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-03-at-9.43.45-AM-300x188.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-03-at-9.43.45-AM-768x480.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-03-at-9.43.45-AM.png 1522w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] Theresa Wang, Lead Prosthodontist and Multi-Center Owner with ClearChoice Dental Implant Centers, and Aspen Dental Comprehensive Dentist and Practice Owner Whitney White, DDS, talked about how oral health changes as women age at the HLTH conference with Marissa Plescia, MedCity News Reporter.</p> <p>The post <a href="https://medcitynews.com/2026/12/the-links-between-menopause-and-declining-oral-health/">The Links Between Menopause and Declining Oral Health</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [The live chain and digital medicine: opportunities for future combat casualty care](https://www.nature.com/articles/s41746-026-03555-9)
-
-- Source: `npj_digital_medicine` · published `2026-12-04` · freshness `fresh`
-- Reading value: `38` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03555-9`
-
-Large-scale combat operations challenge modern casualty care by disrupting evacuation and communications. To address this, the Live Chain shifts care from reactive to continuous, predictive physiology. It integrates five domains: Understand, Sense, Process, Assist, and Execute. The core breakthrough is a causal, patient-specific representation of physiology that infers hidden states, forecasts deterioration, and guides tactical-edge interventions. This framework has the potential to reduce preventable deaths in both military and civilian emergency medicine.
 
 ### [The Rise of Virtual Wards and Hospital at Home: Global Challenges and Shared Opportunities](https://www.jmir.org/article/view/jmir_v28i1e81034)
 
@@ -3910,14 +3750,6 @@ This week brought a bevy of ultra-large funding rounds, primarily for startups w
 
 <p><a href="https://medcitynews.com/2026/12/thrive-mobile-md-ally-partner-to-offer-a-one-tap-alternative-to-the-er/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/07/GettyImages-92282424-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/07/GettyImages-92282424-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/07/GettyImages-92282424-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/07/GettyImages-92282424.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Thrive Mobile and MD Ally announced a partnership on Thursday aimed at reducing unnecessary emergency department visits and getting care for minor needs to directly to those who need it most. </p> <p>The post <a href="https://medcitynews.com/2026/12/thrive-mobile-md-ally-partner-to-offer-a-one-tap-alternative-to-the-er/">Thrive Mobile, MD Ally Partner to Offer a One-Tap Alternative to the ER</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Towards responsible AI for adolescent mental health and well-being. Recommendations for industry, policy, and research](https://www.nature.com/articles/s41746-026-03461-0)
-
-- Source: `npj_digital_medicine` · published `2026-12-04` · freshness `fresh`
-- Reading value: `36` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03461-0`
-
-Adolescents worldwide turn to general-purpose generative artificial intelligence (AI) chatbots for mental health support, but these tools were not designed for youth well-being. Industry, policy and research trail behind this rapid unregulated adoption. Simultaneously, most responsible AI frameworks lack consensus, accountability, and meaningful implementation – particularly regarding adolescent health. Drawing on a policy and AI framework scan, and multi-stakeholder workshops, we identify urgent priorities ensure AI responsibly supports adolescent mental health.
-
 ### [Trust in Digital Behavioral Health...Compared to What?](https://www.jmir.org/article/view/jmir_v28i1e117729)
 
 - Source: `jmir` · published `2026-12-04` · freshness `fresh`
@@ -3925,14 +3757,6 @@ Adolescents worldwide turn to general-purpose generative artificial intelligence
 - Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e117729`
 
 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/dd3b8d2e0ce0511820bc625e6f1dda4d" />
-
-### [Uncovering the hidden language of ECG and PPG for disease prediction](https://www.nature.com/articles/s41746-026-03571-9)
-
-- Source: `npj_digital_medicine` · published `2026-12-04` · freshness `fresh`
-- Reading value: `31` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03571-9`
-
-Electrocardiography (ECG) and photoplethysmography (PPG) have been in use since the early 20th century, but recent advances in deep learning have revealed hidden insights in their waveforms, enabling diagnostics that exceed human abilities and multi-system disease prediction. Yet translating these signals into better care requires more than model accuracy. Robust benchmarking, uncertainty-aware predictions and evidence of clinical benefit will determine whether AI-enabled waveforms become useful biomarkers or remain promising algorithms.
 
 ### [Unlocking Patient Insights With Predictive AI](https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/)
 
@@ -3962,23 +3786,23 @@ Silicon Valley's best investors have decided they can back Europe from Californi
 
 - Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://ashutoshai.com/showcase/guides/local-family-medical-companion`
+- Event: `updated` · identity: `url:https://ashutoshai.com/showcase/guides/local-family-medical-companion`
 
-Hacker News community signal; score 79.
+Hacker News community signal; score 219.
 
 ### [CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug](https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/)
 
 - Source: `medcity_news` · published `2026-12-06` · freshness `fresh`
 - Reading value: `53` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/`
 
-<p><a href="https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Cancer drug developer CatalYm plans multiple mid-stage studies for its cachexia drug candidate, visugromab. The antibody is designed to neutralize GDF-15, a protein that suppresses the immune system and drives the severe weight loss characteristic of cachexia. </p> <p>The post <a href="https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/">CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/12/GettyImages-713782149.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Cancer drug developer CatalYm plans multiple mid-stage studies for its cachexia drug candidate, visugromab. The antibody is designed to neutralize GDF-15, a protein that suppresses the immune system and drives the severe weight loss characteristic of cachexia. </p> <p>The post <a href="https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/">CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Ebola relief supply workers killed in Congo armed attack, WHO chief says](https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-06` · freshness `fresh`
 - Reading value: `43` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss`
 
 Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.
 
@@ -3986,15 +3810,15 @@ Two men transporting Ebola response supplies were killed in an armed attack in C
 
 - Source: `medcity_news` · published `2026-12-06` · freshness `fresh`
 - Reading value: `31` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/`
 
-<p><a href="https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs.jpg" class="attachment-large size-large wp-post-image" alt="close-up studio macro shot of various pills on US dollar bills." style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs-300x200.jpg 300w" sizes="(max-width: 724px) 100vw, 724px" /></a></p><p>The National Alliance of Healthcare Purchaser Coalitions released a toolkit to help employers evaluate PBMs and demand transparency.</p> <p>The post <a href="https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/">Employer Group Releases New Toolkit to Strengthen PBM Contracts</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs.jpg" class="attachment-large size-large wp-post-image" alt="close-up studio macro shot of various pills on US dollar bills." style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/11/Drug-costs-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>The National Alliance of Healthcare Purchaser Coalitions released a toolkit to help employers evaluate PBMs and demand transparency.</p> <p>The post <a href="https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/">Employer Group Releases New Toolkit to Strengthen PBM Contracts</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Enhancing academic peer review through AI-human hybrid workflows](https://www.nature.com/articles/s41746-026-03489-2)
 
 - Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
 - Reading value: `41` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03489-2`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03489-2`
 
 High-quality peer review ensures originality, significance, and methodological rigor of published research. From rising manuscript volume to reviewer fatigue, this system is under great strain. Further, global peer review consumes over 100 million hours per year. While large language models have been proposed to address this issue, very little evidence on how well they preform is present. To fill this gap, we compared peer reviews generated by peer review software (Reviewer 3; R3), Google Gemini, and human experts. R3 and Google Gemini focused on methodology and reproducibility. Experts focused on applicability and implementation. R3 generated a mean of 2.05 ± 0.97 comments on statistical rigor, while expert reviewers generated 1.24 ± 0.63. Experts generated a mean of 0.85 ± 0.36 comments on applicability, whereas R3 generated 0.10 ± 0.30. Complementary strengths suggest that AI reviews could augment expert evaluations.
 
@@ -4002,7 +3826,7 @@ High-quality peer review ensures originality, significance, and methodological r
 
 - Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03504-6`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03504-6`
 
 We derived and validated a predictive model for in-hospital mortality in transcatheter aortic valve implantation (TAVI) patients (GARY Score II) and translated it into a decision-support application prepared for routine workflow integration, supporting both manual data entry and patient-specific data retrieval from an internal TAVI database, with planned automated data provision from the hospital information system. Established risk scores for TAVI were developed in surgical populations or earlier treatment eras, rarely incorporating patient-reported health status and are seldom embedded in routine digital clinical workflows. We analysed 20,683 patients from 88 centres undergoing TAVI between 2018 and 2022 in the German Aortic Valve Registry (GARY), randomly split 1:1 into derivation and validation cohorts and derived the GARY Score II for in-hospital mortality by multivariable logistic regression integrating routine clinical variables and the patient-reported EQ-5D index. Discrimination was moderate and stable (derivation AUC 0.775; validation AUC 0.745) and significantly exceeded established scores like FRANCE-2, logiAKL and STS (AUC 0.649, 0.669 and 0.673 respectively); calibration was adequate and decision-tree analysis defined four clinically interpretable risk categories. Using the GARY Score II, we translate registry evidence into patient-centred point-of-care digital decision support and establish a framework for prospective evaluation within the clinical TAVI workflow.
 
@@ -4018,23 +3842,23 @@ Anxiety has been extensively studied in relation to memory, yet its dynamic asso
 
 - Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://vectoral.com/blog/llm-honeypot-network`
+- Event: `updated` · identity: `url:https://vectoral.com/blog/llm-honeypot-network`
 
-Hacker News community signal; score 71.
+Hacker News community signal; score 113.
 
 ### [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 
 - Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb`
+- Event: `updated` · identity: `url:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb`
 
-Hacker News community signal; score 766.
+Hacker News community signal; score 1032.
 
 ### [Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO](https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-06` · freshness `fresh`
 - Reading value: `15` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss`
 
 Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's "not a hero."
 
@@ -4042,25 +3866,201 @@ Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, s
 
 - Source: `npj_digital_medicine` · published `2026-12-06` · freshness `fresh`
 - Reading value: `47` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03550-0`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03550-0`
 
 Approaches to monitoring clinical AI have focused largely on model-level metrics. This Perspective argues that AI tool monitoring is fundamentally sociotechnical: it depends on the clinicians who use the tool and those who monitor it, the records that serve as its reference standard, and the local workflows that determine what the pipeline sees. We sketch directions across these three layers, drawing on mechanisms already established in clinical governance, such as procedure-based privileging and morbidity-and-mortality review.
-
-### [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
-
-- Source: `hn_ai_health_signals` · published `2026-12-06` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key`
-
-Hacker News community signal; score 109.
 
 ### [The AI Era Calls for New Leadership Competencies](https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/)
 
 - Source: `medcity_news` · published `2026-12-06` · freshness `fresh`
 - Reading value: `10` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/`
 
-<p><a href="https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/"><img width="671" height="520" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way.jpg" class="attachment-large size-large wp-post-image" alt="Business guide to move to the right success direction, leadership to tell solution way, support, help or giving instruction concept, businessman with megaphone tell coworkers to walk the right way." style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way.jpg 671w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way-300x232.jpg 300w" sizes="(max-width: 671px) 100vw, 671px" /></a></p><p>AI will give leaders access to more information and answers than any generation before them. That makes the capacity to question those answers – not merely generate them – a core leadership competency.</p> <p>The post <a href="https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/">The AI Era Calls for New Leadership Competencies</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/"><img width="671" height="520" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way.jpg" class="attachment-large size-large wp-post-image" alt="Business guide to move to the right success direction, leadership to tell solution way, support, help or giving instruction concept, businessman with megaphone tell coworkers to walk the right way." style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way.jpg 671w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/lead-the-way-300x232.jpg 300w" sizes="auto, (max-width: 671px) 100vw, 671px" /></a></p><p>AI will give leaders access to more information and answers than any generation before them. That makes the capacity to question those answers – not merely generate them – a core leadership competency.</p> <p>The post <a href="https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/">The AI Era Calls for New Leadership Competencies</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
+
+- Source: `hn_ai_health_signals` · published `2026-12-07` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246`
+
+Hacker News community signal; score 124.
+
+### [Accuryn Medical reaches 150,000 catheter shipments](https://www.medicaldevice-network.com/news/accuryn-medical-catheter-shipments/)
+
+- Source: `medical_device_network` · published `2026-12-07` · freshness `fresh`
+- Reading value: `36` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/accuryn-medical-catheter-shipments/`
+
+<p>Accuryn Medical has announced that it reached 150,000 shipped units of its SmartFoley as of October 2026, expanding deliveries of the real-time vital signs tracking catheter in critically ill patients by 50%, following an earlier 100,000-unit distribution benchmark in March 2025.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/accuryn-medical-catheter-shipments/">Accuryn Medical reaches 150,000 catheter shipments</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Acute infections and long-term conditions](https://www.nature.com/articles/s41591-026-04779-8)
+
+- Source: `nature_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `42` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04779-8`
+
+Acute infections and long-term conditions (LTCs) are traditionally managed as separate medical disciplines, despite bidirectional interactions that substantially influence morbidity, mortality and healthcare utilization. In this Perspective, we argue that acute infections and LTCs constitute a reciprocally reinforcing syndemic operating across the life course, and that a fundamental mismatch exists between how disease occurs and how research, policy, clinical guidelines and health systems are organized. We describe three principal biological pathways underpinning this interaction: (1) acute infections worsening outcomes in LTCs; (2) LTCs increasing susceptibility to and worsening the outcomes of infections; and (3) persistent or recurrent infections driving the development of LTCs. These pathways are amplified by social and structural determinants of health, particularly in low- and middle-income countries, humanitarian settings and other underserved populations. We propose a syndemic, life-course approach centered on primary healthcare, integrated care pathways, strengthened surveillance, implementation science and equitable health systems design. Recognizing and addressing the acute infection–LTC interface is essential for improving outcomes, strengthening health system resilience and advancing global health equity. Drawing on common mechanisms underlying the relationship between acute infections and long-term health conditions, this Perspective highlights the need for clinical guidelines and health systems to take an integrated approach to equitably tackle this issue.
+
+### [AI–guided screening algorithms to identify undiagnosed Hepatitis C in emergency department/inpatient and outpatient settings](https://www.nature.com/articles/s41746-026-03512-6)
+
+- Source: `npj_digital_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `61` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03512-6`
+
+A substantial proportion of people with HCV infection remain undiagnosed. We developed and validated machine learning (ML)-based algorithms to identify undiagnosed HCV infection specifically in emergency department (ED)/inpatient and outpatient settings. Using the OneFlorida+ all-payer electronic health records database from January 2016 to July 2023, the prognostic modeling included 356,095 adults: 74,500 in ED/inpatient (HCV-positive rate: 7.31%) and 281,595 in outpatient (HCV-positive rate: 1.41%) settings. During the 6 months prior to testing, 275 individual-level and 57 regional-level predictors were obtained. Among four ML algorithms evaluated, the gradient boosting machine (GBM) achieved the highest discrimination in both cohorts (C-statistic [95% CI]: ED/inpatient, 0.931 [0.925–0.937]; outpatient, 0.897 [0.887–0.906]). Among patients with HCV, 91.47% in the ED/inpatient cohort and 88.34% in the outpatient cohort were captured within the top three risk deciles. When regional‑level predictors were incorporated, performance improved only in the ED/inpatient cohort (C-statistic, 0.938; p &lt; 0.001). Temporal validation in UF Health data (August 2023–July 2026; n = 96,554) showed acceptable discrimination (C-statistics &gt;0.75), improving after local model retraining (&gt;0.8) in both settings. Care setting–specific ML algorithms accurately predicted and stratified HCV infection risk. Integrating this model into clinical workflows may improve targeted HCV screening and detection of undiagnosed infections.
+
+### [Applying AI to Actuarial Services in Healthcare](https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/)
+
+- Source: `medcity_news` · published `2026-12-07` · freshness `fresh`
+- Reading value: `23` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/`
+
+<p><a href="https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/"><img width="1024" height="576" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_6_Arbital-Health.00_00_18_21.Still001-1024x576.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_6_Arbital-Health.00_00_18_21.Still001-1024x576.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_6_Arbital-Health.00_00_18_21.Still001-300x169.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_6_Arbital-Health.00_00_18_21.Still001-768x432.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_6_Arbital-Health.00_00_18_21.Still001-1536x864.png 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_6_Arbital-Health.00_00_18_21.Still001-2048x1152.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] In an interview at the HLTH conference, Arbital Health CEO Brian Overstreet talked about how the company&#8217;s AI seeks to make risk analysis in healthcare easier for actuaries and CFOs. </p> <p>The post <a href="https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/">Applying AI to Actuarial Services in Healthcare</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Artificial intelligence across the skin cancer screening pathway: an umbrella review](https://www.nature.com/articles/s41746-026-03498-1)
+
+- Source: `npj_digital_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `67` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03498-1`
+
+Artificial intelligence (AI) algorithms for skin cancer detection have shown performance comparable to dermatologists in controlled settings, yet their real-world reliability, performance across diverse populations, and readiness for clinical deployment remain uncertain. In this umbrella review, we searched PubMed, Web of Science, CINAHL, the Cochrane Library, and Google Scholar through June 2026 and included 46 systematic reviews (2008–2025), appraised with ROBIS and AMSTAR 2. In specialist and histopathological settings, AI achieved high pooled sensitivity (82–96%) with more variable specificity (64–98%). Used alone, it matched or exceeded clinicians, outperforming less-experienced clinicians while remaining comparable to experts; as assistance, it improved clinician sensitivity and specificity at every level, with the largest gains among non-specialists. The evidence base was disproportionately concentrated in melanoma and dermoscopy; methodological quality was frequently limited (ROBIS high risk of bias in 31 of 46 reviews); reporting of skin tone and ethnicity was limited (over 70% of datasets from majority light-skinned populations); and no review applied an implementation science framework. Image-based AI shows a credible near-term role as a decision-support and triage aid; realizing it will require stage-specific validation in real-world populations, broader representation of diverse skin tones and keratinocyte cancers, standardized reporting, and implementation science frameworks.
+
+### [Artificial intelligence for cancer-related neurological complications from early warning to individualized decision support](https://www.nature.com/articles/s41746-026-03501-9)
+
+- Source: `npj_digital_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `30` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03501-9`
+
+Advances in cancer treatment have improved survival, yet neurological complications remain a substantial source of morbidity. These complications involve both the central and peripheral nervous systems, including cancer-related cognitive impairment (CRCI) and chemotherapy-induced peripheral neuropathy (CIPN). As conventional assessments often rely on symptoms that become apparent only after neurological dysfunction has developed, there is growing interest in tools that may support earlier recognition. This narrative review examines how artificial intelligence (AI) has been applied across four areas of care: risk prediction, digital phenotyping, longitudinal monitoring, and individualized decision support. Current studies have combined clinical, imaging, multi-omics, and connectomic data for risk assessment; used speech, language, imaging, and behavioral measures to characterize neurological abnormalities; and modeled symptom trajectories and longer-term outcomes. Other applications include neuroanatomical planning, therapeutic discovery, and rehabilitation stratification. However, the evidence base is still dominated by retrospective, model-development, and proof-of-concept studies. External validation, prospective implementation, and demonstration of patient benefit remain limited. Broader clinical use will therefore depend on multicenter validation, transparent reporting, clinician oversight, and prospective evaluation of clinical impact.
+
+### [DEA limits kratom derivatives nationally](https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `56` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss`
+
+Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.
+
+### [Formacoat is offering the HydroMark™ Challenge: A free, coating performance evaluation](https://www.medicaldevice-network.com/sponsored/formacoat-is-offering-the-hydromark-challenge-a-free-coating-performance-evaluation/)
+
+- Source: `medical_device_network` · published `2026-12-07` · freshness `fresh`
+- Reading value: `18` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/sponsored/formacoat-is-offering-the-hydromark-challenge-a-free-coating-performance-evaluation/`
+
+<p>Formacoat is inviting medical device manufacturers to try the HydroMark™ hydrophilic coating free of charge. Learn more here:</p> <p>The post <a href="https://www.medicaldevice-network.com/sponsored/formacoat-is-offering-the-hydromark-challenge-a-free-coating-performance-evaluation/">Formacoat is offering the HydroMark™ Challenge: A free, coating performance evaluation</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices](https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/)
+
+- Source: `medcity_news` · published `2026-12-07` · freshness `fresh`
+- Reading value: `23` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/`
+
+<p><a href="https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/"><img width="1024" height="576" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_9_Genserve-AI.00_00_07_14.Still001-1024x576.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_9_Genserve-AI.00_00_07_14.Still001-1024x576.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_9_Genserve-AI.00_00_07_14.Still001-300x169.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_9_Genserve-AI.00_00_07_14.Still001-768x432.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_9_Genserve-AI.00_00_07_14.Still001-1536x864.png 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Interview_9_Genserve-AI.00_00_07_14.Still001-2048x1152.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] GenServe.AI Co-founder Ashish Atreja, MD, MPH, and Chief Growth and Strategy Officer Bryan Hart highlighted some of the company&#8217;s milestones and ambitions in an interview at the HLTH conference.</p> <p>The post <a href="https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/">Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://www.nature.com/articles/s41591-026-04763-2)
+
+- Source: `nature_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `69` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04763-2`
+
+Recent clinical trials have established proof of concept for adeno-associated virus (AAV)-mediated OTOF gene replacement in DFNB9 patients. Although currently available AAV vectors have demonstrated substantial efficacy and safety, further improvements in inner hair cell (IHC) specificity and transduction efficiency have the potential to optimize clinical translation. We previously showed in a preclinical model that IHC-targeted, high-efficiency AAV-WM04 gene therapy exhibits robust IHC tropism and AAV-WM04-hOTOF restores auditory function at low doses. Here we conducted a single-arm, dose-escalation clinical trial to evaluate the safety and efficacy of the AAV-WM04 gene therapy administered via a low-dose (8 × 1010 and 2 × 1011 vector genomes per ear) and minimal-volume (10 µl) intracochlear injection strategy. Primary outcomes were safety and tolerability within 5 years. Secondary outcomes included longitudinal assessments of auditory function. We enrolled eight participants (aged 1.0–28.0 years). No dose-limiting toxicities were reported during 26-week follow-up after treatment. Forty-nine adverse events were documented and completely resolved without sequelae, with hypercholesterolemia being the most frequently reported adverse event, occurring seven times across six participants. Mean neutralizing antibody titer was 1:184. Hearing improved in all treated ears. Click-evoked and mean auditory brainstem response threshold improved from 94.4 ± 0.6 and &gt;95 to 41.3 ± 6.3 and 55.2 ± 5.1 dB nHL, respectively. Electrocochleography confirmed partial recovery of IHC synaptic function. These results provide preliminary safety and efficacy findings of AAV-WM04-hOTOF in patients with DFNB9 congenital deafness, and the trial is ongoing. Longer follow-up is required to establish the long-term safety and efficacy of the gene therapy approach. Chinese Clinical Trial Register identifier: ChiCTR2400091517 . Adeno-associated virus gene therapy targeting the ear inner hair cells showed no dose-limiting toxicities and led to hearing improvements in eight participants, at 26 weeks of follow-up.
+
+### [Opinion: Baby diapers are preventive care. Medicaid should cover them](https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `18` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss`
+
+“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.
+
+### [Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors](https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `18` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss`
+
+“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.
+
+### [Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles](https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `32` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss`
+
+“The federal government abdicated its responsibility” on measles, six governors write.
+
+### [SomnoMed begins commercial rollout of Virtus device for OSA](https://www.medicaldevice-network.com/news/somnomed-rollout-virtus-device-osa/)
+
+- Source: `medical_device_network` · published `2026-12-07` · freshness `fresh`
+- Reading value: `38` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/somnomed-rollout-virtus-device-osa/`
+
+<p>SomnoMed has commenced the global commercial rollout of its Virtus oral device, designed to treat OSA in individuals with sleep bruxism.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/somnomed-rollout-virtus-device-osa/">SomnoMed begins commercial rollout of Virtus device for OSA</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say](https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `47` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss`
+
+Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.
+
+### [STAT+: Lilly’s triple-G drug beats Zepbound head-to-head](https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss`
+
+Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.
+
+### [STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more](https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `24` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss`
+
+Sanofi is "lagging,” according to Paulo Fontoura, who took over R&#038;D operations three months ago
+
+### [STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms](https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-07` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss`
+
+Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.
+
+### [The letter nobody wants: Why cybersecurity is stalling medical device submissions](https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/)
+
+- Source: `medtech_dive_primary` · published `2026-12-07` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/`
+
+<p>Why cybersecurity must be designed into medical devices from the start.</p>
+
+### [The National Clinical Research Program: a new chapter for clinical research in Brazil](https://www.nature.com/articles/s41591-026-04788-7)
+
+- Source: `nature_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04788-7`
+
+No summary supplied by the source.
+
+### [Wearable sensor network for continuous whole body phototherapy dosimetry in neonatal intensive care](https://www.nature.com/articles/s41746-026-03488-3)
+
+- Source: `npj_digital_medicine` · published `2026-12-07` · freshness `fresh`
+- Reading value: `59` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03488-3`
+
+Phototherapy is standard treatment for neonatal hyperbilirubinemia, but delivered irradiance varies across the infant body and over time and is not routinely quantified, limiting long-term epidemiologic assessment of potential associations with later morbidities. In this study, we developed a wireless dosimeter network and computational framework for continuous whole-body phototherapy monitoring in the neonatal intensive care unit. Multisite wearable sensors measuring local irradiance, temperature, and inclination were fused with analytical simulations, Kriging-based spatial reconstruction, and a physics-constrained, sensor-conditioned machine-learning model to estimate subject-specific whole-body cumulative light exposure. Bench testing and manikin studies showed therapeutic-band spectral selectivity, reliable spatial reconstruction, and consistent dose prediction, with selected sensor placement achieving ≈5.4% mean error versus a 5-sensor Kriging-derived reference estimate. In a pilot study of nine neonates, estimated cumulative exposure was associated with bilirubin reduction. These clinical observations establish the feasibility of continuous quantitative phototherapy dosimetry as a practical step toward personalized dose monitoring and future treatment-response studies with larger prospective cohorts.
+
+### [What Medical Coding Teaches Every Health System About AI Adoption](https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/)
+
+- Source: `medcity_news` · published `2026-12-07` · freshness `fresh`
+- Reading value: `14` · status: `needs_review`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/`
+
+<p><a href="https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/"><img width="793" height="440" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/GettyImages-2297510135.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/11/GettyImages-2297510135.jpg 793w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/GettyImages-2297510135-300x166.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/GettyImages-2297510135-768x426.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/GettyImages-2297510135-576x320.jpg 576w, https://medcitynews.com/wp-content/uploads/sites/7/2026/11/GettyImages-2297510135-360x200.jpg 360w" sizes="(max-width: 793px) 100vw, 793px" /></a></p><p> As AI moves into nearly every corner of the hospital, leaders across departments face the same questions: How do we bring our people along? How do we train the next generation? How do we make sure the technology does what it needs to do?</p> <p>The post <a href="https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/">What Medical Coding Teaches Every Health System About AI Adoption</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ---
 
