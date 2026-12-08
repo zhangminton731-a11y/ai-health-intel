@@ -2,9 +2,9 @@
   "checks": [
     {
       "attempt": 1,
-      "bytes_read": 16774,
+      "bytes_read": 17191,
       "content_type": "application/rss+xml",
-      "elapsed_ms": 78,
+      "elapsed_ms": 37,
       "error_code": null,
       "final_url": "https://www.nature.com/npjdigitalmed.rss",
       "http_status": 200,
@@ -13,15 +13,15 @@
     },
     {
       "kind": "article_metadata",
-      "status": "cached"
+      "status": "ok"
     },
     {
       "kind": "article_metadata",
-      "status": "cached"
+      "status": "ok"
     },
     {
       "kind": "article_metadata",
-      "status": "cached"
+      "status": "ok"
     },
     {
       "kind": "article_metadata",
@@ -49,13 +49,13 @@
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 1380,
+  "elapsed_ms": 6455,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-08T07:06:57+00:00",
+  "generated_at": "2026-12-08T19:32:00+00:00",
   "item_count": 8,
-  "last_checked_at": "2026-12-08T07:06:57+00:00",
-  "last_success_at": "2026-12-08T07:06:57+00:00",
+  "last_checked_at": "2026-12-08T19:32:00+00:00",
+  "last_success_at": "2026-12-08T19:32:00+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",
