@@ -1,9 +1,140 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T05:46:42+00:00",
-  "as_of": "2026-12-09",
+  "generated_at": "2026-12-09T22:27:39+00:00",
+  "as_of": "2026-12-10",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.nature.com/articles/s41591-026-04765-0",
+      "t": "用于罕见疾病诊断的推理大语言模型：随机人工智能医生辅助试验",
+      "te": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+      "s": "在这里，我们介绍 RaDaR（罕见疾病导航器），这是一种用于罕见疾病诊断的开源推理大语言模型（320 亿个参数）。在一项随机医生辅助试验中，与单独的互联网搜索相比，RaDaR 辅助将医生的罕见疾病诊断准确性（主要结果）提高了 21.4 个百分点 (P < 0.0001)。在一项随机医生辅助试验中，与单独使用互联网搜索相比，新开发的用于罕见疾病诊断的大型语言模型极大地提高了医生的诊断准确性。",
+      "se": "Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alone (P < 0.0001). In a randomized physician-assistance trial, a newly developed large language model for rare-disease diagnosis strongly improved physicians’ diagnostic accuracy compared to the use of internet search alone.",
+      "u": "https://www.nature.com/articles/s41591-026-04765-0",
+      "image": "",
+      "src": "Nature Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "design",
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_medicine",
+        "summary_source": "https://www.nature.com/articles/s41591-026-04765-0",
+        "upstream_id": "https://www.nature.com/articles/s41591-026-04765-0"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 72,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-09T22:28:25+00:00",
+        "input_hash": "1ab41bd1f8aed60e4f59dc60bba52e1d2e461c7ad190e88b099ddbc793712282",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该研究提供随机医师辅助试验与外部验证，量化了推理LLM对罕见病诊断准确率的提升（21.4个百分点），并给出开源模型与合成数据训练框架，研究者可借鉴其试验设计、消融与回顾性队列评估路径；限制在于摘要未披露样本量、医师资历、对照设置细节与外部验证规模，临床落地效果仍需全文核实。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "507107d9-b512-486c-8300-e06fe5c7a132",
+              "seconds": 1.71,
+              "usage": {
+                "completion_tokens": 176,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 428,
+                "prompt_tokens": 1324,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1500
+              }
+            },
+            "support": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alon",
+            "total": 75
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 6,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "4288b0cc-7575-419a-8a6d-8f68353b4d4e",
+              "seconds": 1.35,
+              "usage": {
+                "completion_tokens": 156,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 172,
+                "prompt_tokens": 1324,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1480
+              }
+            },
+            "support": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alon",
+            "total": 69
+          }
+        ],
+        "score": 72,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-09",
+      "reasons": {
+        "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
+      },
+      "historical": true
+    },
     {
       "id": "pmid:43139048",
       "t": "SYS6010 与化疗治疗 EGFR 酪氨酸激酶抑制剂耐药、EGFR 突变的晚期非小细胞肺癌 (SYNSTAR01)：一项在中国进行的多中心、开放标签、随机 3 期试验的中期分析。",
@@ -126,7 +257,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -252,7 +383,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -379,7 +510,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -508,7 +639,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -638,7 +769,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -765,7 +896,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -892,7 +1023,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -1019,7 +1150,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -1058,9 +1189,7 @@
         "observed_in_sources": [
           "annals_internal_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-08T19:32:00+00:00",
         "source_id": "annals_internal_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112597",
         "upstream_id": "43112597"
@@ -1147,7 +1276,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -1274,7 +1403,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -1401,7 +1530,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -1530,7 +1659,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -1659,7 +1788,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -1790,7 +1919,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -1918,7 +2047,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -2045,7 +2174,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -2174,7 +2303,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
@@ -2299,7 +2428,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
@@ -2427,7 +2556,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
@@ -2556,7 +2685,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
@@ -2685,7 +2814,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
@@ -2812,7 +2941,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。"
@@ -2941,7 +3070,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。"
@@ -3069,7 +3198,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。"
@@ -3193,7 +3322,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。"
@@ -3315,7 +3444,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。"
@@ -3445,7 +3574,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。"
@@ -3574,7 +3703,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。"
@@ -3705,7 +3834,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。"
@@ -3834,7 +3963,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。"
@@ -3963,7 +4092,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。"
@@ -4092,7 +4221,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。"
@@ -4221,7 +4350,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "该回顾性多中心队列显示，基于影像报告与临床数据的XGBoost模型在1/3/5年胰腺癌预测上AUC约0.94–0.96，并优于指南分层；研究者可借鉴其利用既有文本报告建模、以时间分层评估及与放射科医生对照的设计，但需注意事件率仅1.8%、缺乏外部独立验证和前瞻性验证，不能据此推断临床获益。"
@@ -4345,7 +4474,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-23",
       "reasons": {
         "industry": "这是首个针对LGMD2I/R9的获批药物，直接改变该罕见病无药可用的临床与市场格局，产业读者可据此判断罕见病研发注册路径与准入机会；但材料仅证实审批动作，未披露疗效数据、对照设计与定价信息，实质获益幅度仍待查。"
@@ -4473,521 +4602,22 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "这项多中心随机优效性试验直接比较儿童青少年急性行为紊乱的两种肌注镇静药，阴性的主要结局与一例呼吸暂停不良事件为急诊用药选择和研究设计提供可复用证据；限制在于开放标签、仅约三分之二受试者在随机后30分钟内给药，且两组有效率均有限。"
       },
       "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41591-026-04731-w",
-      "t": "BCMA CAR-T 细胞治疗相关小肠结肠炎中粘膜 CAR<sup>+</sup> T 细胞的扩增和细胞毒性",
-      "te": "Expansion and cytotoxicity of mucosal CAR<sup>+</sup> T cells in enterocolitis associated with BCMA CAR-T cell therapy",
-      "s": "Ciltacabtagene autoleucel (cilta-cel) 是一种 B 细胞成熟抗原靶向嵌合抗原受体 (CAR) T 细胞产品，被批准用于复发/难治性多发性骨髓瘤治疗。此前报道的 cilta-cel 后免疫效应细胞小肠结肠炎 (IEC-EC) 病例被描述为与克隆 CAR T 细胞群相关的严重腹泻。在此，我们报告了 MD 安德森癌症中心 158 名接受 cilta-cel 治疗的患者中出现 9 例 cilta-cel 相关的 IEC-EC 病例，并伴有 CAR T 细胞阳性 (CAR+) 浸润（6 个月里程碑时的发病率为 5.1%，全球发病率为 5.7%）。 Cilta-cel 浸润是 IEC-EC 的主要原因，通过载体整合分析、流式细胞术和 T 细胞受体测序测量，所有病例均显示单克隆或寡克隆 T 细胞群。",
-      "se": "Ciltacabtagene autoleucel (cilta-cel) is a B cell maturation-antigen-targeting chimeric antigen receptor (CAR) T cell product approved for relapsed/refractory multiple myeloma treatment. Previously reported cases of post-cilta-cel immune effector cell enterocolitis (IEC-EC) have been described as a severe diarrhea associated with clonal CAR T cell populations. Here we report nine cases of cilta-cel-associated IEC-EC with CAR T cell-positive (CAR+) infiltration in 158 cilta-cel-treated patients at MD Anderson Cancer Center (incidence of 5.1% at a 6-month landmark and 5.7% globally). Cilta-cel infiltration was the primary cause of IEC-EC, and all cases demonstrated monoclonal or oligoclonal T cell populations as measured by vector integration analysis, flow cytometry and T cell receptor sequencing.",
-      "u": "https://www.nature.com/articles/s41591-026-04731-w",
-      "image": "",
-      "src": "Nature Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_medicine",
-        "summary_source": "https://www.nature.com/articles/s41591-026-04731-w",
-        "upstream_id": "https://www.nature.com/articles/s41591-026-04731-w"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-23T09:21:20+00:00",
-        "input_hash": "280337890e8230900ad6912e76f6b0d5c9f51d518736434fff767b9411545a9a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "基于158例治疗队列的9例活检确诊报告，用载体整合、流式和TCR测序多模态刻画CAR+克隆浸润的细胞毒表型与十二指肠富集，为CAR-T胃肠道毒性机制和鉴别T细胞淋巴瘤提供可复用分析路径；但为单中心回顾性观察，样本小且无对照干预，机制仍属关联。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 6,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "基于158例治疗队列的9例活检确诊报告，用载体整合、流式和TCR测序多模态刻画CAR+克隆浸润的细胞毒表型与十二指肠富集，为CAR-T胃肠道毒性机制和鉴别T细胞淋巴瘤提供可复用分析路径；但为单中心回顾性观察，样本小且无对照干预，机制仍属关联。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "60532f60-5e1c-463f-bf09-07a826ffae1f",
-              "seconds": 1.61,
-              "usage": {
-                "completion_tokens": 160,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 177,
-                "prompt_tokens": 1329,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1489
-              }
-            },
-            "support": "we report nine cases of cilta-cel-associated IEC-EC with CAR T cell-positive (CAR+) infiltration in 158 cilta-cel-treated patients at MD Anderson Cancer Center",
-            "total": 68
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 7,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该研究基于158例接受cilta-cel治疗的患者中的9例活检确诊病例，利用载体整合分析、流式细胞术和TCR测序揭示IEC-EC为十二指肠为主的克隆性CAR+细胞毒性T细胞浸润，与CAR-T后外周T细胞淋巴瘤在驱动突变谱上可区分。对研究者而言，这提供了CAR-T非血液学毒性机制鉴别与监测的具体范式；但为单中心回顾性观察，样本量有限，发生率与因果推断需外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "73626dc6-4348-4ac1-9960-a5e631bc0628",
-              "seconds": 1.93,
-              "usage": {
-                "completion_tokens": 190,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 177,
-                "prompt_tokens": 1329,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1519
-              }
-            },
-            "support": "Here we report nine cases of cilta-cel-associated IEC-EC with CAR T cell-positive (CAR+) infiltration in 158 cilta-cel-treated patients at MD Anderson Cancer Center",
-            "total": 75
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-19",
-      "reasons": {
-        "research": "基于158例治疗队列的9例活检确诊报告，用载体整合、流式和TCR测序多模态刻画CAR+克隆浸润的细胞毒表型与十二指肠富集，为CAR-T胃肠道毒性机制和鉴别T细胞淋巴瘤提供可复用分析路径；但为单中心回顾性观察，样本小且无对照干预，机制仍属关联。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43057277",
-      "t": "在冈比亚和布基纳法索使用 R21/Matrix-M 进行季节性大规模疫苗接种以对抗疟疾：一项开放标签、整群随机、对照试验。",
-      "te": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
-      "s": "背景 WHO 推荐用于幼儿的 R21/Matrix-M (R21) 疟疾候选疫苗可以扩展到整个人群。在疟疾传播高峰之前进行季节性大规模疫苗接种（SMV）可能是加速消除疟疾进展的一个有前途的工具。我们的目的是评估 SMV 与 R21 在西非两个疟疾流行地区的安全性和有效性。方法 这项开放标签、整群随机、对照试验在冈比亚（一个具有低度至中度季节性传播的环境）和布基纳法索（一个具有强烈季节性传播的环境）进行。通过计算机限制随机化，54 个中等规模的村庄（冈比亚 30 个，布基纳法索 24 个）被随机分配（1:1），接受带有 R21 的 SMV（干预组）或不接受 SMV（对照组）。",
-      "se": "Background The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa. Methods This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (intervention group) or no SMV (control group).",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01562-x",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43057277",
-        "upstream_id": "43057277"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-23T09:22:13+00:00",
-        "input_hash": "20420d2531726df826fb3f4a3d7523e3afcd29bac7c83f06ef539ca0f74dc6ec",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是一项开放标签、整群随机对照试验，在冈比亚和布基纳法索两个传播强度不同的西非现场评估R21季节性群体接种，显示疟疾感染几率下降70%；研究者可借鉴其整群随机设计、跨传播强度现场与横断面终点的实施细节及局限，对全人群接种策略的因果判断需结合开放性、接种覆盖差异和单季调查解读。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 6,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "这是一项开放标签、整群随机对照试验，在冈比亚和布基纳法索两个传播强度不同的西非现场评估R21季节性群体接种，显示疟疾感染几率下降70%；研究者可借鉴其整群随机设计、跨传播强度现场与横断面终点的实施细节及局限，对全人群接种策略的因果判断需结合开放性、接种覆盖差异和单季调查解读。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "dd2a894a-95f5-4dc6-b240-e2dc6051a33a",
-              "seconds": 1.77,
-              "usage": {
-                "completion_tokens": 170,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 227,
-                "prompt_tokens": 1379,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1549
-              }
-            },
-            "support": "SMV with R21 reduced the odds of malaria infection by 70% (adjusted odds ratio 0·30 [95% CI 0·20-0·44]; p",
-            "total": 64
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项针对R21的季节性大规模接种整群随机对照试验显示，在两个传播强度不同的西非现场，疟疾感染几率降低约70%，为将WHO推荐的儿童疫苗扩展到全人群提供了直接证据。研究者可重点关注开放标签设计、横断面终点的评价方式、各轮接种依从性以及不同传播强度下外推结果的差异。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "dca677e6-930c-4dd7-8d26-a1771df054b2",
-              "seconds": 1.57,
-              "usage": {
-                "completion_tokens": 158,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 227,
-                "prompt_tokens": 1379,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1537
-              }
-            },
-            "support": "SMV with R21 reduced the odds of malaria infection by 70% (adjusted odds ratio 0·30 [95% CI 0·20-0·44]; p",
-            "total": 79
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-19",
-      "reasons": {
-        "research": "这是一项开放标签、整群随机对照试验，在冈比亚和布基纳法索两个传播强度不同的西非现场评估R21季节性群体接种，显示疟疾感染几率下降70%；研究者可借鉴其整群随机设计、跨传播强度现场与横断面终点的实施细节及局限，对全人群接种策略的因果判断需结合开放性、接种覆盖差异和单季调查解读。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43057276",
-      "t": "2010 年至 2024 年英国女性的生殖健康：重复性横断面全国性态度和生活方式调查 (Natsal) 的结果。",
-      "te": "Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-      "s": "背景 随着对激素犹豫和出生率下降的日益关注，重大政策和资金变化威胁着英国（英格兰、苏格兰和威尔士）获得基本生殖服务和生殖自主权的机会。我们报告了2010年至2024年英国育龄妇女生殖健康指标的患病率、变化和社会人口统计学差异。方法英国全国性态度和生活方式调查（Natsal）是横断面、全国代表性的调查（Natsal-3 2010年9月6日至2012年8月31日；Natsal-4 2022年9月20日至4月2024 年 5 月）。",
-      "se": "Background Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024. Methods Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024).",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01551-5",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43057276",
-        "upstream_id": "43057276"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 77,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-26T03:35:40+00:00",
-        "input_hash": "023e3ccf0f097ffaef429a8f3b99608d2f4edcd4f196863b51f400277e2831a7",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "Natsal两次全国概率抽样调查的对比提供了英国女性生殖健康自主权指标的可比趋势，揭示了避孕使用下降、不想要孩子比例翻倍及社会经济不平等，对理解人口与生殖健康服务需求有实质价值；但横截面设计只能提示关联，且需注意概率与非概率样本合并分析的限制。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "Natsal两次全国概率抽样调查的对比提供了英国女性生殖健康自主权指标的可比趋势，揭示了避孕使用下降、不想要孩子比例翻倍及社会经济不平等，对理解人口与生殖健康服务需求有实质价值；但横截面设计只能提示关联，且需注意概率与非概率样本合并分析的限制。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "7c91a0dc-c710-42b1-b2c8-e27dcc65e382",
-              "seconds": 2.67,
-              "usage": {
-                "completion_tokens": 187,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 766,
-                "prompt_tokens": 1662,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1849
-              }
-            },
-            "support": "The proportion of those aged 16-44 years reporting definitely not wanting children more than doubled from Natsal-3 to Natsal-4 (from 7·7% to 16·6%; adjusted OR 1·66, 95% CI 1·28-2·16), driven by women",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "基于两轮全国概率抽样调查（Natsal-3 与 Natsal-4）的可比指标，提供了英国女性避孕使用、流产、生育意愿及社会经济不平等的纵向变化证据；但属横断面重复调查，只能提示关联而非因果，且部分非概率样本用于亚组分析。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "81c7dbc9-6a79-4d07-96e0-c4d7d9d15b91",
-              "seconds": 2.12,
-              "usage": {
-                "completion_tokens": 149,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 254,
-                "prompt_tokens": 1662,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1811
-              }
-            },
-            "support": "The increase in women not intending to have children has major demographic implications and, alongside the persistent unmet need for effective contraception, underscores the importance of high-quality",
-            "total": 77
-          }
-        ],
-        "score": 77,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-19",
-      "reasons": {
-        "research": "Natsal两次全国概率抽样调查的对比提供了英国女性生殖健康自主权指标的可比趋势，揭示了避孕使用下降、不想要孩子比例翻倍及社会经济不平等，对理解人口与生殖健康服务需求有实质价值；但横截面设计只能提示关联，且需注意概率与非概率样本合并分析的限制。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43056070",
-      "t": "医学影像和儿童及青少年脑肿瘤风险。",
-      "te": "Medical Imaging and Pediatric and Adolescent Brain Tumor Risk.",
-      "s": "重要性 医学成像的电离辐射可能会增加脑肿瘤的风险。目的 量化儿童和青少年与医学成像辐射暴露相关的脑肿瘤风险。设计、背景和参与者 对 1996 年至 2016 年出生的儿童进行回顾性队列研究，这些儿童从出生起就在美国 6 个医疗保健系统或加拿大安大略省入组，并且在 2 岁时仍存活且未患癌症，随访至 2017 年 12 月 31 日（美国站点）和 2024 年 12 月 31 日（安大略省）。暴露 医学成像对大脑造成的累积辐射剂量滞后 2 年。主要结果和措施 发生脑或其他中枢神经系统肿瘤。使用分类剂量的 Cox 比例风险模型估计危险比 (HR)，使用连续剂量的线性剂量反应模型估计过量相对风险 (ERR)。",
-      "se": "Importance Ionizing radiation from medical imaging may increase brain tumor risk. Objective To quantify brain tumor risk associated with radiation exposure from medical imaging in children and adolescents. Design, setting, and participants Retrospective cohort study of children born from 1996 through 2016 who were enrolled from birth in 6 US health care systems or Ontario, Canada, and were alive and cancer-free at age 2 years, with follow-up through December 31, 2017 (US sites), and December 31, 2024 (Ontario). Exposures Cumulative radiation dose to the brain from medical imaging, lagged by 2 years. Main outcomes and measures Incident brain or other central nervous system tumors. Hazard ratios (HRs) were estimated using Cox proportional hazards models for categorical dose, and excess relative risks (ERRs) were estimated using linear dose-response models for continuous dose.",
-      "u": "https://doi.org/10.1001/jama.2026.20441",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design",
-        "analysis"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43056070",
-        "upstream_id": "43056070"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 77,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-23T09:22:16+00:00",
-        "input_hash": "79e229b688d905d899173335bb56b5fa10bc2cd9730c3ef29dae7a7f5dacea2a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "大型多中心回顾性队列（约370万儿童、4500万人年、1536例脑瘤）量化了儿童医学影像累积脑部辐射剂量与脑瘤风险的剂量-反应关系，为儿科CT等检查的临床 justification 和剂量最小化提供了可引用的定量依据。限制是观察性设计、依赖剂量与诊断记录，不能直接证明因果，摘要也未给出具体风险估计值。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 9,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项回顾性多中心队列覆盖370万儿童、4570万人年，量化了医学影像累积辐射与儿童脑瘤风险之间的剂量反应关系，为临床开单和低剂量方案提供依据；但属观察性关联，残余混杂与筛查指征（逆因果）限制因果解读，摘要未给具体HR/ERR数值。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "a5811af8-e301-4f5b-8207-018bafc6555e",
-              "seconds": 1.76,
-              "usage": {
-                "completion_tokens": 151,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 254,
-                "prompt_tokens": 1278,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1429
-              }
-            },
-            "support": "Retrospective cohort study of children born from 1996 through 2016 who were enrolled from birth in 6 US health care systems or Ontario, Canada",
-            "total": 78
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "大型多中心回顾性队列（约370万儿童、4500万人年、1536例脑瘤）量化了儿童医学影像累积脑部辐射剂量与脑瘤风险的剂量-反应关系，为儿科CT等检查的临床 justification 和剂量最小化提供了可引用的定量依据。限制是观察性设计、依赖剂量与诊断记录，不能直接证明因果，摘要也未给出具体风险估计值。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "fa5d9326-0a9e-42f1-b100-ed216e0a890e",
-              "seconds": 1.71,
-              "usage": {
-                "completion_tokens": 166,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 254,
-                "prompt_tokens": 1278,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1444
-              }
-            },
-            "support": "Retrospective cohort study of children born from 1996 through 2016 who were enrolled from birth in 6 US health care systems or Ontario, Canada",
-            "total": 77
-          }
-        ],
-        "score": 77,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-19",
-      "reasons": {
-        "research": "大型多中心回顾性队列（约370万儿童、4500万人年、1536例脑瘤）量化了儿童医学影像累积脑部辐射剂量与脑瘤风险的剂量-反应关系，为儿科CT等检查的临床 justification 和剂量最小化提供了可引用的定量依据。限制是观察性设计、依赖剂量与诊断记录，不能直接证明因果，摘要也未给出具体风险估计值。"
-      },
-      "historical": true
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-09",
+      "item_ids": [
+        "url:https://www.nature.com/articles/s41591-026-04765-0"
+      ],
+      "minutes": 1
+    },
     {
       "date": "2026-12-04",
       "item_ids": [
@@ -5079,16 +4709,6 @@
         "url:https://www.nature.com/articles/s41746-026-03441-4"
       ],
       "minutes": 2
-    },
-    {
-      "date": "2026-11-19",
-      "item_ids": [
-        "pmid:43056070",
-        "pmid:43057276",
-        "pmid:43057277",
-        "url:https://www.nature.com/articles/s41591-026-04731-w"
-      ],
-      "minutes": 4
     }
   ]
 }

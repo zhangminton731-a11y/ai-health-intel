@@ -2,14 +2,14 @@
   "checks": [
     {
       "attempt": 1,
-      "bytes_read": 0,
+      "bytes_read": 15730,
       "content_type": "application/rss+xml",
-      "elapsed_ms": 315,
+      "elapsed_ms": 118,
       "error_code": null,
       "final_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "http_status": 304,
+      "http_status": 200,
       "kind": "rss_fetch",
-      "response_kind": "not_modified"
+      "response_kind": "feed"
     },
     {
       "kind": "fda_release",
@@ -97,13 +97,13 @@
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 9414,
+  "elapsed_ms": 1664,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-09T05:46:42+00:00",
+  "generated_at": "2026-12-09T22:27:39+00:00",
   "item_count": 20,
-  "last_checked_at": "2026-12-09T05:46:42+00:00",
-  "last_success_at": "2026-12-09T05:46:42+00:00",
+  "last_checked_at": "2026-12-09T22:27:39+00:00",
+  "last_success_at": "2026-12-09T22:27:39+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",

@@ -1,0 +1,5 @@
+{
+  "summary": "Digital medicine can fail when external dependencies become unavailable while local applications stay responsive. In low-resourced hospitals, limited power, computing, support and recovery capacity turn this hidden failure into clinical delay and record conflict. We define it as Asymmetric Network Disruption (AND) and propose clinical transaction completion as the safety unit. A minimum local operating capability, a Digital Resilience Bill of Materials (DR-BOM) and proportionate verification operationalise offline-first resilience.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03582-6",
+  "url": "https://www.nature.com/articles/s41746-026-03582-6"
+}
