@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T19:32:00+00:00",
+  "generated_at": "2026-12-09T05:46:42+00:00",
   "as_of": "2026-12-09",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -1058,7 +1058,9 @@
         "observed_in_sources": [
           "annals_internal_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-08T19:32:00+00:00",
         "source_id": "annals_internal_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112597",
         "upstream_id": "43112597"

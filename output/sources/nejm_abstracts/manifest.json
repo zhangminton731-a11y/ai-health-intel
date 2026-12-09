@@ -1,17 +1,24 @@
 {
-  "checks": [],
-  "consecutive_failures": 1,
-  "elapsed_ms": 62974,
+  "checks": [
+    {
+      "count": 30,
+      "hit_count": 55,
+      "kind": "europe_pmc",
+      "query": "ISSN:0028-4793 AND HAS_ABSTRACT:Y AND FIRST_PDATE:[2026-09-10 TO 2026-12-09] sort_date:y"
+    }
+  ],
+  "consecutive_failures": 0,
+  "elapsed_ms": 21912,
   "enabled": true,
-  "error": "RuntimeError: request failed after 3 attempts: TimeoutError",
-  "generated_at": "2026-12-08T19:32:00+00:00",
-  "item_count": 0,
-  "last_checked_at": "2026-12-08T19:32:00+00:00",
-  "last_success_at": "2026-12-08T07:06:57+00:00",
-  "recovered": false,
+  "error": "",
+  "generated_at": "2026-12-09T05:46:42+00:00",
+  "item_count": 30,
+  "last_checked_at": "2026-12-09T05:46:42+00:00",
+  "last_success_at": "2026-12-09T05:46:42+00:00",
+  "recovered": true,
   "required": false,
   "role": "supplemental",
   "source_id": "nejm_abstracts",
   "source_kind": "europe_pmc",
-  "status": "failed"
+  "status": "ok"
 }
