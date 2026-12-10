@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T22:27:39+00:00",
+  "generated_at": "2026-12-10T11:17:21+00:00",
   "as_of": "2026-12-10",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -36,7 +36,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_medicine"
@@ -132,6 +132,261 @@
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43158682",
+      "t": "脐带挤奶与早期脐带夹闭对无活力的晚期早产儿和足月婴儿的影响：CORDMILK 随机临床试验。",
+      "te": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
+      "s": "重要性 无活力的婴儿可能会受益于胎盘输血，但当需要立即复苏时，延迟脐带结扎通常是不可行的。干预措施 医院随机进行脐带挤奶（在 2 秒内向婴儿挤出约 20 厘米的脐带，并在让脐带重新充满后重复 3 次）或早期脐带夹闭（出生后 60 秒内），持续 6 个月，或直到达到目标样本量的 50%，然后再进行替代干预，此过程持续到达到样本量。",
+      "se": "Importance Nonvigorous infants may benefit from placental transfusion, but delayed cord clamping is often not feasible when immediate resuscitation is required. Interventions Hospitals were randomized to perform either umbilical cord milking (approximately 20 cm of umbilical cord was milked toward the infant over 2 seconds and repeated 3 more times after allowing the cord to refill) or early cord clamping (within 60 seconds after birth) for 6 months or until 50% of the target sample size was reached before crossing over to the alternate intervention, with this process continued until sample size was achieved.",
+      "u": "https://doi.org/10.1001/jama.2026.24529",
+      "image": "",
+      "src": "JAMA · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jama_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "jama_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43158682",
+        "upstream_id": "43158682"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-10T11:18:30+00:00",
+        "input_hash": "79f2eded461b6a573ddf9282ce88bee393c8a9f2330414dbcef2e9e0e2faa7ad",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项大型多中心整群随机交叉试验在3448例无活力晚期早产儿和足月儿中显示，脐带挤奶相较早断脐未降低中重度HIE或死亡风险，为此前证据有限的急救场景提供了明确的阴性结论；限制在于整群设计、单一国家实施，且摘要未披露具体校正变量与亚组。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "f6702b8f-b8a6-4495-a52d-a17d1279a772",
+              "seconds": 1.86,
+              "usage": {
+                "completion_tokens": 165,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 709,
+                "prompt_tokens": 1605,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1770
+              }
+            },
+            "support": "Among nonvigorous late preterm and term infants, umbilical cord milking did not reduce the risk of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization compared",
+            "total": 72
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "b1115c98-bd76-4288-b848-f075ce3d9f6a",
+              "seconds": 1.66,
+              "usage": {
+                "completion_tokens": 161,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 197,
+                "prompt_tokens": 1605,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1766
+              }
+            },
+            "support": "Among nonvigorous late preterm and term infants, umbilical cord milking did not reduce the risk of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization compared",
+            "total": 71
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-09",
+      "reasons": {
+        "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43158512",
+      "t": "Sacituzumab Tirumotecan 治疗未经治疗的晚期三阴性乳腺癌。",
+      "te": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
+      "s": "背景 Sacituzumab tirumotecan 是一种滋养层细胞表面抗原 2 定向抗体药物偶联物，对既往接受过治疗的晚期三阴性乳腺癌患者具有临床活性。在中位随访 13.2 个月时，沙妥珠单抗替鲁莫特康组的中位无进展生存期为 12.1 个月，化疗组为 6.0 个月（疾病进展或死亡的风险比，0.41；95% 置信区间 [CI]，0.32 至 0.52；P < 0.001）；基于治疗政策策略的预先指定的补充分析结果相似（风险比，0.41；95% CI，0.32 至 0.52）。",
+      "se": "Background Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer. At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death, 0.41; 95% confidence interval [CI], 0.32 to 0.52; P < 0.001); results were similar in a prespecified supplementary analysis based on a treatment-policy strategy (hazard ratio, 0.41; 95% CI, 0.32 to 0.52).",
+      "u": "https://doi.org/10.1056/nejmoa2611997",
+      "image": "",
+      "src": "NEJM · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43158512",
+        "upstream_id": "43158512"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-10T11:18:31+00:00",
+        "input_hash": "bbff901594699890978ba93a82f027529ac2553583c094597b133578b9345ecc",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这是一项在中国71个中心开展的3期随机对照试验，首次报告sacituzumab tirumotecan一线治疗晚期TNBC的PFS显著获益（12.1 vs 6.0个月，HR 0.41），研究设计、分层因素与期中分析边界清晰，可供研究者判断该ADC在一线治疗中的定位与后续试验设计参考；主要限制是随访仅13.2个月、OS尚未成熟且几乎全部患者PD-L1 CPS<10，外推需谨慎。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5d09212a-b2ac-4ddc-bb10-16a304388885",
+              "seconds": 2.46,
+              "usage": {
+                "completion_tokens": 227,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 447,
+                "prompt_tokens": 1343,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1570
+              }
+            },
+            "support": "At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death,",
+            "total": 77
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "aba6c7d6-70a8-48e4-9068-cf8901bf3076",
+              "seconds": 1.99,
+              "usage": {
+                "completion_tokens": 183,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 191,
+                "prompt_tokens": 1343,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1526
+              }
+            },
+            "support": "Among 537 patients who underwent randomization (267 to sacituzumab tirumotecan and 270 to chemotherapy), 536 (99.8%) had a PD-L1 combined positive score of less than 10.",
+            "total": 74
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-09",
+      "reasons": {
+        "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
       },
       "historical": true
     },
@@ -809,7 +1064,9 @@
         "observed_in_sources": [
           "bmj_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-09T22:27:39+00:00",
         "source_id": "bmj_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43126528",
         "upstream_id": "43126528"
@@ -1189,7 +1446,9 @@
         "observed_in_sources": [
           "annals_internal_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-09T22:27:39+00:00",
         "source_id": "annals_internal_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43112597",
         "upstream_id": "43112597"
@@ -4614,9 +4873,11 @@
     {
       "date": "2026-12-09",
       "item_ids": [
-        "url:https://www.nature.com/articles/s41591-026-04765-0"
+        "pmid:43158512",
+        "url:https://www.nature.com/articles/s41591-026-04765-0",
+        "pmid:43158682"
       ],
-      "minutes": 1
+      "minutes": 2
     },
     {
       "date": "2026-12-04",
