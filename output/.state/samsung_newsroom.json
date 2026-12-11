@@ -1,11 +1,9 @@
 {
   "url:https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings": "c2733fc21a4f6ad6f371e1f47386e9dc3d6beac078326c3c228ec5bf25704927",
   "url:https://news.samsung.com/global/beyond-the-medal-samsung-helps-young-athletes-explore-what-comes-next-at-dakar-2026": "b7cca859235de20a08d7a45fa23a0b24623cb5babdbb1c93706443e1abc3d792",
-  "url:https://news.samsung.com/global/discover-new-ways-to-live-smarter-samsung-electronics-launches-samsung-week-2026-in-63-countries": "587b50ecb5c4b24ce9b31af16b5d350f186a94da43cdb5601f4124d50537ee17",
   "url:https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs": "fa14b563d0052b863443eb66a8fddcedf477fed1fcc1a100a697edeefd268600",
   "url:https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards": "daa639ea9dfaa39b70567ab60f46c703b0a344980def503d536f52293677424d",
   "url:https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on": "daa6eea56a4c84ae37c954143e0df225c79f7171883ad017bf302936e5b0dfa6",
-  "url:https://news.samsung.com/global/infographic-80-years-of-jbl-from-studios-and-stages-to-everyday-life": "3e6b66a4911fdf978b8725aaaae79b00c58d76f8fa9ed047b443f44365399708",
   "url:https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs": "5dea2ea7a58c25834cc94c0be6dbbd1ef90eafe88cffd4a6a5588b11e656fbf4",
   "url:https://news.samsung.com/global/inside-dakar-2026-how-galaxy-innovation-shaped-the-athlete-experience": "2dee9885173ea371fddffca45e8ff0f9262b89de429648d13751e0335def0f12",
   "url:https://news.samsung.com/global/inside-jbl-playback-gallery-80-years-of-sound-innovation": "a8fb617305856c98108aa2993ee3d4a03104e54a57fde952ff945a53c0c8b01d",
@@ -22,6 +20,7 @@
   "url:https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland": "656f7eba0b74e080191abf8aee6e011900721a467876b69f167b9d272009ce65",
   "url:https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth": "c1c3edeea9ba5ad0127af0fde26499fb71ff5adfecf2428a8253cc280e4b1a97",
   "url:https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness": "3b2d23911b319a0590207a37feea6240aacf3fbcbc1be24e93549707dfe8d489",
+  "url:https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states": "9624046f56e4688a91b7a7e89b22cad249ded92d8e6c6b690cf4be8531ed1788",
   "url:https://news.samsung.com/global/samsung-gallery-makes-it-easier-to-access-photos-and-videos-across-galaxy-devices": "2c3b7f5ed75894734784d2d2eac0c73c1627beeac3db3f11ba877aa7f376b872",
   "url:https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor": "1e6ec96c64149ae827173ec723074e3b385516d9a3b92d170363c8c65df7188f",
   "url:https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care": "dfabc3767f82177342553b548918f0c6c1b15d9e466a642a9bc2cb033310ef4a",
@@ -32,6 +31,7 @@
   "url:https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app": "06a4952bc8d6480c04fb8673a04b207fe7faa321dc1e8508291f6a26551c1f3f",
   "url:https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings": "55c7df21fd7e67c9112e89106356a527ee3fa2db6d76c27b924d61d6570cff11",
   "url:https://news.samsung.com/global/upgraded-sleep-apnea-feature-now-available-on-galaxy-ring-following-regulatory-approvals-from-us-fda-and-korea-mfds": "3a15ad2daa4d9bc403a31b20f353461e21c21ad46e11d889ce4e1ff44e856ae7",
+  "url:https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran": "7a06e73818e21d7e74b1f532ff246420f7fcac7c5e907b3931abb208858e3f67",
   "url:https://news.samsung.com/global/video-inside-the-tech-samsung-micro-rgb-tv": "d445e3ecd7f28930a489c0dc6a781d4e31dcf7f6ea0c5bd825a8d3d63c5007cc",
   "url:https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself": "995df96714c3b98c85750d6d3d96389a2a84530b5d64147d97821146aa6ce536"
 }
