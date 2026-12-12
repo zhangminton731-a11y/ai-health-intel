@@ -1,14 +1,144 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T00:30:56+00:00",
+  "generated_at": "2026-12-12T15:36:13+00:00",
   "as_of": "2026-12-12",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
+      "id": "url:https://www.nature.com/articles/s41746-026-03516-2",
+      "t": "结构性脑 MRI 中的深度无监督异常检测：大规模基准测试和偏差分析",
+      "te": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis",
+      "s": "我们提出了一个用于结构性脑 MRI 的深度无监督异常检测的大规模、多中心基准，其数据集比之前基准研究中使用的数据集大五倍。基于重建的方法，特别是受扩散启发的方法，实现了最强的病变分割性能，而基于特征的方法，使用预训练网络在嵌入空间中进行定位，在分布变化下表现出更大的鲁棒性。",
+      "se": "We present a large-scale, multi-center benchmark of deep unsupervised anomaly detection for structural brain MRI, drawing on a dataset five times larger than those used in previous benchmark studies. Reconstruction-based methods, particularly diffusion-inspired approaches, achieved the strongest lesion segmentation performance, while feature-based methods, using pretrained networks for localization in embedding spaces, showed greater robustness under distributional shifts.",
+      "u": "https://www.nature.com/articles/s41746-026-03516-2",
+      "image": "",
+      "src": "npj Digital Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "npj_digital_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "npj_digital_medicine",
+        "summary_source": "https://www.nature.com/articles/s41746-026-03516-2",
+        "upstream_id": "https://www.nature.com/articles/s41746-026-03516-2"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-12T15:37:45+00:00",
+        "input_hash": "568b455fa19dbacb3114d3f0b1c5f3f1cc047fa2d5ad5803220e1db85e72b343",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这是大规模多中心无监督脑部MRI异常检测基准，直接比较重建式与特征式方法并纳入监督UNet和微调基础模型，对研究者在方法选型、跨分布泛化评估和偏倚分析上有可复用价值；但仅为摘要，缺少数据集规模、指标和统计细节，无法据此判断临床可用性。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "7768e0a7-dc65-41e4-91bf-33d4d29c6994",
+              "seconds": 1.28,
+              "usage": {
+                "completion_tokens": 154,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 212,
+                "prompt_tokens": 1108,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1262
+              }
+            },
+            "support": "We present a large-scale, multi-center benchmark of deep unsupervised anomaly detection for structural brain MRI, drawing on a dataset five times larger than those used in previous benchmark studies.",
+            "total": 75
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c81c45f2-ddee-4f56-9745-e2e28f12714d",
+              "seconds": 1.22,
+              "usage": {
+                "completion_tokens": 145,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 212,
+                "prompt_tokens": 1108,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1253
+              }
+            },
+            "support": "Reconstruction-based methods, particularly diffusion-inspired approaches, achieved the strongest lesion segmentation performance, while feature-based methods, using pretrained networks for localizatio",
+            "total": 68
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "今天",
+      "date": "2026-12-12",
+      "reasons": {
+        "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
+      },
+      "historical": true
+    },
+    {
       "id": "url:https://www.nature.com/articles/s41591-026-04766-z",
-      "t": "",
+      "t": "近点护理血液检测用于预测高负担环境中暴露接触者结核病发病率的准确性和临床效用",
       "te": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings",
-      "s": "",
+      "s": "结核病 (TB) 预防性治疗是全球的优先事项。在这里，我们在一项前瞻性多国队列（ClinicalTrials.gov 标识符：NCT04825327）观察性研究中展示了对细菌学确诊结核病患者的家庭接触者进行的三项基于血液的近点护理测试的准确性和临床实用性。在世界卫生组织 (WHO) 6 个月内预测的最低特异性阈值 75% 下，Xpert MTB 宿主响应的敏感性为 61%（95% 置信区间 48-74），血红蛋白的敏感性为 37%（25-51）。 C 反应蛋白达到 52% (38-65)，特异性为 71% (69-72)。",
       "se": "Tuberculosis (TB) preventive treatment is a global priority. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction within 6 months, sensitivity was 61% (95% confidence interval 48–74) for Xpert MTB Host Response, 37% (25–51) for hemoglobin. C-reactive protein achieved 52% (38–65) at 71% specificity (69–72).",
       "u": "https://www.nature.com/articles/s41591-026-04766-z",
       "image": "",
@@ -33,7 +163,7 @@
         "design",
         "analysis"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_medicine"
@@ -129,6 +259,261 @@
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43172233",
+      "t": "依替米格与复发性或难治性多发性骨髓瘤 (CERVINO) 患者的标准可用疗法相比：来自开放标签、随机、3 期试验的中期分析结果。",
+      "te": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
+      "s": "这项研究解决了多发性骨髓瘤患者对有效、可耐受和可及的治疗方案日益增长的需求，因为一线抗 CD38 四联体使三级暴露或难治性早在首次复发时就很常见。依替米格未达到中位无进展生存期（95% CI 14·55 个月至不可估计），而标准可用治疗则为 6·2 个月（95% CI 4·63 至 7·26）（风险比 0·40 [95% CI 0·29-0·54]；p < 0·0001）。在这项中期分析中，与标准可用疗法相比，etentamig 显着改善了总体反应和无进展生存期。",
+      "se": "This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p < 0·0001). In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02365-2",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43172233",
+        "upstream_id": "43172233"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 77,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-12T15:37:46+00:00",
+        "input_hash": "714b949ce5f0a672626a0f58f0a96099b92d61dd8f5d80a667cb747ef4cc00c8",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项随机III期试验的中期分析显示，在三类暴露复发难治骨髓瘤中，etentamig较现有标准方案显著提高总缓解率（74% vs 46%）并延长PFS（HR 0.40），为后线治疗选择提供高级别证据；但这是中期分析、PFS中位未达到、随访仅11.4个月，且3/4级感染和CRS等毒性更高，研究者需关注成熟度与安全性权衡。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项随机III期试验的中期分析显示，在三类暴露复发难治骨髓瘤中，etentamig较现有标准方案显著提高总缓解率（74% vs 46%）并延长PFS（HR 0.40），为后线治疗选择提供高级别证据；但这是中期分析、PFS中位未达到、随访仅11.4个月，且3/4级感染和CRS等毒性更高，研究者需关注成熟度与安全性权衡。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "46e0bef6-7501-4e72-9ffc-9979782c5788",
+              "seconds": 1.45,
+              "usage": {
+                "completion_tokens": 207,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 1054,
+                "prompt_tokens": 1950,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 2157
+              }
+            },
+            "support": "Overall response assessed by independent review committee was observed in 145 of 196 patients (74% [95% CI 67·25-79·97]) in the etentamig group versus 90 of 197 patients (46% [38·59-52·91])",
+            "total": 77
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "CERVINO中期分析提供了etentamig在重度经治RRMM中对比标准化疗的随机对照3期证据，ORR与PFS终点均达统计学显著，同时披露CRS与感染等毒性谱，便于研究者评估获益-风险与后续试验设计。限制为开放标签、中期分析、PFS数据尚不成熟，且随访时间有限。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5f1d96f4-e434-4cfd-9a16-8aa411b1520d",
+              "seconds": 1.22,
+              "usage": {
+                "completion_tokens": 148,
+                "prompt_cache_hit_tokens": 1792,
+                "prompt_cache_miss_tokens": 158,
+                "prompt_tokens": 1950,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1792
+                },
+                "total_tokens": 2098
+              }
+            },
+            "support": "In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy.",
+            "total": 77
+          }
+        ],
+        "score": 77,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-11",
+      "reasons": {
+        "research": "这项随机III期试验的中期分析显示，在三类暴露复发难治骨髓瘤中，etentamig较现有标准方案显著提高总缓解率（74% vs 46%）并延长PFS（HR 0.40），为后线治疗选择提供高级别证据；但这是中期分析、PFS中位未达到、随访仅11.4个月，且3/4级感染和CRS等毒性更高，研究者需关注成熟度与安全性权衡。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43170720",
+      "t": "急性缺血性中风血管内血栓切除术期间的动脉内冷却盐水：一项随机临床试验。",
+      "te": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
+      "s": "重要性 血管内血栓切除术 (EVT) 是符合条件的大血管闭塞性中风患者的标准治疗方法，但近一半患者仍存在功能依赖性，并且尚未证明辅助神经保护治疗。选择性动脉内冷却可以提供局灶性神经保护，而无需全身低温。目的 确定 EVT 期间动脉内冷却生理盐水是否可以改善前循环大血管闭塞性卒中的 90 天功能结果。设计、设置和参与者 多中心、随机、开放标签试验，在中国 26 个卒中中心进行盲法结果评估。发病 24 小时内出现颈内动脉或 M1 大脑中动脉闭塞且美国国立卫生研究院卒中量表评分为 6 分或更高的 18 至 85 岁成年人符合资格。",
+      "se": "Importance Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia. Objective To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke. Design, setting, and participants Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of 6 or higher were eligible.",
+      "u": "https://doi.org/10.1001/jama.2026.23982",
+      "image": "",
+      "src": "JAMA · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jama_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "jama_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43170720",
+        "upstream_id": "43170720"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 76,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-12T15:37:48+00:00",
+        "input_hash": "a165f4d5cdf2da97190781e367a12d9015000f3c70ec48fdf73749a241210157",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 8,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "8f762d1d-e54c-46ba-8c0c-9de34276e0db",
+              "seconds": 1.5,
+              "usage": {
+                "completion_tokens": 194,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 662,
+                "prompt_tokens": 1558,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1752
+              }
+            },
+            "support": "Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI",
+            "total": 76
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 8,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该随机对照试验首次为血管内取栓辅助动脉内低温盐水提供了90天功能独立改善的阳性结果，补足了神经保护辅助治疗缺证据的空白；但为单国、开放标签、样本量262、随访期短，且作者自述需独立验证，研究者可据此设计多中心外部确认试验并关注安全性终点。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "d08cbad3-d6c0-4cb4-90ee-04194e95d1fa",
+              "seconds": 1.5,
+              "usage": {
+                "completion_tokens": 204,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 150,
+                "prompt_tokens": 1558,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1762
+              }
+            },
+            "support": "Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI",
+            "total": 76
+          }
+        ],
+        "score": 76,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-11",
+      "reasons": {
+        "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
       },
       "historical": true
     },
@@ -265,9 +650,9 @@
     },
     {
       "id": "pmid:43159668",
-      "t": "",
+      "t": "阿奇霉素预防霍乱患者儿童接触者的感染。",
       "te": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
-      "s": "",
+      "s": "背景 阿奇霉素预防是否能有效预防霍乱患者家庭接触者的霍乱弧菌感染尚不确定。阿奇霉素组有 27 名儿童 (8.6%) 发生霍乱弧菌感染，安慰剂组有 67 名儿童 (21.4%) 发生霍乱弧菌感染（风险比，0.41；95% 置信区间 [CI]，0.25 至 0.68；P < 0.001）。",
       "se": "Background Whether azithromycin prophylaxis is effective in preventing Vibrio cholerae infection among household contacts of patients with cholera is uncertain. V. cholerae infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68; P < 0.001).",
       "u": "https://doi.org/10.1056/nejmoa2600885",
       "image": "",
@@ -291,7 +676,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -392,9 +777,9 @@
     },
     {
       "id": "pmid:43159101",
-      "t": "",
+      "t": "他汀类药物对男性初级心血管疾病预防的长期作用：苏格兰西部冠状动脉预防研究。",
       "te": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
-      "s": "",
+      "s": "重要性 他汀类药物长期疗效和安全性的不确定性可能导致心血管疾病一级预防的摄取不理想。通过与常规电子健康记录的链接来确定事件事件和长期试验后他汀类药物的使用（n = 6567 [99.6%]）。",
       "se": "Importance Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease. Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]).",
       "u": "https://doi.org/10.1001/jama.2026.22665",
       "image": "",
@@ -418,7 +803,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -545,7 +930,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -673,7 +1058,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -802,7 +1187,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1184,7 +1569,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1441,7 +1826,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "bmj_abstracts"
@@ -1568,7 +1953,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -5255,11 +5640,20 @@
   ],
   "editions": [
     {
+      "date": "2026-12-12",
+      "item_ids": [
+        "url:https://www.nature.com/articles/s41746-026-03516-2"
+      ],
+      "minutes": 1
+    },
+    {
       "date": "2026-12-11",
       "item_ids": [
+        "pmid:43172233",
+        "pmid:43170720",
         "url:https://www.nature.com/articles/s41591-026-04766-z"
       ],
-      "minutes": 2
+      "minutes": 3
     },
     {
       "date": "2026-12-09",
@@ -5270,7 +5664,7 @@
         "pmid:43159101",
         "pmid:43159668"
       ],
-      "minutes": 4
+      "minutes": 3
     },
     {
       "date": "2026-12-04",
