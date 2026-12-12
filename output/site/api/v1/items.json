@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T06:36:16+00:00",
-  "as_of": "2026-12-11",
-  "count": 19,
+  "generated_at": "2026-12-12T00:30:56+00:00",
+  "as_of": "2026-12-12",
+  "count": 18,
   "items": [
     {
       "id": "event:oura-counsel-hsr-2026-12-03",
@@ -1245,97 +1245,6 @@
         "why": "这笔交易为运动数据平台提供了新的私募定价，也让员工股东获得退出渠道。",
         "topic": "business",
         "stage_label": "已宣布"
-      }
-    },
-    {
-      "id": "event:legion-health-series-a-2026-12-01",
-      "title": "线上精神科平台 Legion Health 获 1,700 万美元 A 轮融资",
-      "original_title": "Legion Health raises $17M Series A to make high-quality psychiatric care more accessible",
-      "summary": "Legion Health 12 月 1 日披露完成 1,700 万美元 A 轮融资，Nava Ventures 领投，Y Combinator 和 Alumni Ventures 等参投。",
-      "url": "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
-      "source": "Legion Health",
-      "source_type": "企业披露",
-      "published_at": "2026-12-01",
-      "topics": [
-        "business"
-      ],
-      "event_type": "closed",
-      "provenance": {
-        "evidence_urls": [
-          "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
-          "https://x.com/ArthurMacwaters/status/2127892630881304817",
-          "https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/"
-        ]
-      },
-      "sections": [
-        "industry"
-      ],
-      "categories": {
-        "industry": [
-          "business"
-        ]
-      },
-      "research_stages": [],
-      "recommendation_reasons": {
-        "industry": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。"
-      },
-      "reading_value_score": 86,
-      "editorial": {
-        "status": "scored",
-        "score": 86,
-        "selected": true,
-        "source_tier": "T2",
-        "threshold": 76,
-        "audiences": [
-          "industry"
-        ],
-        "reviews": [
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 8,
-              "novelty": 9,
-              "evidence": 9,
-              "relevance": 9,
-              "usefulness": 9
-            },
-            "total": 87,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
-            "support": "a $17 million Series A led by Nava Ventures"
-          },
-          {
-            "kind": "industry",
-            "axes": {
-              "significance": 8,
-              "novelty": 8,
-              "evidence": 9,
-              "relevance": 9,
-              "usefulness": 8
-            },
-            "total": 85,
-            "audiences": [
-              "industry"
-            ],
-            "reason": "融资改变线上精神科平台的扩张能力，监管原文给出续配试点的具体可用边界。",
-            "support": "a $17 million Series A led by Nava Ventures"
-          }
-        ],
-        "reason": "融资改变线上精神科平台的扩张能力，监管原文给出续配试点的具体可用边界。",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa"
-      },
-      "reader_event": {
-        "id": "legion-health-series-a-2026-12-01",
-        "lane": "consumer",
-        "region": "美国",
-        "event_date": "2026-12-01",
-        "stage": "closed",
-        "why": "公司称将继续投入团队、技术和患者服务。犹他州另有一项处方续配试点，首阶段须由执业临床人员复核。",
-        "topic": "business",
-        "stage_label": "已完成"
       }
     },
     {

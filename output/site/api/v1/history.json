@@ -1,9 +1,137 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T06:36:16+00:00",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-12T00:30:56+00:00",
+  "as_of": "2026-12-12",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.nature.com/articles/s41591-026-04766-z",
+      "t": "",
+      "te": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings",
+      "s": "",
+      "se": "Tuberculosis (TB) preventive treatment is a global priority. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction within 6 months, sensitivity was 61% (95% confidence interval 48–74) for Xpert MTB Host Response, 37% (25–51) for hemoglobin. C-reactive protein achieved 52% (38–65) at 71% specificity (69–72).",
+      "u": "https://www.nature.com/articles/s41591-026-04766-z",
+      "image": "",
+      "src": "Nature Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "design",
+        "analysis"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_medicine",
+        "summary_source": "https://www.nature.com/articles/s41591-026-04766-z",
+        "upstream_id": "https://www.nature.com/articles/s41591-026-04766-z"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-12T00:31:58+00:00",
+        "input_hash": "26a0632a8fb108f73292a8a3b2796f60b609f0d0b9054a1f5ee4a48b3cdbaadd",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "多国前瞻性队列以3031名家庭接触者、66例发病验证三种近即时血液检测，明确显示单标志物未达WHO TPP阈值，而Xpert MTB Host Response联合CRP可提升敏感性，为结核风险预测研究者和预防策略设计者提供可复用的设计与阴性结论。限制是事件数少、置信区间宽，组合策略仍需外部验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "987fbbcb-9afb-4892-b1c3-c1459f2d8a8d",
+              "seconds": 1.5,
+              "usage": {
+                "completion_tokens": 188,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 402,
+                "prompt_tokens": 1298,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1486
+              }
+            },
+            "support": "No individual test met the WHO target product profile (TPP) criteria. However, combining the Xpert MTB Host Response and C-reactive protein in parallel increased sensitivity to 76% (62–87), with 59% s",
+            "total": 72
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "9857cdad-0220-45ef-9218-5dc8b4778f6b",
+              "seconds": 1.29,
+              "usage": {
+                "completion_tokens": 185,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 146,
+                "prompt_tokens": 1298,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1483
+              }
+            },
+            "support": "No individual test met the WHO target product profile (TPP) criteria. However, combining the Xpert MTB Host Response and C-reactive protein in parallel increased sensitivity to 76% (62–87), with 59% s",
+            "total": 71
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-11",
+      "reasons": {
+        "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41591-026-04765-0",
       "t": "用于罕见疾病诊断的推理大语言模型：随机人工智能医生辅助试验",
@@ -128,10 +256,264 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43159668",
+      "t": "",
+      "te": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
+      "s": "",
+      "se": "Background Whether azithromycin prophylaxis is effective in preventing Vibrio cholerae infection among household contacts of patients with cholera is uncertain. V. cholerae infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68; P < 0.001).",
+      "u": "https://doi.org/10.1056/nejmoa2600885",
+      "image": "",
+      "src": "NEJM · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43159668",
+        "upstream_id": "43159668"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 70,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-12T00:32:07+00:00",
+        "input_hash": "3f7c2977ad1651c6ef9d8ed8b80be6577b26163fc54f187fd069d102e39c6ed4",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项家庭随机、双盲、安慰剂对照试验显示，单剂阿奇霉素使霍乱家庭接触儿童7天内培养确诊感染从21.4%降至8.6%（HR 0.41），并同步评估了耐药基因的短暂变化，为暴露后预防决策提供了直接证据。限制在于结果仅针对孟加拉国家庭接触儿童、单次暴发场景，耐药宏基因组变化的临床意义与6个月后的长期影响仍需进一步验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "ce596773-f331-4ee6-a5dd-a6a85a3fbd99",
+              "seconds": 1.37,
+              "usage": {
+                "completion_tokens": 207,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 460,
+                "prompt_tokens": 1356,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1563
+              }
+            },
+            "support": "V. cholerae infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68",
+            "total": 71
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 6,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "1b0efb75-0827-4be2-89ec-dba11a43c259",
+              "seconds": 1.35,
+              "usage": {
+                "completion_tokens": 159,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 204,
+                "prompt_tokens": 1356,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1515
+              }
+            },
+            "support": "Among children who were household contacts of patients with cholera, a single dose of azithromycin resulted in a significantly lower risk of V. cholerae infection than placebo. Changes in the abundanc",
+            "total": 70
+          }
+        ],
+        "score": 70,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "3 天前",
+      "date": "2026-12-09",
+      "reasons": {
+        "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43159101",
+      "t": "",
+      "te": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+      "s": "",
+      "se": "Importance Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease. Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]).",
+      "u": "https://doi.org/10.1001/jama.2026.22665",
+      "image": "",
+      "src": "JAMA · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jama_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "jama_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43159101",
+        "upstream_id": "43159101"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-12T00:32:08+00:00",
+        "input_hash": "97a6e16d2b377a971bd53b1a1f2bbf259a7c62a01bafcc64bf315f39c09cdd8b",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项针对随机试验的超长期随访研究，在30年尺度上提供了他汀类药物治疗后遗留心血管获益的观察性证据，可帮助研究者理解长期随访设计中试验后用药混杂与全因死亡终点解读的问题；但试验后大量交叉用药限制了因果归因，主要结局为观察性关联。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "ccd75aec-b4d6-459f-a448-2bae9eacf8cd",
+              "seconds": 1.24,
+              "usage": {
+                "completion_tokens": 160,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 666,
+                "prompt_tokens": 1562,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1722
+              }
+            },
+            "support": "In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of n",
+            "total": 73
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 6,
+              "significance": 7,
+              "usefulness": 6
+            },
+            "kind": "research",
+            "reason": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c032c8af-be28-4358-82cc-48ab5bfedf77",
+              "seconds": 1.39,
+              "usage": {
+                "completion_tokens": 190,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 154,
+                "prompt_tokens": 1562,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1752
+              }
+            },
+            "support": "In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of n",
+            "total": 69
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "3 天前",
+      "date": "2026-12-09",
+      "reasons": {
+        "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
       },
       "historical": true
     },
@@ -168,9 +550,7 @@
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-10T11:17:21+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43158682",
         "upstream_id": "43158682"
@@ -257,7 +637,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -298,9 +678,7 @@
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-10T11:17:21+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43158512",
         "upstream_id": "43158512"
@@ -387,7 +765,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -424,14 +802,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-10T11:17:21+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43139048",
         "upstream_id": "43139048"
@@ -518,7 +894,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -644,7 +1020,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -771,7 +1147,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -808,14 +1184,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-10T11:17:21+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43132082",
         "upstream_id": "43132082"
@@ -902,7 +1276,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -1032,7 +1406,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -1067,14 +1441,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "bmj_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-09T22:27:39+00:00",
         "source_id": "bmj_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43126528",
         "upstream_id": "43126528"
@@ -1161,7 +1533,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -1196,14 +1568,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-10T11:17:21+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43123667",
         "upstream_id": "43123667"
@@ -1290,7 +1660,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -1417,7 +1787,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -1545,7 +1915,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -1674,7 +2044,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -1803,7 +2173,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -1932,7 +2302,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -2061,7 +2431,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -2192,7 +2562,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -2320,7 +2690,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -2447,7 +2817,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -2576,7 +2946,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
@@ -2701,7 +3071,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
@@ -2829,7 +3199,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
@@ -2958,7 +3328,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
@@ -3087,7 +3457,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
@@ -3214,7 +3584,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。"
@@ -3343,7 +3713,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。"
@@ -3471,7 +3841,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。"
@@ -3595,7 +3965,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。"
@@ -3717,7 +4087,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "industry": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。"
@@ -3847,7 +4217,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。"
@@ -3976,7 +4346,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。"
@@ -4107,7 +4477,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。"
@@ -4236,7 +4606,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。"
@@ -4365,7 +4735,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。"
@@ -4494,7 +4864,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-24",
       "reasons": {
         "research": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。"
@@ -4623,7 +4993,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "该回顾性多中心队列显示，基于影像报告与临床数据的XGBoost模型在1/3/5年胰腺癌预测上AUC约0.94–0.96，并优于指南分层；研究者可借鉴其利用既有文本报告建模、以时间分层评估及与放射科医生对照的设计，但需注意事件率仅1.8%、缺乏外部独立验证和前瞻性验证，不能据此推断临床获益。"
@@ -4747,7 +5117,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-23",
       "reasons": {
         "industry": "这是首个针对LGMD2I/R9的获批药物，直接改变该罕见病无药可用的临床与市场格局，产业读者可据此判断罕见病研发注册路径与准入机会；但材料仅证实审批动作，未披露疗效数据、对照设计与定价信息，实质获益幅度仍待查。"
@@ -4875,7 +5245,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-23",
       "reasons": {
         "research": "这项多中心随机优效性试验直接比较儿童青少年急性行为紊乱的两种肌注镇静药，阴性的主要结局与一例呼吸暂停不良事件为急诊用药选择和研究设计提供可复用证据；限制在于开放标签、仅约三分之二受试者在随机后30分钟内给药，且两组有效率均有限。"
@@ -4885,13 +5255,22 @@
   ],
   "editions": [
     {
+      "date": "2026-12-11",
+      "item_ids": [
+        "url:https://www.nature.com/articles/s41591-026-04766-z"
+      ],
+      "minutes": 2
+    },
+    {
       "date": "2026-12-09",
       "item_ids": [
         "pmid:43158512",
         "url:https://www.nature.com/articles/s41591-026-04765-0",
-        "pmid:43158682"
+        "pmid:43158682",
+        "pmid:43159101",
+        "pmid:43159668"
       ],
-      "minutes": 2
+      "minutes": 4
     },
     {
       "date": "2026-12-04",

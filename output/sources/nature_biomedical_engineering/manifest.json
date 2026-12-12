@@ -2,9 +2,9 @@
   "checks": [
     {
       "attempt": 1,
-      "bytes_read": 18875,
+      "bytes_read": 18962,
       "content_type": "application/rss+xml",
-      "elapsed_ms": 14,
+      "elapsed_ms": 1144,
       "error_code": null,
       "final_url": "https://www.nature.com/natbiomedeng.rss",
       "http_status": 200,
@@ -13,14 +13,14 @@
     },
     {
       "kind": "article_metadata",
+      "status": "unavailable"
+    },
+    {
+      "kind": "article_metadata",
       "status": "ok"
     },
     {
       "kind": "article_metadata",
-      "status": "unavailable"
-    },
-    {
-      "kind": "article_metadata",
       "status": "cached"
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "kind": "article_metadata",
-      "status": "cached"
+      "status": "unavailable"
     },
     {
       "kind": "article_metadata",
@@ -49,13 +49,13 @@
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 4805,
+  "elapsed_ms": 29866,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-11T06:36:16+00:00",
+  "generated_at": "2026-12-12T00:30:56+00:00",
   "item_count": 8,
-  "last_checked_at": "2026-12-11T06:36:16+00:00",
-  "last_success_at": "2026-12-11T06:36:16+00:00",
+  "last_checked_at": "2026-12-12T00:30:56+00:00",
+  "last_success_at": "2026-12-12T00:30:56+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",
