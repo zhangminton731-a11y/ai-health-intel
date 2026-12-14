@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T01:55:29+00:00",
-  "as_of": "2026-12-14",
+  "generated_at": "2026-12-14T20:54:01+00:00",
+  "as_of": "2026-12-15",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
@@ -126,10 +126,138 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43181264",
+      "t": "",
+      "te": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+      "s": "",
+      "se": "Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention. H-PRIME is a multicentre, phase 3, open-label, 2 ×2 × 2 factorial, randomised controlled trial in eastern Uganda. Children aged 1-10 years with laboratory-confirmed sickle cell anaemia were randomly assigned (1:1) to malaria chemoprevention with either weekly oral dihydroartemisinin-piperaquine or monthly oral sulfadoxine-pyrimethamine (standard of care in Uganda).",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02410-4",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43181264",
+        "upstream_id": "43181264"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 83,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-14T20:55:18+00:00",
+        "input_hash": "50b48a447eb261d39822cbf708d26e1e0549f53ac7da72ce9f601f5de8ed6d51",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这是一项针对镰状细胞贫血儿童疟疾化学预防的多中心3期随机试验，因疗效提前终止，并报告了住院、死亡和心电安全性结果，直接为研究者评估二氢青蒿素-哌喹替代磺胺类方案的证据强度提供依据。限制在于开放标签设计、随访未完全结束，且心电安全性仅来自单一站点200人的亚研究。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 9,
+              "novelty": 8,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这是一项针对镰状细胞贫血儿童疟疾化学预防的多中心3期随机试验，因疗效提前终止，并报告了住院、死亡和心电安全性结果，直接为研究者评估二氢青蒿素-哌喹替代磺胺类方案的证据强度提供依据。限制在于开放标签设计、随访未完全结束，且心电安全性仅来自单一站点200人的亚研究。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "8f904a66-80be-4df9-897f-8b8f3b03f8fd",
+              "seconds": 1.12,
+              "usage": {
+                "completion_tokens": 149,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 884,
+                "prompt_tokens": 1780,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1929
+              }
+            },
+            "support": "At the fourth interim analysis, the randomisation to malaria prevention was stopped early for efficacy.",
+            "total": 83
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 8,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "随机对照3期试验在镰状细胞贫血患儿中显示每周双氢青蒿素-哌喹较磺胺类预防显著降低疟疾相关住院，且无明确心脏安全信号，为高疟区化疗预防方案提供直接证据；但试验为开放标签、仅单中心200例ECG亚组，且部分随机化随访仍在进行，长期安全性与外推需谨慎。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "8fcd15fb-4a15-479e-9b12-43ab831c547b",
+              "seconds": 1.15,
+              "usage": {
+                "completion_tokens": 171,
+                "prompt_cache_hit_tokens": 1536,
+                "prompt_cache_miss_tokens": 244,
+                "prompt_tokens": 1780,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1536
+                },
+                "total_tokens": 1951
+              }
+            },
+            "support": "Compared with sulphonamide-based chemoprevention, weekly dihydroartemisinin-piperaquine significantly reduced malaria-associated and all-cause hospital admissions, without an identified cardiac safety",
+            "total": 84
+          }
+        ],
+        "score": 83,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "2 天前",
+      "date": "2026-12-13",
+      "reasons": {
+        "research": "这是一项针对镰状细胞贫血儿童疟疾化学预防的多中心3期随机试验，因疗效提前终止，并报告了住院、死亡和心电安全性结果，直接为研究者评估二氢青蒿素-哌喹替代磺胺类方案的证据强度提供依据。限制在于开放标签设计、随访未完全结束，且心电安全性仅来自单一站点200人的亚研究。"
       },
       "historical": true
     },
@@ -256,7 +384,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -268,7 +396,7 @@
       "t": "",
       "te": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
       "s": "",
-      "se": "The EXCALIBER-RRMM trial was designed to compare the efficacy and safety of iberdomide, daratumumab, and dexamethasone with daratumumab, bortezomib, and dexamethasone in individuals with relapsed or refractory multiple myeloma. The first dual primary endpoint was met: iberdomide, daratumumab, and dexamethasone significantly improved the minimal residual disease (MRD)-negative complete response rate at any time versus daratumumab, bortezomib, and dexamethasone. At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 months [16·6-23·1]; hazard ratio 0·49 [95% CI 0·39-0·61]; p < 0·0001).",
+      "se": "Background The EXCALIBER-RRMM trial was designed to compare the efficacy and safety of iberdomide, daratumumab, and dexamethasone with daratumumab, bortezomib, and dexamethasone in individuals with relapsed or refractory multiple myeloma. The first dual primary endpoint was met: iberdomide, daratumumab, and dexamethasone significantly improved the minimal residual disease (MRD)-negative complete response rate at any time versus daratumumab, bortezomib, and dexamethasone. At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 months [16·6-23·1]; hazard ratio 0·49 [95% CI 0·39-0·61]; p < 0·0001).",
       "u": "https://doi.org/10.1016/s0140-6736(26)02411-6",
       "image": "",
       "src": "The Lancet · 摘要索引",
@@ -278,7 +406,8 @@
       "sourceType": "期刊论文",
       "topics": [
         "hospital",
-        "research"
+        "research",
+        "business"
       ],
       "sections": [
         "research"
@@ -292,7 +421,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -304,17 +433,48 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 83,
+      "rel": 78,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-14T01:56:12+00:00",
-        "input_hash": "f6bae206459a12dcd93a60f1cfa817c346e19e2acc98c1d2d772051121615ba5",
+        "evaluated_at": "2026-12-14T20:55:19+00:00",
+        "input_hash": "c8012f2cf178216281f2fd9d7b62f0244cd6a33154bad9da0fcba66578f00d2c",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "EXCALIBER-RRMM的3期随机对照数据表明，iberdomide联合方案在复发难治多发性骨髓瘤中把中位无进展生存期从19.7个月延长到42.1个月（HR 0.49），研究者可据此理解该方案的头对头活性对照设计、MRD终点与PFS双主要终点的关联证据，以及3级及以上中性粒细胞减少等毒性代价；限制在于仍需评估开放标签设计与随访时长对结论的影响。",
+        "reason": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。",
         "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "496caa47-3fb0-41df-b260-ef4e0e75d789",
+              "seconds": 1.24,
+              "usage": {
+                "completion_tokens": 242,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 1133,
+                "prompt_tokens": 2029,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 2271
+              }
+            },
+            "support": "iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 mont",
+            "total": 77
+          },
           {
             "audiences": [
               "research"
@@ -324,70 +484,39 @@
               "novelty": 7,
               "relevance": 8,
               "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "EXCALIBER-RRMM的3期随机对照数据表明，iberdomide联合方案在复发难治多发性骨髓瘤中把中位无进展生存期从19.7个月延长到42.1个月（HR 0.49），研究者可据此理解该方案的头对头活性对照设计、MRD终点与PFS双主要终点的关联证据，以及3级及以上中性粒细胞减少等毒性代价；限制在于仍需评估开放标签设计与随访时长对结论的影响。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "eda68dd4-0d21-4d64-a37a-17235273fb7d",
-              "seconds": 1.45,
-              "usage": {
-                "completion_tokens": 240,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 1458,
-                "prompt_tokens": 2354,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 2594
-              }
-            },
-            "support": "iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 mont",
-            "total": 81
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 9,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 9,
               "usefulness": 7
             },
             "kind": "research",
-            "reason": "EXCALIBER-RRMM 报告了一项Ⅲ期随机对照试验达到 PFS 主要终点（中位 42.1 个月对 19.7 个月，HR 0.49），确立了 iberdomide 联合 Dara-dex 在首次复发后一线治疗中的证据；研究者可以据此评估以 MRD 阴性 CR 为主要终点的试验设计及 PFS 替代价值。限制在于该试验为开放标签，95% 对 76% 的 3 至 4 级不良事件及中性粒细胞减少差异，提示需权衡毒性负担。",
+            "reason": "EXCALIBER-RRMM 三期随机对照试验显示，iberdomide 联合方案在复发/难治多发性骨髓瘤中较标准 daratumumab-bortezomib-dexamethasone 显著延长无进展生存期，并报告了更新的 MRD 与安全性数据，为早期复发患者的治疗选择和试验解读提供依据。需注意这是预设期中分析、受试者随访中位 23 个月且摘要未披露总生存和完整安全性细节，结论仍受成熟度限制。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "c7869188-e4c7-4b2d-bc50-6bf8b10c5f16",
-              "seconds": 1.5,
+              "request_id": "f99b6737-fa53-4e9d-9fae-7ddc663c19cf",
+              "seconds": 1.31,
               "usage": {
-                "completion_tokens": 263,
-                "prompt_cache_hit_tokens": 2176,
-                "prompt_cache_miss_tokens": 178,
-                "prompt_tokens": 2354,
+                "completion_tokens": 209,
+                "prompt_cache_hit_tokens": 1792,
+                "prompt_cache_miss_tokens": 237,
+                "prompt_tokens": 2029,
                 "prompt_tokens_details": {
-                  "cached_tokens": 2176
+                  "cached_tokens": 1792
                 },
-                "total_tokens": 2617
+                "total_tokens": 2238
               }
             },
-            "support": "iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 mont",
-            "total": 85
+            "support": "At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone",
+            "total": 80
           }
         ],
-        "score": 83,
+        "score": 78,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-12",
       "reasons": {
-        "research": "EXCALIBER-RRMM的3期随机对照数据表明，iberdomide联合方案在复发难治多发性骨髓瘤中把中位无进展生存期从19.7个月延长到42.1个月（HR 0.49），研究者可据此理解该方案的头对头活性对照设计、MRD终点与PFS双主要终点的关联证据，以及3级及以上中性粒细胞减少等毒性代价；限制在于仍需评估开放标签设计与随访时长对结论的影响。"
+        "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
       },
       "historical": true
     },
@@ -512,7 +641,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -641,7 +770,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -676,7 +805,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -768,7 +897,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
@@ -899,7 +1028,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
@@ -1026,7 +1155,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
@@ -1061,7 +1190,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -1153,7 +1282,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
@@ -1188,7 +1317,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -1280,7 +1409,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -1408,7 +1537,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -1537,7 +1666,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -1663,7 +1792,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -1790,7 +1919,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -1919,7 +2048,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -2049,7 +2178,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -2176,7 +2305,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -2303,7 +2432,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -2430,7 +2559,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -2558,7 +2687,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -2687,7 +2816,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -2816,7 +2945,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -2945,7 +3074,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -3074,7 +3203,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -3205,7 +3334,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -3333,7 +3462,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -3460,7 +3589,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -3589,7 +3718,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
@@ -3714,7 +3843,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
@@ -3842,7 +3971,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
@@ -3971,7 +4100,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
@@ -4100,7 +4229,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
@@ -4227,7 +4356,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。"
@@ -4356,7 +4485,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。"
@@ -4484,1033 +4613,10 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-25",
       "reasons": {
         "research": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
-      "t": "STAT+：Pharmalittle：我们正在阅读有关赛诺菲收购 Insmed、罗氏推销其乳腺癌药物等的信息",
-      "te": "STAT+: Pharmalittle: We’re reading about Sanofi buying Insmed, Roche touting its breast cancer pill, and more",
-      "s": "赛诺菲 (Sanofi) 以 410 亿美元收购生物技术公司 Insmed，这是多年来最大的生物制药收购，将为这家法国公司带来两种新的批准药物",
-      "se": "Sanofi is buying the biotech Insmed for $41 billion, the largest biopharma acquisition in years and one that will give the French firm two new approved drugs",
-      "u": "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
-      "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
-      "src": "STAT News",
-      "role": "专业媒体",
-      "cat": "专业媒体",
-      "trust": 3,
-      "sourceType": "专业媒体",
-      "topics": [
-        "business"
-      ],
-      "sections": [
-        "industry"
-      ],
-      "categories": {
-        "industry": [
-          "business"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
-        "observed_in_sources": [
-          "stat_news_feed"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "stat_news_feed",
-        "upstream_id": "https://www.statnews.com/?p=1552339"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 77,
-      "editorial": {
-        "audiences": [
-          "industry"
-        ],
-        "evaluated_at": "2026-11-24T18:54:43+00:00",
-        "input_hash": "c7a77af52b3ab8ade5873fc317f768ec71d7a1763e8cceca118a51d046fe0867",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。",
-        "reviews": [
-          {
-            "audiences": [
-              "industry"
-            ],
-            "axes": {
-              "evidence": 5,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 9,
-              "usefulness": 5
-            },
-            "kind": "industry",
-            "reason": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "cae9ebec-d0fc-4fc1-9adf-e737e0bce5a7",
-              "seconds": 1.69,
-              "usage": {
-                "completion_tokens": 146,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 202,
-                "prompt_tokens": 970,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1116
-              }
-            },
-            "support": "Sanofi is buying the biotech Insmed for $41 billion, the largest biopharma acquisition in years and one that will give the French firm two new approved drugs",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "industry"
-            ],
-            "axes": {
-              "evidence": 5,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 9,
-              "usefulness": 5
-            },
-            "kind": "industry",
-            "reason": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并直接获得两款已获批药物，产业读者可据此判断呼吸及罕见病领域格局与管线补强逻辑；但材料仅为摘要快讯，未披露交易结构、监管审批状态与财务细节，需查阅原文核实。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "a8ee19f2-7ee1-4bb2-98cf-702eda2d25fd",
-              "seconds": 1.6,
-              "usage": {
-                "completion_tokens": 148,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 202,
-                "prompt_tokens": 970,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1118
-              }
-            },
-            "support": "Sanofi is buying the biotech Insmed for $41 billion, the largest biopharma acquisition in years and one that will give the French firm two new approved drugs",
-            "total": 77
-          }
-        ],
-        "score": 77,
-        "selected": true,
-        "source_tier": "T2",
-        "status": "scored",
-        "threshold": 76
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "industry": "赛诺菲以410亿美元收购Insmed，是近年最大生物制药并购之一，并明确带来两款已获批药物；产业读者可据此判断呼吸/罕见病领域资产整合与大型药企补管线的方向，但材料仅为新闻摘要，交易条款、监管审批状态和产品细节尚缺。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.statnews.com/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/?utm_campaign=rss",
-      "t": "STAT+：赛诺菲以 41B 美元收购 Insmed，获得两种肺病药物",
-      "te": "STAT+: Sanofi to buy Insmed for $41B, picking up two lung disease medicines",
-      "s": "赛诺菲 (Sanofi) 将以 410 亿美元收购美国生物技术公司 Insmed，这笔巨额交易将为这家法国制药公司带来两种新的批准药物。",
-      "se": "Sanofi is buying U.S. biotech Insmed for $41 billion, a megadeal that will give the French pharma company two new approved medicines.",
-      "u": "https://www.statnews.com/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/?utm_campaign=rss",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2281597952-1024x576.jpg",
-      "src": "STAT News",
-      "role": "专业媒体",
-      "cat": "专业媒体",
-      "trust": 3,
-      "sourceType": "专业媒体",
-      "topics": [],
-      "sections": [
-        "industry"
-      ],
-      "categories": {
-        "industry": [
-          "overview"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "image_url": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2281597952-1024x576.jpg",
-        "observed_in_sources": [
-          "stat_news_feed"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "stat_news_feed",
-        "upstream_id": "https://www.statnews.com/?p=1552266"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 78,
-      "editorial": {
-        "audiences": [
-          "industry"
-        ],
-        "evaluated_at": "2026-11-24T18:54:51+00:00",
-        "input_hash": "b0d5dad86aca5555ffe93926348075207720f641aeb7532280e081bc5086a563",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。",
-        "reviews": [
-          {
-            "audiences": [
-              "industry"
-            ],
-            "axes": {
-              "evidence": 6,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 9,
-              "usefulness": 5
-            },
-            "kind": "industry",
-            "reason": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "64733535-0722-40d8-b6c8-222c3859d179",
-              "seconds": 1.33,
-              "usage": {
-                "completion_tokens": 144,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 193,
-                "prompt_tokens": 961,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1105
-              }
-            },
-            "support": "Sanofi is buying U.S. biotech Insmed for $41 billion, a megadeal that will give the French pharma company two new approved medicines.",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "industry"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 9,
-              "usefulness": 6
-            },
-            "kind": "industry",
-            "reason": "这是一笔已宣布的410亿美元大型并购，直接改变赛诺菲在呼吸/肺病领域的管线布局和行业竞争格局，产业读者可据此判断大药企的并购方向与资产定价；但材料仅为摘要，缺少交易结构、审批风险和两款药物的销售细节。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "fd78f074-1a0d-4d69-a99a-26d3f721650c",
-              "seconds": 1.97,
-              "usage": {
-                "completion_tokens": 139,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 193,
-                "prompt_tokens": 961,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1100
-              }
-            },
-            "support": "Sanofi is buying U.S. biotech Insmed for $41 billion, a megadeal that will give the French pharma company two new approved medicines.",
-            "total": 79
-          }
-        ],
-        "score": 78,
-        "selected": true,
-        "source_tier": "T2",
-        "status": "scored",
-        "threshold": 76
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "industry": "这是一起已披露的410亿美元并购，赛诺菲借此获得两款已获批肺部疾病药物，产业读者可据此判断呼吸/罕见病管线的整合与竞争格局变化；但摘要仅交代交易与资产，缺少交割状态、估值依据和产品放量数据，无法进一步评估交易成败。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41746-026-03442-3",
-      "t": "基于AI的肿瘤委员会案例总结及建议面临的挑战",
-      "te": "Challenges in AI based tumor board case summarization and recommendations",
-      "s": "肿瘤委员会在医院机构定期召开会议，召集癌症专家（例如肿瘤内科和病理学）来讨论患者护理。在这项工作中，我们正式将肿瘤委员会案例总结、选项生成和会议结果预测定义为人工智能任务。我们研究来自四个医疗机构的数据集，并使用专家人类评估来评估来自 DeepSeek、GPT、Gemini 和 Qwen 系列的最先进的大型语言模型 (LLM)。医学肿瘤学家跨任务创建了约 9600 个参考文本和 16000 个人类判断。各机构的临床医生对大语言模型生成的病例摘要的评分为 3.57-4.59（满分 5.0），但推荐的生成仍然更具挑战性，平均得分为 2.0-3.6。",
-      "se": "Tumor boards, recurring meetings at hospital institutions, assemble cancer specialists (e.g., medical oncology and pathology) to discuss patient care. In this work, we formally define tumor board case summarization, options generation, and meeting outcome prediction as AI tasks. We study datasets from four medical institutions and evaluate state-of-the-art large language models (LLMs) from the DeepSeek, GPT, Gemini, and Qwen families using expert human assessment. Medical oncologists created ~9.6k reference texts and 16k human judgments across tasks. Clinicians rated LLM-generated case summaries 3.57–4.59 out of 5.0 across institutions, but recommendation generation remained more challenging, with average scores of 2.0–3.6.",
-      "u": "https://www.nature.com/articles/s41746-026-03442-3",
-      "image": "",
-      "src": "npj Digital Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers",
-          "methods"
-        ]
-      },
-      "stages": [
-        "data",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "npj_digital_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "npj_digital_medicine",
-        "summary_source": "https://www.nature.com/articles/s41746-026-03442-3",
-        "upstream_id": "https://www.nature.com/articles/s41746-026-03442-3"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 73,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-24T05:20:07+00:00",
-        "input_hash": "542a73f9199430cb2d3fc5fa6a00e8737503f953655ba5b202d5899f564f6f54",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该研究基于四家机构、约1.6万条专家评分，系统评估LLM在肿瘤委员会病例总结与推荐生成中的表现，揭示推荐任务仍明显困难，且参考文本自动评估与专家判断存在偏差。研究者可据此理解临床文本生成任务的评估难点、专家标注成本及可解释指标设计，但结论限于摘要所述任务与机构场景，未涉及临床落地效果。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "5f36dcdb-17e4-465b-b730-177245345a8f",
-              "seconds": 2.86,
-              "usage": {
-                "completion_tokens": 168,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 309,
-                "prompt_tokens": 1205,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1373
-              }
-            },
-            "support": "Clinical alignment analyses showed modest correlations of ~0.2 for case summarization subtasks and higher correlations of ~0.6 for recommendation generation using LLM-as-Judge metrics.",
-            "total": 75
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "d5aba09b-a5f7-49f1-86f0-ad250f94f574",
-              "seconds": 2.2,
-              "usage": {
-                "completion_tokens": 158,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 181,
-                "prompt_tokens": 1205,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1363
-              }
-            },
-            "support": "This study, to our knowledge the largest expert-grading study of tumor board tasks with both granular and direct assessments, found that criterion-level scores and overall judgments are related nonlin",
-            "total": 72
-          }
-        ],
-        "score": 73,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "research": "该研究在多机构专家评阅下定义了肿瘤委员会病例摘要与推荐生成任务，并提供约9.6k参考文本与16k专家判断，能帮助研究者理解LLM临床任务的评测设计及参考文本指标的局限。限制在于摘要未给出模型规模、机构差异细节与推荐任务低分的具体原因，结论仅达摘要级判断。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.jmir.org/article/view/jmir_v28i1e101445",
-      "t": "利益相关者对肿瘤学人工智能的接受、信任和实施：混合方法系统评价",
-      "te": "Stakeholder Acceptance, Trust, and Implementation of AI in Oncology: Mixed Methods Systematic Review",
-      "s": "结论：在肿瘤学中，人工智能的证据概况似乎与预期的使用和实施有所不同。最常在部署前根据经验评估验收情况；后期研究更多地考察工作流程，而较少考察透明度和治理。挑战在于有利的态度和早期部署是否转化为校准、管理和持续的日常使用。特定于阶段的解释模型确定了暴露和实施环境中的评估优先级，但不是经过验证的因果模型或预测模型。后期评估应保留对接受度、信任校准、治理、耐久性和工作流程结果的衡量。试用注册：OSF 注册中心 osf.io/nmep8；  结果：我们纳入了 309 项主要实证研究； 187 篇 (60.5%) 于 2025 年或 2026 年发表。",
-      "se": "Conclusions: In oncology, the AI evidence profile appears to differ from anticipated use to implementation. Acceptance was empirically assessed most often before deployment; later-stage studies more often examined workflow and less often examined transparency and governance. The challenge is whether favorable attitudes and early deployment translate into calibrated, governed, and sustained routine use. An interpretive stage-specific model identifies assessment priorities across exposure and implementation contexts, but is not a validated causal or predictive model. Later-stage evaluations should retain measurement of Acceptance, trust calibration, governance, durability, and workflow outcomes. Trial Registration: OSF Registries osf.io/nmep8; https://osf.io/nmep8 Results: We included 309 primary empirical studies; 187 (60.5%) were published in 2025 or 2026.",
-      "u": "https://www.jmir.org/article/view/jmir_v28i1e101445",
-      "image": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7527450ccc2e539f133ff25348898b6b",
-      "src": "Journal of Medical Internet Research",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "image_url": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7527450ccc2e539f133ff25348898b6b",
-        "observed_in_sources": [
-          "jmir"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "jmir",
-        "upstream_id": "https://www.jmir.org/article/view/jmir_v28i1e101445"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 72,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-24T18:55:05+00:00",
-        "input_hash": "b643b74ad9f6a05fe32e6542d1d633869d51012ea11d18c09d9b242acf44ab02",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "ff78c534-735a-4ee6-b63b-1c0da1098022",
-              "seconds": 1.58,
-              "usage": {
-                "completion_tokens": 171,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 759,
-                "prompt_tokens": 1655,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1826
-              }
-            },
-            "support": "In oncology, the AI evidence profile appears to differ from anticipated use to implementation. Acceptance was empirically assessed most often before deployment; later-stage studies more often examined",
-            "total": 72
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这项系统综述纳入309项实证研究，并指出一个可复用的规律：越接近实际部署，对接受度、透明性和治理的评估反而越少，而工作流评估有所增加。研究者可据此校准AI肿瘤学评估指标与阶段化研究设计；主要限制是横断面证据、阶段模型未经验证，且结果与“常规使用”直接相关的证据极少。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "94f25dcb-2251-4d8f-a2c1-d979250f6604",
-              "seconds": 1.77,
-              "usage": {
-                "completion_tokens": 169,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 247,
-                "prompt_tokens": 1655,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1824
-              }
-            },
-            "support": "In oncology, the AI evidence profile appears to differ from anticipated use to implementation. Acceptance was empirically assessed most often before deployment; later-stage studies more often examined",
-            "total": 72
-          }
-        ],
-        "score": 72,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "research": "该混合方法系统综述纳入309项原始研究，按AI暴露与实施成熟度分级呈现接受度、信任、透明性与治理证据的分布变化，为肿瘤AI研究者设计后期评估、选择结局指标和识别证据缺口提供可复用框架；限制是整合结论为解释性模型、非因果或预测验证，且多数研究集中于2025—2026年预印或早期阶段。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43078111",
-      "t": "2010 年至 2024 年英国性传播感染、行为风险和性健康服务的接受情况：来自全国性态度和生活方式重复横断面调查 (Natsal) 的调查结果。",
-      "te": "Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-      "s": "背景 自 2010 年以来，英国的性传播感染 (STI) 诊断有所增加，同时性健康政策、服务也发生了重大变化，并因 COVID-19 大流行而受到干扰。与此同时，人口层面的性活动有所减少，更多的人报告有同性性行为。为了了解艾滋病毒和性传播感染控制的影响，我们研究了三种性传播感染的总体流行率、与性传播感染相关的性行为以及性健康服务的接受情况，包括艾滋病毒和衣原体检测。方法 我们于 2022 年 9 月 20 日至 2024 年 4 月 5 日期间进行了第四次全国性态度和生活方式调查 (Natsal-4)。在这项分析中，我们使用了概率抽样调查中来自英国 5949 名 16-59 岁有性经验（报告曾经发生过性行为）的参与者的横截面数据。",
-      "se": "Background Sexually transmitted infection (STI) diagnoses have increased in Britain since 2010, alongside major changes to sexual health policy, services, and disruptions owing to the COVID-19 pandemic. Meanwhile, sexual activity has decreased at population level, and more people report same-sex behaviours. To understand implications for HIV and STI control, we examined the general population prevalence of three STIs, sexual behaviours associated with STIs, and uptake of sexual health services, including HIV and chlamydia testing. Methods We conducted the fourth National Surveys of Sexual Attitudes and Lifestyles (Natsal-4) between Sept 20, 2022, and April 5, 2024. In this analysis, we used cross-sectional data from 5949 sexually experienced (who reported ever having sex) participants aged 16-59 years in Britain from the probability sample surveys.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01605-3",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "consumer",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retained_during_source_outage": true,
-        "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43078111",
-        "upstream_id": "43078111"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 74,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-26T03:35:38+00:00",
-        "input_hash": "e7c729778583d9f81fec9c1b76488e657b04bb7dde22c290b0f1901e820de712",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "d4f35d08-8d53-4c7b-9f48-53817083bf3a",
-              "seconds": 2.88,
-              "usage": {
-                "completion_tokens": 181,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 916,
-                "prompt_tokens": 1812,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1993
-              }
-            },
-            "support": "Between Natsal-3 and Natsal-4, HIV testing increased in MSM, sexual health service use decreased in young men with only opposite-sex partners, and chlamydia testing markedly declined",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "英国全国概率抽样重复横断面调查提供了2022–24年性传播感染生物样本患病率、风险行为和HIV/衣原体检测利用的群体级数据，并可与Natsal-3比较，对性健康服务配置和HIV/STI防控研究有直接参考价值；限制在于横断面设计不能推断因果，且部分行为与服务利用为自报。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "23bfca99-1d8a-4b7a-80cd-aeb87f6180de",
-              "seconds": 1.76,
-              "usage": {
-                "completion_tokens": 168,
-                "prompt_cache_hit_tokens": 1664,
-                "prompt_cache_miss_tokens": 148,
-                "prompt_tokens": 1812,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1664
-                },
-                "total_tokens": 1980
-              }
-            },
-            "support": "Between Natsal-3 and Natsal-4, HIV testing increased in MSM, sexual health service use decreased in young men with only opposite-sex partners, and chlamydia testing markedly declined",
-            "total": 74
-          }
-        ],
-        "score": 74,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "research": "这是Natsal系列有全国概率样本与生物学检测的重复横断面研究，提供了2022–24年STI患病率、风险行为和性健康服务使用的直接估计，并可与2010–12年比较；尤其衣原体检测率大幅下降、风险人群中多数未使用服务，对性健康服务与筛查策略有实质参考。限制是横断面自报行为与跨国/跨期可比性，不能推断因果。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43078110",
-      "t": "1999 年至 2024 年英国人乳头瘤病毒 (HPV) 感染、疫苗接种和宫颈筛查：来自全国性态度和生活方式重复横断面调查 (Natsal) 的结果。",
-      "te": "Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-      "s": "背景 人乳头瘤病毒 (HPV) 疫苗接种和宫颈筛查显着降低了宫颈癌的总体风险，但必须量化接种率的差异，以便为公平获取提供信息。本研究旨在提供人口层面的证据，证明自 2008 年引入疫苗接种计划 15 年后，HPV 疫苗接种对英格兰、苏格兰和威尔士（以下简称英国）的 HPV 16 和 18（以下简称 HPV-16/18）患病率以及宫颈癌预防干预措施（即疫苗接种和筛查）的采用产生影响。 方法 我们进行了全国性态度和生活方式调查 (Natsal)，该调查具有全国代表性，使用个人数据和生物样本 HPV 检测进行横断面人口调查。来自 Natsal-2 的数据（1999-2001；",
-      "se": "Background Human papillomavirus (HPV) vaccination and cervical screening have substantially reduced overall cervical cancer risk, but differences in uptake must be quantified to inform equitable access. This study aimed to provide population-level evidence of the impact of HPV vaccination on HPV types 16 and 18 (hereafter HPV-16/18) prevalence in England, Scotland, and Wales (hereafter Britain), and uptake of cervical cancer prevention interventions (ie, vaccination and screening), 15 years after the introduction of the vaccination programme in 2008. Methods We conducted the National Surveys of Sexual Attitudes and Lifestyles (Natsal), which are nationally representative, cross-sectional population surveys with individual-level data and HPV testing of biosamples. Data from Natsal-2 (1999-2001;",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01554-0",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retained_during_source_outage": true,
-        "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43078110",
-        "upstream_id": "43078110"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-26T03:35:39+00:00",
-        "input_hash": "fffda300e0e717dcca70c50a0ce20e7a4e93290d766ffe9bacb8cd84d83c78c7",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项研究用1999–2024年三期具有全国代表性的横截面调查，量化了HPV-16/18感染率下降86%、未接种人群中的全部感染及接种与筛查不平等等，可供研究者参考准概率混合抽样、生物样本HPV检测和年龄校正比率设计；但横截面观察不能直接证明个体因果，疫苗覆盖与筛查行为为自报，概率样本HPV检测仅约千人。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "9ac103b3-8225-4ae3-928a-90440ff9b32d",
-              "seconds": 2.35,
-              "usage": {
-                "completion_tokens": 223,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 813,
-                "prompt_tokens": 1709,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1932
-              }
-            },
-            "support": "HPV-16/18 prevalence was 86% lower (aPR 0·14, 95% CI 0·02-0·84) among those aged 18-29 years in Natsal-4 (1·6%, 95% CI 0·3-8·2) than in Natsal-2 (8·7%, 95% CI 6·7-11·3).",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "26bce63c-a01a-49c2-a1c4-e0faddcca176",
-              "seconds": 2.52,
-              "usage": {
-                "completion_tokens": 200,
-                "prompt_cache_hit_tokens": 1536,
-                "prompt_cache_miss_tokens": 173,
-                "prompt_tokens": 1709,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1536
-                },
-                "total_tokens": 1909
-              }
-            },
-            "support": "HPV-16/18 prevalence was 86% lower (aPR 0·14, 95% CI 0·02-0·84) among those aged 18-29 years in Natsal-4 (1·6%, 95% CI 0·3-8·2) than in Natsal-2 (8·7%, 95% CI 6·7-11·3).",
-            "total": 67
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "research": "这项研究基于三项具有全国代表性的重复横断面调查，报告了HPV-16/18感染率的长期下降并指出接种和筛查不足的人群特征，对评估免疫规划效果和公平性有参考价值；但核心比较为横断面观察，且年龄和调查期混杂，未提供因果估计。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43076168",
-      "t": "疑似脓毒症患者的院前抗生素：PITSTOP-抗生素析因随机临床试验。",
-      "te": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial.",
-      "s": "重要性 早期使用抗生素治疗被认为是降低脓毒症患者死亡率的重要干预措施。目的 确定与急诊科常规治疗相比，在救护车上早期使用抗生素治疗对 90 天死亡率的影响。设计、设置和参与者 这项多中心、2 × 2 析因随机、安慰剂对照试验在加拿大安大略省的 4 个护理服务机构及其目的地医院中进行。参与者是疑似败血症的成年人，定义为疑似感染、发烧（≥38.0°C）和低血压（收缩压<100 mm Hg）。患者于2020年3月23日至2025年8月20日期间入组，最终随访时间为2025年12月。 干预措施患者被随机分配接受1克肌肉注射头孢曲松或安慰剂（并接受自由液体与常规液体；",
-      "se": "Importance Early treatment with antibiotics is considered an important intervention to reduce mortality for patients with sepsis. Objective To determine the effect of earlier treatment with antibiotics in the ambulance on 90-day mortality compared with usual treatment in the emergency department. Design, setting, and participants This multicenter, 2 × 2 factorial randomized, placebo-controlled trial was conducted among 4 paramedic services and their destination hospitals in Ontario, Canada. Participants were adults with suspected sepsis, defined as suspected infection, fever (≥38.0 °C), and hypotension (systolic blood pressure < 100 mm Hg). Patients were enrolled between March 23, 2020, and August 20, 2025, with final follow-up in December 2025. Interventions Patients were randomized to receive 1 g of intramuscular ceftriaxone or placebo (and to receive liberal fluids vs usual fluids;",
-      "u": "https://doi.org/10.1001/jama.2026.25627",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retained_during_source_outage": true,
-        "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-03T12:37:41+00:00",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43076168",
-        "upstream_id": "43076168"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 72,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-25T04:14:03+00:00",
-        "input_hash": "29c5ecfb407fa56a25db393ca3921c81117d824dbf583221b9637d862dda4c52",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项多中心安慰剂对照优效性试验在约2000例疑似脓毒症患者中显示，院前肌注头孢曲松未降低住院死亡率，且17项次要结局均无差异，为院前抗生素策略提供了高质量阴性证据。主要限制是仅覆盖加拿大安大略省四个急救服务、单一药物与给药途径，且疑似脓毒症定义含发热与低血压，外推需谨慎。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "b70ac566-d729-44e5-b113-ef8ec7a4cf5f",
-              "seconds": 1.65,
-              "usage": {
-                "completion_tokens": 172,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 606,
-                "prompt_tokens": 1502,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1674
-              }
-            },
-            "support": "Among patients with suspected sepsis on evaluation by paramedics, earlier treatment with antibiotics in the ambulance did not reduce mortality compared with usual care provided in the emergency depart",
-            "total": 73
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "2c7f1233-09f5-4286-bd0b-200db1b00ac6",
-              "seconds": 2.25,
-              "usage": {
-                "completion_tokens": 192,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 222,
-                "prompt_tokens": 1502,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1694
-              }
-            },
-            "support": "Among patients with suspected sepsis on evaluation by paramedics, earlier treatment with antibiotics in the ambulance did not reduce mortality compared with usual care provided in the emergency depart",
-            "total": 71
-          }
-        ],
-        "score": 72,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "research": "这项多中心、2×2析因、安慰剂对照的随机试验，在2091例疑似脓毒症患者中显示院前肌注头孢曲松未降低住院死亡率（18.0%对18.4%，RR 0.97），17个次要结局均无差异，为院前抗菌治疗策略提供了明确的阴性证据。其主要局限是研究仅覆盖特定的院前识别标准，即患者须同时满足疑似感染、发热和低血压，且院前用药后多数患者仍在院内接受了抗生素。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43071962",
-      "t": "小肺结节随访的较少与较多强化策略：一项整群随机实用临床试验。",
-      "te": "Less Versus More Intensive Strategies for Follow-up of Small Pulmonary Nodules : A Cluster Randomized Pragmatic Clinical Trial.",
-      "s": "目前肺结节随访的强度较低的指南尚未与强度较高的策略进行比较。确定小肺部结节的低强度随访是否不劣于高强度随访。非盲、整群随机、务实的比较有效性试验。 （ClinicalTrials.gov：NCT02623712）。 24 个美国医院和医疗保健系统集群。 34 686 名患者偶然发现或通过筛查发现了尺寸为 15 毫米或更小的新肺结节。后续方案以 Fleischner 协会和肺部 CT 筛查报告和数据系统 (Lung-RADS) 当前和之前的建议为蓝本。每个簇被随机分配到强度较低或较高的后续方案。主要结果是诊断时尺寸超过 20 毫米的肺癌比例。",
-      "se": "The current less intensive guidelines for pulmonary nodule follow-up have not been compared with more intensive strategies. To determine whether less intensive follow-up of small pulmonary nodules is noninferior to more intensive follow-up. Unblinded, cluster randomized, pragmatic comparative effectiveness trial. (ClinicalTrials.gov: NCT02623712). 24 clusters of U.S. hospitals and health care systems. 34 686 patients with a new pulmonary nodule measuring 15 mm or less, detected incidentally or by screening. Follow-up protocols were modeled on current and prior recommendations from the Fleischner Society and the Lung CT Screening Reporting and Data System (Lung-RADS). Each cluster was randomly assigned to the less or more intensive follow-up protocol. The primary outcome was the proportion of lung cancers measuring more than 20 mm at diagnosis.",
-      "u": "https://doi.org/10.7326/annals-25-05646",
-      "image": "",
-      "src": "Annals of Internal Medicine · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design",
-        "data",
-        "validation"
-      ],
-      "event": "new",
-      "provenance": {
-        "observed_in_sources": [
-          "annals_internal_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "annals_internal_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43071962",
-        "upstream_id": "43071962"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-24T18:55:12+00:00",
-        "input_hash": "d772b7f4fa5b08b534e9da935c1dc7c4a1ac6f6b9d351d7fa9f4198d143a7a41",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该大型集群随机实用性试验直接比较了小肺结节低强度与高强度随访策略，发现低强度组>20mm肺癌比例反而高7个百分点且超过非劣效界值，对现行指南提出警示；但依从性不佳、把握度有限和残余混杂限制了结论强度，非劣效未达统计学显著。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "f3c34923-c80c-48be-b58f-7b37c42cd186",
-              "seconds": 1.46,
-              "usage": {
-                "completion_tokens": 167,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 466,
-                "prompt_tokens": 1362,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1529
-              }
-            },
-            "support": "After adjustment, more lung cancers larger than 20 mm were identified with less intensive screening (7 percentage points [95% CI, -2.0 to 15.9 percentage points]), exceeding the noninferiority margin ",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 6,
-              "novelty": 7,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "a31bdc0f-ac68-47f0-a597-7ff0264c43eb",
-              "seconds": 1.6,
-              "usage": {
-                "completion_tokens": 171,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 210,
-                "prompt_tokens": 1362,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1533
-              }
-            },
-            "support": "After adjustment, more lung cancers larger than 20 mm were identified with less intensive screening (7 percentage points [95% CI, -2.0 to 15.9 percentage points]), exceeding the noninferiority margin ",
-            "total": 66
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-24",
-      "reasons": {
-        "research": "大型集群随机实效试验直接比较小肺结节低强度与高强度随访策略，为非劣效设计、依从性不足和把握度有限等实际执行难点提供了可借鉴的经验；但结果未达统计学显著，且作者自述存在残留混杂，因此只能作为对现行低强度指南的警示性证据，不足以据此改变临床路径。"
       },
       "historical": true
     }
@@ -5519,9 +4625,10 @@
     {
       "date": "2026-12-13",
       "item_ids": [
+        "pmid:43181264",
         "url:https://www.nature.com/articles/s41746-026-03630-1"
       ],
-      "minutes": 2
+      "minutes": 4
     },
     {
       "date": "2026-12-12",
@@ -5622,17 +4729,6 @@
         "pmid:43082011"
       ],
       "minutes": 2
-    },
-    {
-      "date": "2026-11-24",
-      "item_ids": [
-        "pmid:43078111",
-        "url:https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
-        "url:https://www.statnews.com/2026/11/24/sanofi-insmed-acquisition-dupixent-rare-disease-inflammation/?utm_campaign=rss",
-        "url:https://www.nature.com/articles/s41746-026-03442-3",
-        "pmid:43076168"
-      ],
-      "minutes": 4
     }
   ]
 }
