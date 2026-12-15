@@ -1,0 +1,5 @@
+{
+  "summary": "Lung cancer (LC) remains the leading cancer-related mortality cause worldwide. Artificial intelligence may support screening, diagnosis, and treatment, but LC care is fragmented across specialties, asynchronous data, and isolated tools. We propose a pathway-aware agentic clinical intelligence framework in which a coordination agent maintains longitudinal patient state and orchestrates domain-specific agents. This conceptual blueprint identifies evidence, governance, and implementation requirements for future development toward coherent, personalized LC care.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03470-z",
+  "url": "https://www.nature.com/articles/s41746-026-03470-z"
+}

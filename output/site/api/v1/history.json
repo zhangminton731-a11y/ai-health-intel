@@ -1,14 +1,524 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T20:54:01+00:00",
+  "generated_at": "2026-12-15T15:24:55+00:00",
   "as_of": "2026-12-15",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
+      "id": "url:https://www.nature.com/articles/s41591-026-04802-y",
+      "t": "Exagamglogene autotemcel CRISPR 基因编辑治疗严重镰状细胞病：3 期 CLIMB SCD-121 试验的最终结果",
+      "te": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+      "s": "Exagamglogene autotemcel (exa-cel) 是一种一次性非病毒细胞疗法，通过对 BCL11A 红系特异性增强子区域的自体 CD34+ 造血干细胞和祖细胞进行离体 CRISPR–Cas9 基因编辑，重新激活胎儿血红蛋白的产生。在这两项研究中，所有患者（100.0%；95%置信区间 92.1–100.0%）均实现了 12 个月以上没有严重血管闭塞危象 (VOC)（VF12；主要终点），并且 12 个月以上没有严重 VOC 住院（关键次要终点）。血管内溶血的生物标志物有所改善，平均 LDH 和触珠蛋白水平正常化。肾功能和心肺功能保持稳定或改善，患者报告的生活质量指标也有临床意义的改善。",
+      "se": "Exagamglogene autotemcel (exa-cel) is a one-time, nonviral cell therapy that reactivates fetal hemoglobin production via ex vivo CRISPR–Cas9 gene editing of autologous CD34+ hematopoietic stem and progenitor cells at the erythroid-specific enhancer region of BCL11A. All patients (100.0%; 95% confidence interval 92.1–100.0%) achieved freedom from severe vaso-occlusive crises (VOCs) for ≥12 months (VF12; primary endpoint) and freedom from hospitalizations for severe VOCs ≥12 months (key secondary endpoint) in both studies combined. Biomarkers of intravascular hemolysis improved, with mean LDH and haptoglobin levels normalizing. Renal and cardiopulmonary function remained stable or improved, and patient-reported quality-of-life measures had clinically meaningful improvements.",
+      "u": "https://www.nature.com/articles/s41591-026-04802-y",
+      "image": "",
+      "src": "Nature Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_medicine",
+        "summary_source": "https://www.nature.com/articles/s41591-026-04802-y",
+        "upstream_id": "https://www.nature.com/articles/s41591-026-04802-y"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 76,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-15T15:26:53+00:00",
+        "input_hash": "b2ed6e66cb208998f3e979e71f9ba9a25bcd2d49a40f5197328b5ec30ed39fdf",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "2627f8e4-3d26-4148-8d23-1518a11358ef",
+              "seconds": 1.29,
+              "usage": {
+                "completion_tokens": 170,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 579,
+                "prompt_tokens": 1475,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1645
+              }
+            },
+            "support": "Following achievement of VF12, eight patients (18%), seven of whom were adults, experienced VOC by the data cutoff date, and four required hospitalization.",
+            "total": 76
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 7,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "提供严重镰状细胞病患者接受exa-cel后最长7年随访的Ⅲ期终期数据，含主要终点达成率、远期VOC复发与造血干细胞移植相关安全性，是支持一次性CRISPR疗法长期随访与风险沟通的关键证据；但样本仅46例、非随机对照，且少数患者随访中仍出现VOC，外推与因果解释需谨慎。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "d665567a-70de-47ae-91d8-8918b5ec71ba",
+              "seconds": 1.44,
+              "usage": {
+                "completion_tokens": 167,
+                "prompt_cache_hit_tokens": 1280,
+                "prompt_cache_miss_tokens": 195,
+                "prompt_tokens": 1475,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1280
+                },
+                "total_tokens": 1642
+              }
+            },
+            "support": "Forty-six patients received exa-cel in CLIMB SCD-121; mean follow-up was 4.6 years (range 2.9–7.0).",
+            "total": 76
+          }
+        ],
+        "score": 76,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "今天",
+      "date": "2026-12-15",
+      "reasons": {
+        "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://www.nature.com/articles/s41591-026-04801-z",
+      "t": "Exagamglogene autotemcel CRISPR 基因编辑治疗输血依赖性β地中海贫血：3 期 CLIMB THAL-111 试验的最终结果",
+      "te": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+      "s": "Exagamglogene autotemcel (exa-cel) 是一种一次性非病毒细胞疗法，通过对 BCL11A 红系特异性增强子区域的自体 CD34+ 造血干细胞和祖细胞 (HSPC) 进行离体 CRISPR–Cas9 基因编辑，重新激活胎儿血红蛋白 (HbF) 的产生。在 CLIMB THAL-111 和 CLIMB-131 中，55 名患者 (98.2%; 95% CI, 90.4–100.0) 达到了输血独立性的主要终点，即在连续 12 个月以上不进行红细胞输注的情况下保持加权平均血红蛋白≥9 g dl−1，总血红蛋白主要由 HbF 组成。红细胞生成和铁稳态指标得到改善。所有评估的患者报告的结果指标均得到改善。",
+      "se": "Exagamglogene autotemcel (exa-cel) is a one-time, non-viral cell therapy that reactivates fetal hemoglobin (HbF) production via ex vivo CRISPR–Cas9 gene-editing of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) at the erythroid-specific enhancer region of BCL11A. Fifty-five patients (98.2%; 95% CI, 90.4–100.0) achieved the primary endpoint of transfusion independence, defined as maintaining a weighted-average hemoglobin of ≥9 g dl−1 without red-blood-cell transfusions for ≥12 consecutive months, in CLIMB THAL-111 and CLIMB-131, with total hemoglobin composed primarily of HbF. Markers of erythropoiesis and iron homeostasis improved. All assessed patient-reported outcome measures improved.",
+      "u": "https://www.nature.com/articles/s41591-026-04801-z",
+      "image": "",
+      "src": "Nature Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_medicine",
+        "summary_source": "https://www.nature.com/articles/s41591-026-04801-z",
+        "upstream_id": "https://www.nature.com/articles/s41591-026-04801-z"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-15T15:26:54+00:00",
+        "input_hash": "0fc170ef3504fa91fcd628abd4de47476dc9b48c6fcfab2505dbd34ac95aef48",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 5,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "4e336608-f04e-4ac7-9f21-6c81eaef8734",
+              "seconds": 1.53,
+              "usage": {
+                "completion_tokens": 177,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 591,
+                "prompt_tokens": 1487,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1664
+              }
+            },
+            "support": "Fifty-five patients (98.2%; 95% CI, 90.4–100.0) achieved the primary endpoint of transfusion independence, defined as maintaining a weighted-average hemoglobin of ≥9 g dl−1 without red-blood-cell tran",
+            "total": 73
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "Phase 3最终分析提供了exa-cel最长7.4年随访的输血独立、等位基因编辑稳定性和铁稳态数据，并明确安全性主要来自清髓预处理及自体移植，是评估CRISPR疗法长期获益与风险的关键证据。限制在于仅56例、无对照臂，且为摘要级信息，无法据此判断亚组差异或长期恶性风险。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "56234128-8b13-4b9e-91f7-010ea98672b7",
+              "seconds": 1.42,
+              "usage": {
+                "completion_tokens": 191,
+                "prompt_cache_hit_tokens": 1280,
+                "prompt_cache_miss_tokens": 207,
+                "prompt_tokens": 1487,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1280
+                },
+                "total_tokens": 1678
+              }
+            },
+            "support": "The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved transfusion independence with a positive ",
+            "total": 77
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "今天",
+      "date": "2026-12-15",
+      "reasons": {
+        "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43186684",
+      "t": "减少剂量静脉溶栓治疗急性中危肺栓塞 (PEITHO-3)：一项国际、随机、双盲、安慰剂对照试验。",
+      "te": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+      "s": "溶栓治疗对中危肺栓塞患者的益处仍不确定。我们研究了与单独抗凝治疗相比，减少剂量静脉溶栓的有效性和安全性。 PEITHO-3 是一项学术性、随机、安慰剂对照、双盲、适应性设计试验，在 10 个国家（法国、德国、意大利、西班牙、波兰、瑞士、斯洛文尼亚、奥地利、加拿大和荷兰）的 58 家医院进行。年龄 18 岁及以上的中危肺栓塞患者（通过 CT 肺血管造影或超声心动图加肌钙蛋白升高显示右心室与左心室直径比 [RV:LV] >1·0）且至少有一项临床严重性标准（收缩压 < 110 mm Hg；呼吸频率 >20 次/分钟或低氧血症；或慢性心力衰竭）符合资格。",
+      "se": "The benefit of thrombolytic therapy for patients with intermediate-risk pulmonary embolism remains uncertain. We investigated the efficacy and safety of reduced-dose intravenous thrombolysis compared with anticoagulation alone. PEITHO-3 was an academic, randomised, placebo-controlled, double-blind, adaptive-design trial conducted in 58 hospitals across ten countries (France, Germany, Italy, Spain, Poland, Switzerland, Slovenia, Austria, Canada, and the Netherlands). Patients aged 18 years and older with intermediate-risk pulmonary embolism (right-to-left ventricular diameter ratio [RV:LV] >1·0 by either CT pulmonary angiography or echocardiography plus elevated troponin) and at least one clinical severity criterion (systolic blood pressure < 110 mm Hg; respiratory rate >20 breaths per minute or hypoxaemia; or chronic heart failure) were eligible.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02412-8",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43186684",
+        "upstream_id": "43186684"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 77,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-15T15:27:03+00:00",
+        "input_hash": "4f44a6fba12fb46cfe05e4d48a8111035477fffd359f25393549bec0e860d592",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "国际多中心双盲随机对照试验以798例直接检验减量阿替普酶联合抗凝对中危肺栓塞30天复合主要结局的效果，结果为阴性且事件率低于预期，提示该终点下残余获益空间有限；但宽置信区间和仅6例严重出血事件使安全性结论仍不确定，研究者可据此调整疗效终点、把握度与试验规模假设。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "国际多中心双盲随机对照试验以798例直接检验减量阿替普酶联合抗凝对中危肺栓塞30天复合主要结局的效果，结果为阴性且事件率低于预期，提示该终点下残余获益空间有限；但宽置信区间和仅6例严重出血事件使安全性结论仍不确定，研究者可据此调整疗效终点、把握度与试验规模假设。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c2409228-d73a-4cdb-a953-8b910e421614",
+              "seconds": 1.23,
+              "usage": {
+                "completion_tokens": 142,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 769,
+                "prompt_tokens": 1665,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1807
+              }
+            },
+            "support": "The number of events in both treatment groups was lower than expected.",
+            "total": 76
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "大规模国际随机双盲试验显示，对中危肺栓塞在抗凝基础上加用半量阿替普酶未显著降低30天复合终点，且严重出血数值上更高；研究者和临床团队可据此重新权衡常规溶栓策略，但需注意主要事件数低于预期导致检验效能受限。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "46312933-e239-4689-b9c5-96a0419c2068",
+              "seconds": 1.37,
+              "usage": {
+                "completion_tokens": 199,
+                "prompt_cache_hit_tokens": 1531,
+                "prompt_cache_miss_tokens": 134,
+                "prompt_tokens": 1665,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1531
+                },
+                "total_tokens": 1864
+              }
+            },
+            "support": "The primary efficacy outcome occurred in 14 (4%) patients in the alteplase group and 20 (5%) in the placebo group (adjusted absolute risk difference -1·5 percentage points [95·1% CI -4·3 to 1·3]; odds",
+            "total": 79
+          }
+        ],
+        "score": 77,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-14",
+      "reasons": {
+        "research": "国际多中心双盲随机对照试验以798例直接检验减量阿替普酶联合抗凝对中危肺栓塞30天复合主要结局的效果，结果为阴性且事件率低于预期，提示该终点下残余获益空间有限；但宽置信区间和仅6例严重出血事件使安全性结论仍不确定，研究者可据此调整疗效终点、把握度与试验规模假设。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43185215",
+      "t": "卡介苗 (BCG) 菌株和启动治疗膀胱癌：一项随机临床试验。",
+      "te": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.",
+      "s": "膀胱内 TICE（卡介苗 [BCG] live）是美国高级别 (HG) 非肌层浸润性膀胱癌 (NMIBC) 患者的标准治疗方法。由于药物短缺，卡介苗活体治疗 NMIBC 后疾病复发加剧。替代卡介苗菌株可以缓解缺陷。用皮内卡介苗启动免疫系统可以增强膀胱内卡介苗的功效。检验共同主要假设，即东京株卡介苗不劣于活卡介苗，并且在膀胱内东京株卡介苗中添加皮内引发优于单独膀胱内东京株卡介苗。 2017 年 2 月 7 日至 2020 年 12 月 15 日期间，在美国 70 个地点针对 1000 名未曾接受过 BCG 的 HG NMIBC 且纯化蛋白衍生物反应呈阴性的患者进行了第 3 期开放标签随机临床试验。数据分析时间为 2025 年 11 月 6 日至 2026 年 9 月 12 日。",
+      "se": "Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy. To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone. Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purified protein derivative reactivity between February 7, 2017, and December 15, 2020. Data were analyzed from November 6, 2025, through September 12, 2026.",
+      "u": "https://doi.org/10.1001/jama.2026.23329",
+      "image": "",
+      "src": "JAMA · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jama_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "jama_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43185215",
+        "upstream_id": "43185215"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 78,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-15T15:27:06+00:00",
+        "input_hash": "7eb9e69ce2a5b4279bb89d42a17b4bc6c49b65bdf5bbcaa0a88d4002c52b0bbe",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项1000例、70中心的三期随机试验回答了BCG短缺背景下的替代菌株非劣效问题，并给出经皮预免疫无效的阴性结论，可直接影响临床用药选择与后续试验设计；但材料仅为摘要，安全性差异（Tokyo组3-4级不良事件更高）和患者报告结局的临床意义需结合全文判断。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "大规模III期随机试验为BCG短缺下的菌株替代提供了非劣效证据，同时明确否定皮内预致敏策略，并提示Tokyo株3–4级不良事件更高；临床决策者仍需权衡该安全信号与公开标签设计带来的局限。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "4821dcf0-9ba9-43fe-af1f-2afbabcf6c91",
+              "seconds": 1.19,
+              "usage": {
+                "completion_tokens": 188,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 707,
+                "prompt_tokens": 1603,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1791
+              }
+            },
+            "support": "Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33)",
+            "total": 79
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这项1000例、70中心的三期随机试验回答了BCG短缺背景下的替代菌株非劣效问题，并给出经皮预免疫无效的阴性结论，可直接影响临床用药选择与后续试验设计；但材料仅为摘要，安全性差异（Tokyo组3-4级不良事件更高）和患者报告结局的临床意义需结合全文判断。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c047e03f-60df-4ca2-845d-16a6f8fa2f8a",
+              "seconds": 1.5,
+              "usage": {
+                "completion_tokens": 208,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 195,
+                "prompt_tokens": 1603,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1811
+              }
+            },
+            "support": "Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33)",
+            "total": 78
+          }
+        ],
+        "score": 78,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-14",
+      "reasons": {
+        "research": "这项1000例、70中心的三期随机试验回答了BCG短缺背景下的替代菌株非劣效问题，并给出经皮预免疫无效的阴性结论，可直接影响临床用药选择与后续试验设计；但材料仅为摘要，安全性差异（Tokyo组3-4级不良事件更高）和患者报告结局的临床意义需结合全文判断。"
+      },
+      "historical": true
+    },
+    {
       "id": "url:https://www.nature.com/articles/s41746-026-03630-1",
-      "t": "",
+      "t": "泛疾病行为时钟图谱揭示了普遍风险分层的时间活动特征",
       "te": "Pan-disease behavioral clock atlas reveals temporal activity signatures for universal risk stratification",
-      "s": "",
+      "s": "利用来自 92,326 名英国生物银行参与者的加速度计数据，我们开发了物理泛疾病模型 (PPDM)，这是一种深度学习框架，可将 24 小时工作日/周末活动节律映射到 370 种疾病风险。 PPDM 对疾病风险（在地理区域中得到验证）和死亡率（在 UKB 和 NHANES 中得到验证）进行了分层。",
       "se": "Leveraging accelerometer data from 92,326 UK Biobank participants, we developed the physical pan-disease model (PPDM), a deep learning framework mapping 24-h weekday/weekend activity rhythms to 370 disease risks. PPDM stratified disease risks (validated in geographic regions) and mortality (validated in UKB and NHANES).",
       "u": "https://www.nature.com/articles/s41746-026-03630-1",
       "image": "",
@@ -135,10 +645,10 @@
     },
     {
       "id": "pmid:43181264",
-      "t": "",
+      "t": "每周使用双氢青蒿素-哌喹与磺胺类药物对乌干达东部镰状细胞性贫血儿童进行疟疾化学预防 (H-PRIME)：一项多中心、开放标签、析因、随机、3 期试验。",
       "te": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
-      "s": "",
-      "se": "Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention. H-PRIME is a multicentre, phase 3, open-label, 2 ×2 × 2 factorial, randomised controlled trial in eastern Uganda. Children aged 1-10 years with laboratory-confirmed sickle cell anaemia were randomly assigned (1:1) to malaria chemoprevention with either weekly oral dihydroartemisinin-piperaquine or monthly oral sulfadoxine-pyrimethamine (standard of care in Uganda).",
+      "s": "背景 疟疾导致撒哈拉以南非洲地区镰状细胞性贫血儿童的大量发病和死亡。通常建议每月使用磺胺多辛-乙胺嘧啶进行化学预防，但增加恶性疟原虫抗叶酸药物耐药性可能会限制该药物的有效性。因此，我们的目的是比较双氢青蒿素哌喹与基于磺胺的化学预防。方法 H-PRIME 是一项在乌干达东部进行的多中心、3 期、开放标签、2 ×2 ×2 析因、随机对照试验。实验室确诊的患有镰状细胞性贫血的 1-10 岁儿童被随机分配 (1:1) 接受疟疾化学预防，每周口服双氢青蒿素-哌喹或每月口服磺胺多辛-乙胺嘧啶（乌干达的标准护理）。",
+      "se": "Background Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention. Methods H-PRIME is a multicentre, phase 3, open-label, 2 ×2 × 2 factorial, randomised controlled trial in eastern Uganda. Children aged 1-10 years with laboratory-confirmed sickle cell anaemia were randomly assigned (1:1) to malaria chemoprevention with either weekly oral dihydroartemisinin-piperaquine or monthly oral sulfadoxine-pyrimethamine (standard of care in Uganda).",
       "u": "https://doi.org/10.1016/s0140-6736(26)02410-4",
       "image": "",
       "src": "The Lancet · 摘要索引",
@@ -162,7 +672,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -174,47 +684,47 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 83,
+      "rel": 76,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-14T20:55:18+00:00",
-        "input_hash": "50b48a447eb261d39822cbf708d26e1e0549f53ac7da72ce9f601f5de8ed6d51",
+        "evaluated_at": "2026-12-15T15:27:05+00:00",
+        "input_hash": "2e24d53ed2beee10273e80817b1aefd23c1e053dda150264078cdd1ca288b803",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "这是一项针对镰状细胞贫血儿童疟疾化学预防的多中心3期随机试验，因疗效提前终止，并报告了住院、死亡和心电安全性结果，直接为研究者评估二氢青蒿素-哌喹替代磺胺类方案的证据强度提供依据。限制在于开放标签设计、随访未完全结束，且心电安全性仅来自单一站点200人的亚研究。",
+        "reason": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。",
         "reviews": [
           {
             "audiences": [
               "research"
             ],
             "axes": {
-              "evidence": 9,
-              "novelty": 8,
-              "relevance": 8,
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 7,
               "significance": 8,
-              "usefulness": 8
+              "usefulness": 7
             },
             "kind": "research",
-            "reason": "这是一项针对镰状细胞贫血儿童疟疾化学预防的多中心3期随机试验，因疗效提前终止，并报告了住院、死亡和心电安全性结果，直接为研究者评估二氢青蒿素-哌喹替代磺胺类方案的证据强度提供依据。限制在于开放标签设计、随访未完全结束，且心电安全性仅来自单一站点200人的亚研究。",
+            "reason": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "8f904a66-80be-4df9-897f-8b8f3b03f8fd",
-              "seconds": 1.12,
+              "request_id": "1b3495b1-9334-4d49-b927-e7528e3073e1",
+              "seconds": 1.36,
               "usage": {
-                "completion_tokens": 149,
+                "completion_tokens": 223,
                 "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 884,
-                "prompt_tokens": 1780,
+                "prompt_cache_miss_tokens": 684,
+                "prompt_tokens": 1580,
                 "prompt_tokens_details": {
                   "cached_tokens": 896
                 },
-                "total_tokens": 1929
+                "total_tokens": 1803
               }
             },
-            "support": "At the fourth interim analysis, the randomisation to malaria prevention was stopped early for efficacy.",
-            "total": 83
+            "support": "At the fourth interim analysis, the randomisation to malaria prevention was stopped early for efficacy. Median follow-up was 21 months (IQR 18-24). Malaria-associated hospital admissions were lower in",
+            "total": 76
           },
           {
             "audiences": [
@@ -222,33 +732,33 @@
             ],
             "axes": {
               "evidence": 8,
-              "novelty": 8,
-              "relevance": 9,
-              "significance": 9,
-              "usefulness": 8
+              "novelty": 7,
+              "relevance": 7,
+              "significance": 8,
+              "usefulness": 7
             },
             "kind": "research",
-            "reason": "随机对照3期试验在镰状细胞贫血患儿中显示每周双氢青蒿素-哌喹较磺胺类预防显著降低疟疾相关住院，且无明确心脏安全信号，为高疟区化疗预防方案提供直接证据；但试验为开放标签、仅单中心200例ECG亚组，且部分随机化随访仍在进行，长期安全性与外推需谨慎。",
+            "reason": "该多中心随机对照试验报告了镰状细胞贫血患儿中替代性疟疾化学预防的住院结局和安全性信号，对疟疾流行区的研究设计与预防策略评估有直接参考价值；但摘要未提供干预组与对照组的药物耐药背景、心血管监测方法及完整安全性数据，且试验针对东部乌干达人群，外推需谨慎。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "8fcd15fb-4a15-479e-9b12-43ab831c547b",
-              "seconds": 1.15,
+              "request_id": "96c987ce-bad1-439a-af31-91e436f9dc24",
+              "seconds": 1.3,
               "usage": {
-                "completion_tokens": 171,
-                "prompt_cache_hit_tokens": 1536,
-                "prompt_cache_miss_tokens": 244,
-                "prompt_tokens": 1780,
+                "completion_tokens": 162,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 172,
+                "prompt_tokens": 1580,
                 "prompt_tokens_details": {
-                  "cached_tokens": 1536
+                  "cached_tokens": 1408
                 },
-                "total_tokens": 1951
+                "total_tokens": 1742
               }
             },
             "support": "Compared with sulphonamide-based chemoprevention, weekly dihydroartemisinin-piperaquine significantly reduced malaria-associated and all-cause hospital admissions, without an identified cardiac safety",
-            "total": 84
+            "total": 76
           }
         ],
-        "score": 83,
+        "score": 76,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
@@ -257,7 +767,7 @@
       "when": "2 天前",
       "date": "2026-12-13",
       "reasons": {
-        "research": "这是一项针对镰状细胞贫血儿童疟疾化学预防的多中心3期随机试验，因疗效提前终止，并报告了住院、死亡和心电安全性结果，直接为研究者评估二氢青蒿素-哌喹替代磺胺类方案的证据强度提供依据。限制在于开放标签设计、随访未完全结束，且心电安全性仅来自单一站点200人的亚研究。"
+        "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
       },
       "historical": true
     },
@@ -393,9 +903,9 @@
     },
     {
       "id": "pmid:43179928",
-      "t": "",
+      "t": "伊贝多胺、达雷妥尤单抗和地塞米松与达雷妥尤单抗、硼替佐米和地塞米松治疗复发或难治性多发性骨髓瘤 (EXCALIBER-RRMM)：来自开放标签、随机、对照 3 期试验的无进展生存期和更新的微小残留病结果。",
       "te": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
-      "s": "",
+      "s": "背景 EXCALIBER-RRMM 试验旨在比较伊伯多胺、达雷妥尤单抗和地塞米松与达雷妥尤单抗、硼替佐米和地塞米松在复发或难治性多发性骨髓瘤患者中的疗效和安全性。第一个双重主要终点得到满足：与达雷妥尤单抗、硼替佐米和地塞米松相比，伊贝多胺、达雷妥尤单抗和地塞米松显着改善了任何时间的微小残留病（MRD）阴性完全缓解率。中位随访时间为 23·0 个月 (IQR 19·5-28·3)，与达雷妥尤单抗、硼替佐米和地塞米松相比，伊伯多胺、达雷妥尤单抗和地塞米松显着改善了无进展生存期（中位 42·1 个月 [95% CI 39·5-未达到] vs 19·7 个月 [16·6-23·1]；风险比0·49 [95% CI 0·39-0·61]；p < 0·0001)。",
       "se": "Background The EXCALIBER-RRMM trial was designed to compare the efficacy and safety of iberdomide, daratumumab, and dexamethasone with daratumumab, bortezomib, and dexamethasone in individuals with relapsed or refractory multiple myeloma. The first dual primary endpoint was met: iberdomide, daratumumab, and dexamethasone significantly improved the minimal residual disease (MRD)-negative complete response rate at any time versus daratumumab, bortezomib, and dexamethasone. At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 months [16·6-23·1]; hazard ratio 0·49 [95% CI 0·39-0·61]; p < 0·0001).",
       "u": "https://doi.org/10.1016/s0140-6736(26)02411-6",
       "image": "",
@@ -421,7 +931,7 @@
         "data",
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -652,7 +1162,7 @@
       "id": "pmid:43172233",
       "t": "依替米格与复发性或难治性多发性骨髓瘤 (CERVINO) 患者的标准可用疗法相比：来自开放标签、随机、3 期试验的中期分析结果。",
       "te": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
-      "s": "",
+      "s": "背景 这项研究解决了多发性骨髓瘤患者对有效、可耐受和可及的治疗方案日益增长的需求，因为一线抗 CD38 四联体使得三级暴露或难治性早在首次复发时就很常见。依替米格未达到中位无进展生存期（95% CI 14·55 个月至不可估计），而标准可用治疗则为 6·2 个月（95% CI 4·63 至 7·26）（风险比 0·40 [95% CI 0·29-0·54]；p < 0·0001）。解释 在这项中期分析中，与标准可用疗法相比，etentamig 显着改善了总体反应和无进展生存期。",
       "se": "Background This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p < 0·0001). Interpretation In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy.",
       "u": "https://doi.org/10.1016/s0140-6736(26)02365-2",
       "image": "",
@@ -1068,7 +1578,9 @@
         "observed_in_sources": [
           "nejm_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-14T20:54:01+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43159668",
         "upstream_id": "43159668"
@@ -1450,7 +1962,9 @@
         "observed_in_sources": [
           "nejm_abstracts"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
+        "snapshot_observed_at": "2026-12-14T20:54:01+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43158512",
         "upstream_id": "43158512"
@@ -4623,12 +5137,28 @@
   ],
   "editions": [
     {
+      "date": "2026-12-15",
+      "item_ids": [
+        "url:https://www.nature.com/articles/s41591-026-04802-y",
+        "url:https://www.nature.com/articles/s41591-026-04801-z"
+      ],
+      "minutes": 2
+    },
+    {
+      "date": "2026-12-14",
+      "item_ids": [
+        "pmid:43185215",
+        "pmid:43186684"
+      ],
+      "minutes": 2
+    },
+    {
       "date": "2026-12-13",
       "item_ids": [
         "pmid:43181264",
         "url:https://www.nature.com/articles/s41746-026-03630-1"
       ],
-      "minutes": 4
+      "minutes": 2
     },
     {
       "date": "2026-12-12",
@@ -4636,7 +5166,7 @@
         "pmid:43179928",
         "url:https://www.nature.com/articles/s41746-026-03516-2"
       ],
-      "minutes": 4
+      "minutes": 2
     },
     {
       "date": "2026-12-11",
@@ -4645,7 +5175,7 @@
         "pmid:43170720",
         "url:https://www.nature.com/articles/s41591-026-04766-z"
       ],
-      "minutes": 4
+      "minutes": 3
     },
     {
       "date": "2026-12-09",
