@@ -1,9 +1,649 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T09:30:02+00:00",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T19:55:26+00:00",
+  "as_of": "2026-12-17",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.nature.com/articles/s41551-026-01841-1",
+      "t": "当前的验证实践破坏了外科人工智能的发展",
+      "te": "Current validation practice undermines surgical AI development",
+      "s": "手术数据科学 (SDS) 正在迅速发展，但人工智能 (AI) 在手术中的临床应用仍然有限，验证不足是一个重要的影响因素。现有的验证实践经常忽略术中视频的时间和层次结构，产生误导性或与临床无关的结果。我们介绍了基于人工智能的手术视频分析中验证陷阱的全面目录，这些目录源自 92 位国际专家的多阶段 Delphi 流程。陷阱涵盖三类：(1) 数据、(2) 指标选择/配置以及 (3) 聚合和报告。对外科人工智能论文的系统回顾表明，这些陷阱很普遍。",
+      "se": "Surgical data science (SDS) is rapidly advancing, yet clinical adoption of artificial intelligence (AI) in surgery remains limited, with inadequate validation as an important contributing factor. Existing validation practices often neglect the temporal and hierarchical structure of intraoperative videos, yielding misleading or clinically irrelevant results. We introduce a comprehensive catalogue of validation pitfalls in AI-based surgical video analysis, derived from a multistage Delphi process with 92 international experts. Pitfalls span three categories: (1) data, (2) metric selection/configuration and (3) aggregation and reporting. A systematic review of surgical AI papers reveals that these pitfalls are widespread.",
+      "u": "https://www.nature.com/articles/s41551-026-01841-1",
+      "image": "",
+      "src": "Nature Biomedical Engineering",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "regulation"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_biomedical_engineering"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_biomedical_engineering",
+        "summary_source": "https://www.nature.com/articles/s41551-026-01841-1",
+        "upstream_id": "https://www.nature.com/articles/s41551-026-01841-1"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T19:56:06+00:00",
+        "input_hash": "449dd603c373496c258dd286c184b2f17b121c6028c99ae60e9b0b30a36114d9",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 9
+            },
+            "kind": "research",
+            "reason": "该研究以92位国际专家的德尔菲共识、系统综述和数据集实验共同构建外科视频AI验证陷阱清单与最佳实践，直接关系到算法基准、报告规范、监管审评与临床转化判断。限制在于摘要未披露系统综述纳入规模、具体数据集与效应量，需读全文核实证据强度。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "8500b711-463f-44f6-b61b-3787c9d8764a",
+              "seconds": 1.09,
+              "usage": {
+                "completion_tokens": 143,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 249,
+                "prompt_tokens": 1145,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1288
+              }
+            },
+            "support": "We introduce a comprehensive catalogue of validation pitfalls in AI-based surgical video analysis, derived from a multistage Delphi process with 92 international experts.",
+            "total": 76
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "41c54209-58c1-4384-b722-ae19869f8332",
+              "seconds": 1.11,
+              "usage": {
+                "completion_tokens": 162,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 249,
+                "prompt_tokens": 1145,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1307
+              }
+            },
+            "support": "We introduce a comprehensive catalogue of validation pitfalls in AI-based surgical video analysis, derived from a multistage Delphi process with 92 international experts.",
+            "total": 75
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-16",
+      "reasons": {
+        "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+      "t": "Grail 的多癌症血液测试获得 FDA 批准",
+      "te": "Grail’s multi-cancer blood test lands FDA approval",
+      "s": "Grail 周二表示，其多癌症检测测试获得了美国食品和药物管理局的批准，这是首次在标准血液样本中寻找多种癌症的测试。该测试名为 Galleri，旨在筛查 50 岁及以上未接受疑似癌症评估的人群中约 100 种癌症类型和亚型的信号。上市前批准是 FDA 对医疗器械最严格的审查程序，不到三个月前，该机构的一个顾问小组在审议了该测试在早期阶段检测癌症的有效性后得出结论，认为该测试的可能益处大于风险。 Grail 还表示，它将测试的自费价格从 949 美元降低到 799 美元，以扩大患者的使用范围。自 2021 年以来，Galleri 一直在未经 FDA 批准的情况下作为实验室开发的测试进行销售。",
+      "se": "Grail said Tuesday that its multi-cancer detection test won Food and Drug Administration approval, a first for a test that looks for multiple cancers in a standard blood sample. Called Galleri, the test is intended to screen for signals across about 100 cancer types and subtypes in people ages 50 years and older who are not being evaluated for suspected cancer. The premarket approval, the FDA’s most rigorous review process for medical devices, comes less than three months after an advisory panel to the agency concluded the test’s probable benefits outweigh the risks after deliberating its effectiveness in detecting cancer at earlier stages. Grail also said it reduced the test’s self-pay price to $799 from $949 to broaden access for patients. Galleri has been sold without FDA approval as a laboratory developed test since 2021.",
+      "u": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+      "image": "https://imgproxy.divecdn.com/-AwGGDLb1i2vkLTdJJrsyqr6wsfPcBdTvLAJWCApkAE/g:nowe:0:0/c:1144:646/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HcmFpbF9MYWItVG91cl9GcmFtZUNhcHNfNTAtMS1zY2FsZWQtMS5qcGc=.webp",
+      "src": "MedTech Dive",
+      "role": "专业媒体",
+      "cat": "专业媒体",
+      "trust": 2,
+      "sourceType": "专业媒体",
+      "topics": [
+        "hospital",
+        "business",
+        "regulation"
+      ],
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "regulation"
+        ]
+      },
+      "stages": [],
+      "event": "new",
+      "provenance": {
+        "image_url": "https://imgproxy.divecdn.com/-AwGGDLb1i2vkLTdJJrsyqr6wsfPcBdTvLAJWCApkAE/g:nowe:0:0/c:1144:646/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HcmFpbF9MYWItVG91cl9GcmFtZUNhcHNfNTAtMS1zY2FsZWQtMS5qcGc=.webp",
+        "observed_in_sources": [
+          "medtech_dive_primary"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "medtech_dive_primary",
+        "summary_source": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+        "upstream_id": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 81,
+      "editorial": {
+        "audiences": [
+          "industry"
+        ],
+        "evaluated_at": "2026-12-16T19:55:44+00:00",
+        "input_hash": "a03617c60d58d6a6a5ff435a5a5ed545a266c233d5eb7cd26503fff4003731c4",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。",
+        "reviews": [
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 9,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 8
+            },
+            "kind": "industry",
+            "reason": "多癌种血液检测首次获FDA上市前批准，并同步下调自费价格，是筛查产品准入与支付可及性的实质性节点，产业读者可据此评估多癌早筛的合规路径、商业化阶段与竞争格局。需注意材料未披露批准所依据的临床性能数据、阳性预测值及适用人群限制，不能据此判断实际筛查获益。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "1582c7c3-fb9c-40d6-af4e-bdd077c4688d",
+              "seconds": 1.21,
+              "usage": {
+                "completion_tokens": 158,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 317,
+                "prompt_tokens": 1085,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1243
+              }
+            },
+            "support": "Grail said Tuesday that its multi-cancer detection test won Food and Drug Administration approval, a first for a test that looks for multiple cancers in a standard blood sample.",
+            "total": 88
+          },
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 6,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "industry",
+            "reason": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5eda2d5d-045a-44ad-9d2f-8937188c5289",
+              "seconds": 1.13,
+              "usage": {
+                "completion_tokens": 162,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 189,
+                "prompt_tokens": 1085,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1247
+              }
+            },
+            "support": "The premarket approval, the FDA’s most rigorous review process for medical devices, comes less than three months after an advisory panel to the agency concluded the test’s probable benefits outweigh t",
+            "total": 74
+          }
+        ],
+        "score": 81,
+        "selected": true,
+        "source_tier": "T2",
+        "status": "scored",
+        "threshold": 76
+      },
+      "when": "昨天",
+      "date": "2026-12-16",
+      "reasons": {
+        "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://medinform.jmir.org/2026/1/e89794",
+      "t": "用于个性化处方的药物推荐系统：系统审查和批判性评估",
+      "te": "Medication Recommender Systems for Personalized Prescribing: Systematic Review and Critical Appraisal",
+      "s": "结论：本综述使用结构化偏倚风险框架评估了深度学习和非深度学习方法的 MRS。通过引入CAREMED进行系统表征和PROBAST-RS进行方法学评估，为未来的MRS研究提供了工具。在我们的综述中应用这些框架揭示了所有纳入研究的高偏倚风险。对于研究人员来说，CAREMED 和 PROBAST-RS 提供了方法标准，以帮助设计和评估未来的 MRS 研究。对于临床医生来说，这些发现澄清了当前的 MRS 尚未准备好用于临床部署，并且仅报告的性能指标不足以证明临床实用性。结果：在已识别的 9946 条记录中，纳入了 32 项研究。使用患者数据的 30 项研究的样本量范围为 47 至 66,377。",
+      "se": "Conclusions: This review appraised MRSs across both deep learning and non–deep learning approaches, using a structured risk-of-bias framework. By introducing CAREMED for systematic characterization and PROBAST-RS for methodological appraisal, it provides tools for future MRS studies. Applying these frameworks in our review revealed high risk of bias across all included studies. For researchers, CAREMED and PROBAST-RS offer methodological standards to help design and evaluate future MRS studies. For clinicians, these findings clarify that no current MRS is ready for clinical deployment and that reported performance metrics alone are insufficient evidence of clinical utility. Results: Of 9946 records identified, 32 studies were included. Sample sizes in the 30 studies using patient-level data ranged from 47 to 66,377.",
+      "u": "https://medinform.jmir.org/2026/1/e89794",
+      "image": "",
+      "src": "JMIR Medical Informatics",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "analysis"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jmir_medinform"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "jmir_medinform",
+        "upstream_id": "https://medinform.jmir.org/2026/1/e89794"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 76,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T19:56:09+00:00",
+        "input_hash": "da5f2ab5981331c72af3bbc0877fa36911f9e8c242c0c1005f976839e5557a6c",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 9
+            },
+            "kind": "research",
+            "reason": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "bdcc7af9-d8ec-4296-8a82-cb4a22e91e03",
+              "seconds": 1.18,
+              "usage": {
+                "completion_tokens": 158,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 631,
+                "prompt_tokens": 1527,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1685
+              }
+            },
+            "support": "All studies carried high risk of bias, driven mainly by the absence of uncertainty quantification and data leakage.",
+            "total": 76
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 9
+            },
+            "kind": "research",
+            "reason": "系统梳理32项用药推荐系统研究并指出全部存在高偏倚风险，同时提出CAREMED表征框架与PROBAST-RS评估工具，可直接指导后续研究设计与文献评价；但结论基于现有回顾性研究，尚无前瞻性临床验证数据。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "bc715ed1-5250-4884-95a8-d61a30c97aa2",
+              "seconds": 1.12,
+              "usage": {
+                "completion_tokens": 144,
+                "prompt_cache_hit_tokens": 1280,
+                "prompt_cache_miss_tokens": 247,
+                "prompt_tokens": 1527,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1280
+                },
+                "total_tokens": 1671
+              }
+            },
+            "support": "Applying these frameworks in our review revealed high risk of bias across all included studies. For researchers, CAREMED and PROBAST-RS offer methodological standards to help design and evaluate futur",
+            "total": 76
+          }
+        ],
+        "score": 76,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-16",
+      "reasons": {
+        "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://medinform.jmir.org/2026/1/e110624",
+      "t": "评估来自急诊科的结构化电子健康记录数据：验证研究",
+      "te": "Assessing Structured Electronic Health Record Data From Emergency Departments: Validation Study",
+      "s": "结论：6 个数据质量维度的迭代评估改进了提取过程，并提供了对数据准确性和局限性的理解。手动图表审查和医生咨询对于此过程至关重要，并确定了对于解释数据限制至关重要的重要工作流程问题。未来的标准化评估框架应考虑医学专业、工作流程和文档实践。结果：我们验证了 8323 名患者的数据，这些患者进行了 34,035 次急诊就诊。我们从所有评估中发现了 36 个数据问题（18 个与源数据相关，18 个与提取相关）。总的来说，最终数据集中 86.5% (32/37) 的变量被认为适合研究使用。总体缺失率较低（28 个变量 < 10%）。",
+      "se": "Conclusions: Iterative assessments in 6 data quality dimensions improved the extraction process and provided an understanding of data accuracy and limitations. Manual chart reviews and physician consultations were critical for this process and identified important work process issues critical to interpreting data limitations. Future standardized assessment frameworks should account for medical specialty, workflow, and documentation practices. Results: We verified the data of 8323 patients who made 34,035 emergency department visits. We identified 36 data issues from all assessments (18 related to source data and 18 related to extraction). In total, 86.5% (32/37) of the variables in the final dataset were deemed suitable for research use. Overall missingness rates were low ( < 10% for 28 variables).",
+      "u": "https://medinform.jmir.org/2026/1/e110624",
+      "image": "",
+      "src": "JMIR Medical Informatics",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jmir_medinform"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "jmir_medinform",
+        "upstream_id": "https://medinform.jmir.org/2026/1/e110624"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 70,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T19:56:09+00:00",
+        "input_hash": "7a8c8f4b3654c68f908e1291d0c99de61cadd3d0b15740d31a9b106a334425c7",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 9
+            },
+            "kind": "research",
+            "reason": "该验证研究给出了急诊 EHR 六维度数据质量评估的具体流程、盲法人工核查标准和变量级可靠性结果，可直接用于研究数据准入、提取规则迭代与局限解释；限制是单地区、单时间窗，作者也承认未来框架需适配专科与工作流。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "8baa6f2e-da5b-43a5-a9b0-a2c4d9c3595c",
+              "seconds": 1.08,
+              "usage": {
+                "completion_tokens": 136,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 683,
+                "prompt_tokens": 1579,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1715
+              }
+            },
+            "support": "We used computational and manual assessments to evaluate the conformance, completeness, plausibility, correctness, concordance, and currency of 37 key variables.",
+            "total": 74
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 5,
+              "relevance": 7,
+              "significance": 6,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "145a1b7e-083c-445f-b36d-36f6b4e12ab1",
+              "seconds": 1.23,
+              "usage": {
+                "completion_tokens": 207,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 171,
+                "prompt_tokens": 1579,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1786
+              }
+            },
+            "support": "We flagged 3 variables as unsuitable for research use due to high rates of missingness (housing status [32,023/34,035, 94.1%], admitting diagnosis [5161/5581, 92.5%], and hospital discharge diagnosis ",
+            "total": 67
+          }
+        ],
+        "score": 70,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-16",
+      "reasons": {
+        "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://medcitynews.com/2026/12/astrazeneca-rare-obesity-rhythm-pharma-acquisition-imcivree-mc4-receptor-rytm-azn/",
+      "t": "阿斯利康通过 10B 美元收购 Rhythm Pharma 进军罕见肥胖症领域",
+      "te": "AstraZeneca Enters Rare Obesity Disorders Through $10B Rhythm Pharma Acquisition",
+      "s": "Rhythm Pharmaceuticals 为阿斯利康带来了 FDA 批准的用于治疗几种罕见肥胖症的肽药物，以及针对罕见肥胖症的处于不同开发阶段的资产。由于阿斯利康的罕见病药物 Ultomiris 失去专利保护，Rhythm 资产的收入预计将抵消销售额的下降。",
+      "se": "Rhythm Pharmaceuticals brings AstraZeneca an FDA-approved peptide drug for several rare obesity disorders as well as a pipeline of assets in various stages of development for rare obesity indications. Revenue from Rhythm’s assets is expected to offset the decline in sales coming as AstraZeneca’s rare disease drug Ultomiris loses patent protection.",
+      "u": "https://medcitynews.com/2026/12/astrazeneca-rare-obesity-rhythm-pharma-acquisition-imcivree-mc4-receptor-rytm-azn/",
+      "image": "https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1317445583-600x400.jpg",
+      "src": "MedCity News",
+      "role": "专业媒体",
+      "cat": "专业媒体",
+      "trust": 3,
+      "sourceType": "专业媒体",
+      "topics": [
+        "business",
+        "regulation"
+      ],
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "business",
+          "regulation"
+        ]
+      },
+      "stages": [],
+      "event": "new",
+      "provenance": {
+        "image_url": "https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1317445583-600x400.jpg",
+        "observed_in_sources": [
+          "medcity_news"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "medcity_news",
+        "upstream_id": "https://medcitynews.com/?p=152322"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 78,
+      "editorial": {
+        "audiences": [
+          "industry"
+        ],
+        "evaluated_at": "2026-12-16T19:55:54+00:00",
+        "input_hash": "9ea55709d351f1fccfe0fafba009d5aee59861889ef41a0b962ed9999a9fe6f2",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。",
+        "reviews": [
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "industry",
+            "reason": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "047ed19d-1c76-4774-93d7-535562bf7884",
+              "seconds": 1.32,
+              "usage": {
+                "completion_tokens": 162,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 246,
+                "prompt_tokens": 1014,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1176
+              }
+            },
+            "support": "Rhythm Pharmaceuticals brings AstraZeneca an FDA-approved peptide drug for several rare obesity disorders as well as a pipeline of assets in various stages of development for rare obesity indications.",
+            "total": 74
+          },
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 7
+            },
+            "kind": "industry",
+            "reason": "大型药企以约100亿美元并购进入罕见肥胖适应症，交易涉及已获FDA批准的肽类药品和后续管线，并明确用于对冲Ultomiris专利到期后的收入下滑，可据此判断肥胖领域向罕见亚型延伸的研发布局、管线定价与收入替代逻辑；但材料为摘要级，缺少交易条款细节、估值依据与管线阶段数据。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "8f68be7f-3452-49e1-8aa0-2c7454facc2e",
+              "seconds": 1.18,
+              "usage": {
+                "completion_tokens": 161,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 246,
+                "prompt_tokens": 1014,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1175
+              }
+            },
+            "support": "Rhythm Pharmaceuticals brings AstraZeneca an FDA-approved peptide drug for several rare obesity disorders as well as a pipeline of assets in various stages of development for rare obesity indications.",
+            "total": 82
+          }
+        ],
+        "score": 78,
+        "selected": true,
+        "source_tier": "T2",
+        "status": "scored",
+        "threshold": 76
+      },
+      "when": "昨天",
+      "date": "2026-12-16",
+      "reasons": {
+        "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41591-026-04802-y",
       "t": "Exagamglogene autotemcel CRISPR 基因编辑治疗严重镰状细胞病：3 期 CLIMB SCD-121 试验的最终结果",
@@ -125,7 +765,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -252,7 +892,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -284,7 +924,7 @@
         ]
       },
       "stages": [],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "fda_press"
@@ -375,7 +1015,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -410,7 +1050,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -502,7 +1142,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -538,7 +1178,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -630,7 +1270,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -666,7 +1306,7 @@
       "stages": [
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -717,7 +1357,7 @@
                 "total_tokens": 1720
               }
             },
-            "support": "Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary ",
+            "support": "Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary",
             "total": 72
           },
           {
@@ -748,7 +1388,7 @@
                 "total_tokens": 1730
               }
             },
-            "support": "Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary ",
+            "support": "Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary",
             "total": 73
           }
         ],
@@ -758,7 +1398,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -794,7 +1434,7 @@
         "data",
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
@@ -886,7 +1526,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -1015,7 +1655,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -1050,7 +1690,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -1142,7 +1782,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -1270,7 +1910,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -1400,7 +2040,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -1433,7 +2073,7 @@
         ]
       },
       "stages": [],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -1525,7 +2165,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
@@ -1561,7 +2201,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -1653,7 +2293,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
@@ -1686,7 +2326,7 @@
         ]
       },
       "stages": [],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -1778,7 +2418,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
@@ -1907,7 +2547,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
@@ -2035,7 +2675,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -2164,7 +2804,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -2291,7 +2931,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
@@ -2422,7 +3062,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
@@ -2457,7 +3097,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -2549,7 +3189,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
@@ -2676,7 +3316,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
@@ -2803,7 +3443,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -2839,7 +3479,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
@@ -2931,7 +3571,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -3060,7 +3700,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -3186,7 +3826,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -3313,7 +3953,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -3442,7 +4082,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -3572,7 +4212,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -3699,7 +4339,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -3826,7 +4466,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -3953,7 +4593,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -4081,7 +4721,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -4210,7 +4850,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -4339,7 +4979,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -4468,7 +5108,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -4597,7 +5237,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -4728,7 +5368,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -4856,7 +5496,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -4983,7 +5623,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -5112,526 +5752,26 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
       },
       "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41591-026-04754-3",
-      "t": "综合废水和临床基因组监测，用于高分辨率跟踪麻疹病毒的进化和传播",
-      "te": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission",
-      "s": "全球麻疹疫情激增，给监测和控制工作带来挑战。在南非，2024-2025 年麻疹疫情导致近 4,000 例报告病例，引发了全国范围内的疫苗接种运动。然而，大规模追踪麻疹病毒（MeV；人麻疹病毒种）的传播和进化仍然很困难，特别是在护理、诊断测试和测序能力有限的环境中。废水可以实现群体规模的病毒监测，但低 MeV 浓度限制了检测灵敏度和测序质量。在这里，我们表明，克服这些技术挑战可以实现废水和临床基因组的综合监测，从而扩大 MeV 监测的覆盖范围和分辨率。",
-      "se": "Measles outbreaks have surged globally, challenging surveillance and control efforts. In South Africa, the 2024−2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission and evolution remains difficult at scale, particularly in settings with limited access to care, diagnostic testing and sequencing capacity. Wastewater can enable population-scale virus surveillance, but low MeV concentrations limit detection sensitivity and sequencing quality. Here we show that overcoming these technical challenges enables integrated wastewater and clinical genomic surveillance that expands the coverage and resolution of MeV monitoring.",
-      "u": "https://www.nature.com/articles/s41591-026-04754-3",
-      "image": "",
-      "src": "Nature Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_medicine",
-        "summary_source": "https://www.nature.com/articles/s41591-026-04754-3",
-        "upstream_id": "https://www.nature.com/articles/s41591-026-04754-3"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 75,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-26T13:55:12+00:00",
-        "input_hash": "f8116db26612e35659ac68c7c41800e4527018fadc847c23a691db676840005a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "3f027043-6c1d-4660-8039-97a7ccf2567c",
-              "seconds": 1.9,
-              "usage": {
-                "completion_tokens": 159,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 473,
-                "prompt_tokens": 1241,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1400
-              }
-            },
-            "support": "Wastewater MeV genotype prevalence tracked clinical estimates, and phylogenetic analyses combining wastewater and clinical sequences revealed geographically structured transmission and previously unde",
-            "total": 73
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该研究提供了可复用的污水浓缩与全基因组测序流程，并在大规模样本上证明污水与临床整合基因组监测能发现N450靶向法漏掉的跨省传播链，对监测设计和方法选择有直接参考价值；但仅报告单一国家单次暴发，技术灵敏度和成本可推广性仍需外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "428eeaab-6dc8-4b5f-9c9b-42e9792e1282",
-              "seconds": 1.64,
-              "usage": {
-                "completion_tokens": 160,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 217,
-                "prompt_tokens": 1241,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1401
-              }
-            },
-            "support": "WGS recovered transmission links not captured by the field standard approach, which targets a 450-nucleotide region of the nucleoprotein gene (N450), highlighting the importance of WGS to accurately c",
-            "total": 77
-          }
-        ],
-        "score": 75,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-26",
-      "reasons": {
-        "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41591-026-04530-3",
-      "t": "20 年来植入脑机接口的人皮质内微电极阵列的性能",
-      "te": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period",
-      "s": "然而，迄今为止的报告通常仅限于一两个人，没有对阵列寿命、解码准确性和日常稳定性进行系统评估。在这里，我们对 BrainGate 临床试验的神经数据进行了 20 年的全面评估，涵盖 2,289 个记录会话、20 个阵列和 14 名参与者。使用“解码信噪比”(dSNR) 指标，我们发现 14 个阵列中的 11 个在整个参与过程中提供了有意义的运动解码（中位 dSNR > 1），其中与健全的鼠标控制相比，其中三个实现了 >70% 的准确度。",
-      "se": "However, reports so far have typically been limited to one or two individuals, with no systematic assessment of array longevity, decoding accuracy and day-to-day stability. Here we present a comprehensive 20-year evaluation of neural data from the BrainGate clinical trials, spanning 2,289 recording sessions, 20 arrays and 14 participants. Using a ‘decoding signal-to-noise ratio’ (dSNR) metric, we found that 11 of 14 arrays provided meaningful movement decoding throughout participation (median dSNR >1), with three achieving >70% accuracy compared with able-bodied mouse control.",
-      "u": "https://www.nature.com/articles/s41591-026-04530-3",
-      "image": "",
-      "src": "Nature Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_medicine",
-        "summary_source": "https://www.nature.com/articles/s41591-026-04530-3",
-        "upstream_id": "https://www.nature.com/articles/s41591-026-04530-3"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 78,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-26T13:55:13+00:00",
-        "input_hash": "d38992ef65c2b987224cf10d4aa41dfeb28ddd2ceec91759e700ed7114130427",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 9,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这是迄今规模最大的皮层内微电极阵列长期稳定性系统评估，覆盖20个阵列、14名参与者和2,289次记录，提供了电极存活率、信号衰减及解码性能随时间的可量化纵向数据；限制在于为单臂观察性汇总，缺乏对照，且“70%准确率”等指标需结合任务与基线解读。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "5436352d-183d-422e-ab0d-67e6a55cfefd",
-              "seconds": 1.87,
-              "usage": {
-                "completion_tokens": 161,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 445,
-                "prompt_tokens": 1213,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1374
-              }
-            },
-            "support": "On average, arrays successfully recorded neural spiking waveforms on 35.6% of electrodes, with a modest 7 percentage point decline over the recording period (up to 7.3 years).",
-            "total": 79
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "872a369a-58ad-46ae-88f3-b25ae5f1ab28",
-              "seconds": 1.9,
-              "usage": {
-                "completion_tokens": 155,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 189,
-                "prompt_tokens": 1213,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1368
-              }
-            },
-            "support": "comprehensive 20-year evaluation of neural data from the BrainGate clinical trials, spanning 2,289 recording sessions, 20 arrays and 14 participants",
-            "total": 77
-          }
-        ],
-        "score": 78,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-26",
-      "reasons": {
-        "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.jmir.org/article/view/jmir_v28i1e103517",
-      "t": "生成式人工智能聊天机器人对自杀和自残的反应：系统回顾",
-      "te": "Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review",
-      "s": "结论：证据受到预印本比例、质量参差不齐、合成单轮提示、小样本、异质结果和快速模型版本控制的限制。尽管如此，当前的聊天机器人倾向于提供验证，但难以升级护理、评估风险和抵制越狱。需要使用现实世界或临床环境中的后续评估来研究利益相关者的观点以及聊天机器人响应的短期和长期临床影响。试用注册：OSF 注册中心 osf.io/7fz95；  结果：在 1042 条重复数据删除记录中，审查了 126 条全文，纳入了 29 条（16 条已发表；13 条是预印本）。大多数研究仅评估自杀内容（21/29）。 20 项只是审计研究，2 项是聊天机器人开发，1 项是越狱。其余的结合方法。最常用的合成单轮提示；",
-      "se": "Conclusions: Evidence is limited by the proportion of preprints, variable quality, synthetic single-turn prompts, small samples, heterogeneous outcomes, and rapid model versioning. Nonetheless, current chatbots tend to provide validation but struggle to escalate care, assess risk, and resist jailbreaking. Research is needed on stakeholder perspectives and on the short- and long-term clinical impact of chatbot responses using follow-up assessments in real-world or clinical settings. Trial Registration: OSF Registries osf.io/7fz95; https://osf.io/7fz95 Results: Of 1042 deduplicated records, 126 full texts were reviewed, and 29 were included (16 published; 13 preprints). Most studies evaluated suicidal content only (21/29). Twenty were solely audit studies, 2 chatbot development, and 1 jailbreaking. The rest combined approaches. Most used synthetic, single-turn prompts;",
-      "u": "https://www.jmir.org/article/view/jmir_v28i1e103517",
-      "image": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/4a835b64db7055df1fa78234ad2693de",
-      "src": "Journal of Medical Internet Research",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "image_url": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/4a835b64db7055df1fa78234ad2693de",
-        "observed_in_sources": [
-          "jmir"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "jmir",
-        "upstream_id": "https://www.jmir.org/article/view/jmir_v28i1e103517"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-27T03:39:12+00:00",
-        "input_hash": "6c089a059dae568c4c9fa095dcec807e3f3e7ea2ddc4a81d5b25427c9d72be9a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 6,
-              "novelty": 6,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "2484e8e1-2e4c-4c87-9160-7d61d0bf79fd",
-              "seconds": 2.16,
-              "usage": {
-                "completion_tokens": 162,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 747,
-                "prompt_tokens": 1643,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1805
-              }
-            },
-            "support": "Evidence is limited by the proportion of preprints, variable quality, synthetic single-turn prompts, small samples, heterogeneous outcomes, and rapid model versioning.",
-            "total": 66
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "首篇针对生成式AI聊天机器人自杀与自伤风险响应的系统综述，归纳出风险识别不足、升级转介迟缓和越狱条件下有害响应频发等可复用发现。其主要限制是纳入研究多为预印本与合成单轮提示，证据质量与真实临床影响仍待验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "4af252e3-089c-4ff8-ba94-5a1e90e056fb",
-              "seconds": 1.8,
-              "usage": {
-                "completion_tokens": 143,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 235,
-                "prompt_tokens": 1643,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1786
-              }
-            },
-            "support": "Evidence is limited by the proportion of preprints, variable quality, synthetic single-turn prompts, small samples, heterogeneous outcomes, and rapid model versioning.",
-            "total": 75
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-26",
-      "reasons": {
-        "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43098155",
-      "t": "确定哪些转移性激素敏感型前列腺癌患者从雄激素受体途径抑制剂 (STOPCAP) 中获益最多：对个体参与者数据的系统回顾和荟萃分析。",
-      "te": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
-      "s": "背景 在护理标准中添加新型雄激素受体途径抑制剂 (ARPIs) 可改善转移性激素敏感型前列腺癌 (mHSPC) 患者的预后，但不同患者亚组的获益是否一致仍不确定。在六项试验（6467 名受试者和 3322 件事件）的主要分析中，添加 ARPI 可以改善总体生存率（HR 0·66 [95% CI 0·62-0·710]；p < 0·0001），5 年生存率绝对提高 13%。阿比特龙改善了所有年龄组的 5 年 PCSS（11-18%），癌症死亡累积发生率也有类似的降低。解释 将 ARPI 添加到护理标准中可显着改善大多数 mHSPC 患者的总生存期。",
-      "se": "Background Adding novel androgen receptor pathway inhibitors (ARPIs) to standard of care improves outcomes for patients with metastatic hormone-sensitive prostate cancer (mHSPC), but whether benefits are consistent across patient subgroups remains uncertain. In the primary analysis of six trials (6467 participants and 3322 events), adding an ARPI improved overall survival (HR 0·66 [95% CI 0·62-0·710]; p < 0·0001), with a 13% absolute improvement in 5-year survival. Abiraterone improved 5-year PCSS across all age groups (11-18%), with a similar reduction in cumulative incidence of cancer deaths. Interpretation Adding an ARPI to standard of care significantly improved overall survival for most patients with mHSPC.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01483-2",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43098155",
-        "upstream_id": "43098155"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 79,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-28T03:19:35+00:00",
-        "input_hash": "34dde2d5fd30dadff8746a27b2f80e54dc18b0d0690fdbdac71b3f7460597c95",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 9,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该个体参与者数据荟萃分析整合7项试验、7778例mHSPC患者，按年龄和合并症等亚组揭示ARPI获益差异及阿比特龙相关非癌死亡增加，可指导研究者设计亚组分析和临床选择；但为二次分析、非全部符合条件患者的数据，且腺苷受体抑制剂按年龄的效应证据仍不完整。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "3b1748c0-e3f4-4b07-bb68-c51d8ca3541e",
-              "seconds": 1.84,
-              "usage": {
-                "completion_tokens": 183,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 427,
-                "prompt_tokens": 1323,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1506
-              }
-            },
-            "support": "Individual participant data were available from seven eligible trial comparisons (two comparisons from STAMPEDE, LATITUDE, PEACE-1, SWOG-S1216, ENZAMET, and TITAN) and 7778 participants (66% of total",
-            "total": 81
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "74efdd83-5e5c-4f85-afb2-09ee9496d11f",
-              "seconds": 1.84,
-              "usage": {
-                "completion_tokens": 173,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 171,
-                "prompt_tokens": 1323,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1496
-              }
-            },
-            "support": "In the primary analysis of six trials (6467 participants and 3322 events), adding an ARPI improved overall survival (HR 0·66 [95% CI 0·62-0·710]; p",
-            "total": 77
-          }
-        ],
-        "score": 79,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-26",
-      "reasons": {
-        "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
-      },
-      "historical": true
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-16",
+      "item_ids": [
+        "url:https://medinform.jmir.org/2026/1/e89794",
+        "url:https://medcitynews.com/2026/12/astrazeneca-rare-obesity-rhythm-pharma-acquisition-imcivree-mc4-receptor-rytm-azn/",
+        "url:https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+        "url:https://www.nature.com/articles/s41551-026-01841-1",
+        "url:https://medinform.jmir.org/2026/1/e110624"
+      ],
+      "minutes": 4
+    },
     {
       "date": "2026-12-15",
       "item_ids": [
@@ -5743,16 +5883,6 @@
         "url:https://www.nature.com/articles/s41746-026-03455-y"
       ],
       "minutes": 1
-    },
-    {
-      "date": "2026-11-26",
-      "item_ids": [
-        "pmid:43098155",
-        "url:https://www.nature.com/articles/s41591-026-04530-3",
-        "url:https://www.nature.com/articles/s41591-026-04754-3",
-        "url:https://www.jmir.org/article/view/jmir_v28i1e103517"
-      ],
-      "minutes": 3
     }
   ]
 }

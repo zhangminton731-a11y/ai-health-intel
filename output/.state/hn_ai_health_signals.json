@@ -1,8 +1,5 @@
 {
-  "url:https://arxiv.org/abs/2612.19018": "c4887e0edf3c12a628c654b05d646dbb22173245abb1ca2a6ccf1687a8eb0a3c",
-  "url:https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/": "eeda3706bd8971247b403cb3c9085d09e6535e1970ae0cff9847a534231d7733",
-  "url:https://github.com/yazinsai/localgpt": "6a74f22edbfd24ae30fe96cc3929c155124f2ce82d9136979b746708f1b7c7ad",
-  "url:https://go.dev/blog/llm-era": "febd879589316189a5cf5b9230d5dbe4b70f3ad610b74e58a6d0829303a59a0f",
-  "url:https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/": "38a1c7b06ea47817b22b0e44756ebc44a1ae516f81ba4df351ac880a52cbac49",
-  "url:https://www.health100.com/phr_privacy_policy": "d36941d285db0a7bf80f00b6fdca9be216ecc436623256fdc5ab92abf3b60091"
+  "url:https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/": "b8152408e53205b8cf0acf9baa6b0a6105e9a1007198fb1d4b4de43f24278fad",
+  "url:https://github.com/yazinsai/localgpt": "683331192396641461c1a113d8df7f3c538c9df8f8753f600b2eb65f7f191cf3",
+  "url:https://www.health100.com/phr_privacy_policy": "d2478d77de2c41c563a3928239200eeb7e021532352d0c87f00045ef3f169920"
 }
