@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T15:24:55+00:00",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T09:30:02+00:00",
+  "as_of": "2026-12-16",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
@@ -33,7 +33,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_medicine"
@@ -125,7 +125,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "今天",
+      "when": "昨天",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -160,7 +160,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_medicine"
@@ -242,7 +242,7 @@
                 "total_tokens": 1678
               }
             },
-            "support": "The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved transfusion independence with a positive ",
+            "support": "The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved transfusion independence with a positive",
             "total": 77
           }
         ],
@@ -252,7 +252,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "今天",
+      "when": "昨天",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -260,14 +260,137 @@
       "historical": true
     },
     {
-      "id": "pmid:43186684",
-      "t": "减少剂量静脉溶栓治疗急性中危肺栓塞 (PEITHO-3)：一项国际、随机、双盲、安慰剂对照试验。",
-      "te": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
-      "s": "溶栓治疗对中危肺栓塞患者的益处仍不确定。我们研究了与单独抗凝治疗相比，减少剂量静脉溶栓的有效性和安全性。 PEITHO-3 是一项学术性、随机、安慰剂对照、双盲、适应性设计试验，在 10 个国家（法国、德国、意大利、西班牙、波兰、瑞士、斯洛文尼亚、奥地利、加拿大和荷兰）的 58 家医院进行。年龄 18 岁及以上的中危肺栓塞患者（通过 CT 肺血管造影或超声心动图加肌钙蛋白升高显示右心室与左心室直径比 [RV:LV] >1·0）且至少有一项临床严重性标准（收缩压 < 110 mm Hg；呼吸频率 >20 次/分钟或低氧血症；或慢性心力衰竭）符合资格。",
-      "se": "The benefit of thrombolytic therapy for patients with intermediate-risk pulmonary embolism remains uncertain. We investigated the efficacy and safety of reduced-dose intravenous thrombolysis compared with anticoagulation alone. PEITHO-3 was an academic, randomised, placebo-controlled, double-blind, adaptive-design trial conducted in 58 hospitals across ten countries (France, Germany, Italy, Spain, Poland, Switzerland, Slovenia, Austria, Canada, and the Netherlands). Patients aged 18 years and older with intermediate-risk pulmonary embolism (right-to-left ventricular diameter ratio [RV:LV] >1·0 by either CT pulmonary angiography or echocardiography plus elevated troponin) and at least one clinical severity criterion (systolic blood pressure < 110 mm Hg; respiratory rate >20 breaths per minute or hypoxaemia; or chronic heart failure) were eligible.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)02412-8",
+      "id": "url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "t": "FDA 首次批准针对 50 岁及以上成年人的多种癌症检测血液检测",
+      "te": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "s": "FDA 批准了 Galleri，这是一种处方血液测试，使用单次抽血来筛查 50 岁及以上尚未接受疑似癌症评估的成年人是否有多种类型的癌症。",
+      "se": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
+      "u": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
       "image": "",
-      "src": "The Lancet · 摘要索引",
+      "src": "FDA · 官方公告",
+      "role": "官方机构",
+      "cat": "官方机构",
+      "trust": 3,
+      "sourceType": "官方机构",
+      "topics": [
+        "regulation"
+      ],
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "regulation"
+        ]
+      },
+      "stages": [],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "fda_press"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "fda_press",
+        "upstream_id": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "industry"
+        ],
+        "evaluated_at": "2026-12-16T09:31:09+00:00",
+        "input_hash": "25b46c4b70bc73f646b1f0019b4098066f3c906c8edef731a93dafddc211b420",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。",
+        "reviews": [
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 4,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 8,
+              "usefulness": 6
+            },
+            "kind": "industry",
+            "reason": "FDA首次批准多癌种血液筛查检测用于50岁以上无症状人群，属于明确的监管准入与市场准入事件，可用于判断筛查赛道的监管路径与商业化前景；但材料仅披露批准事实，未提供灵敏度、特异度、阳性预测值或对应试验数据，不能据此推断临床获益或支付方态度。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "1a7a6cce-5cb8-40bf-865f-f5aba181ceb7",
+              "seconds": 1.25,
+              "usage": {
+                "completion_tokens": 155,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 199,
+                "prompt_tokens": 967,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1122
+              }
+            },
+            "support": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspe",
+            "total": 73
+          },
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 4,
+              "novelty": 8,
+              "relevance": 7,
+              "significance": 8,
+              "usefulness": 6
+            },
+            "kind": "industry",
+            "reason": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "a530942f-6604-4791-95d3-ea141a54e294",
+              "seconds": 2.04,
+              "usage": {
+                "completion_tokens": 148,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 199,
+                "prompt_tokens": 967,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1115
+              }
+            },
+            "support": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspe",
+            "total": 69
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-15",
+      "reasons": {
+        "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43190641",
+      "t": "Bitopertin 用于治疗红细胞生成性原卟啉症和 X 连锁原卟啉症。",
+      "te": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
+      "s": "背景 红细胞生成性原卟啉症和 X 连锁原卟啉症是罕见的血红素生物合成遗传性疾病，其特征是原卟啉 IX 积聚、痛苦的光毒性反应和潜在的肝胆疾病；需要针对这些疾病的病理生理机制的治疗。治疗期最后一个月期间，比特哌汀组中没有因光毒性反应引起疼痛的日子在阳光下的总时间显着高于安慰剂组（41.1 小时 vs. 28.9 小时），相当于组间差异 12.2 小时（95% 置信区间 [CI]，5.0 至 19.5；P = 0.001）。",
+      "se": "Background Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed. The total time in sunlight on days without pain from a phototoxic reaction during the last month of the treatment period was significantly higher in the bitopertin group than in the placebo group (41.1 hours vs. 28.9 hours), which corresponds to a between-group difference of 12.2 hours (95% confidence interval [CI], 5.0 to 19.5; P = 0.001).",
+      "u": "https://doi.org/10.1056/nejmoa2613896",
+      "image": "",
+      "src": "NEJM · 摘要索引",
       "role": "期刊论文",
       "cat": "期刊论文",
       "trust": 3,
@@ -290,25 +413,25 @@
       "event": "new",
       "provenance": {
         "observed_in_sources": [
-          "lancet_abstracts"
+          "nejm_abstracts"
         ],
         "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43186684",
-        "upstream_id": "43186684"
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43190641",
+        "upstream_id": "43190641"
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 77,
+      "rel": 73,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-15T15:27:03+00:00",
-        "input_hash": "4f44a6fba12fb46cfe05e4d48a8111035477fffd359f25393549bec0e860d592",
+        "evaluated_at": "2026-12-16T09:31:00+00:00",
+        "input_hash": "d30074f29707fa500dbd05caed0ff560c29340e9595edfb2d2898c0783457420",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "国际多中心双盲随机对照试验以798例直接检验减量阿替普酶联合抗凝对中危肺栓塞30天复合主要结局的效果，结果为阴性且事件率低于预期，提示该终点下残余获益空间有限；但宽置信区间和仅6例严重出血事件使安全性结论仍不确定，研究者可据此调整疗效终点、把握度与试验规模假设。",
+        "reason": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。",
         "reviews": [
           {
             "audiences": [
@@ -316,30 +439,30 @@
             ],
             "axes": {
               "evidence": 8,
-              "novelty": 7,
-              "relevance": 9,
+              "novelty": 6,
+              "relevance": 7,
               "significance": 7,
-              "usefulness": 8
+              "usefulness": 7
             },
             "kind": "research",
-            "reason": "国际多中心双盲随机对照试验以798例直接检验减量阿替普酶联合抗凝对中危肺栓塞30天复合主要结局的效果，结果为阴性且事件率低于预期，提示该终点下残余获益空间有限；但宽置信区间和仅6例严重出血事件使安全性结论仍不确定，研究者可据此调整疗效终点、把握度与试验规模假设。",
+            "reason": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "c2409228-d73a-4cdb-a953-8b910e421614",
-              "seconds": 1.23,
+              "request_id": "959967b5-e480-427c-bfd8-d1ff6bbe8478",
+              "seconds": 1.66,
               "usage": {
-                "completion_tokens": 142,
+                "completion_tokens": 169,
                 "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 769,
-                "prompt_tokens": 1665,
+                "prompt_cache_miss_tokens": 499,
+                "prompt_tokens": 1395,
                 "prompt_tokens_details": {
                   "cached_tokens": 896
                 },
-                "total_tokens": 1807
+                "total_tokens": 1564
               }
             },
-            "support": "The number of events in both treatment groups was lower than expected.",
-            "total": 76
+            "support": "Among adolescents and adults with erythropoietic protoporphyria or X-linked protoporphyria, treatment with bitopertin increased light tolerance and led to a significantly greater reduction in the whol",
+            "total": 71
           },
           {
             "audiences": [
@@ -348,53 +471,53 @@
             "axes": {
               "evidence": 8,
               "novelty": 7,
-              "relevance": 9,
+              "relevance": 8,
               "significance": 8,
-              "usefulness": 8
+              "usefulness": 6
             },
             "kind": "research",
-            "reason": "大规模国际随机双盲试验显示，对中危肺栓塞在抗凝基础上加用半量阿替普酶未显著降低30天复合终点，且严重出血数值上更高；研究者和临床团队可据此重新权衡常规溶栓策略，但需注意主要事件数低于预期导致检验效能受限。",
+            "reason": "这是罕见卟啉病首个达到双主要终点的大型III期随机对照试验，其光耐受时间与金属游离原卟啉IX的双终点设计、效应量和安全性信息，可供研究者判断靶向血红素合成通路的治疗潜力并为后续试验设计提供参照；但摘要未提供长期给药、肝病结局及完整不良事件数据。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "46312933-e239-4689-b9c5-96a0419c2068",
-              "seconds": 1.37,
+              "request_id": "f3cd6e86-67fd-4d94-81db-bdbcd896811b",
+              "seconds": 1.43,
               "usage": {
                 "completion_tokens": 199,
-                "prompt_cache_hit_tokens": 1531,
-                "prompt_cache_miss_tokens": 134,
-                "prompt_tokens": 1665,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 243,
+                "prompt_tokens": 1395,
                 "prompt_tokens_details": {
-                  "cached_tokens": 1531
+                  "cached_tokens": 1152
                 },
-                "total_tokens": 1864
+                "total_tokens": 1594
               }
             },
-            "support": "The primary efficacy outcome occurred in 14 (4%) patients in the alteplase group and 20 (5%) in the placebo group (adjusted absolute risk difference -1·5 percentage points [95·1% CI -4·3 to 1·3]; odds",
-            "total": 79
+            "support": "In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked protopo",
+            "total": 76
           }
         ],
-        "score": 77,
+        "score": 73,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
         "threshold": 70
       },
       "when": "昨天",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "reasons": {
-        "research": "国际多中心双盲随机对照试验以798例直接检验减量阿替普酶联合抗凝对中危肺栓塞30天复合主要结局的效果，结果为阴性且事件率低于预期，提示该终点下残余获益空间有限；但宽置信区间和仅6例严重出血事件使安全性结论仍不确定，研究者可据此调整疗效终点、把握度与试验规模假设。"
+        "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
       },
       "historical": true
     },
     {
-      "id": "pmid:43185215",
-      "t": "卡介苗 (BCG) 菌株和启动治疗膀胱癌：一项随机临床试验。",
-      "te": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.",
-      "s": "膀胱内 TICE（卡介苗 [BCG] live）是美国高级别 (HG) 非肌层浸润性膀胱癌 (NMIBC) 患者的标准治疗方法。由于药物短缺，卡介苗活体治疗 NMIBC 后疾病复发加剧。替代卡介苗菌株可以缓解缺陷。用皮内卡介苗启动免疫系统可以增强膀胱内卡介苗的功效。检验共同主要假设，即东京株卡介苗不劣于活卡介苗，并且在膀胱内东京株卡介苗中添加皮内引发优于单独膀胱内东京株卡介苗。 2017 年 2 月 7 日至 2020 年 12 月 15 日期间，在美国 70 个地点针对 1000 名未曾接受过 BCG 的 HG NMIBC 且纯化蛋白衍生物反应呈阴性的患者进行了第 3 期开放标签随机临床试验。数据分析时间为 2025 年 11 月 6 日至 2026 年 9 月 12 日。",
-      "se": "Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy. To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone. Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purified protein derivative reactivity between February 7, 2017, and December 15, 2020. Data were analyzed from November 6, 2025, through September 12, 2026.",
-      "u": "https://doi.org/10.1001/jama.2026.23329",
+      "id": "pmid:43190629",
+      "t": "Elranatamab 用于治疗抗 CD38 治疗后复发或难治性多发性骨髓瘤。",
+      "te": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+      "s": "背景抗CD38治疗后复发或难治性多发性骨髓瘤患者需要有效且方便的治疗选择。方法 我们进行了一项 3 期试验，以评估 elranatamab（一种 BCMA-CD3 双特异性抗体）对曾接受过一到四线治疗（包括抗 CD38 治疗和来那度胺）的复发性或难治性多发性骨髓瘤患者的影响。患者被随机分配接受埃拉那他单抗治疗或研究者选择的联合治疗：埃洛妥珠单抗-泊马度胺-地塞米松、泊马度胺-硼替佐米-地塞米松或卡非佐米-地塞米松。无论疾病反应如何，Elranatamab 的剂量强度从第 1 周期的每周一次剂量减少到第 2 和 3 周期的每 2 周一次，然后每 4 周一次。主要终点是通过独立审查评估的无进展生存期。",
+      "se": "Background Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options. Methods We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review.",
+      "u": "https://doi.org/10.1056/nejmoa2613294",
       "image": "",
-      "src": "JAMA · 摘要索引",
+      "src": "NEJM · 摘要索引",
       "role": "期刊论文",
       "cat": "期刊论文",
       "trust": 3,
@@ -418,6 +541,262 @@
       "event": "new",
       "provenance": {
         "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43190629",
+        "upstream_id": "43190629"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 72,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T09:31:00+00:00",
+        "input_hash": "ac2efd9c6a0f6f38da1390028209f0c9a19751a354f4f665a8d56c0545dae4e3",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "75deb24d-2255-40ac-810b-83e00d49b84e",
+              "seconds": 1.41,
+              "usage": {
+                "completion_tokens": 169,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 405,
+                "prompt_tokens": 1301,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1470
+              }
+            },
+            "support": "treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warra",
+            "total": 72
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 6
+            },
+            "kind": "research",
+            "reason": "这是针对已接受抗CD38治疗及来那度胺的复发难治多发性骨髓瘤患者的随机III期试验第二次中期分析，显示BCMA-CD3双抗elranatamab较研究者选定联合方案显著延长PFS，对后线治疗选择和安全性监测有直接参考价值。主要限制是摘要未给出具体PFS数值、置信区间及完整安全性数据，且仅为预设中期分析、随访约9.6个月。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "1b4df544-b150-42b7-9b81-a82d97a0754b",
+              "seconds": 1.3,
+              "usage": {
+                "completion_tokens": 184,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 149,
+                "prompt_tokens": 1301,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1485
+              }
+            },
+            "support": "treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warra",
+            "total": 73
+          }
+        ],
+        "score": 72,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-15",
+      "reasons": {
+        "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43186684",
+      "t": "减少剂量静脉溶栓治疗急性中危肺栓塞 (PEITHO-3)：一项国际、随机、双盲、安慰剂对照试验。",
+      "te": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+      "s": "背景 溶栓治疗对中危肺栓塞患者的益处仍不确定。我们研究了与单独抗凝治疗相比，减少剂量静脉溶栓的有效性和安全性。方法 PEITHO-3 是一项学术性、随机、安慰剂对照、双盲、适应性设计试验，在 10 个国家（法国、德国、意大利、西班牙、波兰、瑞士、斯洛文尼亚、奥地利、加拿大和荷兰）的 58 家医院进行。年龄 18 岁及以上的中危肺栓塞患者（通过 CT 肺血管造影或超声心动图加肌钙蛋白升高显示右心室与左心室直径比 [RV:LV] >1·0）且至少有一项临床严重性标准（收缩压 < 110 mm Hg；呼吸频率 >20 次/分钟或低氧血症；或慢性心力衰竭）符合资格。",
+      "se": "Background The benefit of thrombolytic therapy for patients with intermediate-risk pulmonary embolism remains uncertain. We investigated the efficacy and safety of reduced-dose intravenous thrombolysis compared with anticoagulation alone. Methods PEITHO-3 was an academic, randomised, placebo-controlled, double-blind, adaptive-design trial conducted in 58 hospitals across ten countries (France, Germany, Italy, Spain, Poland, Switzerland, Slovenia, Austria, Canada, and the Netherlands). Patients aged 18 years and older with intermediate-risk pulmonary embolism (right-to-left ventricular diameter ratio [RV:LV] >1·0 by either CT pulmonary angiography or echocardiography plus elevated troponin) and at least one clinical severity criterion (systolic blood pressure < 110 mm Hg; respiratory rate >20 breaths per minute or hypoxaemia; or chronic heart failure) were eligible.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02412-8",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "updated",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43186684",
+        "upstream_id": "43186684"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 72,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T09:31:05+00:00",
+        "input_hash": "749857e7952bf78806b8b490632d320a1afe74a17c30eda21081915b8f4594fb",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "60018c96-753a-4044-9918-80a15174d663",
+              "seconds": 1.4,
+              "usage": {
+                "completion_tokens": 171,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 653,
+                "prompt_tokens": 1549,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1720
+              }
+            },
+            "support": "Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary ",
+            "total": 72
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这是一项覆盖10国58家医院、纳入798例中危肺栓塞患者的国际随机双盲安慰剂对照试验，直接检验减量阿替普酶是否优于单纯抗凝；阴性主要终点与阿替普酶组致死/严重出血数值更高的结果，可帮助研究者重新评估该人群溶栓的风险收益并调整后续试验设计。主要局限是两组事件数低于预期，安全性终点置信区间很宽，不能据此得出安全等效结论。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "6651a5bd-1c96-4973-be56-e937fc531fd4",
+              "seconds": 1.57,
+              "usage": {
+                "completion_tokens": 181,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 141,
+                "prompt_tokens": 1549,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1730
+              }
+            },
+            "support": "Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary ",
+            "total": 73
+          }
+        ],
+        "score": 72,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "2 天前",
+      "date": "2026-12-14",
+      "reasons": {
+        "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43185215",
+      "t": "卡介苗 (BCG) 菌株和启动治疗膀胱癌：一项随机临床试验。",
+      "te": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.",
+      "s": "重要性 膀胱内 TICE（活卡介苗 [BCG]）是美国高级别 (HG) 非肌层浸润性膀胱癌 (NMIBC) 患者的标准治疗方法。由于药物短缺，卡介苗活体治疗 NMIBC 后疾病复发加剧。替代卡介苗菌株可以缓解缺陷。用皮内卡介苗启动免疫系统可以增强膀胱内卡介苗的功效。目的 检验东京株卡介苗不劣于活卡介苗以及膀胱内东京株卡介苗添加皮内引发优于单独膀胱内东京株卡介苗的共同主要假设。设计、设置和参与者 2017 年 2 月 7 日至 2020 年 12 月 15 日期间，在美国 70 个地点针对 1000 名未接受过 BCG 的 HG NMIBC 且纯化蛋白衍生物反应呈阴性的患者进行了第 3 期、开放标签、随机临床试验。",
+      "se": "Importance Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy. Objective To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone. Design, setting, and participants Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purified protein derivative reactivity between February 7, 2017, and December 15, 2020.",
+      "u": "https://doi.org/10.1001/jama.2026.23329",
+      "image": "",
+      "src": "JAMA · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "updated",
+      "provenance": {
+        "observed_in_sources": [
           "jama_abstracts"
         ],
         "retrieved_via": "europe_pmc",
@@ -427,48 +806,17 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 78,
+      "rel": 80,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-15T15:27:06+00:00",
-        "input_hash": "7eb9e69ce2a5b4279bb89d42a17b4bc6c49b65bdf5bbcaa0a88d4002c52b0bbe",
+        "evaluated_at": "2026-12-16T09:31:06+00:00",
+        "input_hash": "6660d5f8dee78569e129a63a58366394887e5244a0d720592a986f1c96a1318b",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "这项1000例、70中心的三期随机试验回答了BCG短缺背景下的替代菌株非劣效问题，并给出经皮预免疫无效的阴性结论，可直接影响临床用药选择与后续试验设计；但材料仅为摘要，安全性差异（Tokyo组3-4级不良事件更高）和患者报告结局的临床意义需结合全文判断。",
+        "reason": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。",
         "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 9,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "大规模III期随机试验为BCG短缺下的菌株替代提供了非劣效证据，同时明确否定皮内预致敏策略，并提示Tokyo株3–4级不良事件更高；临床决策者仍需权衡该安全信号与公开标签设计带来的局限。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "4821dcf0-9ba9-43fe-af1f-2afbabcf6c91",
-              "seconds": 1.19,
-              "usage": {
-                "completion_tokens": 188,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 707,
-                "prompt_tokens": 1603,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1791
-              }
-            },
-            "support": "Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33)",
-            "total": 79
-          },
           {
             "audiences": [
               "research"
@@ -481,36 +829,67 @@
               "usefulness": 8
             },
             "kind": "research",
-            "reason": "这项1000例、70中心的三期随机试验回答了BCG短缺背景下的替代菌株非劣效问题，并给出经皮预免疫无效的阴性结论，可直接影响临床用药选择与后续试验设计；但材料仅为摘要，安全性差异（Tokyo组3-4级不良事件更高）和患者报告结局的临床意义需结合全文判断。",
+            "reason": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "c047e03f-60df-4ca2-845d-16a6f8fa2f8a",
-              "seconds": 1.5,
+              "request_id": "5c2c34ba-26ca-426a-978e-744daf81e845",
+              "seconds": 2.09,
               "usage": {
-                "completion_tokens": 208,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 195,
-                "prompt_tokens": 1603,
+                "completion_tokens": 227,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 726,
+                "prompt_tokens": 1622,
                 "prompt_tokens_details": {
-                  "cached_tokens": 1408
+                  "cached_tokens": 896
                 },
-                "total_tokens": 1811
+                "total_tokens": 1849
               }
             },
             "support": "Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33)",
             "total": 78
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 9,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这项多中心III期随机试验为BCG短缺背景下的菌株替代提供直接证据：Tokyo株在高危NMIBC中非劣效于TICE，但3–4级不良事件更高；皮内预免疫无效，提示不能简单叠加给药途径。研究设计与结果对临床研究者比较菌株、解释PDD转化与预免疫假说很有参考价值，但缺乏盲法且患者报告差异未达临床阈值。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "d30e6408-ab09-448a-9ebb-156ec2c0976c",
+              "seconds": 1.47,
+              "usage": {
+                "completion_tokens": 225,
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 214,
+                "prompt_tokens": 1622,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1847
+              }
+            },
+            "support": "Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33)",
+            "total": 82
           }
         ],
-        "score": 78,
+        "score": 80,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-14",
       "reasons": {
-        "research": "这项1000例、70中心的三期随机试验回答了BCG短缺背景下的替代菌株非劣效问题，并给出经皮预免疫无效的阴性结论，可直接影响临床用药选择与后续试验设计；但材料仅为摘要，安全性差异（Tokyo组3-4级不良事件更高）和患者报告结局的临床意义需结合全文判断。"
+        "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
       },
       "historical": true
     },
@@ -636,10 +1015,137 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43183190",
+      "t": "Ivosidenib 和 IDH1 突变型急性髓系白血病的强化化疗。",
+      "te": "Ivosidenib and Intensive Chemotherapy in <i>IDH1</i>-Mutant Acute Myeloid Leukemia.",
+      "s": "背景 先前在新诊断的 IDH1 突变型急性髓系白血病 (AML) 患者中证明了在强化化疗中添加 ivosidenib（一种异柠檬酸脱氢酶 1 (IDH1) 抑制剂）的可行性。主要终点事件的风险比为 0.32（95% CI，0.23 至 0.44；P < 0.001），使用 ivosidenib 时的估计 2 年无事件生存率为 73.5%（95% 置信区间 [CI]，66.7 至 79.1），而使用 ivosidenib 时为 34.7%（95% CI，27.7 至 41.7）。安慰剂。结论 在这项 3 期试验中，在强化化疗中添加 ivosidenib 可改善新诊断的 IDH1 突变 AML 或原始细胞过多的 MDS 患者的无事件生存期和总生存期 2。（由施维雅资助；HOVON150/AMLSG29-18 ClinicalTrials.gov 编号，NCT03839771；EudraCT 编号，2018-000451-41；欧盟临床试验注册中心编号，2022-502832-37-00。）。",
+      "se": "Background The feasibility of adding ivosidenib, an isocitrate dehydrogenase 1 (IDH1) inhibitor, to intensive chemotherapy was shown previously in patients with newly diagnosed IDH1 -mutant acute myeloid leukemia (AML). The hazard ratio for a primary end-point event was 0.32 (95% CI, 0.23 to 0.44; P < 0.001), and the estimated event-free survival at 2 years was 73.5% (95% confidence interval [CI], 66.7 to 79.1) with ivosidenib and 34.7% (95% CI, 27.7 to 41.7) with placebo. Conclusions In this phase 3 trial, adding ivosidenib to intensive chemotherapy improved event-free survival and overall survival among patients with newly diagnosed IDH1 -mutant AML or MDS with excess blasts 2. (Funded by Servier; HOVON150/AMLSG29-18 ClinicalTrials.gov number, NCT03839771; EudraCT number, 2018-000451-41; EU Clinical Trials Register number, 2022-502832-37-00.).",
+      "u": "https://doi.org/10.1056/nejmoa2612594",
+      "image": "",
+      "src": "NEJM · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43183190",
+        "upstream_id": "43183190"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 78,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T09:31:02+00:00",
+        "input_hash": "24440eb04d2e43034fb15f33de8b65edac79aaf64c8660e53bab17d9168e39cd",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5c9f3bb7-dab4-46e5-b193-316d83e8feef",
+              "seconds": 2.42,
+              "usage": {
+                "completion_tokens": 185,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 188,
+                "prompt_tokens": 1340,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1525
+              }
+            },
+            "support": "In this phase 3 trial, adding ivosidenib to intensive chemotherapy improved event-free survival and overall survival among patients with newly diagnosed IDH1 -mutant AML or MDS with excess blasts 2.",
+            "total": 77
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 9,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项Ⅲ期双盲安慰剂对照试验显示，在IDH1突变初治AML或MDS-EB2强化化疗基础上加用ivosidenib显著改善EFS和OS，为研究者和临床团队评估靶向药联合强化治疗及维持策略提供高阶证据。摘要仅报告统计显著，未给出完整生存估计、不良事件和亚组信息，具体临床适用性仍需看全文。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "d67668d2-020e-41c0-99e6-1a0bb985e0d4",
+              "seconds": 1.39,
+              "usage": {
+                "completion_tokens": 177,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 188,
+                "prompt_tokens": 1340,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1517
+              }
+            },
+            "support": "In this phase 3 trial, adding ivosidenib to intensive chemotherapy improved event-free survival and overall survival among patients with newly diagnosed IDH1 -mutant AML or MDS with excess blasts 2.",
+            "total": 80
+          }
+        ],
+        "score": 78,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "3 天前",
+      "date": "2026-12-13",
+      "reasons": {
+        "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
       },
       "historical": true
     },
@@ -672,7 +1178,7 @@
       "stages": [
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -764,7 +1270,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -894,10 +1400,388 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43183201",
+      "t": "镰状细胞病高危成人的长期红细胞交换。",
+      "te": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease.",
+      "s": "背景 患有镰状细胞病和肺动脉高压或慢性肾脏病的成年人住院、器官功能障碍和死亡的风险增加。换血组主要结局事件的年发生率为 2.09，标准护理组为 3.45（比率为 0.66；95% 置信区间 [CI]，0.44 至 1.00；P = 0.049）。",
+      "se": "Background Adults with sickle cell disease and pulmonary hypertension or chronic kidney disease are at increased risk for hospitalization, organ dysfunction, and death. The annualized rate of a primary-outcome event was 2.09 in the exchange-transfusion group and 3.45 in the standard-care group (rate ratio, 0.66; 95% confidence interval [CI], 0.44 to 1.00; P = 0.049).",
+      "u": "https://doi.org/10.1056/nejmoa2606549",
+      "image": "",
+      "src": "NEJM · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43183201",
+        "upstream_id": "43183201"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T09:31:02+00:00",
+        "input_hash": "5a1476c662af7f6f05a4a1c22d44636e4b29d857d5a3c330a4ad604d9b47a76e",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "91a6db2e-7ce3-4ab4-a6ef-ba7973986921",
+              "seconds": 1.45,
+              "usage": {
+                "completion_tokens": 141,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 407,
+                "prompt_tokens": 1303,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1444
+              }
+            },
+            "support": "Among high-risk adults with sickle cell disease, long-term exchange transfusion resulted in a lower rate of emergency clinical visits or death than standard care.",
+            "total": 74
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 8,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "针对高危镰状细胞病成人，随机对照试验显示13个月红细胞置换可降低急诊就诊或死亡年化发生率，并改善DOOR结局，为长期换血策略提供了直接证据。主要局限是样本仅173例、主要终点P值接近0.05且摘要未提供不良事件与成本信息，结论需谨慎外推。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "a1087674-56a4-4887-8694-e947e21d4c2d",
+              "seconds": 1.63,
+              "usage": {
+                "completion_tokens": 148,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 151,
+                "prompt_tokens": 1303,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1451
+              }
+            },
+            "support": "Among high-risk adults with sickle cell disease, long-term exchange transfusion resulted in a lower rate of emergency clinical visits or death than standard care.",
+            "total": 76
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "4 天前",
+      "date": "2026-12-12",
+      "reasons": {
+        "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43183195",
+      "t": "Zanubrutinib 和 Rituximab 用于治疗未经治疗的套细胞淋巴瘤。",
+      "te": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma.",
+      "s": "背景 套细胞淋巴瘤目前不太可能通过现有的治疗方法治愈，并且该疾病影响老年人，他们面临标准化学免疫疗法的巨大风险。中位随访时间为 44.1 个月，估计 zanubrutinib 组的 48 个月无进展生存率为 62.4%，苯达莫司汀组为 46.2%（疾病进展或死亡的风险比为 0.57；95% 置信区间 [CI]，0.43 至 0.76；P < 0.001）。",
+      "se": "Background Mantle-cell lymphoma is currently unlikely to be cured with available treatments, and the disease affects older adults, who face substantial risks from standard chemoimmunotherapy. At a median follow-up of 44.1 months, the estimated 48-month progression-free survival was 62.4% with zanubrutinib and 46.2% with bendamustine (hazard ratio for disease progression or death, 0.57; 95% confidence interval [CI], 0.43 to 0.76; P < 0.001).",
+      "u": "https://doi.org/10.1056/nejmoa2610754",
+      "image": "",
+      "src": "NEJM · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43183195",
+        "upstream_id": "43183195"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 77,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T09:31:03+00:00",
+        "input_hash": "a6e65da97d45dfe3718ddcc383fd0929b5ba1ab72da783849c4a6353539333fc",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "ef73f7b3-edbd-45d2-88c0-0a8f626052bd",
+              "seconds": 1.5,
+              "usage": {
+                "completion_tokens": 184,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 412,
+                "prompt_tokens": 1308,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1492
+              }
+            },
+            "support": "Treatment with zanubrutinib plus rituximab led to significantly longer progression-free survival than treatment with bendamustine plus rituximab among older patients with previously untreated mantle-c",
+            "total": 77
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "这是一项针对不适合移植的老年初治套细胞淋巴瘤患者的三期随机对照试验，报告了无进展生存期优效且不良反应谱相近，可为一线治疗选择和后续研究设计提供依据；但这是摘要，总生存关键次要终点的具体数据和长期毒性等细节需查阅全文。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "ae042b49-cd14-4bc9-a444-d8a33377ae4c",
+              "seconds": 1.23,
+              "usage": {
+                "completion_tokens": 158,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 156,
+                "prompt_tokens": 1308,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1466
+              }
+            },
+            "support": "Treatment with zanubrutinib plus rituximab led to significantly longer progression-free survival than treatment with bendamustine plus rituximab among older patients with previously untreated mantle-c",
+            "total": 77
+          }
+        ],
+        "score": 77,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "4 天前",
+      "date": "2026-12-12",
+      "reasons": {
+        "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43183165",
+      "t": "Anitocabtagene Autoleucel 用于治疗复发性或难治性多发性骨髓瘤患者。",
+      "te": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma.",
+      "s": "背景 Anitocabtagene autoleucel (anito-cel) 是一种自体 B 细胞成熟抗原靶向嵌合抗原受体 (CAR) T 细胞疗法，具有 d 结构域结合物，可以优化 T 细胞信号传导并减少毒性作用。经独立审查委员会评估，获得缓解的患者比例为 96%（97.5% 置信区间 [CI]，89 至 99），其中完全或严格完全缓解的患者比例为 76%（97.5% CI，66 至 84）。",
+      "se": "Background Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. The percentage of patients who had a response as assessed by the independent review committee was 96% (97.5% confidence interval [CI], 89 to 99), with a complete or stringent complete response in 76% (97.5% CI, 66 to 84).",
+      "u": "https://doi.org/10.1056/nejmoa2610130",
+      "image": "",
+      "src": "NEJM · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nejm_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "nejm_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43183165",
+        "upstream_id": "43183165"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 73,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-16T09:31:03+00:00",
+        "input_hash": "28ffd6b7bf459496714b6c83629fbcdc832787b4c296d8fbdeea15fbc5f3adb2",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该2期单臂研究在117例重度经治复发/难治多发性骨髓瘤患者中报告高缓解率，并显示CAR-T相关神经毒性与免疫效应细胞相关帕金森综合征等特定神经事件罕见，可帮助研究者判断BCMA CAR-T的结构改良方向与毒性监测重点；但缺乏随机对照和长期生存数据，疗效与安全性强度仍需外部验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "e21cc78b-d426-40ea-9aac-6ec0f9a89de4",
+              "seconds": 1.42,
+              "usage": {
+                "completion_tokens": 156,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 602,
+                "prompt_tokens": 1498,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1654
+              }
+            },
+            "support": "A total of 117 patients received anito-cel at the recommended phase 2 dose and were able to be evaluated for efficacy.",
+            "total": 74
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "731d957c-d55a-429c-a059-fb498ca2c587",
+              "seconds": 1.22,
+              "usage": {
+                "completion_tokens": 157,
+                "prompt_cache_hit_tokens": 1280,
+                "prompt_cache_miss_tokens": 218,
+                "prompt_tokens": 1498,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1280
+                },
+                "total_tokens": 1655
+              }
+            },
+            "support": "A total of 117 patients received anito-cel at the recommended phase 2 dose and were able to be evaluated for efficacy.",
+            "total": 72
+          }
+        ],
+        "score": 73,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "4 天前",
+      "date": "2026-12-12",
+      "reasons": {
+        "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
       },
       "historical": true
     },
@@ -1023,7 +1907,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
@@ -1151,7 +2035,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -1280,7 +2164,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -1407,7 +2291,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
@@ -1538,7 +2422,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
@@ -1573,14 +2457,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-14T20:54:01+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43159668",
         "upstream_id": "43159668"
@@ -1667,7 +2549,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
@@ -1794,7 +2676,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
@@ -1921,7 +2803,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -1957,14 +2839,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-14T20:54:01+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43158512",
         "upstream_id": "43158512"
@@ -2051,7 +2931,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -2180,7 +3060,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -2306,7 +3186,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -2433,7 +3313,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -2562,7 +3442,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -2692,7 +3572,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -2819,7 +3699,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -2946,7 +3826,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -3073,7 +3953,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -3201,7 +4081,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -3330,7 +4210,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -3459,7 +4339,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
@@ -3588,7 +4468,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
@@ -3717,7 +4597,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
@@ -3848,7 +4728,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
@@ -3976,7 +4856,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
@@ -4103,7 +4983,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-11-30",
       "reasons": {
         "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
@@ -4232,7 +5112,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-11-27",
       "reasons": {
         "research": "该研究用200题放射学多选题基准和34个本地模型系统比较六种部署条件，发现安全指标不随准确率缩放，为临床LLM评估提供了可直接复用的基准设计、风险指标和消融思路；限制在于基准为纯文本、单科室、选择题形式，与真实临床工作流尚有距离，且证据仅为摘要级。"
@@ -4357,7 +5237,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "该研究针对低浓度麻疹病毒建立了污水浓缩与全基因组测序流程，并在全国疫情中整合临床与污水序列，识别出常规N450靶向法漏检的跨省传播链。对做病原基因组监测和公共卫生研究的人有直接方法学参考，但污水信号与临床病例的因果对应、各变异株回收的敏感度仍需看全文验证。"
@@ -4485,7 +5365,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是迄今规模最大的脑机接口皮层内阵列长期稳定性系统评估，基于20年、20个阵列、14名参与者和2289次记录会话，为研究者提供了电极长期信号衰减幅度与解码性能随时间变化的可核实纵向数据；主要限制是单一阵列类型（Utah）且为观察性汇总，未能区分失败机制或给出改进对照。"
@@ -4614,7 +5494,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "这是首个针对生成式AI聊天机器人自杀/自伤风险应答的系统综述，汇总了29项审计与开发研究，明确了风险评估、升级转介和抗越狱能力的具体短板，可作为安全评估与产品合规研究的参考；但纳入研究多为合成单轮提示、样本小、结局异质且含大量预印本，敏感度分析后模型间差异减弱，结论仍偏初步。"
@@ -4743,394 +5623,10 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-11-26",
       "reasons": {
         "research": "基于7项试验、7778例个体数据的IPD荟萃分析，按年龄和合并症细化ARPI在mHSPC的生存获益与竞争死亡风险差异，可为临床研究亚组设计和治疗选择提供证据；主要限制是该项为摘要级信息，交互作用部分被截断，且阿比特龙对各年龄组癌症特异性生存的结论需查看全文确认。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43111415",
-      "t": "Giredestrant 用于治疗 ER 阳性、HER2 阴性早期乳腺癌。",
-      "te": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
-      "s": "背景辅助内分泌治疗仍然是雌激素受体（ER）阳性早期乳腺癌患者治疗的基石。吉立地群组有 140 名患者（6.7%）报告侵袭性疾病复发或死亡，标准内分泌治疗组有 196 名患者（9.4%）报告侵袭性疾病复发或死亡（分层风险比，0.70；95% 置信区间 [CI]，0.57 至 0.87；P = 0.001）。",
-      "se": "Background Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)-positive early breast cancer. Invasive-disease recurrence or death was reported in 140 patients (6.7%) in the giredestrant group and in 196 (9.4%) in the standard endocrine therapy group (stratified hazard ratio, 0.70; 95% confidence interval [CI], 0.57 to 0.87; P = 0.001).",
-      "u": "https://doi.org/10.1056/nejmoa2608669",
-      "image": "",
-      "src": "NEJM · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nejm_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "nejm_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43111415",
-        "upstream_id": "43111415"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 73,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-03T12:39:25+00:00",
-        "input_hash": "ddc2234ae64aedcab6a2d00c0d33241204e0fc72ca46b6c0f09ff62d208ea7ab",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项3期随机试验显示，口服SERD giredestrant在ER阳性早期乳腺癌辅助治疗中显著改善无浸润性疾病生存（HR 0.70），为临床研究者提供了新的内分泌治疗选项与试验设计参照；但报告的是预设期中分析、随访仅32.3个月，总生存未见显著差异，且为开放标签设计，获益的长期稳健性仍需更成熟数据验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c091a48b-7593-4086-91d5-17934d181831",
-              "seconds": 1.59,
-              "usage": {
-                "completion_tokens": 209,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 597,
-                "prompt_tokens": 1493,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1702
-              }
-            },
-            "support": "Invasive-disease recurrence or death was reported in 140 patients (6.7%) in the giredestrant group and in 196 (9.4%) in the standard endocrine therapy group (stratified hazard ratio, 0.70; 95% confide",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "d48e9bd2-fc3e-4995-a7f2-516ea1148106",
-              "seconds": 1.27,
-              "usage": {
-                "completion_tokens": 132,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 213,
-                "prompt_tokens": 1493,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1625
-              }
-            },
-            "support": "In this trial, giredestrant resulted in significantly better invasive disease-free survival outcomes than standard endocrine therapy.",
-            "total": 73
-          }
-        ],
-        "score": 73,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-25",
-      "reasons": {
-        "research": "这项III期随机试验首次以预设中期分析报告口服SERD在辅助内分泌治疗中改善侵袭性疾病无复发生存，为ER阳性早期乳腺癌的辅助治疗提供一种新的用药方案；但OS数据尚未成熟且为开放标签设计，事件数有限，结论仍需长期随访确认。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43085815",
-      "t": "产前接受注意力缺陷/多动障碍药物治疗和神经发育障碍风险：斯堪的纳维亚多国队列研究。",
-      "te": "Prenatal exposure to drug treatment for attention deficit/hyperactivity disorder and risk of neurodevelopmental disorders: Scandinavian multinational cohort study.",
-      "s": "目的 评估产前接受注意力缺陷/多动障碍 (ADHD) 药物治疗是否会增加儿童神经发育障碍的风险。在控制混杂因素后，无论是总体还是中/晚期接触 ADHD 药物或按药物类型，均与任何神经发育障碍（加权风险比 1.05，95% 置信区间 0.98 至 1.12）、行为和情绪障碍（1.04、0.97 至 1.12）或心理和智力发育障碍（1.06、0.96 至 1.18）的风险增加相关。",
-      "se": "Objective To assess whether prenatal exposure to drug treatment for attention deficit/hyperactivity disorder (ADHD) increases the risk of neurodevelopmental disorders in children. After control for confounders, neither any nor second/third trimester exposure to ADHD drugs overall or by drug type was associated with increased risk of any neurodevelopmental disorder (weighted hazard ratio 1.05, 95% confidence interval 0.98 to 1.12), behavioural and emotional disorders (1.04, 0.97 to 1.12), or disorders of psychological and intellectual development (1.06, 0.96 to 1.18).",
-      "u": "https://doi.org/10.1136/bmj-2026-101236",
-      "image": "",
-      "src": "The BMJ · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "consumer",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design",
-        "data"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "bmj_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "bmj_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43085815",
-        "upstream_id": "43085815"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 76,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-27T03:39:23+00:00",
-        "input_hash": "0305c5e9793dfb097304ff5206de232c6c2d4dd724c03f9b17c83682982dc1c1",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 9,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "a4052171-4fb1-41f2-8dc7-92dc825aebfa",
-              "seconds": 1.82,
-              "usage": {
-                "completion_tokens": 140,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 496,
-                "prompt_tokens": 1392,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1532
-              }
-            },
-            "support": "This multinational cohort study found no increased risk of childhood neurodevelopmental disorders associated with prenatal exposure to ADHD drugs.",
-            "total": 76
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该跨国队列纳入约364万儿童、7595例暴露，采用倾向评分重叠加权Cox并分国合并，为孕期ADHD用药与子代神经发育障碍的因果担忧提供了较有力的阴性证据；研究者可借鉴其暴露定义、混杂控制与罕见结局分析策略，限制在于为观察性登记数据，残余混杂与诊断偏倚仍可能存在。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "05961c4b-464b-43ec-b620-6f17bdd4920a",
-              "seconds": 2.03,
-              "usage": {
-                "completion_tokens": 147,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 240,
-                "prompt_tokens": 1392,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1539
-              }
-            },
-            "support": "This multinational cohort study found no increased risk of childhood neurodevelopmental disorders associated with prenatal exposure to ADHD drugs.",
-            "total": 77
-          }
-        ],
-        "score": 76,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-25",
-      "reasons": {
-        "research": "这项跨国注册队列覆盖三百多万儿童并采用倾向评分加权与荟萃分析，为孕期ADHD用药与神经发育障碍风险提供较有力的阴性证据，可帮助研究者和临床读者理解混杂控制、罕见结局分析与阴性结果解读；但属观察性研究，残余混杂和随访中位约9-10年限制因果推断。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43082011",
-      "t": "远程医疗支持有创通气中协调的自发觉醒和呼吸试验：TEACH 集群随机临床试验。",
-      "te": "Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial.",
-      "s": "重要性 协调的自主觉醒试验和自主呼吸试验 (C-SAT/SBT) 可改善接受有创机械通气的患者的预后，但实施仍然不够。结论和相关性 在重症监护病房接受插管和机械通气的成人中，增加 C-SAT/SBT 的实时远程医疗支持比单独实施标准审核和反馈更能提高依从性并增加无需呼吸机的天数。",
-      "se": "Importance Coordinated spontaneous awakening trials and spontaneous breathing trials (C-SAT/SBT) improve outcomes for patients receiving invasive mechanical ventilation, but implementation remains inadequate. Conclusions and relevance Among adults intubated and mechanically ventilated in the intensive care unit, adding real-time telehealth support for C-SAT/SBT improved adherence and increased ventilator-free days more than a standard audit and feedback implementation alone.",
-      "u": "https://doi.org/10.1001/jama.2026.25197",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43082011",
-        "upstream_id": "43082011"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-11-26T03:35:40+00:00",
-        "input_hash": "765d2954373292f8fa72b5d5c04f76916a172c40c54df8f61f986728d29d5d1a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 6,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "3d5e39d4-90f0-48ba-a143-fe03079463e7",
-              "seconds": 2.36,
-              "usage": {
-                "completion_tokens": 163,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 528,
-                "prompt_tokens": 1424,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1587
-              }
-            },
-            "support": "Among adults intubated and mechanically ventilated in the intensive care unit, adding real-time telehealth support for C-SAT/SBT improved adherence and increased ventilator-free days more than a stand",
-            "total": 70
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该集群随机试验为拔管方案依从性提供了具体干预效果数据：远程重症实时督导叠加审计反馈，较单纯审计反馈进一步改善C-SAT/SBT依从性并增加无呼吸机天数，可指导实施科学研究设计与ICU质量管理；但为单一卫生系统12家医院、预设单侧检验，外部推广需谨慎。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c44d98cc-b7ee-475c-8d70-2a5fa4e17f01",
-              "seconds": 2.2,
-              "usage": {
-                "completion_tokens": 163,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 144,
-                "prompt_tokens": 1424,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1587
-              }
-            },
-            "support": "Among adults intubated and mechanically ventilated in the intensive care unit, adding real-time telehealth support for C-SAT/SBT improved adherence and increased ventilator-free days more than a stand",
-            "total": 71
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-25",
-      "reasons": {
-        "research": "这项集群随机试验为远程医疗强化C-SAT/SBT实施提供了随机对照证据，显示依从性和无呼吸机天数均改善，研究者可借鉴其混合有效性-实施设计及以依从性为共同主要终点的做法；但摘要未给出无呼吸机天数的效应量与置信区间，限制了对临床获益幅度的判断。"
       },
       "historical": true
     }
@@ -5140,9 +5636,12 @@
       "date": "2026-12-15",
       "item_ids": [
         "url:https://www.nature.com/articles/s41591-026-04802-y",
-        "url:https://www.nature.com/articles/s41591-026-04801-z"
+        "url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+        "url:https://www.nature.com/articles/s41591-026-04801-z",
+        "pmid:43190641",
+        "pmid:43190629"
       ],
-      "minutes": 2
+      "minutes": 4
     },
     {
       "date": "2026-12-14",
@@ -5155,18 +5654,22 @@
     {
       "date": "2026-12-13",
       "item_ids": [
+        "pmid:43183190",
         "pmid:43181264",
         "url:https://www.nature.com/articles/s41746-026-03630-1"
       ],
-      "minutes": 2
+      "minutes": 3
     },
     {
       "date": "2026-12-12",
       "item_ids": [
         "pmid:43179928",
+        "pmid:43183195",
+        "pmid:43183201",
+        "pmid:43183165",
         "url:https://www.nature.com/articles/s41746-026-03516-2"
       ],
-      "minutes": 2
+      "minutes": 4
     },
     {
       "date": "2026-12-11",
@@ -5250,15 +5753,6 @@
         "url:https://www.jmir.org/article/view/jmir_v28i1e103517"
       ],
       "minutes": 3
-    },
-    {
-      "date": "2026-11-25",
-      "item_ids": [
-        "pmid:43085815",
-        "pmid:43111415",
-        "pmid:43082011"
-      ],
-      "minutes": 2
     }
   ]
 }

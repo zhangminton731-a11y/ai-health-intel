@@ -1,18 +1,18 @@
 {
   "checks": [
     {
-      "count": 3,
+      "count": 6,
       "kind": "hn_firebase"
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 13391,
+  "elapsed_ms": 6994,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-15T15:24:55+00:00",
-  "item_count": 3,
-  "last_checked_at": "2026-12-15T15:24:55+00:00",
-  "last_success_at": "2026-12-15T15:24:55+00:00",
+  "generated_at": "2026-12-16T09:30:02+00:00",
+  "item_count": 6,
+  "last_checked_at": "2026-12-16T09:30:02+00:00",
+  "last_success_at": "2026-12-16T09:30:02+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",
