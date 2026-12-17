@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T01:46:56+00:00",
+  "generated_at": "2026-12-17T10:58:27+00:00",
   "as_of": "2026-12-17",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -545,7 +545,7 @@
         ]
       },
       "stages": [],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "image_url": "https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1317445583-600x400.jpg",
         "observed_in_sources": [
@@ -929,7 +929,9 @@
         "observed_in_sources": [
           "fda_press"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-17T01:46:56+00:00",
         "source_id": "fda_press",
         "upstream_id": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
       },
@@ -1023,6 +1025,263 @@
       "historical": true
     },
     {
+      "id": "pmid:43192597",
+      "t": "Mosunetuzumab 加来那度胺与利妥昔单抗加来那度胺治疗复发或难治性滤泡性淋巴瘤 (CELESTIMO)：一项全球、开放标签、随机、3 期试验的主要结果。",
+      "te": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+      "s": "背景 在滤泡性淋巴瘤的一线治疗后，复发、缓解持续时间缩短和对治疗的抵抗很常见。利妥昔单抗加来那度胺是既往治疗过的疾病患者的标准治疗方法；然而，在这种组合中用 CD20 × CD3 双特异性抗体 mosunetuzumab 替代抗 CD20 药物利妥昔单抗时，结果是否会得到改善尚不清楚。莫苏奈珠单抗加来那度胺组中位无进展生存期未达到（95% CI 49·1 - 不可评估；204 名患者中发生 74 起 [36%] 事件），而利妥昔单抗加来那度胺组中位无进展生存期为 41·1 个月（33·2 - 不可评估；200 名患者中发生 83 起 [42%] 事件）。",
+      "se": "Background Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma. Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown. Median progression-free survival was not reached (95% CI 49·1-not evaluable; 74 [36%] events in 204 patients) in the mosunetuzumab plus lenalidomide group and was 41·1 months (33·2-not evaluable; 83 [42%] events in 200 patients) in the rituximab plus lenalidomide group.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02364-0",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43192597",
+        "upstream_id": "43192597"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-17T10:59:46+00:00",
+        "input_hash": "dc8cebac6eca67527e0906d169748374e501263c186c2f851f562612ce51f9e7",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "全球随机3期试验在复发/难治性滤泡性淋巴瘤中显示莫妥珠单抗联合来那度胺较利妥昔单抗联合来那度胺延长PFS（HR 0.70），且中位随访42.9个月，为CD20×CD3双抗替代抗CD20单抗的联合策略提供关键对照证据；但试验为开放标签、主要终点为预设期中分析，且双抗组3级及以上不良事件和感染相关死亡更高，需权衡获益与毒性。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "b98c8442-d6df-4187-acb3-6a72a2d837a0",
+              "seconds": 1.37,
+              "usage": {
+                "completion_tokens": 217,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 1379,
+                "prompt_tokens": 2275,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 2492
+              }
+            },
+            "support": "Progression-free survival was significantly longer with mosunetuzumab plus lenalidomide than with rituximab plus lenalidomide (hazard ratio 0·70 [95% CI 0·51-0·96]; p=0·027).",
+            "total": 77
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "118015d4-2ad8-42a5-ba23-c9d6f9d87a39",
+              "seconds": 1.21,
+              "usage": {
+                "completion_tokens": 193,
+                "prompt_cache_hit_tokens": 2048,
+                "prompt_cache_miss_tokens": 227,
+                "prompt_tokens": 2275,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2048
+                },
+                "total_tokens": 2468
+              }
+            },
+            "support": "Progression-free survival was significantly longer with mosunetuzumab plus lenalidomide than with rituximab plus lenalidomide (hazard ratio 0·70 [95% CI 0·51-0·96]; p=0·027).",
+            "total": 74
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "2 天前",
+      "date": "2026-12-15",
+      "reasons": {
+        "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43192596",
+      "t": "Tacabrutideg 是一种新型 Bruton 酪氨酸激酶降解剂，用于治疗 B 细胞恶性肿瘤 (CaDAnCe-101)：来自一项正在进行的国际多中心开放标签 1/2 期试验的 1 期结果。",
+      "te": "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.",
+      "s": "背景布鲁顿酪氨酸激酶 (BTK) 是参与许多 B 细胞恶性肿瘤发病机制的信号通路的关键介质。未达到最大耐受剂量。",
+      "se": "Background Bruton tyrosine kinase (BTK) is a key mediator of signalling pathways involved in the pathogenesis of many B-cell malignancies. Maximum tolerated dose was not reached.",
+      "u": "https://doi.org/10.1016/s0140-6736(26)02292-0",
+      "image": "",
+      "src": "The Lancet · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "data",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "lancet_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "lancet_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43192596",
+        "upstream_id": "43192596"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 74,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-17T10:59:46+00:00",
+        "input_hash": "7cd7f6d7b4223b5c26669f11c3f7c1f36bb46d726f4f6c25841c666afb7ebda4",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 6,
+              "novelty": 8,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 6
+            },
+            "kind": "research",
+            "reason": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "52a6b8ae-8fc1-43bb-9ed4-a3d9e5e95773",
+              "seconds": 1.19,
+              "usage": {
+                "completion_tokens": 167,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 957,
+                "prompt_tokens": 1853,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 2020
+              }
+            },
+            "support": "Dose escalation to 500 mg/day was completed. One case of dose-limiting toxicity (grade 3 maculopapular rash in a participant with CLL) was observed at 200 mg. Maximum tolerated dose was not reached.",
+            "total": 68
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 8,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "首次人体剂量递增数据在228例经多线治疗的B细胞恶性肿瘤中展示BTK降解剂的ORR与耐受性，为克服BTK抑制剂耐药的新机制提供概念验证；但为开放标签单臂早期试验，无随机对照，最长随访仍有限，解读疗效与转化潜力需保持克制。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c7d742e5-f368-40bf-9093-39c6af9687df",
+              "seconds": 1.15,
+              "usage": {
+                "completion_tokens": 161,
+                "prompt_cache_hit_tokens": 1664,
+                "prompt_cache_miss_tokens": 189,
+                "prompt_tokens": 1853,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1664
+                },
+                "total_tokens": 2014
+              }
+            },
+            "support": "ORR was 85% (95% CI 74-93) in participants with CLL or SLL and 81% (67-92) with WM (median prior lines of therapy 4 and 3, respectively)",
+            "total": 81
+          }
+        ],
+        "score": 74,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "2 天前",
+      "date": "2026-12-15",
+      "reasons": {
+        "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
+      },
+      "historical": true
+    },
+    {
       "id": "pmid:43190641",
       "t": "Bitopertin 用于治疗红细胞生成性原卟啉症和 X 连锁原卟啉症。",
       "te": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
@@ -1050,14 +1309,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43190641",
         "upstream_id": "43190641"
@@ -1180,14 +1437,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43190629",
         "upstream_id": "43190629"
@@ -1310,14 +1565,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43186684",
         "upstream_id": "43186684"
@@ -1440,14 +1693,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43185215",
         "upstream_id": "43185215"
@@ -1698,14 +1949,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43183190",
         "upstream_id": "43183190"
@@ -1828,14 +2077,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43181264",
         "upstream_id": "43181264"
@@ -2085,14 +2332,12 @@
         ]
       },
       "stages": [],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43183201",
         "upstream_id": "43183201"
@@ -2215,14 +2460,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43183195",
         "upstream_id": "43183195"
@@ -2342,14 +2585,12 @@
         ]
       },
       "stages": [],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43183165",
         "upstream_id": "43183165"
@@ -2473,14 +2714,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43179928",
         "upstream_id": "43179928"
@@ -2732,14 +2971,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "lancet_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43172233",
         "upstream_id": "43172233"
@@ -2861,14 +3098,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43170720",
         "upstream_id": "43170720"
@@ -3121,14 +3356,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43159668",
         "upstream_id": "43159668"
@@ -3250,14 +3483,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43159101",
         "upstream_id": "43159101"
@@ -3379,14 +3610,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "jama_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "jama_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43158682",
         "upstream_id": "43158682"
@@ -3509,14 +3738,12 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nejm_abstracts"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "europe_pmc",
-        "snapshot_observed_at": "2026-12-16T19:55:26+00:00",
         "source_id": "nejm_abstracts",
         "summary_source": "https://europepmc.org/article/MED/43158512",
         "upstream_id": "43158512"
@@ -5809,9 +6036,9 @@
       "item_ids": [
         "url:https://www.nature.com/articles/s41591-026-04802-y",
         "url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+        "pmid:43192597",
         "url:https://www.nature.com/articles/s41591-026-04801-z",
-        "pmid:43190641",
-        "pmid:43190629"
+        "pmid:43192596"
       ],
       "minutes": 4
     },
