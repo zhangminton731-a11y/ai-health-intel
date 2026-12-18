@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T00:35:40+00:00",
+  "generated_at": "2026-12-18T06:36:43+00:00",
   "as_of": "2026-12-18",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
       "id": "url:https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
-      "t": "",
+      "t": "医疗保险药品价格谈判计划：制造商在 2028 年实现最高公平价格的最终指南",
       "te": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
-      "s": "",
+      "s": "医疗保险药品价格谈判计划：制造商在 2028 年实现最高公平价格的最终指南 2026 年 12 月 17 日，医疗保险和医疗补助服务中心 (CMS) 发布了计划指南，为感兴趣的各方提供了制造商在 2028 年实现最高公平价格 (MFP) 的详细流程和要求。",
       "se": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028 On December 17, 2026, the Centers for Medicare & Medicaid Services (CMS) issued program guidance that provides interested parties with detailed processes and requirements for manufacturer effectuation of the maximum fair price (MFP) in 2028.",
       "u": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
       "image": "",
@@ -35,7 +35,7 @@
         ]
       },
       "stages": [],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "cms_fact_sheets"
@@ -779,8 +779,8 @@
       "id": "pmid:43198585",
       "t": "局部抗生素冲洗与生理盐水预防乳房重建后植入物感染的比较 (BREAST-AB)：一项多中心、随机、双盲、部分受试者内安慰剂对照试验。",
       "te": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.",
-      "s": "感染可能导致乳房重建后植入物丢失。我们的目的是评估术中三联抗生素种植体冲洗是否会减少全因移植。 BREAST-AB 是一项在丹麦六所大学医院进行的多中心、双盲、安慰剂对照、随机优势试验，纳入了接受基于植入物或扩张器重建的成年女性。接受单侧重建的女性被随机分配 (1:1) 接受抗生素冲洗，抗生素冲洗包括 80 mg 庆大霉素、1 g 头孢唑林和 1 g 万古霉素溶于 500 mL 生理盐水或生理盐水安慰剂。对于双侧重建，抗生素冲洗随机分配给一侧乳房，安慰剂分配给对侧乳房。所有参与者均接受全身抗生素预防。",
-      "se": "Infection can cause implant loss after breast reconstruction. We aimed to assess whether intraoperative triple-antibiotic implant irrigation reduces all-cause explantation. BREAST-AB was a multicentre, double-blind, placebo-controlled, randomised superiority trial done at six Danish university hospitals and included adult women undergoing implant-based or expander-based reconstruction. Women undergoing unilateral reconstruction were randomly assigned (1:1) to antibiotic irrigation, comprising 80 mg gentamicin, 1 g cefazolin, and 1 g vancomycin in 500 mL saline, or saline placebo. For bilateral reconstructions, antibiotic irrigation was randomly assigned to one breast and placebo to the contralateral breast. All participants received systemic antibiotic prophylaxis.",
+      "s": "背景 感染可能导致乳房重建后植入物丢失。我们的目的是评估术中三联抗生素种植体冲洗是否会减少全因移植。方法 BREAST-AB 是一项多中心、双盲、安慰剂对照、随机优势试验，在丹麦六所大学医院进行，纳入接受基于植入物或扩张器重建的成年女性。接受单侧重建的女性被随机分配 (1:1) 接受抗生素冲洗，抗生素冲洗包括 80 mg 庆大霉素、1 g 头孢唑林和 1 g 万古霉素溶于 500 mL 生理盐水或生理盐水安慰剂。对于双侧重建，抗生素冲洗被随机分配给一侧乳房，安慰剂分配给对侧乳房。所有参与者均接受全身抗生素预防。",
+      "se": "Background Infection can cause implant loss after breast reconstruction. We aimed to assess whether intraoperative triple-antibiotic implant irrigation reduces all-cause explantation. Methods BREAST-AB was a multicentre, double-blind, placebo-controlled, randomised superiority trial done at six Danish university hospitals and included adult women undergoing implant-based or expander-based reconstruction. Women undergoing unilateral reconstruction were randomly assigned (1:1) to antibiotic irrigation, comprising 80 mg gentamicin, 1 g cefazolin, and 1 g vancomycin in 500 mL saline, or saline placebo. For bilateral reconstructions, antibiotic irrigation was randomly assigned to one breast and placebo to the contralateral breast. All participants received systemic antibiotic prophylaxis.",
       "u": "https://doi.org/10.1016/s0140-6736(26)02283-x",
       "image": "",
       "src": "The Lancet · 摘要索引",
@@ -790,7 +790,8 @@
       "sourceType": "期刊论文",
       "topics": [
         "hospital",
-        "research"
+        "research",
+        "business"
       ],
       "sections": [
         "research"
@@ -804,7 +805,7 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -816,16 +817,16 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 76,
+      "rel": 71,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-17T18:27:09+00:00",
-        "input_hash": "af91ac55fb2d0a37ce69343ea0cb7aeabf5d71880516b2340b7dee06979d1c3e",
+        "evaluated_at": "2026-12-18T06:37:04+00:00",
+        "input_hash": "26cbb652fe215c8ce03e88c3c4d6095e523a518f7263c7840d303f17e971a6a2",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "BREAST-AB为多中心、双盲、随机安慰剂对照试验，报告术中三联抗生素冲洗降低再造术后180天全因取出风险（绝对风险降低3.7个百分点），可为研究者设计感染预防试验和评估围术期局部给药提供依据；但单一 страны/人群、未报告耐药与长期安全性，且属诊疗效果研究而非产业事件。",
+        "reason": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。",
         "reviews": [
           {
             "audiences": [
@@ -833,30 +834,30 @@
             ],
             "axes": {
               "evidence": 8,
-              "novelty": 7,
+              "novelty": 6,
               "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
+              "significance": 7,
+              "usefulness": 7
             },
             "kind": "research",
-            "reason": "多中心双盲随机试验直接比较术中三抗生素冲洗与生理盐水，主要终点为180天全因取出，样本量约千余且效应估计及置信区间明确，可为乳房重建围手术期感染的试验设计与抗菌药物管理提供参考；但未提供成本、耐药及长期随访信息，推广需结合本地耐药与 stewardship 约束。",
+            "reason": "多中心双盲安慰剂对照试验在千余例乳房重建患者中显示局部三联抗生素冲洗使180天全因取出率绝对降低3.7个百分点，为手术部位感染预防提供了可复用的随机证据；但研究仅限丹麦六个中心、随访180天，且抗生素耐药与长期耐药风险仍需外部验证和卫生经济学评估。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "df54e029-62a8-4b84-8aaa-2e77576cff0c",
-              "seconds": 1.3,
+              "request_id": "e24c40b1-e849-4117-8dd7-ec33499094f8",
+              "seconds": 1.98,
               "usage": {
-                "completion_tokens": 175,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 660,
-                "prompt_tokens": 1556,
+                "completion_tokens": 149,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 792,
+                "prompt_tokens": 1560,
                 "prompt_tokens_details": {
-                  "cached_tokens": 896
+                  "cached_tokens": 768
                 },
-                "total_tokens": 1731
+                "total_tokens": 1709
               }
             },
-            "support": "The adjusted odds ratio was 0·64 (95% CI 0·45-0·91, p=0·014) and the adjusted absolute risk reduction was 3·7 percentage points (95% CI 0·9-6·4).",
-            "total": 78
+            "support": "Irrigation with gentamicin, cefazolin, and vancomycin reduced all-cause implant loss after breast reconstruction compared with placebo.",
+            "total": 72
           },
           {
             "audiences": [
@@ -864,33 +865,33 @@
             ],
             "axes": {
               "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
+              "novelty": 6,
+              "relevance": 7,
               "significance": 7,
               "usefulness": 7
             },
             "kind": "research",
-            "reason": "BREAST-AB为多中心、双盲、随机安慰剂对照试验，报告术中三联抗生素冲洗降低再造术后180天全因取出风险（绝对风险降低3.7个百分点），可为研究者设计感染预防试验和评估围术期局部给药提供依据；但单一 страны/人群、未报告耐药与长期安全性，且属诊疗效果研究而非产业事件。",
+            "reason": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "87d84e9a-f908-4aa8-9122-8540a5611552",
-              "seconds": 1.31,
+              "request_id": "5f1c6f38-377c-4157-bf60-06f44e6c8428",
+              "seconds": 2.26,
               "usage": {
-                "completion_tokens": 179,
+                "completion_tokens": 164,
                 "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 148,
-                "prompt_tokens": 1556,
+                "prompt_cache_miss_tokens": 152,
+                "prompt_tokens": 1560,
                 "prompt_tokens_details": {
                   "cached_tokens": 1408
                 },
-                "total_tokens": 1735
+                "total_tokens": 1724
               }
             },
             "support": "The adjusted odds ratio was 0·64 (95% CI 0·45-0·91, p=0·014) and the adjusted absolute risk reduction was 3·7 percentage points (95% CI 0·9-6·4).",
-            "total": 74
+            "total": 71
           }
         ],
-        "score": 76,
+        "score": 71,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
@@ -899,7 +900,7 @@
       "when": "2 天前",
       "date": "2026-12-16",
       "reasons": {
-        "research": "BREAST-AB为多中心、双盲、随机安慰剂对照试验，报告术中三联抗生素冲洗降低再造术后180天全因取出风险（绝对风险降低3.7个百分点），可为研究者设计感染预防试验和评估围术期局部给药提供依据；但单一 страны/人群、未报告耐药与长期安全性，且属诊疗效果研究而非产业事件。"
+        "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
       },
       "historical": true
     },
@@ -907,8 +908,8 @@
       "id": "pmid:43198584",
       "t": "健康地图集 - 从英格兰 COVID-19 大流行前夕的国家健康状况中学习：国家队列研究。",
       "te": "Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.",
-      "s": "COVID-19 大流行的突然影响暴露了应对全系统民事紧急情况的健康数据基础设施的缺乏。一些基础疾病与严重的 COVID-19 感染有关，但临床实践、研究和政策在很大程度上只考虑了一种疾病或一小群疾病，导致数千种疾病的知识缺失或支离破碎。我们的目标是建立一种系统的、不可知论的方法来评估整个全国人口所有疾病的健康状况，并在英格兰大流行前夕实施这一方法。我们开发了一个框架来研究全国作为一个健康队列，分析使用 ICD-10 中的四字符代码记录的所有常见、罕见和遗传疾病的健康负担和机会。",
-      "se": "The sudden impact of the COVID-19 pandemic exposed a lack of health data infrastructure for responding to whole-system civil emergencies. Some underlying diseases were linked to severe COVID-19 infection, but clinical practice, research, and policy have largely considered diseases one at a time or in small groups, leaving knowledge across thousands of diseases missing or fragmented. We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England. We developed a framework to study the nation as a health cohort analysing health burdens and opportunities across all common, rare, and genetic diseases recorded using four-character codes from ICD-10.",
+      "s": "背景 COVID-19 大流行的突然影响暴露了应对全系统民事紧急情况的健康数据基础设施的缺乏。一些基础疾病与严重的 COVID-19 感染有关，但临床实践、研究和政策在很大程度上只考虑了一种疾病或一小群疾病，导致数千种疾病的知识缺失或支离破碎。我们的目标是建立一种系统的、不可知论的方法来评估整个全国人口所有疾病的健康状况，并在英格兰大流行前夕实施这一方法。方法 我们开发了一个框架，将全国作为一个健康队列进行研究，分析使用 ICD-10 中的四字符代码记录的所有常见、罕见和遗传疾病的健康负担和机会。",
+      "se": "Background The sudden impact of the COVID-19 pandemic exposed a lack of health data infrastructure for responding to whole-system civil emergencies. Some underlying diseases were linked to severe COVID-19 infection, but clinical practice, research, and policy have largely considered diseases one at a time or in small groups, leaving knowledge across thousands of diseases missing or fragmented. We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England. Methods We developed a framework to study the nation as a health cohort analysing health burdens and opportunities across all common, rare, and genetic diseases recorded using four-character codes from ICD-10.",
       "u": "https://doi.org/10.1016/s0140-6736(26)01478-9",
       "image": "",
       "src": "The Lancet · 摘要索引",
@@ -918,7 +919,8 @@
       "sourceType": "期刊论文",
       "topics": [
         "hospital",
-        "research"
+        "research",
+        "business"
       ],
       "sections": [
         "research"
@@ -932,7 +934,7 @@
         "design",
         "data"
       ],
-      "event": "seen",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -944,47 +946,47 @@
       },
       "tier": "skim",
       "freshness": "fresh",
-      "rel": 80,
+      "rel": 84,
       "editorial": {
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-17T18:27:11+00:00",
-        "input_hash": "12d5069de1290e99da2760ab3790fdc06c306bdab1b040be45ff27765df960fb",
+        "evaluated_at": "2026-12-18T06:37:05+00:00",
+        "input_hash": "e7f4f7618d3b96e2d86b14120b8516bf6f141b3b0ff20431865295e8396455f2",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "该研究以全英格兰近5700万人的纵向关联数据同时分析5249个ICD-10诊断，提供“全国作为队列”的可复用框架，可帮助研究者与医院数据负责人评估跨疾病队列构建、多病共存和健康不平等分析的设计；但它是观察性关联分析，材料未涉及因果推断、数据治理细节或外部验证。",
+        "reason": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。",
         "reviews": [
           {
             "audiences": [
               "research"
             ],
             "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
+              "evidence": 8,
+              "novelty": 9,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 9
             },
             "kind": "research",
-            "reason": "该研究以全英格兰近5700万人的纵向关联数据同时分析5249个ICD-10诊断，提供“全国作为队列”的可复用框架，可帮助研究者与医院数据负责人评估跨疾病队列构建、多病共存和健康不平等分析的设计；但它是观察性关联分析，材料未涉及因果推断、数据治理细节或外部验证。",
+            "reason": "该研究以英格兰近5700万人全国性联动队列覆盖5249种ICD-10诊断，系统评估疾病负担、共病、地理不平等及与COVID-19住院和死亡的关联，展示了全人群“国家即队列”研究范式。其价值在于方法框架和跨疾病系统关联，但材料仅为摘要，关联性结果不能推断因果，且外部推广与数据支持条件需看全文。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "4c510cc8-c0d8-4839-8f55-a50f7b7a0d7a",
-              "seconds": 1.57,
+              "request_id": "18040ece-09d7-40d8-bdf5-b07bc4727cc4",
+              "seconds": 2.63,
               "usage": {
-                "completion_tokens": 152,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 682,
-                "prompt_tokens": 1578,
+                "completion_tokens": 166,
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 815,
+                "prompt_tokens": 1583,
                 "prompt_tokens_details": {
-                  "cached_tokens": 896
+                  "cached_tokens": 768
                 },
-                "total_tokens": 1730
+                "total_tokens": 1749
               }
             },
-            "support": "We implemented the framework using linked longitudinal health data for 56 949 935 people alive in England on Jan 23, 2020.",
-            "total": 77
+            "support": "A single, simultaneous, whole-system analysis of a nation's health data generates radically different understanding of population health compared with that obtained from thousands of isolated small st",
+            "total": 87
           },
           {
             "audiences": [
@@ -992,33 +994,33 @@
             ],
             "axes": {
               "evidence": 7,
-              "novelty": 9,
+              "novelty": 8,
               "relevance": 9,
               "significance": 9,
               "usefulness": 9
             },
             "kind": "research",
-            "reason": "该研究以英格兰近5700万人的纵向健康数据为“全国队列”，系统评估5249种疾病与COVID-19死亡等的关联，并提出可复用的全人群健康分析框架，对多病共存、罕见病和健康数据基础设施研究有直接参考价值；限制在于属于观察性关联分析，且摘要未披露混杂控制、模型细节和外部验证。",
+            "reason": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "38b026cb-9f59-4be2-8463-47cb2fe8be35",
-              "seconds": 1.3,
+              "request_id": "fad9a78b-4077-4df8-982b-825f610244fc",
+              "seconds": 2.15,
               "usage": {
-                "completion_tokens": 150,
+                "completion_tokens": 166,
                 "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 170,
-                "prompt_tokens": 1578,
+                "prompt_cache_miss_tokens": 175,
+                "prompt_tokens": 1583,
                 "prompt_tokens_details": {
                   "cached_tokens": 1408
                 },
-                "total_tokens": 1728
+                "total_tokens": 1749
               }
             },
-            "support": "We show how common diseases, such as type 2 diabetes, are non-randomly associated with common and rare diseases.",
-            "total": 84
+            "support": "We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England.",
+            "total": 82
           }
         ],
-        "score": 80,
+        "score": 84,
         "selected": true,
         "source_tier": "T1",
         "status": "scored",
@@ -1027,7 +1029,7 @@
       "when": "2 天前",
       "date": "2026-12-16",
       "reasons": {
-        "research": "该研究以全英格兰近5700万人的纵向关联数据同时分析5249个ICD-10诊断，提供“全国作为队列”的可复用框架，可帮助研究者与医院数据负责人评估跨疾病队列构建、多病共存和健康不平等分析的设计；但它是观察性关联分析，材料未涉及因果推断、数据治理细节或外部验证。"
+        "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
       },
       "historical": true
     },
@@ -1035,8 +1037,8 @@
       "id": "pmid:43198583",
       "t": "奥司他韦治疗流感危重患者（REMAP-CAP）：一项开放标签、随机、对照、适应性平台试验。",
       "te": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
-      "s": "抗病毒药物奥司他韦广泛用于治疗流感危重患者。随机试验没有证据表明其对危重患者的疗效。我们的目的是研究与不接受抗病毒治疗相比，奥司他韦治疗 5 天和 10 天对流感危重患者生存的疗效。 REMAP-CAP 是一项多中心、开放标签、随机、受控、贝叶斯自适应平台试验。符合资格的参与者是12岁及以上、确诊流感严重呼吸道感染、正在接受器官支持（定义为接受呼吸或心血管支持）的危重患者。参与者未经分层随机分配接受奥司他韦治疗 5 天、奥司他韦治疗 10 天或不接受抗病毒治疗。主要结局是 90 天死亡率。",
-      "se": "The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza. REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality.",
+      "s": "背景抗病毒药物奥司他韦广泛用于治疗流感危重患者。随机试验没有证据表明其对危重患者的疗效。我们的目的是研究与不接受抗病毒治疗相比，奥司他韦治疗 5 天和 10 天对流感危重患者生存的疗效。方法 REMAP-CAP 是一项多中心、开放标签、随机、对照、贝叶斯自适应平台试验。符合资格的参与者是12岁及以上、确诊流感严重呼吸道感染、正在接受器官支持（定义为接受呼吸或心血管支持）的危重患者。参与者未经分层随机分配接受奥司他韦治疗 5 天、奥司他韦治疗 10 天或不接受抗病毒治疗。",
+      "se": "Background The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza. Methods REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment.",
       "u": "https://doi.org/10.1016/s0140-6736(26)02249-x",
       "image": "",
       "src": "The Lancet · 摘要索引",
@@ -1046,7 +1048,8 @@
       "sourceType": "期刊论文",
       "topics": [
         "hospital",
-        "research"
+        "research",
+        "business"
       ],
       "sections": [
         "research"
@@ -1060,7 +1063,7 @@
         "data",
         "validation"
       ],
-      "event": "seen",
+      "event": "updated",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1077,12 +1080,43 @@
         "audiences": [
           "research"
         ],
-        "evaluated_at": "2026-12-17T18:27:11+00:00",
-        "input_hash": "95935707cf1617d56177fd69f6f44f4881ab50b2760d14c501348efa22026920",
+        "evaluated_at": "2026-12-18T06:37:08+00:00",
+        "input_hash": "5ea4330cda9bb40537f5566ee27e3a981655cae892a7edc8501d2e2f7a6d9a61",
         "input_scope": "source_summary",
         "policy_version": "79c20b05dbd582fa",
-        "reason": "这是针对危重流感患者奥司他韦疗效的多中心随机适应性平台试验，提供了与常规用药相反的减停阈值和潜在危害信号，直接关系重症抗病毒治疗与临床试验设计。限制在于开放标签、作者自述无相应随机证据、结果由计划性无效性分析提前停止招募，且摘要未提供完整人群、调整变量与机制信息，不能据此推断因果或确定临床推荐。",
+        "reason": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。",
         "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 8,
+              "relevance": 9,
+              "significance": 9,
+              "usefulness": 9
+            },
+            "kind": "research",
+            "reason": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "1c47d860-470a-4f14-9dc0-2628cea976a5",
+              "seconds": 2.14,
+              "usage": {
+                "completion_tokens": 170,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 491,
+                "prompt_tokens": 1387,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1557
+              }
+            },
+            "support": "For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.",
+            "total": 85
+          },
           {
             "audiences": [
               "research"
@@ -1095,55 +1129,24 @@
               "usefulness": 8
             },
             "kind": "research",
-            "reason": "这是针对重症流感患者奥司他韦5天与10天疗程的随机平台试验，提供了此前缺失的随机证据，并出现治疗无效甚至潜在危害的信号，可直接影响重症抗病毒治疗与研究布局；但为开放标签、无安慰剂对照且按预设劣于标准提前停止招募，解读效应方向时需保留方法学限制。",
+            "reason": "该试验首次以随机对照数据否定危重流感患者使用奥司他韦的常规做法，并提示潜在危害信号，对重症抗病毒治疗指南与研究设计有实质影响；但摘要未给出效应量、绝对差异与危害的统计细节，且为开放标签设计，需查阅全文评估信号强度。",
             "receipt": {
               "model": "deepseek-flash",
-              "request_id": "fdab3ffe-2e9a-481c-ab01-7bc28fe87553",
-              "seconds": 1.27,
+              "request_id": "8a798007-632b-4e95-a075-fb41e533212e",
+              "seconds": 1.83,
               "usage": {
-                "completion_tokens": 162,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 700,
-                "prompt_tokens": 1596,
+                "completion_tokens": 148,
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 235,
+                "prompt_tokens": 1387,
                 "prompt_tokens_details": {
-                  "cached_tokens": 896
+                  "cached_tokens": 1152
                 },
-                "total_tokens": 1758
-              }
-            },
-            "support": "At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering ces",
-            "total": 86
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 9,
-              "significance": 9,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这是针对危重流感患者奥司他韦疗效的多中心随机适应性平台试验，提供了与常规用药相反的减停阈值和潜在危害信号，直接关系重症抗病毒治疗与临床试验设计。限制在于开放标签、作者自述无相应随机证据、结果由计划性无效性分析提前停止招募，且摘要未提供完整人群、调整变量与机制信息，不能据此推断因果或确定临床推荐。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c1fbb450-3d52-4167-a293-401956ff6051",
-              "seconds": 1.38,
-              "usage": {
-                "completion_tokens": 168,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 188,
-                "prompt_tokens": 1596,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1764
+                "total_tokens": 1535
               }
             },
             "support": "For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.",
-            "total": 84
+            "total": 86
           }
         ],
         "score": 85,
@@ -1155,7 +1158,7 @@
       "when": "2 天前",
       "date": "2026-12-16",
       "reasons": {
-        "research": "这是针对危重流感患者奥司他韦疗效的多中心随机适应性平台试验，提供了与常规用药相反的减停阈值和潜在危害信号，直接关系重症抗病毒治疗与临床试验设计。限制在于开放标签、作者自述无相应随机证据、结果由计划性无效性分析提前停止招募，且摘要未提供完整人群、调整变量与机制信息，不能据此推断因果或确定临床推荐。"
+        "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
       },
       "historical": true
     },
@@ -6409,7 +6412,7 @@
       "item_ids": [
         "url:https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price"
       ],
-      "minutes": 2
+      "minutes": 1
     },
     {
       "date": "2026-12-16",
@@ -6418,7 +6421,7 @@
         "url:https://medcitynews.com/2026/12/astrazeneca-rare-obesity-rhythm-pharma-acquisition-imcivree-mc4-receptor-rytm-azn/",
         "url:https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
         "pmid:43198584",
-        "pmid:43198585"
+        "url:https://medinform.jmir.org/2026/1/e89794"
       ],
       "minutes": 4
     },
