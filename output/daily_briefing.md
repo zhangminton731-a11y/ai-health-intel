@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-18
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 499
+> Daily status: **complete_with_warning** · sources 28/28 · items 498
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -10,7 +10,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 - Source: `lancet_abstracts` · published `2026-12-16` · freshness `fresh`
 - Reading value: `85` · status: `scored`
-- Event: `updated` · identity: `pmid:43198583`
+- Event: `seen` · identity: `pmid:43198583`
 
 <h4>Background</h4>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.<h4>Methods</h4>REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.<h4>Findings</h4>Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03-4·52) for the 5-day oseltamivir group and 2·17 (1·05-4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.<h4>Interpretation</h4>For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.<h4>Funding</h4>Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.
 
@@ -20,7 +20,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 - Source: `lancet_abstracts` · published `2026-12-16` · freshness `fresh`
 - Reading value: `84` · status: `scored`
-- Event: `updated` · identity: `pmid:43198584`
+- Event: `seen` · identity: `pmid:43198584`
 
 <h4>Background</h4>The sudden impact of the COVID-19 pandemic exposed a lack of health data infrastructure for responding to whole-system civil emergencies. Some underlying diseases were linked to severe COVID-19 infection, but clinical practice, research, and policy have largely considered diseases one at a time or in small groups, leaving knowledge across thousands of diseases missing or fragmented. We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England.<h4>Methods</h4>We developed a framework to study the nation as a health cohort analysing health burdens and opportunities across all common, rare, and genetic diseases recorded using four-character codes from ICD-10. The framework incorporated measures of population frequency, age, sex, socioeconomic inequalities, geography, multimorbidity, pain, prognosis, prevention, medical and surgical treatment, and research activity. Diseases were classified by organ system (n=30) and pathology (n=30). We implemented the framework using linked longitudinal health data for 56 949 935 people alive in England on Jan 23, 2020. Cohorts were defined for every disease recorded in the national register, with past medical history (median 12 years), recent drug history (past 12 months), and follow-up for 12-month mortality from any cause and COVID-19 outcomes such as hospitalisation. Findings were independently reviewed by clinicians across a representative set of 100 diseases.<h4>Findings</h4>We identified 5249 disease diagnoses captured in ICD-10. Overall, 4230 (80·6%) of 5249 diseases were rare by the European threshold of 500 people per 1 million population, and together these diseases affect 10·2 million people (18·0% of the population). The median age of COVID-19 hospitalisation (67 years) was higher than that of 94% of all other diseases. Among diseases affecting both sexes, there was a near-perfectly symmetrical distribution between females and males. We identified 1381 underlying diseases from across the entire continuum of population frequency that were associated with COVID-19 death. Diseases of the brain showed systematically stronger associations with COVID-19 mortality than diseases of the lung, which in turn showed stronger associations than diseases of the heart. Complex multimorbidity involving more than five organs was common and showed marked geographical inequality across England. We show how common diseases, such as type 2 diabetes, are non-randomly associated with common and rare diseases. Clinician review of more than 30 000 disease-level results judged findings relevant to practice and policy in 90% of diseases.<h4>Interpretation</h4>A single, simultaneous, whole-system analysis of a nation's health data generates radically different understanding of population health compared with that obtained from thousands of isolated small studies. By leaving out no person and no disease, the Atlas for Health offers a framework to learn from the COVID-19 pandemic, prepare for the next pandemic, and respond to enduring challenges, including multimorbidity, inequalities, obesity, and pressures on health care sustainability.<h4>Funding</h4>National Institute for Health and Care Research, British Heart Foundation, UK Research and Innovation Medical Research Council, European Research Council, Health Data Research UK, and Wellcome Trust.
 
@@ -236,7 +236,7 @@ The FDA approved Galleri, a prescription blood test that uses a single blood dra
 
 - Source: `lancet_abstracts` · published `2026-12-16` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `updated` · identity: `pmid:43198585`
+- Event: `seen` · identity: `pmid:43198585`
 
 <h4>Background</h4>Infection can cause implant loss after breast reconstruction. We aimed to assess whether intraoperative triple-antibiotic implant irrigation reduces all-cause explantation.<h4>Methods</h4>BREAST-AB was a multicentre, double-blind, placebo-controlled, randomised superiority trial done at six Danish university hospitals and included adult women undergoing implant-based or expander-based reconstruction. Women undergoing unilateral reconstruction were randomly assigned (1:1) to antibiotic irrigation, comprising 80 mg gentamicin, 1 g cefazolin, and 1 g vancomycin in 500 mL saline, or saline placebo. For bilateral reconstructions, antibiotic irrigation was randomly assigned to one breast and placebo to the contralateral breast. All participants received systemic antibiotic prophylaxis. Central randomisation was stratified by site, unilateral or bilateral, immediate or delayed reconstruction, and radiotherapy. Participants, clinical staff, and assessors were masked using indistinguishable solutions. The primary outcome was all-cause explantation within 180 days after surgery, analysed per breast in all randomly assigned participants with valid consent. Harms were assessed in treated participants. The trial is registered at ClinicalTrials.gov, NCT04731025, and is closed to recruitment.<h4>Findings</h4>Between Jan 26, 2021, and March 26, 2026, 2106 patients were assessed for eligibility, 1028 women were enrolled, 1017 were randomly assigned, and 1007 were analysed after ten withdrew consent before treatment. Primary outcome data were complete. The median participant age was 47·8 years (IQR 39·5-54·6). Among 538 participants undergoing unilateral reconstruction, explantation occurred in 40 (15%) of 275 assigned to placebo and 27 (10%) of 263 assigned to antibiotic irrigation. Among 469 participants undergoing bilateral reconstruction, 34 (7%) were explanted only on the placebo-allocated breast, 19 (4%) only on the antibiotic-allocated breast, and eight (2%) had bilateral explantation. The adjusted odds ratio was 0·64 (95% CI 0·45-0·91, p=0·014) and the adjusted absolute risk reduction was 3·7 percentage points (95% CI 0·9-6·4). There were 101 adverse events (53 placebo-treated vs 48 antibiotic-treated breasts), mainly delayed wound healing, and 378 serious adverse events (178 serious adverse events in 174 placebo-treated breasts vs 127 events in 124 antibiotic-treated breasts, and 73 events could not be attributed to a specific breast), most commonly explantation. No deaths occurred.<h4>Interpretation</h4>Irrigation with gentamicin, cefazolin, and vancomycin reduced all-cause implant loss after breast reconstruction compared with placebo. Reductions in both infection-related secondary outcomes suggest the effect is at least partly infection-mediated. These findings support considering this regimen as an adjunct to systemic antibiotic prophylaxis, while antimicrobial stewardship remains important.<h4>Funding</h4>Novo Nordisk Foundation, Danish Regions, and Lundbeck Foundation.
 
@@ -260,7 +260,7 @@ Background: Electronic health records (EHRs) can help emergency departments cond
 
 No items.
 
-## Archive · 468
+## Archive · 467
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2258,7 +2258,7 @@ Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ov
 
 - Source: `nejm_abstracts` · published `2026-12-01` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `updated` · identity: `pmid:43198042`
+- Event: `seen` · identity: `pmid:43198042`
 
 <h4>Background</h4>Human epidermal growth factor receptor 2 (<i>HER2</i>) mutation has been established as an oncogenic driver in non-small-cell lung cancer (NSCLC). Sevabertinib is an oral, reversible tyrosine kinase inhibitor for the treatment of advanced NSCLC with <i>HER2</i> mutations.<h4>Methods</h4>We conducted an open-label, multicohort, phase 1-2 study to evaluate sevabertinib at a dose of 20 mg twice daily in patients with advanced or metastatic <i>HER2</i>-mutant NSCLC. Previously untreated patients were enrolled in cohort F, and previously treated patients with active brain metastases in cohort G. The primary end point was an objective response, as assessed by blinded independent central review. Secondary end points included duration of response and progression-free survival. Circulating tumor DNA (ctDNA) was analyzed before treatment and at progression to detect putative resistance mechanisms.<h4>Results</h4>Cohort F included 73 patients with a median follow-up of 17.4 months. As of the data-cutoff date (March 16, 2026), 75% of the patients (95% confidence interval [CI], 64 to 85) had a response; the median duration of response was 15.1 months (95% CI, 9.1 to could not be estimated), and the median progression-free survival was 13.5 months (95% CI, 10.0 to could not be estimated). Among 69 patients in cohort F with a <i>HER2</i> tyrosine kinase domain mutation and nonsquamous-cell histologic features, the median progression-free survival was 16.4 months (95% CI, 10.0 to could not be estimated). The most common adverse event was diarrhea (of grade 1 in 48% of the patients, grade 2 in 34%, and grade 3 in 5%). Cohort G included 31 patients, 94% of whom had received systemic anticancer therapy previously, with a median follow-up of 13.2 months. In cohort G, 26% of the patients (95% CI, 12 to 45) had an intracranial response; the median duration of response was 6.9 months (95% CI, 2.9 to 10.4), and the median progression-free survival was 4.0 months (95% CI, 2.7 to 5.6). Among 92 patients with paired ctDNA samples, 29% had acquired resistance, including <i>HER2</i> T862A (in 16%) and <i>RAS</i>-<i>MAPK</i> and <i>PI3K</i>-<i>PTEN</i> bypass alterations (in 17%).<h4>Conclusions</h4>Sevabertinib was associated with antitumor activity in previously untreated patients with advanced <i>HER2</i>-mutant NSCLC. Diarrhea was the most common adverse event. Acquired <i>HER2</i> T862A was the most common resistance mechanism identified. (Funded by Bayer; SOHO-01 ClinicalTrials.gov number, NCT05099172.).
 
@@ -2669,14 +2669,6 @@ Member states contact points for translations review
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01848-8`
 
 Multimodal clinical artificial intelligence can now combine many sources of biomedical data, but herein we argue that clinicians still need to know what supports each recommendation, what information is missing or estimated, and when uncertainty warrants another test or review.
-
-### [Public Companies Spent Record Sums Buying Startups This Year](https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/)
-
-- Source: `crunchbase_news_feed` · published `2026-12-10` · freshness `fresh`
-- Reading value: `20` · status: `scored`
-- Event: `seen` · identity: `url:https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/`
-
-Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows.
 
 ### [Verizon and Samsung Launch Sites With Next-Generation vRAN](https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran)
 
@@ -3286,14 +3278,6 @@ Background: Clinically meaningful evidence in clinical case records is often doc
 
 <p>Taking a day off from the gym doesn&#8217;t have to mean spending it on the couch. Active recovery is low-intensity movement—typically at 30-60% of your max heart rate—following a strenuous workout or on a rest day. Active recovery can support your muscle repair and blood flow without adding additional strain. Your Oura Activity Score can [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/active-recovery/">Active Recovery: How to Balance Training and Recovery</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
-### [After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos](https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-16` · freshness `fresh`
-- Reading value: `55` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss`
-
-After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.
-
 ### [Apple Home Collection available starting today](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)
 
 - Source: `apple_newsroom` · published `2026-12-16` · freshness `fresh`
@@ -3309,14 +3293,6 @@ Select Apple Home Collection accessories designed in collaboration with LG Elect
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/biotech-showcase-2027/`
 
 <p><a href="https://medcitynews.com/2026/12/biotech-showcase-2027/"><img width="1024" height="688" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/BTS27_Big4-November-02-2026-at-18.58.16-7-1-1-1024x688.png" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/BTS27_Big4-November-02-2026-at-18.58.16-7-1-1-1024x688.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/BTS27_Big4-November-02-2026-at-18.58.16-7-1-1-300x202.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/BTS27_Big4-November-02-2026-at-18.58.16-7-1-1-768x516.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/BTS27_Big4-November-02-2026-at-18.58.16-7-1-1.png 1280w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] Biotech Showcase 2027 connects biotech innovators, investors, and industry leaders to drive partnerships, investment, and innovation.</p> <p>The post <a href="https://medcitynews.com/2026/12/biotech-showcase-2027/">Biotech Showcase 2027</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [Breach of medical device laws in Europe: will your QA/RA SOPs help avoid sanctions for fraud?](https://www.medicaldevice-network.com/comment/breach-of-medical-device-laws-in-europe-will-your-qa-ra-sops-help-avoid-sanctions-for-fraud/)
-
-- Source: `medical_device_network` · published `2026-12-16` · freshness `fresh`
-- Reading value: `43` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/comment/breach-of-medical-device-laws-in-europe-will-your-qa-ra-sops-help-avoid-sanctions-for-fraud/`
-
-<p>Alison Dennis, life sciences regulatory and compliance partner at Ropes & Gray, examines the consequences of applying a CE mark to medtech without supporting documentation in the UK.</p> <p>The post <a href="https://www.medicaldevice-network.com/comment/breach-of-medical-device-laws-in-europe-will-your-qa-ra-sops-help-avoid-sanctions-for-fraud/">Breach of medical device laws in Europe: will your QA/RA SOPs help avoid sanctions for fraud?</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Digital Health Interventions to Support Self-Management of Multimorbidity in Rural and Remote Settings: Scoping Review](https://mhealth.jmir.org/2026/1/e105069)
 
@@ -3349,14 +3325,6 @@ Background: Suicide-related thoughts and behaviors are an important concern in l
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/`
 
 <p><a href="https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/"><img width="600" height="443" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1255191189-600x443.jpg" class="attachment-large size-large wp-post-image" alt="insurance coverage health plans payers" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1255191189-600x443.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1255191189-300x222.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/10/GettyImages-1255191189.jpg 688w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Elevance Health introduced a new alternative health plan for employers called Clear Choice Flex.</p> <p>The post <a href="https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/">Elevance Health Launches Alternative Health Plan</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [ICU Medical recalls intubation tubes](https://www.medicaldevice-network.com/analyst-comment/icu-medical-recalls-intubation-tubes/)
-
-- Source: `medical_device_network` · published `2026-12-16` · freshness `fresh`
-- Reading value: `44` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/analyst-comment/icu-medical-recalls-intubation-tubes/`
-
-<p>The recall of several of ICU Medical’s Portex tubes and their risk being linked to a death is likely to its impact endotracheal tube sales.</p> <p>The post <a href="https://www.medicaldevice-network.com/analyst-comment/icu-medical-recalls-intubation-tubes/">ICU Medical recalls intubation tubes</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Medtronic to boost investment in M&A](https://www.medtechdive.com/news/medtronic-to-boost-investment-in-ma/886056/)
 
@@ -3450,39 +3418,15 @@ Two researchers from Samsung Electronics have been named 2027 Fellows of the Ins
 
 - Source: `bmj_abstracts` · published `2026-12-16` · freshness `fresh`
 - Reading value: `21` · status: `scored`
-- Event: `updated` · identity: `pmid:43198968`
+- Event: `seen` · identity: `pmid:43198968`
 
 <h4>Objectives</h4>To determine whether video analysis of the head impacts sustained by the so-called wet bandits (Harry and Marv) during attempted burglary in the popular festive film <i>Home Alone</i>, identified visible signs of suspected concussion according to the FIFA (Fédération Internationale de Football Association) injury spotter criteria, and to identify missed opportunities for recognising concussion, clinical assessment, and removal from burglary.<h4>Design</h4>Retrospective illustrative analysis.<h4>Setting</h4>Video based analysis of an attempted residential festive burglary spree in suburban Chicago, USA.<h4>Participants</h4>Two adult male burglars sustaining 15 identifiable head impacts. All observable craniofacial impacts were included.<h4>Main outcome measures</h4>Red and yellow flag signs of possible concussion, opportunities for formal head injury assessment, and indications for immediate removal from burglary, as assessed by FIFA injury spotters.<h4>Results</h4>Two experienced FIFA injury spotters who independently reviewed each head impact, based on the FIFA 2026 World Cup injury spotter framework, identified 15 head impact events. After the initial independent assessments, seven observations were identified as equivocal and discussed further to reach a consensus interpretation. One red flag and 27 yellow flags were observed. Impact mechanisms of concern occurred in 14 of 15 (93%) events, lying motionless in eight of 15 (53%), and dazed or confused facial expression in five of 15 (33%). One red flag sign (one of 15, 7%) of absent protective action on falling after the head impact met the criteria for immediate and permanent removal from burglary. Despite repeated opportunities for intervention, neither participant underwent formal assessment for concussion or removal from criminal activity after any head impact (0/15, 0%). Instead, both adopted an ignore and persist strategy until compulsory removal by law enforcement.<h4>Conclusions</h4>Using the FIFA injury spotter criteria identified repeated visible signs of possible concussion and multiple missed opportunities for clinical assessment and removal from burglary. Broader adoption of the World Health Organization's and FIFA's Suspect and Protect approach may have prevented further craniofacial trauma and, perhaps, a sequel. This study introduces the new concept of return to burglary, for which no validated guidelines currently exist.
-
-### [STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status](https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-16` · freshness `fresh`
-- Reading value: `51` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss`
-
-The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.
-
-### [STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals](https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-16` · freshness `fresh`
-- Reading value: `57` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss`
-
-Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.
-
-### [STAT+: Were your 2026 health AI predictions right?](https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-16` · freshness `fresh`
-- Reading value: `17` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss`
-
-In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.
 
 ### [Statistical issues with Santa's annual classification of children: simulation study.](https://doi.org/10.1136/bmj-2026-101438)
 
 - Source: `bmj_abstracts` · published `2026-12-16` · freshness `fresh`
 - Reading value: `57` · status: `scored`
-- Event: `updated` · identity: `pmid:43198992`
+- Event: `seen` · identity: `pmid:43198992`
 
 <h4>Objective</h4>To illustrate three common statistical errors in clinical research by reviewing the list of naughty and nice children compiled by Santa, from inception to revision.<h4>Design</h4>Simulation study as a narrative statistical primer built on a simple model.<h4>Setting</h4>North Pole, with clinical parallels drawn to routine practice.<h4>Participants</h4>Hypothetical children in two simulated cohorts of 251 226 and 400 participants.<h4>Main outcome measures</h4>Correlation retained after dichotomisation, agreement between assessors and accuracy of the resulting lists, and change in scores after selection on an extreme baseline.<h4>Results</h4>Making the list discards about a third of the statistical information in a child's conduct score (equivalent to losing a third of the study cohort) even when the cut is at the median. Checking it twice confirms far less than is apparent: in 251 226 simulated children, two assessors reading the same conduct logbook agreed on 89% of classifications (222 468 of 251 226 children) and two assessors observing the children afresh agreed on 80% (201 364 of 251 226 children); however, 65% (32 899 of 50 245) and 72% (35 976 of 50 245), respectively, of the children on the resulting naughty lists were among the naughtiest fifth of all children by underlying disposition. In 400 simulated children whose underlying disposition did not change, 30 of the 61 selected as naughtiest in one year were classified as nice the next. All three errors were easier to visualise once a score was recognised as a noisy measurement of a continuous trait.<h4>Conclusions</h4>The life of the list-made, checked, and revised-reproduces three errors that recur in the medical literature. Analysing continuous measurements on their original scale rather than as categories, seeking confirmation in new observations, and judging change in an extreme group against a concurrent control can avoid these errors.
 
@@ -3854,14 +3798,6 @@ A next-generation weight loss treatment from Novo Nordisk received FDA approval,
 
 GSK announced yesterday afternoon it was buying Clement Therapeutics. The buyout is worth up to $1.4 billion, and will give GSK global rights to a respiratory drug called CMT-133.
 
-### [STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?](https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-17` · freshness `fresh`
-- Reading value: `43` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss`
-
-An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?
-
 ### [STAT+: Kennedy gives health department employees extra days off for the holidays](https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-17` · freshness `fresh`
@@ -3886,14 +3822,6 @@ Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 result
 
 Merck and Moderna said their mRNA cancer vaccine has shown preliminary efficacy against a form of bladder cancer
 
-### [STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason](https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-17` · freshness `fresh`
-- Reading value: `25` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss`
-
-The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.
-
 ### [STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis](https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-17` · freshness `fresh`
@@ -3909,14 +3837,6 @@ The Trump administration is tightening eligibility for a federal drug discount p
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss`
 
 Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.
-
-### [STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors](https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-17` · freshness `fresh`
-- Reading value: `60` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss`
-
-The U.K. government published long-awaited voluntary guidelines that drug and device makers should follow for disclosing payments to doctors and others.
 
 ### [Watch the 2026 MLS Cup live on Apple TV](https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/)
 
@@ -3958,13 +3878,13 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 
 <p>Over the past year, your Oura Ring stayed with you every step (and sleep!) along the way. On December 18, your 2026 Year in Review will be available to view in the Oura App. And this year, it&#8217;s less about a stack of stats and more about the story of the year you lived. How [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/2026-year-in-review/">Your 2026 Year In Review With Oura, Written in the Stars</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
-### [0prompt – Automated red-teaming, prompt injection, for LLM endpoints](https://github.com/12123124/0prompt)
+### [Alpha Tau secures FDA IDE to initiate brain metastases study](https://www.medicaldevice-network.com/news/alpha-tau-secures-fda-ide-to-initiate-brain-metastases-study/)
 
-- Source: `hn_ai_health_signals` · published `2026-12-18` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://github.com/12123124/0prompt`
+- Source: `medical_device_network` · published `2026-12-18` · freshness `fresh`
+- Reading value: `40` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/alpha-tau-secures-fda-ide-to-initiate-brain-metastases-study/`
 
-Hacker News community signal; score 7.
+<p>Alpha Tau Medical has received US FDA IDE approval to initiate the OUTSMART pilot study of Alpha DaRT in recurrent brain metastases.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/alpha-tau-secures-fda-ide-to-initiate-brain-metastases-study/">Alpha Tau secures FDA IDE to initiate brain metastases study</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [An AI-driven framework for surgical planning and guide design in impacted teeth extraction](https://www.nature.com/articles/s41746-026-03557-7)
 
@@ -3978,17 +3898,73 @@ Impacted tooth extraction is a prevalent procedure in oral surgery, yet carries 
 
 - Source: `npj_digital_medicine` · published `2026-12-18` · freshness `fresh`
 - Reading value: `69` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03718-8`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03718-8`
 
 Real-time generative voice enables spoken virtual-patient (VP) practice, but spoken interaction alone does not ensure that patient behavior changes coherently with how learners communicate, limiting cues about the interpersonal consequences of their communication. We developed a real-time voice VP regulated by a Relational State Trajectory Model (RSTM), which integrates recent communication history into an explicit relational state controlling affective and interactional behavior. We evaluated the framework in perceptual, expert, and randomized studies. Experts selected the RSTM-enabled over the matched non-adaptive sequence in 82.6% of paired interactional-appropriateness judgments. In the randomized study (195 randomized; 193 analyzed), RSTM-enabled training improved four-week mini-OSCE scores versus the non-adaptive VP (difference 3.75, 95% CI 2.69–4.80). In the standardized patient (SP) reference comparison, SP minus RSTM-enabled difference was 0.84 (95% CI −0.22 to 1.89). These findings support history-dependent patient responses and improved communication-training performance. Trial registration: ClinicalTrials.gov, NCT07615621 (retrospectively registered in May 2026).
+
+### [Health Canada issues notice on Boston Scientific PFA catheter recall](https://www.medicaldevice-network.com/news/health-canada-notice-boston-scientific/)
+
+- Source: `medical_device_network` · published `2026-12-18` · freshness `fresh`
+- Reading value: `55` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/health-canada-notice-boston-scientific/`
+
+<p>Health Canada has issued a recall notice for Boston Scientific’s Farawave PFA catheters after packaging issues were detected that could breach device sterility.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/health-canada-notice-boston-scientific/">Health Canada issues notice on Boston Scientific PFA catheter recall</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [How influencers twisted the ‘sunscreen paradox’ into a false cancer scare](https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `pending` · status: `failed`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss`
+
+A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.
+
+### [How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick](https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/)
+
+- Source: `crunchbase_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `17` · status: `scored`
+- Event: `new` · identity: `url:https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/`
+
+Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.
+
+### [In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options](https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `52` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss`
+
+For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.
+
+### [JAMA expresses concern over ‘Havana syndrome’ investigations](https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `44` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss`
+
+Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.
+
+### [Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this](https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `pending` · status: `failed`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss`
+
+Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.
+
+### [Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better](https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss`
+
+“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.
 
 ### [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513)
 
 - Source: `hn_ai_health_signals` · published `2026-12-18` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://arxiv.org/abs/2611.29513`
+- Event: `updated` · identity: `url:https://arxiv.org/abs/2611.29513`
 
-Hacker News community signal; score 6.
+Hacker News community signal; score 25.
 
 ### [Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW](https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now)
 
@@ -4005,6 +3981,22 @@ Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ 
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming`
 
 Samsung Electronics today announced that Grand Theft Auto VI is now playable on Samsung Smart TVs through XBOX Cloud Gaming on Samsung Gaming Hub, making Samsung the first Smart TV brand to offer the game through cloud streaming. With this integration, players can now stream the game directly on their TV without a console. “We […]
+
+### [STAT+: Experiments show AI agents currently lack the ability to reason about science](https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `39` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss`
+
+At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.
+
+### [‘We have to fly off island for radiation and chemotherapy’](https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
+- Reading value: `30` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss`
+
+HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Honolulu serves as a medical&#8230;
 
 ---
 

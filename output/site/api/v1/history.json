@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T06:36:43+00:00",
+  "generated_at": "2026-12-18T13:53:17+00:00",
   "as_of": "2026-12-18",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -805,7 +805,7 @@
         "data",
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -934,7 +934,7 @@
         "design",
         "data"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1063,7 +1063,7 @@
         "data",
         "validation"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
