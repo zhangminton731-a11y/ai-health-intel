@@ -1,9 +1,140 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T18:26:35+00:00",
+  "generated_at": "2026-12-18T00:35:40+00:00",
   "as_of": "2026-12-18",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+      "t": "",
+      "te": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
+      "s": "",
+      "se": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028 On December 17, 2026, the Centers for Medicare & Medicaid Services (CMS) issued program guidance that provides interested parties with detailed processes and requirements for manufacturer effectuation of the maximum fair price (MFP) in 2028.",
+      "u": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+      "image": "",
+      "src": "CMS · 政策事实说明",
+      "role": "官方机构",
+      "cat": "官方机构",
+      "trust": 3,
+      "sourceType": "官方机构",
+      "topics": [
+        "hospital",
+        "consumer",
+        "research",
+        "business",
+        "regulation"
+      ],
+      "sections": [
+        "industry"
+      ],
+      "categories": {
+        "industry": [
+          "technology",
+          "business",
+          "regulation"
+        ]
+      },
+      "stages": [],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "cms_fact_sheets"
+        ],
+        "retrieved_via": "cms_facts",
+        "source_id": "cms_fact_sheets",
+        "summary_kind": "source_excerpt",
+        "summary_source": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+        "upstream_id": ""
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 73,
+      "editorial": {
+        "audiences": [
+          "industry"
+        ],
+        "evaluated_at": "2026-12-18T00:36:06+00:00",
+        "input_hash": "044a496bdcc687ae635db1ecad32d7ff3012eca1751159a6422010bafb09f495",
+        "input_scope": "source_excerpt",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。",
+        "reviews": [
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "industry",
+            "reason": "材料明确显示CMS首次把最高公平价格（MFP）的执行机制扩展到Part B药物，包含18天/14天支付窗口、MTF数据模块验证、退款或前瞻定价路径等可操作规则，药品制造商、医院与Part B提供商可据此调整准入和支付流程；但材料仅覆盖指南文本，实际执行效果和交易所涉成本仍需后续观察。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "0e923d4b-7eab-45d0-89b0-4c03f179c945",
+              "seconds": 1.9,
+              "usage": {
+                "completion_tokens": 187,
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 2430,
+                "prompt_tokens": 3326,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 3513
+              }
+            },
+            "support": "this final guidance describes for the first time how Primary Manufacturers of drugs selected for negotiation or renegotiation for initial price applicability year 2028, that reached an agreement on an",
+            "total": 78
+          },
+          {
+            "audiences": [
+              "industry"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 4,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "industry",
+            "reason": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "701b2ae3-b697-4407-9f1f-fe713182bcd0",
+              "seconds": 1.89,
+              "usage": {
+                "completion_tokens": 183,
+                "prompt_cache_hit_tokens": 3072,
+                "prompt_cache_miss_tokens": 254,
+                "prompt_tokens": 3326,
+                "prompt_tokens_details": {
+                  "cached_tokens": 3072
+                },
+                "total_tokens": 3509
+              }
+            },
+            "support": "this final guidance describes for the first time how Primary Manufacturers of drugs selected for negotiation or renegotiation for initial price applicability year 2028, that reached an agreement on an",
+            "total": 69
+          }
+        ],
+        "score": 73,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-17",
+      "reasons": {
+        "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41551-026-01841-1",
       "t": "当前的验证实践破坏了外科人工智能的发展",
@@ -673,7 +804,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -801,7 +932,7 @@
         "design",
         "data"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -929,7 +1060,7 @@
         "data",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "lancet_abstracts"
@@ -1308,7 +1439,7 @@
         ]
       },
       "stages": [],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "fda_press"
@@ -6273,6 +6404,13 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-17",
+      "item_ids": [
+        "url:https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price"
+      ],
+      "minutes": 2
+    },
     {
       "date": "2026-12-16",
       "item_ids": [
