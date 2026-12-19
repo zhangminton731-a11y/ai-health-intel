@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2026-12-19
+# Scientific Information Brief · 2026-12-20
 
-> Daily status: **complete_with_warning** · sources 27/28 · items 483
+> Daily status: **complete_with_warning** · sources 28/28 · items 499
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -14,7 +14,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 <h4>Background</h4>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.<h4>Methods</h4>REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.<h4>Findings</h4>Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03-4·52) for the 5-day oseltamivir group and 2·17 (1·05-4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.<h4>Interpretation</h4>For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.<h4>Funding</h4>Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.
 
-## Scan · 30
+## Scan · 26
 
 ### [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.](https://doi.org/10.1016/s0140-6736(26)01478-9)
 
@@ -112,14 +112,6 @@ Exagamglogene autotemcel (exa-cel) is a one-time, nonviral cell therapy that rea
 
 Background: Medication-related harm affect approximately 9% of patients globally, making safe prescribing a critical clinical challenge. Medication recommender systems (MRSs) have emerged as a promising tool to assist clinicians, yet their methodological quality and clinical readiness remain uncharacterized. Objective: This systematic review aimed to characterize methodological approaches of existing MRSs, appraise their methodological quality and risk of bias, identify requirements for clinical translation, and inform the design of future MRS studies. Methods: Digital Bibliography and Library Project, PubMed, and Scopus were searched up to April 1, 2026. Eligible studies developed and validated personalized MRSs evaluated through offline experiments, user studies, or online experiments. Studies offering only generic condition-based suggestions were excluded. Study characteristics were extracted using the CAREMED (Characterization of Medication Recommender Systems) framework (covering participants, data, models, evaluations, and deployment). Risk of bias was assessed using the Prediction Model Risk of Bias Assessment Tool for Recommender Systems (PROBAST-RS), a novel tool adapted from the PROBAST+AI (Prediction Model Risk of Bias Assessment Tool + Artificial Intelligence) for the recommender system context. Results: Of 9946 records identified, 32 studies were included. Sample sizes in the 30 studies using patient-level data ranged from 47 to 66,377. Two studies used nonclinical units, namely, cell lines and web-scraped online reviewers. Most (n=29, 91%) studies relied on retrospective datasets, with MIMIC-III being the most common. Graph-based methods (n=18, 56%) predominated; inputs comprised primarily diagnoses and historical prescriptions, and 59% (n=19) of studies incorporated domain knowledge. Only 5 (16%) studies addressed explainability, and fairness was not evaluated. All studies carried high risk of bias, driven mainly by the absence of uncertainty quantification and data leakage. Half (n=16, 50%) of the studies raised high applicability concerns, mainly because they excluded single-visit patients, used features unavailable at the time of prescribing, or relied on data not drawn from routine clinical records. A further 44% (n=14) of the studies were rated as unclear for concerns regarding applicability, mainly because the intended time point of use or the inclusion criteria were not reported. Conclusions: This review appraised MRSs across both deep learning and non–deep learning approaches, using a structured risk-of-bias framework. By introducing CAREMED for systematic characterization and PROBAST-RS for methodological appraisal, it provides tools for future MRS studies. Applying these frameworks in our review revealed high risk of bias across all included studies. For researchers, CAREMED and PROBAST-RS offer methodological standards to help design and evaluate future MRS studies. For clinicians, these findings clarify that no current MRS is ready for clinical deployment and that reported performance metrics alone are insufficient evidence of clinical utility.
 
-### [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.](https://doi.org/10.1056/nejmoa2611997)
-
-- Source: `nejm_abstracts` · published `2026-12-09` · freshness `fresh`
-- Reading value: `75` · status: `scored`
-- Event: `seen` · identity: `pmid:43158512`
-
-<h4>Background</h4>Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer.<h4>Methods</h4>In a phase 3, open-label trial conducted at 71 centers in China, we randomly assigned, in a 1:1 ratio, patients with untreated, unresectable recurrent or metastatic triple-negative breast cancer to receive sacituzumab tirumotecan or investigator's choice of chemotherapy. Randomization was stratified according to the disease-free interval and presence or absence of liver metastases. Eligible patients had a programmed death ligand 1 (PD-L1) combined positive score of less than 10 or a score of 10 or higher with recurrence after programmed cell death 1 or PD-L1 inhibitor treatment for early-stage disease. The primary end points were progression-free survival as assessed by blinded independent central review and overall survival. The primary progression-free survival analysis used a hypothetical strategy for handling subsequent anticancer therapy. We report results of the first planned interim analysis (prespecified significance boundaries, 0.0027 for progression-free survival and 0.0001 for overall survival).<h4>Results</h4>Among 537 patients who underwent randomization (267 to sacituzumab tirumotecan and 270 to chemotherapy), 536 (99.8%) had a PD-L1 combined positive score of less than 10. At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death, 0.41; 95% confidence interval [CI], 0.32 to 0.52; P<0.001); results were similar in a prespecified supplementary analysis based on a treatment-policy strategy (hazard ratio, 0.41; 95% CI, 0.32 to 0.52). Overall survival data were immature at this interim analysis. The incidence of grade 3 or higher adverse events was 53.6% with sacituzumab tirumotecan and 56.3% with chemotherapy. With sacituzumab tirumotecan, grade 3 or higher decreased neutrophil count and stomatitis occurred in 36.7% and 11.6% of patients, respectively. The incidence of treatment-related ocular-surface events was 31.5% with sacituzumab tirumotecan, including one grade 3 event (in 0.4%). Adverse events led to discontinuation of sacituzumab tirumotecan in 1.5% of patients and of chemotherapy in 2.3%.<h4>Conclusions</h4>Sacituzumab tirumotecan resulted in significantly longer progression-free survival than chemotherapy among patients with previously untreated advanced triple-negative breast cancer. (Funded by Sichuan Kelun-Biotech Biopharmaceutical; OptiTROP-Breast03 ClinicalTrials.gov number, NCT06279364.).
-
 ### [Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease.](https://doi.org/10.1056/nejmoa2606549)
 
 - Source: `nejm_abstracts` · published `2026-12-12` · freshness `fresh`
@@ -200,22 +192,6 @@ Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectu
 
 <h4>Background</h4>Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.<h4>Methods</h4>We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review. The key secondary end point was overall survival. Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity. Here, we report the results from the prespecified second interim analysis.<h4>Results</h4>Overall, 263 patients were assigned to elranatamab and 260 to combination therapy. At a median follow-up of 9.6 months, treatment with elranatamab significantly prolonged progression-free survival as compared with combination therapy (P<0.001); 12-month progression-free survival was 74.1% with elranatamab and 48.3% with combination therapy. The results appeared to favor elranatamab across most clinically relevant subgroups. Data on overall survival remain immature. A complete response or better occurred in 42.6% of patients with elranatamab and in 7.7% with combination therapy; MRD negativity was reported in 26.6% and 1.2%, respectively. Grade 3 or 4 adverse events occurred in 72.9% and 66.9%, and fatal adverse events in 2.7% and 3.6%. Among elranatamab-treated patients, cytokine release syndrome occurred in 69.8% and immune effector cell-associated neurotoxicity syndrome in 3.9%. Grade 3 or 4 infections occurred in 26.7% of patients with elranatamab and in 18.1% with combination therapy.<h4>Conclusions</h4>In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants monitoring and proactive management. (Funded by Pfizer; MagnetisMM-32 ClinicalTrials.gov number, NCT06152575.).
 
-### [Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.](https://doi.org/10.1001/jama.2026.22665)
-
-- Source: `jama_abstracts` · published `2026-12-09` · freshness `fresh`
-- Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `pmid:43159101`
-
-<h4>Importance</h4>Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease.<h4>Objective</h4>To report long-term outcomes for men randomized to low-density lipoprotein cholesterol (LDL-C) lowering with pravastatin in the West of Scotland Coronary Prevention Study.<h4>Design, setting, and participants</h4>Remote follow-up at up to 29.8 years (November 1, 2018) of 6595 men aged 45 to 64 years with high LDL-C levels (≥155 mg/dL [4.0 mmol/L] on 2 separate occasions) and no history of myocardial infarction who were randomized in 120 primary care screening clinics in Scotland (February 1, 1989, through September 30, 1991). Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]).<h4>Intervention</h4>Pravastatin (40 mg once daily) vs identical matching placebo for a mean of 4.9 years.<h4>Main outcomes and measures</h4>Cardiovascular mortality and cumulative cardiovascular morbidity up to 30 years after randomization.<h4>Results</h4>Mean age at randomization was 55 (SD, 5.5) years; mean body mass index, 26 (SD, 3.2); and mean LDL-C level, 192 (SD, 17) mg/dL (4.9 [SD, 0.45] mmol/L). Within 20 years, 77% of surviving participants in each group were taking statin treatment. At follow-up (median 25.9 years after randomization), recurrent hospitalization event rates remained lower in those originally allocated to pravastatin vs placebo for multiple cardiovascular outcomes, eg, myocardial infarction by 20% (n = 421 [rate per 1000 patient-years, 5.74] vs 520 [rate per 1000 patient-years, 7.26]; rate ratio, 0.80 [95% CI, 0.70-0.93]). Overall cardiovascular mortality was lower by 16% (n = 579 [17.6%] vs 671 [20.5%]; rate ratio, 0.84 [95% CI, 0.75-0.94]). All-cause mortality was not lower in the pravastatin group (n = 1818 [55.2%] vs 1864 [56.9%]; hazard ratio, 0.95 [95% CI, 0.89-1.01]) but restricted mean survival time was higher (23.0 vs 22.6 years; difference, 0.41 years [95% CI, 0.01-0.80]).<h4>Conclusions and relevance</h4>In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of noncardiovascular hospitalization or death, supporting efforts to increase adherence to recommendations for statin use for primary prevention of cardiovascular disease.
-
-### [Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.24529)
-
-- Source: `jama_abstracts` · published `2026-12-09` · freshness `fresh`
-- Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `pmid:43158682`
-
-<h4>Importance</h4>Nonvigorous infants may benefit from placental transfusion, but delayed cord clamping is often not feasible when immediate resuscitation is required. Umbilical cord milking is a rapid method of placental transfusion that can be performed before resuscitation; however, evidence regarding its safety and effectiveness in this population is limited.<h4>Objective</h4>To determine whether umbilical cord milking, compared with early cord clamping, reduces the composite outcome of death during the birth hospitalization or moderate to severe hypoxic-ischemic encephalopathy among nonvigorous late preterm and term infants.<h4>Design, setting, and participants</h4>Pragmatic, multicenter, cluster-randomized crossover trial conducted in 7 hospitals in India between October 2022 and September 2025 and enrolling nonvigorous late preterm and term infants (35-42 weeks' gestation), with final follow-up in September 2025. Nonvigorous status was defined as poor tone, absent or ineffective breathing, or pallor at birth.<h4>Interventions</h4>Hospitals were randomized to perform either umbilical cord milking (approximately 20 cm of umbilical cord was milked toward the infant over 2 seconds and repeated 3 more times after allowing the cord to refill) or early cord clamping (within 60 seconds after birth) for 6 months or until 50% of the target sample size was reached before crossing over to the alternate intervention, with this process continued until sample size was achieved.<h4>Main outcomes and measures</h4>The primary outcome was a composite of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization. Moderate to severe hypoxic-ischemic encephalopathy was classified using modified Sarnat staging.<h4>Results</h4>Among 100 522 neonates born during the study period, 3496 (3.4%) were nonvigorous at birth, and 3448 (mean gestational age, 38.3 weeks; mean birth weight, 2641 g; 1987 [57.6%] males) were enrolled (1667 randomized to umbilical cord milking and 1781 to early cord clamping). The primary outcome occurred in 16.3% of infants (271/1667) in the umbilical cord milking group and 15.7% (280/1781) in the early cord clamping group (adjusted odds ratio, 1.10; 95% CI, 0.77-1.56). Mortality during the birth hospitalization (4.5% vs 4.4%; adjusted odds ratio, 1.08; 95% CI, 0.77-1.53) and moderate to severe hypoxic-ischemic encephalopathy (15.8% vs 14.9%; adjusted odds ratio, 1.14; 95% CI, 0.77-1.68) did not differ between umbilical cord milking and early cord clamping, respectively. Serious adverse events occurred in 5.3% of infants in the umbilical cord milking group and 5.7% in the early cord clamping group.<h4>Conclusions and relevance</h4>Among nonvigorous late preterm and term infants, umbilical cord milking did not reduce the risk of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization compared with early cord clamping.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT03657394.
-
 ### [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://www.nature.com/articles/s41591-026-04766-z)
 
 - Source: `nature_medicine` · published `2026-12-11` · freshness `fresh`
@@ -228,7 +204,7 @@ Tuberculosis (TB) preventive treatment is a global priority. Identifying which e
 
 - Source: `fda_press` · published `2026-12-15` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
 
 The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
 
@@ -239,14 +215,6 @@ The FDA approved Galleri, a prescription blood test that uses a single blood dra
 - Event: `seen` · identity: `pmid:43198585`
 
 <h4>Background</h4>Infection can cause implant loss after breast reconstruction. We aimed to assess whether intraoperative triple-antibiotic implant irrigation reduces all-cause explantation.<h4>Methods</h4>BREAST-AB was a multicentre, double-blind, placebo-controlled, randomised superiority trial done at six Danish university hospitals and included adult women undergoing implant-based or expander-based reconstruction. Women undergoing unilateral reconstruction were randomly assigned (1:1) to antibiotic irrigation, comprising 80 mg gentamicin, 1 g cefazolin, and 1 g vancomycin in 500 mL saline, or saline placebo. For bilateral reconstructions, antibiotic irrigation was randomly assigned to one breast and placebo to the contralateral breast. All participants received systemic antibiotic prophylaxis. Central randomisation was stratified by site, unilateral or bilateral, immediate or delayed reconstruction, and radiotherapy. Participants, clinical staff, and assessors were masked using indistinguishable solutions. The primary outcome was all-cause explantation within 180 days after surgery, analysed per breast in all randomly assigned participants with valid consent. Harms were assessed in treated participants. The trial is registered at ClinicalTrials.gov, NCT04731025, and is closed to recruitment.<h4>Findings</h4>Between Jan 26, 2021, and March 26, 2026, 2106 patients were assessed for eligibility, 1028 women were enrolled, 1017 were randomly assigned, and 1007 were analysed after ten withdrew consent before treatment. Primary outcome data were complete. The median participant age was 47·8 years (IQR 39·5-54·6). Among 538 participants undergoing unilateral reconstruction, explantation occurred in 40 (15%) of 275 assigned to placebo and 27 (10%) of 263 assigned to antibiotic irrigation. Among 469 participants undergoing bilateral reconstruction, 34 (7%) were explanted only on the placebo-allocated breast, 19 (4%) only on the antibiotic-allocated breast, and eight (2%) had bilateral explantation. The adjusted odds ratio was 0·64 (95% CI 0·45-0·91, p=0·014) and the adjusted absolute risk reduction was 3·7 percentage points (95% CI 0·9-6·4). There were 101 adverse events (53 placebo-treated vs 48 antibiotic-treated breasts), mainly delayed wound healing, and 378 serious adverse events (178 serious adverse events in 174 placebo-treated breasts vs 127 events in 124 antibiotic-treated breasts, and 73 events could not be attributed to a specific breast), most commonly explantation. No deaths occurred.<h4>Interpretation</h4>Irrigation with gentamicin, cefazolin, and vancomycin reduced all-cause implant loss after breast reconstruction compared with placebo. Reductions in both infection-related secondary outcomes suggest the effect is at least partly infection-mediated. These findings support considering this regimen as an adjunct to systemic antibiotic prophylaxis, while antimicrobial stewardship remains important.<h4>Funding</h4>Novo Nordisk Foundation, Danish Regions, and Lundbeck Foundation.
-
-### [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.](https://doi.org/10.1056/nejmoa2600885)
-
-- Source: `nejm_abstracts` · published `2026-12-09` · freshness `fresh`
-- Reading value: `70` · status: `scored`
-- Event: `seen` · identity: `pmid:43159668`
-
-<h4>Background</h4>Whether azithromycin prophylaxis is effective in preventing <i>Vibrio cholerae</i> infection among household contacts of patients with cholera is uncertain.<h4>Methods</h4>We conducted a double-blind, household-randomized, placebo-controlled trial in Bangladesh involving children 1 to 15 years of age who were household contacts of patients with acute watery diarrhea and a positive rapid test for <i>V. cholerae</i> O1. Participants were randomly assigned by household to receive a single dose of azithromycin or placebo. The primary outcome was culture-confirmed infection within 7 days after dose administration. Antimicrobial resistance was assessed by susceptibility testing of incident <i>V. cholerae</i> isolates and metagenomic profiling of resistance genes in stool at baseline, on day 4, and at 6 months.<h4>Results</h4>We enrolled 402 households that included 627 children; 314 children were in households assigned to the azithromycin group, and 313 were in households assigned to the placebo group. <i>V. cholerae</i> infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68; P<0.001). Among children with a negative culture status at baseline, infection developed in 1 of 274 (0.4%) in the azithromycin group and in 29 of 264 (11.0%) in the placebo group (hazard ratio, 0.03; 95% CI, 0.00 to 0.24). No azithromycin-resistant <i>V. cholerae</i> infections occurred. Azithromycin administration resulted in an increase in fecal macrolide-resistance genes and decreases in genes for resistance to aminoglycosides, beta-lactams, and fluoroquinolones at day 4; no substantial between-group differences in the abundance of resistance genes were present at 6 months. No immediate postintervention reactions resulting in medical intervention occurred; one serious adverse event in the azithromycin group was considered by the investigator to be unrelated to the trial regimen.<h4>Conclusions</h4>Among children who were household contacts of patients with cholera, a single dose of azithromycin resulted in a significantly lower risk of <i>V. cholerae</i> infection than placebo. Changes in the abundance of resistance genes appeared to be transient. (Funded by the Eunice Kennedy Shriver National Institute of Child Health and Human Development; ClinicalTrials.gov number, NCT04326478.).
 
 ### [Assessing Structured Electronic Health Record Data From Emergency Departments: Validation Study](https://medinform.jmir.org/2026/1/e110624)
 
@@ -260,7 +228,7 @@ Background: Electronic health records (EHRs) can help emergency departments cond
 
 No items.
 
-## Archive · 452
+## Archive · 472
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -854,6 +822,30 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 <h4>Objective</h4>To evaluate whether providing authors with a manuscript template structured according to the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) 2025 reporting guideline for use during revision improves the completeness of reporting in randomised trial protocols.<h4>Design</h4>Randomised controlled trial.<h4>Setting</h4>BMJ Open.<h4>Population</h4>70 of 74 manuscripts screened between 29 April and 27 May 2025 that reported randomised controlled trial protocols with a decision of minor or major revision after the first round of peer review were randomly allocated (1:1) using an R generated sequence. Authors were not informed of the study.<h4>Interventions</h4>Handling editors asked the intervention group authors to use a SPIRIT based manuscript template when preparing their first revision. The template included structured subheadings corresponding to SPIRIT 2025 items, along with guidance on reporting. Editorial decisions were not conditional on use of the template. Control group manuscripts underwent standard peer review.<h4>Main outcome measures</h4>The primary outcome was completeness of reporting score in the revised manuscript (adjusted for baseline), calculated as the mean of 11 SPIRIT items that are frequently inadequately reported (each scored 0, 0.5, or 1) and linearly rescaled to a 0-10 score. After submission of their first revision, authors in the intervention group completed an online survey. The survey included both fixed response and open ended questions designed to capture the authors' perceptions of ease of use, helpfulness, and any challenges encountered when using the template. Secondary outcomes included mean completeness of reporting scores for each item, median time to submission of the revised manuscript, and authors' experiences of using the template. Outcome assessors, but not editors or investigators, were masked.<h4>Results</h4>Of the 70 manuscripts randomised (35 in each group), all were analysed, with no loss to follow-up. In the intervention group, completeness of reporting in randomised trial protocols improved by 0.61 points (95% confidence interval 0.20 to 1.01) compared with the control group, with mean (standard deviation) scores increasing from 5.42 (1.07) to 6.70 (1.23) and 5.77 (1.19) to 6.32 (0.94), respectively. The largest improvements were observed for recruitment, data collection methods, and access to data. Median time to submission of the first revision was similar between the intervention and control groups (27.10 <i>v</i> 29.86 days, respectively). Data on harms were not systematically collected. Among 14 of 35 survey respondents (40%), many (8/13, 62%) reported the template as time consuming and some (5/13, 39%) as burdensome. Most respondents, however, found it easy to use (10/13, 77%), helpful for improving the manuscript (9/13, 69%), and reassuring for adherence to SPIRIT (13/13, 100%).<h4>Conclusions</h4>Providing authors of randomised controlled trials with a SPIRIT based template during manuscript revision modestly improved the completeness of reporting in the trial protocols without extending revision times.<h4>Trial registration</h4>Open Science Framework 10.17605/OSF.IO/C4YQZ.
 
+### [FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment](http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+
+FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
+
+### [FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women](http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+
+Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
+
+### [FDA Issues Final Guidance on Prescription Drug Apps and Software](http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+
+The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
+
 ### [Acetic acid chromoendoscopy for detection of neoplastic Barrett's oesophagus: stepped wedge cluster randomised controlled trial (ACID-trial).](https://doi.org/10.1136/bmj-2026-100872)
 
 - Source: `bmj_abstracts` · published `2026-10-21` · freshness `stale`
@@ -861,6 +853,14 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 - Event: `seen` · identity: `pmid:42907095`
 
 <h4>Objective</h4>To assess the added value of acetic acid chromoendoscopy (AAC) for the detection of dysplasia and oesophageal adenocarcinoma during Barrett's oesophagus surveillance endoscopies.<h4>Design</h4>Prospective, open label, stepped wedge cluster, randomised trial.<h4>Setting</h4>18 Dutch community hospitals.<h4>Participants</h4>Patients undergoing surveillance for Barrett's oesophagus were eligible, excluding those with known or previously treated dysplasia.<h4>Interventions</h4>Hospitals randomly shifted from surveillance without AAC (control) to AAC (intervention), with endoscopists trained before implementation. Targeted biopsies were obtained if lesions were present; random four quadrant biopsies were conducted.<h4>Main outcome measures</h4>The primary endpoint was the neoplasia detection rate, defined as the percentage of participants with low grade dysplasia, high grade dysplasia, and oesophageal adenocarcinoma in any biopsy, confirmed by an experienced gastrointestinal pathologist. The secondary endpoint was the neoplasia detection rate in targeted biopsies.<h4>Results</h4>2267 participants were included, of whom 1438 (63%) were allocated to surveillance without AAC and 829 (37%) to surveillance with AAC; AAC was applied in 679 (82%) allocated participants. Overall, neoplasia was diagnosed in 163 (7.2%) participants (111 (4.9%) low grade dysplasia, 30 (1.3%) high grade dysplasia, and 22 (1.0%) oesophageal adenocarcinoma). AAC use did not increase the neoplasia detection rate (7.4% (50/679) with AAC versus 7.1% (113/1588) without AAC; odds ratio 0.97, 95% confidence interval 0.65 to 1.44; adjusted for calendar time and Barrett's oesophagus length). Suspected lesions were detected in 95 (14.0%) participants receiving AAC versus 101 (6.4%) without AAC (P<0.001), but the targeted neoplasia detection rate was not higher (2.1% (14/679) versus 1.8% (29/1588); odds ratio 1.05, 0.49 to 2.24).<h4>Conclusions</h4>Use of AAC did not improve detection of neoplasia in patients with Barrett's oesophagus undergoing endoscopic surveillance in routine clinical practice.<h4>Trial registration</h4>www.onderzoekmetmensen.nl; NL-OMON25059 (prospective registration; 4 Dec 2019).
+
+### [FDA Launches New Program to Advance Neuroscience Medical Product Development](http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development)
+
+- Source: `fda_press` · published `2026-10-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+
+FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
 ### [Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P)](https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p)
 
@@ -926,6 +926,14 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 
 Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.
 
+### [FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis](http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis)
+
+- Source: `fda_press` · published `2026-10-30` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+
+The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
+
 ### [Google Fitbit Edge: On shelves now](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/)
 
 - Source: `fitbit_google_blog` · published `2026-10-30` · freshness `stale`
@@ -973,6 +981,14 @@ Acute respiratory distress syndrome (ARDS) is a common cause of acute hypoxemic 
 - Event: `seen` · identity: `pmid:43084788`
 
 Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized arteries that occurs almost exclusively in older adults. Suspected giant-cell arteritis warrants urgent diagnostic evaluation and, when ischemic risk is high, immediate treatment before diagnostic confirmation. Although glucocorticoids remain the cornerstone of therapy, treatment is frequently prolonged, associated with substantial toxic effects, and complicated by relapses. Advances in vascular imaging and insights into disease immunopathogenesis have expanded our understanding of disease heterogeneity and enabled the development of targeted therapies, particularly interleukin-6-receptor and Janus kinase inhibitors. Here, we review current concepts in the pathogenesis, clinical presentation, diagnosis, and management of giant-cell arteritis and highlight areas of uncertainty that warrant further investigation.
+
+### [FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality](http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality)
+
+- Source: `fda_press` · published `2026-11-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+
+The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
 ### [Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery](https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102)
 
@@ -1094,6 +1110,14 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 
 <h4>Objective</h4>To assess the effect of ventilation with a laryngeal mask airway (LMA) compared with endotracheal tube (ETT) on perioperative respiratory adverse events (PRAEs) in children undergoing adenotonsillectomy.<h4>Design</h4>Multicentre, randomised, parallel group trial.<h4>Setting</h4>Four tertiary hospitals in China, 2023-24.<h4>Participants</h4>400 children aged ≥2 years and <7 years who were scheduled for adenotonsillectomy under general anaesthesia.<h4>Interventions</h4>Participants were randomised 1:1 to receive ventilation with a laryngeal mask airway (n=200) or an endotracheal tube (n=200) during adenotonsillectomy.<h4>Main outcome measure</h4>The primary outcome was the proportion of participants who developed any perioperative respiratory adverse event (PRAE): laryngospasm, bronchospasm, desaturation, airway obstruction, severe cough, or stridor in the intention-to-treat population.<h4>Results</h4>400 children (mean age 4.7 (standard deviation 1.0) years; 155 (38.7%) girls) were enrolled between 24 May 2023 and 4 April 2024, with last follow-up on 4 May 2024. LMA was converted to ETT in three participants. Overall, 22.5% (45/200) participants in the LMA group experienced PRAEs versus 57.5% (115/200) in the ETT group (absolute risk difference -35.0 percentage points, 95% confidence interval -43.5 to -25.7; P<0.001). The LMA group had fewer PRAEs in both the intraoperative (9.0% (18/200) <i>v</i> 17.5% (35/200); -8.5, -15.2 to -1.8; P=0.01) and the postoperative period (16.5% (33/200) <i>v</i> 49.5% (99/200); -33.0, -41.2 to -24.0; P<0.001). The LMA group also had a lower proportion of participants with laryngospasm (0.0% <i>v</i> 3.0%; P=0.03), desaturation (15.0% <i>v</i> 28.0%; P=0.002), airway obstruction (3.5% <i>v</i> 12.5%; P<0.001), and severe cough (10.5% <i>v</i> 42.0%; P<0.001). Neither group experienced serious adverse events.<h4>Conclusion</h4>Ventilation with an LMA by experienced anaesthesiologists resulted in fewer perioperative respiratory adverse events than ventilation with an ETT in children undergoing adenotonsillectomy.<h4>Trial registration</h4>Chictr.org.cn ChiCTR2300071399.
 
+### [FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma](http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma)
+
+- Source: `fda_press` · published `2026-11-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+
+The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
+
 ### [Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care (CARE) (CMS-3484-P)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-cutting-administrative-requirements-excellence-patient-care-care-cms-3484)
 
 - Source: `cms_fact_sheets` · published `2026-11-05` · freshness `stale`
@@ -1205,6 +1229,14 @@ Samsung Electronics employees across India celebrated Diwali, the festival of li
 - Event: `seen` · identity: `pmid:43002172`
 
 <h4>Background</h4>Angiopoietin-like protein 4 (ANGPTL4) inhibits lipoprotein lipase and regulates triglyceride-rich lipoprotein metabolism. MAR001 is a monoclonal antibody against ANGPTL4 that is being evaluated for lowering triglyceride levels.<h4>Methods</h4>We conducted a two-part, phase 2b, double-blind, randomized, placebo-controlled trial. In part A, the focus of this report, we enrolled adults who had a nonfasting triglyceride level of at least 175 mg per deciliter and a remnant cholesterol level of at least 35 mg per deciliter at initial screening, followed by a fasting triglyceride level of at least 150 mg per deciliter and a remnant cholesterol level of at least 30 mg per deciliter on confirmatory screening. Participants were randomly assigned in a 1:1:1:1 ratio to receive MAR001 at a dose of 300, 450, or 900 mg or matching placebo subcutaneously every 4 weeks for 24 weeks. The primary end point was the percent change from baseline in the fasting triglyceride level at week 12, reported as the difference between each MAR001 dose group and the placebo group (placebo-adjusted change).<h4>Results</h4>A total of 236 participants were enrolled in the trial, with 177 assigned to receive MAR001 and 59 to receive placebo; a total of 235 participants received at least one dose of MAR001 or placebo and were included in the primary efficacy analyses. The mean age of the participants was 60.4 years, and 39% were women. The median triglyceride level at baseline was 249.5 mg per deciliter (interquartile range, 210.0 to 313.0). At week 12, in an intention-to-treat analysis, the placebo-adjusted least-squares mean percent changes in the fasting triglyceride level were -39.1 percentage points, -40.5 percentage points, and -45.3 percentage points for the 300-mg, 450-mg, and 900-mg doses, respectively (P<0.001 for all comparisons). Adverse events occurred in 123 of 177 participants (69%) in the pooled MAR001 group and in 45 of 58 participants (78%) in the placebo group.<h4>Conclusions</h4>Inhibition of ANGPTL4 with MAR001 significantly reduced fasting triglyceride levels at 12 weeks. (Funded by Marea Therapeutics; TYDAL-TIMI 78 ClinicalTrials.gov number, NCT07028749.).
+
+### [FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk](http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk)
+
+- Source: `fda_press` · published `2026-11-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+
+FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
 ### [Rural Health Transformation Program: Year 2 Awards](https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards)
 
@@ -1422,6 +1454,22 @@ The Youth Olympic Games Dakar 2026 opened in Senegal on October 31, giving young
 
 Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.
 
+### [FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+
+FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
+
+### [FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide](http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+
+FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
+
 ### [Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend](https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/)
 
 - Source: `apple_newsroom` · published `2026-11-17` · freshness `stale`
@@ -1453,6 +1501,14 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 - Event: `seen` · identity: `pmid:43051685`
 
 <h4>Objective</h4>To determine whether intrapartum hyoscine butylbromide, sodium bicarbonate, and their combination increase the rate of spontaneous vaginal birth in nulliparous women undergoing induction of labour.<h4>Design</h4>Multicentre, randomised, double blind, placebo controlled, 2×2 factorial phase 3 trial (SAINT).<h4>Setting</h4>11 Norwegian hospitals providing comprehensive obstetric care.<h4>Participants</h4>Nulliparous women aged 18-50 years with a singleton live fetus in cephalic presentation at term with an indication for induction of labour.<h4>Interventions</h4>Participants were randomly assigned (1:1:1:1) to oral sodium bicarbonate (4×1 g per dose) plus intravenous hyoscine butylbromide (20 mg per dose), oral sodium bicarbonate plus intravenous placebo, oral placebo plus intravenous hyoscine butylbromide, or double placebo. The investigational medicinal product was administered at the onset of active labour and repeated every four hours to a maximum of three doses.<h4>Main outcome measure</h4>Spontaneous vaginal birth (no instrumental or caesarean delivery).<h4>Results</h4>Between 4 January 2023 and 29 January 2025, 3094 nulliparous women were randomised, and 2963 comprised the full analysis set. Spontaneous vaginal birth occurred in 57% (422/741) in the bicarbonate plus hyoscine butylbromide arm, 61% (445/734) in the bicarbonate arm, 61% (449/741) in the hyoscine butylbromide arm, and 56% (422/747) in the double placebo arm. Marginal risk differences for spontaneous vaginal birth compared with double placebo were -0.2 (95% confidence interval -5.1 to 4.7; P=0.93) percentage points for combined treatment, 3.1 (-1.7 to 8.0; P=0.21) percentage points for bicarbonate, and 4.0 (-0.8 to 8.9; P=0.10) percentage points for hyoscine butylbromide. Serious adverse events were similar between groups, and no treatment related serious morbidity or deaths were observed.<h4>Conclusions</h4>No clear evidence was found that intrapartum hyoscine butylbromide, sodium bicarbonate, or their combination increased spontaneous vaginal birth compared with placebo. Although small beneficial effects cannot be excluded, the findings do not support routine intrapartum use of either agent to facilitate spontaneous vaginal birth after induction of labour.<h4>Trial registration</h4>European Clinical Trials Database (EudraCT; 2021-000392-37); EU Clinical Trials Information System (CTIS; EU CT number 2024-511848-55-00); ClinicalTrials.gov (NCT05719467).
+
+### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
+
+- Source: `fda_press` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+
+FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
@@ -1557,6 +1613,22 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5`
 
 Samsung Electronics today announced new leadership for the next phase of the Company’s growth and to strengthen its future competitiveness on the semiconductor business. Sang Joon Hwang was promoted to President and will become the Head of Memory Business, while Sangyeun Cho was also promoted to President and will lead the System LSI Business. Jong […]
+
+### [FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years](http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+
+The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
+
+### [FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+
+The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
 ### [Intramuscular Olanzapine or Droperidol for Acute Behavioral Disturbance in Children and Adolescents: The PEAChY-M Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.25561)
 
@@ -2262,6 +2334,14 @@ Using data routinely gathered during doctor’s visits, MIT researchers looked a
 
 HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.
 
+### [FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer](http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer)
+
+- Source: `fda_press` · published `2026-12-03` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+
+FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
+
 ### [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.](https://doi.org/10.1016/s0140-6736(26)02024-6)
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `stale`
@@ -2384,51 +2464,83 @@ Constipation is defined by difficult or infrequent passage of stool, hardness of
 
 ### [Added Value of Climate Data to Short-Term Malaria Forecasting in Mukono District, Uganda: Retrospective Benchmarking Study of Machine Learning and Time-Series Models](https://ai.jmir.org/2026/1/e99783/)
 
-- Source: `jmir_ai` · published `2026-12-09` · freshness `fresh`
-- Reading value: `68` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e99783/`
 
 Background: Climate data are increasingly integrated into health information systems to support malaria early warning, and machine learning studies often report high forecast accuracy. Many, however, omit naive baselines, assess a single forecast horizon, and do not isolate what climate adds beyond recent case counts. Objective: This study aimed to quantify how accurately weekly malaria cases can be forecast 1, 2, 4, and 8 weeks ahead in a stable endemic district of Uganda, and how much climate predictors add beyond case history. Methods: Weekly malaria cases for Mukono District (2015‐2024; 522 weeks) were combined with satellite rainfall (Climate Hazards Group InfraRed Precipitation with Station Data; CHIRPS) and reanalysis temperature and humidity (ERA5-Land). Four predictor sets (malaria history, malaria history and seasonality, climate and seasonality, and all predictors) were evaluated at each horizon using ridge regression, random forest, extra trees, extreme gradient boosting (XGBoost), and seasonal autoregressive integrated moving average with exogenous regressors (SARIMAX), against persistence and seasonal-mean baselines. Models were trained in 2015‐2021, selected by time-series cross-validation, and tested in 2022‐2024 (156 weeks). Mean absolute error (MAE) was the primary metric, with block-bootstrap confidence intervals and Diebold-Mariano tests. Permutation importance, Shapley additive explanations (SHAP), and individual conditional expectation curves were used to examine reliance on climate. Results: At 1 week, the all-predictor model had an MAE of 181 (95% CI 154‐211) cases per week vs 182 (95% CI 156‐212) for persistence; at 2 weeks, 238 vs 246. No model differed significantly from persistence at either horizon. At 4 and 8 weeks, models reduced MAE by 10% to 30% relative to persistence, but ² did not exceed 0.04 and off-season peaks were missed. Adding climate to malaria history did not improve accuracy at any horizon (MAE from 183 to 181, 240 to 238, 285 to 292, and 320 to 334). SARIMAX gave the same pattern. Climate predictors accounted for 54% of SHAP attribution in the 4-week model without reducing test error. Conclusions: In this setting, short-term forecasts were no more accurate than carrying forward the latest weekly count, and climate data added no forecasting value up to 8 weeks. Persistence baselines and multihorizon evaluation should be standard in malaria forecasting studies. Replication across transmission settings and inclusion of intervention data are needed. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/abd264c6fcd7d3b31dedb35c196bd549" />
 
 ### [An AI sensor can tell from thin air when someone is taking an antidepressant](https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209)
 
-- Source: `mit_health` · published `2026-12-09` · freshness `fresh`
-- Reading value: `36` · status: `scored`
+- Source: `mit_health` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209`
 
 An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.
 
+### [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.](https://doi.org/10.1056/nejmoa2600885)
+
+- Source: `nejm_abstracts` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43159668`
+
+<h4>Background</h4>Whether azithromycin prophylaxis is effective in preventing <i>Vibrio cholerae</i> infection among household contacts of patients with cholera is uncertain.<h4>Methods</h4>We conducted a double-blind, household-randomized, placebo-controlled trial in Bangladesh involving children 1 to 15 years of age who were household contacts of patients with acute watery diarrhea and a positive rapid test for <i>V. cholerae</i> O1. Participants were randomly assigned by household to receive a single dose of azithromycin or placebo. The primary outcome was culture-confirmed infection within 7 days after dose administration. Antimicrobial resistance was assessed by susceptibility testing of incident <i>V. cholerae</i> isolates and metagenomic profiling of resistance genes in stool at baseline, on day 4, and at 6 months.<h4>Results</h4>We enrolled 402 households that included 627 children; 314 children were in households assigned to the azithromycin group, and 313 were in households assigned to the placebo group. <i>V. cholerae</i> infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68; P<0.001). Among children with a negative culture status at baseline, infection developed in 1 of 274 (0.4%) in the azithromycin group and in 29 of 264 (11.0%) in the placebo group (hazard ratio, 0.03; 95% CI, 0.00 to 0.24). No azithromycin-resistant <i>V. cholerae</i> infections occurred. Azithromycin administration resulted in an increase in fecal macrolide-resistance genes and decreases in genes for resistance to aminoglycosides, beta-lactams, and fluoroquinolones at day 4; no substantial between-group differences in the abundance of resistance genes were present at 6 months. No immediate postintervention reactions resulting in medical intervention occurred; one serious adverse event in the azithromycin group was considered by the investigator to be unrelated to the trial regimen.<h4>Conclusions</h4>Among children who were household contacts of patients with cholera, a single dose of azithromycin resulted in a significantly lower risk of <i>V. cholerae</i> infection than placebo. Changes in the abundance of resistance genes appeared to be transient. (Funded by the Eunice Kennedy Shriver National Institute of Child Health and Human Development; ClinicalTrials.gov number, NCT04326478.).
+
+### [Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.](https://doi.org/10.1001/jama.2026.22665)
+
+- Source: `jama_abstracts` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43159101`
+
+<h4>Importance</h4>Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease.<h4>Objective</h4>To report long-term outcomes for men randomized to low-density lipoprotein cholesterol (LDL-C) lowering with pravastatin in the West of Scotland Coronary Prevention Study.<h4>Design, setting, and participants</h4>Remote follow-up at up to 29.8 years (November 1, 2018) of 6595 men aged 45 to 64 years with high LDL-C levels (≥155 mg/dL [4.0 mmol/L] on 2 separate occasions) and no history of myocardial infarction who were randomized in 120 primary care screening clinics in Scotland (February 1, 1989, through September 30, 1991). Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]).<h4>Intervention</h4>Pravastatin (40 mg once daily) vs identical matching placebo for a mean of 4.9 years.<h4>Main outcomes and measures</h4>Cardiovascular mortality and cumulative cardiovascular morbidity up to 30 years after randomization.<h4>Results</h4>Mean age at randomization was 55 (SD, 5.5) years; mean body mass index, 26 (SD, 3.2); and mean LDL-C level, 192 (SD, 17) mg/dL (4.9 [SD, 0.45] mmol/L). Within 20 years, 77% of surviving participants in each group were taking statin treatment. At follow-up (median 25.9 years after randomization), recurrent hospitalization event rates remained lower in those originally allocated to pravastatin vs placebo for multiple cardiovascular outcomes, eg, myocardial infarction by 20% (n = 421 [rate per 1000 patient-years, 5.74] vs 520 [rate per 1000 patient-years, 7.26]; rate ratio, 0.80 [95% CI, 0.70-0.93]). Overall cardiovascular mortality was lower by 16% (n = 579 [17.6%] vs 671 [20.5%]; rate ratio, 0.84 [95% CI, 0.75-0.94]). All-cause mortality was not lower in the pravastatin group (n = 1818 [55.2%] vs 1864 [56.9%]; hazard ratio, 0.95 [95% CI, 0.89-1.01]) but restricted mean survival time was higher (23.0 vs 22.6 years; difference, 0.41 years [95% CI, 0.01-0.80]).<h4>Conclusions and relevance</h4>In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of noncardiovascular hospitalization or death, supporting efforts to increase adherence to recommendations for statin use for primary prevention of cardiovascular disease.
+
 ### [Procedural guidance to scientific committeesꞌ members and experts on completing the European Medicines Agencyꞌs declaration of interests in the Experts Management Tool](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/procedural-guidance-scientific-committees-members-experts-completing-european-medicines-agencys-declaration-interests-experts-management-tool_en.pdf)
 
-- Source: `ema_guidance` · published `2026-12-09` · freshness `fresh`
-- Reading value: `27` · status: `needs_review`
+- Source: `ema_guidance` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/procedural-guidance-scientific-committees-members-experts-completing-european-medicines-agencys-declaration-interests-experts-management-tool_en.pdf`
 
 Procedural guidance to scientific committeesꞌ members and experts on completing the European Medicines Agencyꞌs declaration of interests in the Experts Management Tool
 
+### [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.](https://doi.org/10.1056/nejmoa2611997)
+
+- Source: `nejm_abstracts` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43158512`
+
+<h4>Background</h4>Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer.<h4>Methods</h4>In a phase 3, open-label trial conducted at 71 centers in China, we randomly assigned, in a 1:1 ratio, patients with untreated, unresectable recurrent or metastatic triple-negative breast cancer to receive sacituzumab tirumotecan or investigator's choice of chemotherapy. Randomization was stratified according to the disease-free interval and presence or absence of liver metastases. Eligible patients had a programmed death ligand 1 (PD-L1) combined positive score of less than 10 or a score of 10 or higher with recurrence after programmed cell death 1 or PD-L1 inhibitor treatment for early-stage disease. The primary end points were progression-free survival as assessed by blinded independent central review and overall survival. The primary progression-free survival analysis used a hypothetical strategy for handling subsequent anticancer therapy. We report results of the first planned interim analysis (prespecified significance boundaries, 0.0027 for progression-free survival and 0.0001 for overall survival).<h4>Results</h4>Among 537 patients who underwent randomization (267 to sacituzumab tirumotecan and 270 to chemotherapy), 536 (99.8%) had a PD-L1 combined positive score of less than 10. At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death, 0.41; 95% confidence interval [CI], 0.32 to 0.52; P<0.001); results were similar in a prespecified supplementary analysis based on a treatment-policy strategy (hazard ratio, 0.41; 95% CI, 0.32 to 0.52). Overall survival data were immature at this interim analysis. The incidence of grade 3 or higher adverse events was 53.6% with sacituzumab tirumotecan and 56.3% with chemotherapy. With sacituzumab tirumotecan, grade 3 or higher decreased neutrophil count and stomatitis occurred in 36.7% and 11.6% of patients, respectively. The incidence of treatment-related ocular-surface events was 31.5% with sacituzumab tirumotecan, including one grade 3 event (in 0.4%). Adverse events led to discontinuation of sacituzumab tirumotecan in 1.5% of patients and of chemotherapy in 2.3%.<h4>Conclusions</h4>Sacituzumab tirumotecan resulted in significantly longer progression-free survival than chemotherapy among patients with previously untreated advanced triple-negative breast cancer. (Funded by Sichuan Kelun-Biotech Biopharmaceutical; OptiTROP-Breast03 ClinicalTrials.gov number, NCT06279364.).
+
 ### [Samsung Advances AI RAN in Korea on the Road to 6G](https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g)
 
-- Source: `samsung_newsroom` · published `2026-12-09` · freshness `fresh`
-- Reading value: `17` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g`
 
 Samsung Electronics today announced progress in its AI RAN collaborations with KT and SK Telecom in Korea, moving from project kick-off to on-site network deployment and validation on the path to AI-native 6G. Following its recent selection as the sole global vendor for both of Korea’s “Hyper AI Network” projects, Samsung has now deployed its […]
 
 ### [Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth](https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth)
 
-- Source: `samsung_newsroom` · published `2026-12-09` · freshness `fresh`
-- Reading value: `49` · status: `needs_review`
+- Source: `samsung_newsroom` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth`
 
 Samsung Electronics today announced that it has agreed to acquire Modexus Solutions (“Modexus”), a global leader in thermal management technology and commercial HVAC solutions, as part of its strategic push to expand into data center cooling. Samsung signed a definitive agreement to acquire Modexus (NYSE: MOD) for an equity value of approximately USD 14.5 billion, […]
 
 ### [The randomised controlled trail: exploratory study of an emerging clinical trial variant of unknown virulence.](https://doi.org/10.1136/bmj-2026-101346)
 
-- Source: `bmj_abstracts` · published `2026-12-09` · freshness `fresh`
-- Reading value: `30` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43160832`
 
 <h4>Objective</h4>To hunt for evidence of a potentially novel clinical trial variant, the randomised controlled trail, in the scientific literature.<h4>Design</h4>Exploratory investigation.<h4>Sample</h4>3336 identified articles in a PubMed search from inception to 24 March 2026 for "randomised controlled trail."<h4>Main outcome measures</h4>The emergence, temporal spread, and distribution of randomised controlled trails in the scientific literature.<h4>Results</h4>1961 of 3336 identified articles appeared to be a randomised controlled trail, or a reference to one. The first randomised controlled trail appeared in May 1974, followed by sporadic appearances (<10 yearly) over the next 20 years. Since 1994, however, growth has been exponential, peaking at 194 in 2022 followed by a plateau. Most identified cases were parallel group randomised controlled trails, but other variants, including cluster and crossover trails and a putative ancestor variant, the uncontrolled trail, have been spotted. New techniques and infrastructure have evolved in response, including trail sequential analyses, trail registration, and trail registries such as clinicaltrails.gov. The variant seems to be widespread, appearing in 965 journals published by 182 publishers, and can be found on PubMed, Web of Science, and Scopus. The number of cases does, however, vary between the databases.<h4>Conclusions</h4>Compelling evidence suggests that a novel clinical trial variant, the randomised controlled trail, is circulating in the scientific literature. Close monitoring of this variant and investigations to detect other pernicious medical anomalies are warranted. Readers are urged to be vigilant.
+
+### [Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.24529)
+
+- Source: `jama_abstracts` · published `2026-12-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43158682`
+
+<h4>Importance</h4>Nonvigorous infants may benefit from placental transfusion, but delayed cord clamping is often not feasible when immediate resuscitation is required. Umbilical cord milking is a rapid method of placental transfusion that can be performed before resuscitation; however, evidence regarding its safety and effectiveness in this population is limited.<h4>Objective</h4>To determine whether umbilical cord milking, compared with early cord clamping, reduces the composite outcome of death during the birth hospitalization or moderate to severe hypoxic-ischemic encephalopathy among nonvigorous late preterm and term infants.<h4>Design, setting, and participants</h4>Pragmatic, multicenter, cluster-randomized crossover trial conducted in 7 hospitals in India between October 2022 and September 2025 and enrolling nonvigorous late preterm and term infants (35-42 weeks' gestation), with final follow-up in September 2025. Nonvigorous status was defined as poor tone, absent or ineffective breathing, or pallor at birth.<h4>Interventions</h4>Hospitals were randomized to perform either umbilical cord milking (approximately 20 cm of umbilical cord was milked toward the infant over 2 seconds and repeated 3 more times after allowing the cord to refill) or early cord clamping (within 60 seconds after birth) for 6 months or until 50% of the target sample size was reached before crossing over to the alternate intervention, with this process continued until sample size was achieved.<h4>Main outcomes and measures</h4>The primary outcome was a composite of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization. Moderate to severe hypoxic-ischemic encephalopathy was classified using modified Sarnat staging.<h4>Results</h4>Among 100 522 neonates born during the study period, 3496 (3.4%) were nonvigorous at birth, and 3448 (mean gestational age, 38.3 weeks; mean birth weight, 2641 g; 1987 [57.6%] males) were enrolled (1667 randomized to umbilical cord milking and 1781 to early cord clamping). The primary outcome occurred in 16.3% of infants (271/1667) in the umbilical cord milking group and 15.7% (280/1781) in the early cord clamping group (adjusted odds ratio, 1.10; 95% CI, 0.77-1.56). Mortality during the birth hospitalization (4.5% vs 4.4%; adjusted odds ratio, 1.08; 95% CI, 0.77-1.53) and moderate to severe hypoxic-ischemic encephalopathy (15.8% vs 14.9%; adjusted odds ratio, 1.14; 95% CI, 0.77-1.68) did not differ between umbilical cord milking and early cord clamping, respectively. Serious adverse events occurred in 5.3% of infants in the umbilical cord milking group and 5.7% in the early cord clamping group.<h4>Conclusions and relevance</h4>Among nonvigorous late preterm and term infants, umbilical cord milking did not reduce the risk of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization compared with early cord clamping.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT03657394.
 
 ### [An Unbalanced Optimal Transport Framework for AI-Based Surgical Planning in Rhinoplasty: Development and Proof-of-Concept Study](https://ai.jmir.org/2026/1/e107274/)
 
@@ -2546,7 +2658,7 @@ Recent results of a personalized neoantigen mRNA vaccine trial are invigorating 
 
 - Source: `fda_press` · published `2026-12-11` · freshness `fresh`
 - Reading value: `59` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
 
 The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
@@ -2898,7 +3010,7 @@ European Medicines Agency pre-authorisation procedural advice for users of the c
 
 - Source: `fda_press` · published `2026-12-15` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
 
 FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
 
@@ -3230,14 +3342,6 @@ Two researchers from Samsung Electronics have been named 2027 Fellows of the Ins
 
 <p><a href="https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-768x512.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-1536x1024.jpg 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-2048x1366.jpg 2048w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>[Sponsored] The future of healthcare should be defined not by greater efficiency alone, but by a more human approach to care.</p> <p>The post <a href="https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/">Beyond Efficiency: Rethinking the Role of the Care Team</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Biomarker-guided environmental prescription for digital medicine](https://www.nature.com/articles/s41746-026-03590-6)
-
-- Source: `npj_digital_medicine` · published `2026-12-17` · freshness `fresh`
-- Reading value: `37` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03590-6`
-
-Sensors, wearables, and connected services increasingly measure life outside the clinic, yet digital medicine often treats the environment shaping those measurements as background. We propose environmental prescription: a defined, dosed, and auditable modification of an everyday exposure, guided by digital and clinical measures and bounded by explicit safety limits. No component is yet validated; we set out the evidence pathway needed to make everyday environments accountable components of care.
-
 ### [Clinician Access to Clinical Documents in a Portuguese Hospital Using Routine Electronic Health Record Audit Logs: Retrospective Cohort Study](https://medinform.jmir.org/2026/1/e97613)
 
 - Source: `jmir_medinform` · published `2026-12-17` · freshness `fresh`
@@ -3381,14 +3485,6 @@ The rise of online research methods for recruitment and data collection followin
 - Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e110440`
 
 <strong>Background:</strong> Lifestyle medicine interventions are effective for promoting weight loss and preventing disease, but treatment outcomes vary dramatically. Understanding at the start of treatment who is likely to succeed can allow for different approaches to boost efficacy. Large language model (LLM) analysis of participant speech patterns may provide unique insights beyond traditional self-report or behavioral measures. <strong>Objective:</strong> We examined whether psychological characteristics derived from LLM analysis of participants’ baseline speech predicted objective clinical outcomes of weight change and goals achieved across a 6-month lifestyle medicine program. We also assessed convergent validity between LLM variables and traditional variables. <strong>Methods:</strong> Participants were 694 individuals (age: mean 60.12, SD 6.97 years; 85.4% male [573/671 participants with available data]) enrolled in the World Trade Center Health Program who had a high BMI, certified medical comorbidities, and/or cardiometabolic risk factors. All participants were invited to complete a 6-month lifestyle medicine intervention, which involved 4 in-person visits with a registered dietitian. Traditional risk factors were assessed via self-report, anthropometric measures, and Fitbit at baseline. <strong>Results:</strong> Most LLM variables had good convergent validity with their corresponding traditional variables (<i>r</i>=0.11-0.84; false discovery rate [FDR]−adjusted <i>P</i>&lt;.05). Several LLM variables also had good predictive validity for clinical outcomes of goals achieved and weight change (<i>r</i>=0.10-0.24; FDR-adjusted <i>P</i>&lt;.05). In multivariate models, LLM variables explained 6% more variance in goals achieved beyond traditional risk factors. LLM variables did not explain incremental variance in weight change. <strong>Conclusions:</strong> Passive recording of participant speech at baseline has strong concordance with self-report and Fitbit measures and improved prediction of lifestyle goals achieved. These tools require little insight from participants and may be useful for developing adjunctive interventions to improve lifestyle medicine compliance and efficacy. <strong>Trial Registration:</strong>
-
-### [LLM-enabled digital analysis of influenza vaccine hesitancy: decoupling delay and refusal via semantic attribution](https://www.nature.com/articles/s41746-026-03661-8)
-
-- Source: `npj_digital_medicine` · published `2026-12-17` · freshness `fresh`
-- Reading value: `53` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03661-8`
-
-We analyzed 334,176 individual user-generated posts on influenza vaccination from multiple Chinese online platforms during 2016–2025 using large language models for stance classification and attribution analysis. Overall, 19.75% expressed vaccine hesitancy, including delayed vaccination (73.57%) and refusal (26.43%). The annual proportion of vaccine-hesitant posts varied non-monotonically, peaking in 2016 and reaching its lowest level in 2022, while posting volume increased without a corresponding monotonic rise in hesitancy. Effectiveness (26.87%) and safety (24.38%) were the most frequently expressed concerns. Refusal posts more often reflected autonomy and reactance and low perceived need, whereas delayed-vaccination posts more often reflected medical suitability and access barriers. These findings indicate that social media monitoring should distinguish posting volume from vaccination stance and expressed reasons, and that LLM-enabled analysis can support multidimensional monitoring of vaccine-related public discourse.
 
 ### [Medtronic invests in IVL firm Spectrumedics](https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/)
 
@@ -3562,7 +3658,7 @@ Foundation models pretrained on millions of ECGs may facilitate the development 
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `59` · status: `needs_review`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
 
 The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
 
@@ -3570,7 +3666,7 @@ The U.S. Food and Drug Administration today announced it has has finalized two g
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `63` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
 
 FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
 
@@ -3578,7 +3674,7 @@ FDA granted the first FDA marketing authorizations for drugs of abuse tests inte
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `54` · status: `needs_review`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
 
 Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
@@ -3870,11 +3966,43 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 
 Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.
 
+### [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730)
+
+- Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://m.slashdot.org/story/459730`
+
+Hacker News community signal; score 57.
+
+### [Airports and AI disruption in healthcare](https://www.nature.com/articles/s41746-026-03741-9)
+
+- Source: `npj_digital_medicine` · published `2026-12-19` · freshness `fresh`
+- Reading value: `15` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03741-9`
+
+Airports offer shopping and restaurants because uncertainty means passengers wait. An ideal airport would involve walking on the plane upon arrival. Healthcare systems likewise develop routines to accommodate constraints on time, attention, and information. Artificial intelligence could ease these constraints, for example by making it less costly to monitor patients at home, coordinate complex cancer care, and tailor clinical decisions using more detailed information.
+
+### [BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification](https://www.nature.com/articles/s41746-026-03521-5)
+
+- Source: `npj_digital_medicine` · published `2026-12-19` · freshness `fresh`
+- Reading value: `55` · status: `scored`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03521-5`
+
+Functional MRI (fMRI)-based classification is limited by manually designed network connections and incomplete integration of complementary brain representations. We developed BRIEF, combining Q-learning-based network connection search (NCS) with Transformer-based feature fusion. NCS refines inter-layer connections within fixed encoder backbones, while BRIEF integrates four fMRI representations: time courses (TCs), static functional network connectivity (FNC), dynamic functional network connectivity (dFNC), and multi-scale dispersion entropy (MsDE). These form three encoder streams (FNC, TCs+MsDE, and dFNC) for Transformer fusion. In schizophrenia (n = 1100) and autism spectrum disorder (n = 1522) classification, BRIEF achieved 88.0 and 74.7% accuracy, respectively, with AUCs of 91.5 and 78.4%, exceeding 28 directly evaluated comparators in accuracy under the reported protocol. Across five independent seeds, NCS outperformed equal-budget random search within the same connection space. Attention-derived importance patterns were consistent with previously reported neuroimaging findings. BRIEF offers a framework for targeted architectural refinement and multi-representation fusion in psychiatric neuroimaging.
+
+### [Linux in the Land of LLMs – Greg Kroah-Hartman](https://www.youtube.com/watch?v=YGoV73qx12c)
+
+- Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.youtube.com/watch?v=YGoV73qx12c`
+
+Hacker News community signal; score 12.
+
 ### [Opinion: What do students gain from the first two years of medical school?](https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-19` · freshness `fresh`
 - Reading value: `18` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss`
 
 “Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.
 
