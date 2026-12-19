@@ -204,7 +204,7 @@ Tuberculosis (TB) preventive treatment is a global priority. Identifying which e
 
 - Source: `fda_press` · published `2026-12-15` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
 
 The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
 
@@ -826,7 +826,7 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
 
 FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
 
@@ -834,7 +834,7 @@ FDA today approved Hibsago (bepirovirsen) injection, in combination with existin
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
 
 Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
 
@@ -842,7 +842,7 @@ Today, the U.S. Food and Drug Administration approved the first generic of Clima
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
 
 The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
 
@@ -858,7 +858,7 @@ The U.S. Food and Drug Administration today released final guidance establishing
 
 - Source: `fda_press` · published `2026-10-22` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
 
 FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
@@ -930,7 +930,7 @@ Professor Michael Yaffe and six MIT alumni are honored for their outstanding pro
 
 - Source: `fda_press` · published `2026-10-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
 
 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
 
@@ -986,7 +986,7 @@ Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized art
 
 - Source: `fda_press` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
 
 The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
@@ -1114,7 +1114,7 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 
 - Source: `fda_press` · published `2026-11-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
 
 The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
@@ -1234,7 +1234,7 @@ Samsung Electronics employees across India celebrated Diwali, the festival of li
 
 - Source: `fda_press` · published `2026-11-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
 
 FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
@@ -1458,7 +1458,7 @@ Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, hon
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
 
 FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
 
@@ -1466,7 +1466,7 @@ FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help p
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
 
 FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
 
@@ -1506,7 +1506,7 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 - Source: `fda_press` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
 
 FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
@@ -1618,7 +1618,7 @@ Samsung Electronics today announced new leadership for the next phase of the Com
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
 
 The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
 
@@ -1626,7 +1626,7 @@ The FDA today approved Wilserdly (giredestrant), used alone after surgery in adu
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
 
 The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
@@ -2338,7 +2338,7 @@ HASTS doctoral student Thea Applebaum Licht researches the institutional, financ
 
 - Source: `fda_press` · published `2026-12-03` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
 
 FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
 
@@ -2658,7 +2658,7 @@ Recent results of a personalized neoantigen mRNA vaccine trial are invigorating 
 
 - Source: `fda_press` · published `2026-12-11` · freshness `fresh`
 - Reading value: `59` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
 
 The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
@@ -3010,7 +3010,7 @@ European Medicines Agency pre-authorisation procedural advice for users of the c
 
 - Source: `fda_press` · published `2026-12-15` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
 
 FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
 
@@ -3658,7 +3658,7 @@ Foundation models pretrained on millions of ECGs may facilitate the development 
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `59` · status: `needs_review`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
 
 The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
 
@@ -3666,7 +3666,7 @@ The U.S. Food and Drug Administration today announced it has has finalized two g
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `63` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
 
 FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
 
@@ -3674,7 +3674,7 @@ FDA granted the first FDA marketing authorizations for drugs of abuse tests inte
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `54` · status: `needs_review`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
 
 Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
@@ -3966,19 +3966,19 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 
 Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.
 
-### [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730)
+### [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 
 - Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://m.slashdot.org/story/459730`
+- Event: `new` · identity: `url:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662`
 
-Hacker News community signal; score 57.
+Hacker News community signal; score 228.
 
 ### [Airports and AI disruption in healthcare](https://www.nature.com/articles/s41746-026-03741-9)
 
 - Source: `npj_digital_medicine` · published `2026-12-19` · freshness `fresh`
 - Reading value: `15` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03741-9`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03741-9`
 
 Airports offer shopping and restaurants because uncertainty means passengers wait. An ideal airport would involve walking on the plane upon arrival. Healthcare systems likewise develop routines to accommodate constraints on time, attention, and information. Artificial intelligence could ease these constraints, for example by making it less costly to monitor patients at home, coordinate complex cancer care, and tailor clinical decisions using more detailed information.
 
@@ -3986,17 +3986,17 @@ Airports offer shopping and restaurants because uncertainty means passengers wai
 
 - Source: `npj_digital_medicine` · published `2026-12-19` · freshness `fresh`
 - Reading value: `55` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03521-5`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03521-5`
 
 Functional MRI (fMRI)-based classification is limited by manually designed network connections and incomplete integration of complementary brain representations. We developed BRIEF, combining Q-learning-based network connection search (NCS) with Transformer-based feature fusion. NCS refines inter-layer connections within fixed encoder backbones, while BRIEF integrates four fMRI representations: time courses (TCs), static functional network connectivity (FNC), dynamic functional network connectivity (dFNC), and multi-scale dispersion entropy (MsDE). These form three encoder streams (FNC, TCs+MsDE, and dFNC) for Transformer fusion. In schizophrenia (n = 1100) and autism spectrum disorder (n = 1522) classification, BRIEF achieved 88.0 and 74.7% accuracy, respectively, with AUCs of 91.5 and 78.4%, exceeding 28 directly evaluated comparators in accuracy under the reported protocol. Across five independent seeds, NCS outperformed equal-budget random search within the same connection space. Attention-derived importance patterns were consistent with previously reported neuroimaging findings. BRIEF offers a framework for targeted architectural refinement and multi-representation fusion in psychiatric neuroimaging.
 
-### [Linux in the Land of LLMs – Greg Kroah-Hartman](https://www.youtube.com/watch?v=YGoV73qx12c)
+### [Linux in the Land of LLMs [video]](https://www.youtube.com/watch?v=YGoV73qx12c)
 
 - Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.youtube.com/watch?v=YGoV73qx12c`
+- Event: `updated` · identity: `url:https://www.youtube.com/watch?v=YGoV73qx12c`
 
-Hacker News community signal; score 12.
+Hacker News community signal; score 47.
 
 ### [Opinion: What do students gain from the first two years of medical school?](https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss)
 
