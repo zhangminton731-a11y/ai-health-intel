@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-19
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 497
+> Daily status: **complete_with_warning** · sources 28/28 · items 498
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -260,7 +260,7 @@ Background: Electronic health records (EHRs) can help emergency departments cond
 
 No items.
 
-## Archive · 466
+## Archive · 467
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -3306,7 +3306,7 @@ Two researchers from Samsung Electronics have been named 2027 Fellows of the Ins
 
 - Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
 - Reading value: `56` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/`
 
 <p><a href="https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital.jpg" class="attachment-large size-large wp-post-image" alt="Jet trail creating dollar sign in blue sky with clouds startup capital" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD. The startup’s Series A round was announced the day after GSK struck a deal to buy Clement Therapeutics and its bispecific antibody for the two targets in early clinical development for COPD. </p> <p>The post <a href="https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/">Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3474,7 +3474,7 @@ The rise of online research methods for recruitment and data collection followin
 
 - Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
 - Reading value: `26` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/`
 
 <p><a href="https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/"><img width="600" height="339" src="https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-600x339.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-600x339.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-768x433.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976.jpg 787w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Pharma has learned to sell the dramatic. MedTech has yet to learn to sell stability.</p> <p>The post <a href="https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/">Is Big MedTech Selling the Category Short?</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3482,7 +3482,7 @@ The rise of online research methods for recruitment and data collection followin
 
 - Source: `oura_blog` · published `2026-12-17` · freshness `fresh`
 - Reading value: `10` · status: `scored`
-- Event: `updated` · identity: `url:https://ouraring.wpengine.com/fitness-myths-debunked/`
+- Event: `seen` · identity: `url:https://ouraring.wpengine.com/fitness-myths-debunked/`
 
 <p>If you&#8217;re an avid gym-goer, you&#8217;ve probably heard a lot about what makes a &#8220;good&#8221; workout. The truth is, any form of exercise is something to be proud of, and making time for movement benefits your health. Unless you&#8217;re training for a specific event, you&#8217;re probably exercising to feel good and improve your health. In [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/fitness-myths-debunked/">Is Sweatier Always Better? 5 Fitness Myths, Debunked</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
@@ -3546,7 +3546,7 @@ Samsung Electronics today announced that it will showcase its latest kitchen app
 
 - Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
 - Reading value: `32` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/`
 
 <p><a href="https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg" class="attachment-large size-large wp-post-image" alt="money growth fundraise" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Smirk Health&#8217;s seed round included support from Stand Together Ventures Lab, City Light Capital, Stellar Fund, Plug and Play and Brainstorm Ventures.</p> <p>The post <a href="https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/">Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3650,7 +3650,7 @@ Impacted tooth extraction is a prevalent procedure in oral surgery, yet carries 
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `48` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss`
 
 The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.
 
@@ -3658,7 +3658,7 @@ The CDC is reinstating about 250 employees who were part of a court battle over 
 
 - Source: `medtech_dive_primary` · published `2026-12-18` · freshness `fresh`
 - Reading value: `58` · status: `scored`
-- Event: `new` · identity: `url:https://www.medtechdive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886153/`
+- Event: `seen` · identity: `url:https://www.medtechdive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886153/`
 
 The Trump administration has extended the federal deadline to enroll in Affordable Care Act plans for 2027, after tougher identity verification standards backlogged sign-ups and sparked concerns that eligible Americans could face coverage gaps. The Centers for Medicare and Medicaid Services is extending the deadline for sign-ups on HealthCare.gov to Dec. 22 for coverage starting in January, and until Jan. 31 for coverage effective in February. HealthCare.gov is used by 29 states that don’t run their own ACA exchanges. A spokesperson for the agency defended the heightened ID checks as necessary to combat fraud, but allowed that agents and brokers may need time to adjust to the changes. The CMS decided to give extra time to enroll as a result, they said.
 
@@ -3674,7 +3674,7 @@ Real-time generative voice enables spoken virtual-patient (VP) practice, but spo
 
 - Source: `npj_digital_medicine` · published `2026-12-18` · freshness `fresh`
 - Reading value: `59` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03708-w`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03708-w`
 
 Foundation models pretrained on millions of ECGs may facilitate the development of clinical artificial intelligence models, but their real-world advantage over task-specific convolutional neural networks (CNNs) remains uncertain. We performed a head-to-head comparison of two public foundation models (ECGFounder and ECGFM) with a standard task-specific CNN across five retrospective clinical cohorts comprising 63,228 unique patients from a tertiary medical center. Cohorts varied in size, prevalence, and pathophysiology, ranging from large echocardiography-derived outcomes (reduced LVEF, N = 52,755) to data-scarce procedural endpoints (post-TAVI pacemaker implantation, N = 1458). The cohorts comprised patients undergoing clinically indicated echocardiography, CT, catheterization, or TAVI. Performance was assessed primarily using AUC, with PR-AUC as a complementary metric; single-lead and Integrated Gradients analyses were secondary. Foundation-model approaches achieved performance comparable to or exceeding that of the CNN across cohorts. Fine-tuned ECGFM achieved the highest discrimination in the largest cohorts, including LVEF (AUC 0.931), AS (AUC 0.803), and CAD (AUC 0.783). Foundation models remained competitive in smaller cohorts and under training-set subsampling, with performance gains diminishing as training data increased. ECGFounder maintained robust single-lead LVEF prediction (AUC 0.842). Overall, foundation models frequently achieved higher discrimination, including in data-limited settings, and may lower barriers to model development for rare or lower-volume cardiovascular tasks; however, the magnitude and statistical certainty of their advantages varied across cohorts.
 
@@ -3682,7 +3682,7 @@ Foundation models pretrained on millions of ECGs may facilitate the development 
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `59` · status: `needs_review`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
 
 The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
 
@@ -3690,15 +3690,15 @@ The U.S. Food and Drug Administration today announced it has has finalized two g
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
 - Reading value: `63` · status: `scored`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
 
 FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
 
 ### [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
 
 - Source: `fda_press` · published `2026-12-18` · freshness `fresh`
-- Reading value: `pending` · status: `failed`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+- Reading value: `54` · status: `needs_review`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
 
 Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
@@ -3706,7 +3706,7 @@ Today, the U.S. Food and Drug Administration took two significant actions to fur
 
 - Source: `mit_health` · published `2026-12-18` · freshness `fresh`
 - Reading value: `17` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218`
+- Event: `seen` · identity: `url:https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218`
 
 Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.
 
@@ -3714,7 +3714,7 @@ Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin 
 
 - Source: `medical_device_network` · published `2026-12-18` · freshness `fresh`
 - Reading value: `38` · status: `scored`
-- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/ge-healthcare-and-tufts-medical-form-care-alliance-pact/`
+- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/ge-healthcare-and-tufts-medical-form-care-alliance-pact/`
 
 <p>The strategic partnership will initially focus on standardising imaging technologies across Tufts' health system.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/ge-healthcare-and-tufts-medical-form-care-alliance-pact/">GE HealthCare and Tufts Medical form Care Alliance pact</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
@@ -3722,7 +3722,7 @@ Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin 
 
 - Source: `medtech_dive_primary` · published `2026-12-18` · freshness `fresh`
 - Reading value: `22` · status: `scored`
-- Event: `new` · identity: `url:https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/`
+- Event: `seen` · identity: `url:https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/`
 
 <p>Jyoti Gera started the new role this week after leading the company&rsquo;s cardiovascular and interventional solutions business.</p>
 
@@ -3738,7 +3738,7 @@ Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin 
 
 - Source: `jmir` · published `2026-12-18` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e110929`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e110929`
 
 &lt;strong&gt;Background:&lt;/strong&gt; AI scribes may reduce clinical documentation burden but also reshape clinical interactions, professional responsibilities, and workflows. Qualitative evidence on health care professionals’ experiences remains fragmented. &lt;strong&gt;Objective:&lt;/strong&gt; We aimed to synthesize qualitative evidence on health care professionals’ experiences with AI scribes, including perceived benefits, concerns, and implementation needs, to inform their safe and sustainable integration into clinical practice. &lt;strong&gt;Methods:&lt;/strong&gt; A qualitative systematic review was conducted using the JBI (Joanna Briggs Institute) meta-aggregation approach. PubMed, Embase, CINAHL, Web of Science, and Scopus were searched from inception to July 13, 2026, supplemented by additional sources. English-language qualitative studies and mixed methods studies with extractable qualitative findings concerning health care professionals’ actual, simulated, or anticipated use of AI scribes were included. Two reviewers independently conducted study selection, data extraction, and methodological quality appraisal using the JBI Critical Appraisal Checklist for Qualitative Research. Findings were aggregated into categories and synthesized, with confidence assessed using Confidence in the Evidence from Reviews of Qualitative Research (ConQual). Implementation context was examined descriptively. &lt;strong&gt;Results:&lt;/strong&gt; Fourteen studies published between 2024 and 2026 were included, covering primary care, outpatient specialties, intensive care, psychiatry, and allied health settings. Participants were predominantly physicians, with representation from nurses and other health care professionals. Fourteen studies contributed 52 qualitative findings, aggregated into 8 categories and 4 synthesized findings: (1) AI scribes reduce documentation burden while redistributing documentation work toward review and correction; (2) AI scribes reshape clinical interactions by enhancing patient-centered care while introducing new communication challenges; (3) trust in technology, accountability boundaries, and governance mechanisms determine the safe use of AI scribes; and (4) AI scribes drive a sociotechnical transformation of clinical practice. Health care professionals reported reduced documentation-related workload and greater clinical presence, alongside continued requirements for human verification, concerns about documentation accuracy and privacy, and challenges involving workflow integration and professional expression. Of the 52 findings, 45 originated from real-world use or implementation, 4 from simulated use, and 3 from preimplementation settings. ConQual confidence was high for 3 synthesized findings and moderate for the finding concerning technology trust, accountability, and governance. &lt;strong&gt;Conclusions:&lt;/strong&gt; AI scribes may reduce documentation burden and support patient-centered clinical interactions, but they also redistribute documentation responsibilities toward clinician review and quality control. Safe implementation requires reliable documentation, clear accountability, appropriate governance, and alignment with clinical workflows. The evidence is limited by incomplete reporting of researcher reflexivity, uneven professional representation, and limited evidence from sustained long-term implementation. Further rigorous, profession-specific, and longitudinal qualitative research is warranted. &lt;strong&gt;Trial Registration:&lt;/strong&gt; PROSPERO International Prospective Register of Systematic Reviews CRD420261450390; https://www.crd.york.ac.uk/PROSPERO/view/CRD420261450390 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/133bd0792179fb709b668e60d1a89812" />
 
@@ -3778,7 +3778,7 @@ Following NIH Director Jay Bhattacharya's comments that two agency papers invest
 
 - Source: `jmir_ai` · published `2026-12-18` · freshness `fresh`
 - Reading value: `60` · status: `scored`
-- Event: `new` · identity: `url:https://ai.jmir.org/2026/1/e108742/`
+- Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e108742/`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Electronic health records (EHRs) contain longitudinal clinical histories, but movement in learned latent patient representations is difficult to interpret. A large latent step may reflect documented clinical change, documentation volume, patient identity, model architecture, or recurrent temporal structure. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to determine what encounter-to-encounter movement represents in recurrent graph embeddings learned from Fast Healthcare Interoperability Resources (FHIR)–based patient graphs, separating semantic alignment with documented clinical content, recurrent temporal structure, and prior-sensitive static geometry. &lt;strong&gt;Methods:&lt;/strong&gt; We analyzed a retrospective single-institution melanoma cohort from a German university hospital. Patient histories were represented as FHIR-based longitudinal graphs with encounter nodes connected to &lt;i&gt;ICD-10-GM&lt;/i&gt; (&lt;i&gt;International Statistical Classification of Diseases, Tenth Revision, German Modification&lt;/i&gt;) diagnosis codes, OPS (Operationen- und Prozedurenschlüssel) procedure codes, and encounter-type tokens. A graph neural variational autoencoder with graph attention message passing and a recurrent encounter module produced 256-dimensional patient-state trajectories. We analyzed 51,538 encounter states from 2990 patients (48,548 consecutive transitions). For each transition, we measured update magnitude, code-set Jaccard distance, persistence, postupdate direction, and Lyapunov-style divergence. We compared the trained encoder with 5 untrained encoders and with global and within-patient temporal shuffles under identical update-size conditioning, used patient-level bootstrap inference, evaluated held-out patients, and tested component attribution with separately trained matched controls. &lt;strong&gt;Results:&lt;/strong&gt; The latent point cloud showed low-dimensional, regime-like phase-space organization, but controls classified intrinsic dimensionality, silhouette structure, and dwell-like occupancy as prior-sensitive. Code-set Jaccard distance correlated with update magnitude (Spearman &lt;i&gt;ρ&lt;/i&gt;=0.278, 95% CI 0.262-0.295; untrained encoders &lt;i&gt;ρ&lt;/i&gt;=0.023) and was the strongest independent predictor in a standardized attribution model (β=0.229, 95% CI 0.208-0.251), also after adjustment for interencounter interval and calendar year. Large updates were not documentation-density artifacts: they had fewer target codes than small updates but higher code-set dissimilarity (0.632 vs 0.561). Generic encounter-class change was not enriched among large updates (0.306 vs 0.309; odds ratio [OR] 0.99, 95% CI 0.91-1.07). On the recurrent state, persistence of displacement after large updates (Cohen &lt;i&gt;d&lt;/i&gt;=1.01) and Lyapunov-style divergence (&lt;i&gt;λ&lt;/i&gt;=0.100) exceeded both untrained encoders (&lt;i&gt;d&lt;/i&gt;=0.35; &lt;i&gt;λ&lt;/i&gt;=0.071) and within-patient shuffles (&lt;i&gt;d&lt;/i&gt;=0.49; &lt;i&gt;λ&lt;/i&gt;=0.000), also in held-out patients, whereas postupdate reorientation was largely explained by update-size conditioning. Matched component controls showed that removing recurrent history preserved Jaccard-step calibration but reduced persistence, and an unordered bag-of-codes model reproduced the calibration. &lt;strong&gt;Conclusions:&lt;/strong&gt; Recurrent FHIR graph embeddings are best interpreted through patient-state updates rather than static latent regimes. Encounter content calibrates how far the latent state moves, whereas ordered recurrent history shapes how long the resulting displacement persists over subsequent encounters. Static clusters and dwell-like occupancy are not validated clinical regimes. Instead, latent states encode learned, content-calibrated, and temporally persistent dynamics of coded documentation. Their clinical interpretation requires identically conditioned controls and validation against independently ascertained clinical events. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/17f8f2a72974d00523a2176b60d2b239" />
 
@@ -3786,7 +3786,7 @@ Following NIH Director Jay Bhattacharya's comments that two agency papers invest
 
 - Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
 - Reading value: `69` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/`
 
 <p><a href="https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/"><img width="1024" height="614" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-1024x614.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-1024x614.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-300x180.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-767x460.jpg 767w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway.jpg 1250w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></p><p>Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to-head test conducted by Novo. </p> <p>The post <a href="https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/">Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3794,14 +3794,14 @@ Following NIH Director Jay Bhattacharya's comments that two agency papers invest
 
 - Source: `medtech_dive_primary` · published `2026-12-18` · freshness `fresh`
 - Reading value: `57` · status: `scored`
-- Event: `new` · identity: `url:https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/`
+- Event: `seen` · identity: `url:https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/`
 
 Nyra Medical said Tuesday it raised $77 million for clinical development of a mitral valve repair technology. The device, the investigational Carlen system, augments one leaflet to treat functional mitral regurgitation. The design sets Carlen apart from Abbott’s MitraClip and Edwards Lifesciences’ Pascal. Norwest and Arboretum Ventures co-led the Series B round. Existing investors, including Medtronic, participated in the raise.
 
 ### [Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this](https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
-- Reading value: `pending` · status: `failed`
+- Reading value: `21` · status: `needs_review`
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss`
 
 Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.
@@ -3810,7 +3810,7 @@ Patients use chatbots to read their medical scans — but there are dangers here
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `33` · status: `needs_review`
-- Event: `updated` · identity: `url:https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss`
 
 “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.
 
@@ -3818,7 +3818,7 @@ Patients use chatbots to read their medical scans — but there are dangers here
 
 - Source: `medtech_dive_primary` · published `2026-12-18` · freshness `fresh`
 - Reading value: `62` · status: `scored`
-- Event: `new` · identity: `url:https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/`
+- Event: `seen` · identity: `url:https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/`
 
 Quest Diagnostics said this week that its laboratory test panel containing more than 50 biomarkers is now available in the Apple Health app on the iPhone and iPad in the U.S. Biomarkers include cholesterol, cardiac and glucose labs. The lab panel is intended to provide preventive health insights, the company said, and includes biomarkers for assessing cardiometabolic health and organ function as well as biometric readings that measure blood pressure, height, weight and waist and hip circumferences. For $119, a person can buy the panel through the app and schedule a blood draw and biometric readings at a Quest patient service center. Test results are delivered via the app. Quest has more than 2,000 service centers in the U.S.
 
@@ -3826,7 +3826,7 @@ Quest Diagnostics said this week that its laboratory test panel containing more 
 
 - Source: `jmir_mhealth` · published `2026-12-18` · freshness `fresh`
 - Reading value: `65` · status: `scored`
-- Event: `new` · identity: `url:https://mhealth.jmir.org/2026/1/e110725`
+- Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e110725`
 
 <strong>Background:</strong> Emergency department (ED) visits driven by cancer and treatment-related symptoms are common, costly, and potentially preventable. Electronic patient-reported outcome (ePRO) monitoring has reduced ED usage in clinical trials, but real-world evidence is limited, few studies have distinguished avoidable from all-cause ED visits, and engagement with SMS-delivered ePRO has not been characterized. <strong>Objective:</strong> This study aimed to examine real-world engagement with SMS-delivered ePRO symptom monitoring and its association with ED usage among patients enrolled in a virtual oncology care platform. <strong>Methods:</strong> This retrospective cohort study included 2343 patients enrolled for at least 180 days in Cureety, a virtual oncology care platform that delivers weekly ePRO assessments by SMS. We described ePRO completion and the patient characteristics associated with it. Associations between ePRO completion and avoidable and all-cause ED visits within 180 days were examined using negative binomial regression. Mixed-effects logistic regression across 30-day periods separated within- from between-patient variation in engagement, with within-patient engagement measured in the period before each outcome period. Exploratory models examined whether severe reports preceded avoidable ED visits. <strong>Results:</strong> Patients completed a mean of 11.9 (SD 9.5) surveys within 180 days, and 366 of 2343 (15.6%) completed none; completion was largely similar across patient characteristics. Across 180 days, each additional completed survey was associated with fewer all-cause ED visits (commercial: incidence rate ratio [IRR] 0.956, 95% CI 0.943-0.969; Medicare: IRR 0.984, 95% CI 0.973-0.995). Completion was associated with fewer avoidable ED visits among commercial patients (IRR 0.964, 95% CI 0.941-0.986) but not Medicare patients (IRR 1.003, 95% CI 0.979-1.028). Associations persisted under a narrower avoidable definition for the cumulative models among Commercial patients. In 30-day models, patients with higher average completion had lower odds of an all-cause ED visit (odds ratio [OR] 0.832, 95% CI 0.785-0.882; <i>P</i>&lt;.001). However, completing more surveys than usual in one period was not associated with ED visits in the following period (all-cause: OR 1.114, 95% CI 0.981-1.265; avoidable: OR 1.080, 95% CI 0.830-1.405). High-risk status was associated with approximately twice the rate of ED visits. Severe symptom reports were not associated with subsequent avoidable ED visits. <strong>Conclusions:</strong> SMS-delivered ePRO monitoring may be a feasible way to engage patients across subgroups in routine oncology care. Because cumulative completion counts cannot distinguish a sustained monitoring benefit from patient selection, real-world evaluations of ePRO monitoring should use comparison groups or preenrollment usage baselines and should measure the clinical response to symptom reports.
 
@@ -3850,7 +3850,7 @@ Samsung Electronics today announced that Grand Theft Auto VI is now playable on 
 
 - Source: `npj_digital_medicine` · published `2026-12-18` · freshness `fresh`
 - Reading value: `46` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03537-x`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03537-x`
 
 AI-enabled clinical decision support can improve outcomes when aligned with clinician workflows and cognitive demands, yet most evaluations focus on technical performance and adoption rather than human performance. We developed and content validated a brief, expert-informed Survey of Human Performance Evaluation for AI (SHAPE-AI) for near-real-time assessment of how clinical AI affects human performance. Using a construct-driven, multi-stage process grounded in human aperformance constructs, we generated and iteratively refined items through two expert panels. Six clinical informatics experts rated representativeness and clarity using content validity indices, followed by seven human factors experts who refined constructs, item wording, and response formats via ratings and focus groups, emphasizing discriminant validity, bias mitigation, and operational feasibility. The resulting instrument comprises 10 core items plus one optional verification-behavior item, capturing eight domains: perceived impact, perceived explainability, agreement with findings, agreement with recommendations, trust, workload, provider-patient relationship, and unexpected outcomes. Effects on team communication and coordination are captured within the perceived-impact domain. SHAPE-AI offers a concise, theoretically grounded tool to monitor human performance in AI-enabled care.
 
@@ -3858,7 +3858,7 @@ AI-enabled clinical decision support can improve outcomes when aligned with clin
 
 - Source: `jmir_medinform` · published `2026-12-18` · freshness `fresh`
 - Reading value: `63` · status: `scored`
-- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e104412`
+- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e104412`
 
 <strong>Background:</strong> Alzheimer disease (AD) is characterized by heterogeneous neurodegeneration and accelerated brain aging. However, regional and longitudinal patterns of multimodal brain age remain unclear. <strong>Objective:</strong> This study aimed to develop region-specific brain age models and to characterize spatiotemporal trajectories across the spectrum of mild cognitive impairment (MCI) and probable AD dementia. <strong>Methods:</strong> We analyzed 1156 imaging sessions from 409 participants in the Alzheimer’s Disease Neuroimaging Initiative (ADNI), including 188 cognitively normal (CN) participants, 173 participants with MCI, and 48 participants with probable AD dementia. Region-specific brain age models were developed for 90 gray matter regions and 48 white matter tracts using gray matter and fractional anisotropy (FA) maps. Within each region or tract, elastic net regression was used to select voxels, and Gaussian process regression was used to predict brain age. Models were trained in 113 CN participants and then applied to an independent group of 75 CN participants and to the MCI and probable AD dementia groups. Brain age gap was calculated and compared between each clinical group and the independent CN test group by using generalized estimating equations. Structures that survived Bonferroni correction and ranked in the top 10% by z statistic in both clinical groups were then examined longitudinally. Finally, 22 machine learning classifiers were evaluated using clinical variables with or without regional brain age gaps to classify subsequent cognitive decline. <strong>Results:</strong> In the independent CN test dataset, the median mean absolute error before age-bias correction was 5.40 (IQR 5.10-5.67) years for gray matter models and 5.59 (IQR 5.28-5.83) years for FA models. After correction, the corresponding values were 3.06 (IQR 2.90-3.30) years and 2.71 (IQR 2.57-2.94) years, respectively. Compared with the independent CN group, higher brain age gaps were observed in 13 of 90 gray matter regions and 5 of 48 white matter tracts in MCI after Bonferroni correction, and in 81 of 90 regions and 29 of 48 tracts in probable AD dementia. The 6 shared top-ranked structures were the left hippocampus, bilateral parahippocampal gyri, left amygdala, right external capsule, and right cingulum (hippocampus). Brain age gap was already elevated at baseline in these structures, whereas no group difference in the rate of change remained significant after correction for multiple comparisons. Adding baseline regional brain age gaps to clinical variables increased the cross-validated area under the receiver operating characteristic curve (AUC) for subsequent cognitive decline from 0.66 to 0.77. In the independent test dataset, the selected Gaussian naive Bayes classifier achieved an AUC of 0.80, compared with 0.77 using clinical variables alone. <strong>Conclusions:</strong> Our findings provide an age-referenced characterization of regional structural abnormalities in MCI and probable AD dementia and support further evaluation of regional brain age measures for risk stratification.
 
@@ -3866,7 +3866,7 @@ AI-enabled clinical decision support can improve outcomes when aligned with clin
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `19` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss`
 
 Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.
 
@@ -3882,7 +3882,7 @@ At an international machine learning conference, researchers underscore that AI 
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `pending` · status: `failed`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss`
 
 FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.
 
@@ -3890,7 +3890,7 @@ FDA officials announced a proposed rule on Friday to speed up clinical trials an
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `37` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss`
 
 Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.
 
@@ -3898,7 +3898,7 @@ Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedH
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss`
 
 A next-generation weight loss treatment from Novo Nordisk received U.S. approval, giving the company a chance to regain its footing in the obesity market
 
@@ -3906,7 +3906,7 @@ A next-generation weight loss treatment from Novo Nordisk received U.S. approval
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `11` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss`
 
 From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.
 
@@ -3914,7 +3914,7 @@ From new hires to departures, promotions and transfers, here are the latest comi
 
 - Source: `jmir` · published `2026-12-18` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e108887`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e108887`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Digital health solutions, especially digital therapeutics (DTx), face a persistent research-implementation gap. Divergent conceptualizations of economic value between DTx researchers and implementers may contribute to limited adoption at scale, yet the similarities and differences between these groups’ frameworks for economic value have not been studied. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to examine the extent to which DTx researchers and implementers agree on how to demonstrate economic value, what their agreement and divergence reveal about whether the resulting concept maps can serve as a boundary object between the 2 groups, and what practices could strengthen that role. &lt;strong&gt;Methods:&lt;/strong&gt; An integrated mixed methods design was used, combining group concept mapping (GCM), Procrustes analysis, and focus group discussions (FGDs). Thirty-seven participants (18 researchers and 19 implementers) sorted 59 factors influencing DTx economic value, generating 1 concept map per group. Procrustes analysis with permutation testing quantified structural alignment between the 2 resulting point maps, with residual clusters identifying zones of convergence and divergence. Two FGDs (n=5 and n=7) with experienced DTx professionals were analyzed thematically, with deductive coding against Star and Griesemer’s 5 boundary object properties and inductive coding to identify explanatory mechanisms and alignment practices. The quantitative and qualitative findings were integrated by using the concept maps and residual zones as discussion stimuli and by comparing the quantitative findings with the qualitative accounts in a joint display, classifying their fit as confirmation, expansion, or discordance. &lt;strong&gt;Results:&lt;/strong&gt; Procrustes analysis revealed that of 59 factors, 34 (58%) were positioned with near-identical spatial logic by both groups, concentrated in clinical and economic fundamentals. Divergence was concentrated toward later life cycle stages, with 3 high-divergence residual clusters in implementation and adoption domains. FGD accounts helped interpret these patterns, explaining some and qualifying others. Participants attributed convergence on clinical evidence to the objectivity of clinical outcome metrics but qualified their convergence on the core value proposition as fragile once economic decision makers differ from users. They explained the largest residual, interoperability, as a deployment prerequisite for implementers but a data quality question for researchers. FGD participants’ accounts supported interpretive flexibility, dual structure, and robustness as boundary object properties, while the mediating function and liminal nature received only partial or preliminary support, bounded by the facilitated research setting. &lt;strong&gt;Conclusions:&lt;/strong&gt; The GCM concept maps exhibit properties consistent with designated, or candidate, boundary objects and show preliminary evidence of a mediating function; whether they become boundary objects-in-use requires demonstration in actual DTx development and implementation settings. By identifying where shared understanding holds and where it is strained, the study reframes the research-implementation gap as a compelling coordination opportunity, identifying where deliberate alignment efforts would be most consequential for DTx to generate and demonstrate economic value at scale. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/f9917c9ae672c4b00c04cc8221336865" />
 
@@ -3922,7 +3922,7 @@ From new hires to departures, promotions and transfers, here are the latest comi
 
 - Source: `crunchbase_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `17` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/`
 
 This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.
 
@@ -3930,7 +3930,7 @@ This is the last full week startups had to announce funding rounds before the ho
 
 - Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
 - Reading value: `52` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/`
 
 <p><a href="https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure.</p> <p>The post <a href="https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/">UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3938,7 +3938,7 @@ This is the last full week startups had to announce funding rounds before the ho
 
 - Source: `nih_funding` · published `2026-12-18` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html`
 
 Notice NOT-OD-27-020 from the NIH Guide for Grants and Contracts
 
@@ -3946,7 +3946,7 @@ Notice NOT-OD-27-020 from the NIH Guide for Grants and Contracts
 
 - Source: `npj_digital_medicine` · published `2026-12-18` · freshness `fresh`
 - Reading value: `64` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03703-1`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03703-1`
 
 This study aimed to develop a deep learning (DL) network to assess suitability of echocardiograms and to evaluate its relevance for assessing clinical outcome. Echocardiograms from individuals participating in the MyoVasc study were assessed for suitability by a board-certified cardiologist. A vision transformer network was trained on the suitability grades. Agreement between network and board-certified cardiologist (Kappa = 0.61) was superior to the cardiologist in training (Kappa = 0.28). In multivariable Cox regression analysis, automatically and manually derived left ventricular ejection fraction (LVEF) measures had comparable performance when predicting HF worsening (pdifference = 0.30). However, automatic LVEF measures were only predictive of HF worsening when obtained from suitable videos (HR: 1.96[1.69;2.33], p &lt; 0.001), as opposed to unsuitable videos (HR: 1.20[0.87;1.69], p = 0.26). A similar trend was observed for all-cause mortality (HRunsuitable = 1.30[1.03;1.64] versus HRsuitable = 1.61[1.43;1.85]). The interaction between LVEF and image suitability in HF worsening prediction was significant for both expert (p = 0.005) and network prediction (p &lt; 0.001). The reduction in prognostic performance was more pronounced when image unsuitability was determined by the DL network. Automated image suitability assessment may provide a quality-control step for reliable DL-based echocardiographic workflows. Integrating suitability evaluation into AI-driven echocardiographic workflows improves prognostic robustness and represents a step toward safe and effective clinical deployment of automated tools.
 
@@ -3954,7 +3954,7 @@ This study aimed to develop a deep learning (DL) network to assess suitability o
 
 - Source: `medical_device_network` · published `2026-12-18` · freshness `fresh`
 - Reading value: `28` · status: `scored`
-- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/`
+- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/`
 
 <p>Volta's Organization Index adds a signal-based score to cardiologists’ own judgement of how a patient’s cardiac rhythm is evolving during an AF procedure.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/">Volta Medical launches rhythm measurement tool for AF ablation</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
@@ -3962,7 +3962,7 @@ This study aimed to develop a deep learning (DL) network to assess suitability o
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `16` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss`
 
 What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the "Readout LOUD" podcast.
 
@@ -3970,7 +3970,7 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 
 - Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
 - Reading value: `27` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/`
 
 <p><a href="https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/"><img width="600" height="369" src="https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596-600x369.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596-600x369.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596-300x185.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596.jpg 754w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, sometimes, what to stop doing.</p> <p>The post <a href="https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/">Why More Deals Do Not Guarantee Health System Growth</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3978,7 +3978,7 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 
 - Source: `oura_blog` · published `2026-12-18` · freshness `fresh`
 - Reading value: `28` · status: `needs_review`
-- Event: `new` · identity: `url:https://ouraring.wpengine.com/oura-health-records/`
+- Event: `seen` · identity: `url:https://ouraring.wpengine.com/oura-health-records/`
 
 <p>Your Oura Ring knows a lot about you: how you slept last night, how many steps you’ve taken today, or how your HRV has shifted over the years. But it doesn&#8217;t know the things your doctor knows, such as a health condition, new medication you’re taking, or a recent surgery you’ve had. That context matters. [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/oura-health-records/">Your Health History, All in One Place: Introducing Oura Health Records</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
@@ -3986,9 +3986,17 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 
 - Source: `stat_news_feed` · published `2026-12-18` · freshness `fresh`
 - Reading value: `22` · status: `needs_review`
-- Event: `updated` · identity: `url:https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss`
 
 Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.
+
+### [Anthropic Expands Blocks on LLM Research](https://twitter.com/Sam_McCandlish/status/2134118897267728668)
+
+- Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://twitter.com/Sam_McCandlish/status/2134118897267728668`
+
+Hacker News community signal; score 13.
 
 ---
 
