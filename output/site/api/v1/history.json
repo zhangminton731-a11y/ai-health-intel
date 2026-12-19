@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T06:12:27+00:00",
+  "generated_at": "2026-12-19T13:15:13+00:00",
   "as_of": "2026-12-19",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -1447,7 +1447,9 @@
         "observed_in_sources": [
           "fda_press"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-19T06:12:27+00:00",
         "source_id": "fda_press",
         "upstream_id": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
       },
