@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-20
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 499
+> Daily status: **complete_with_warning** · sources 27/28 · items 499
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -3972,7 +3972,7 @@ Distance has always been one of the greatest obstacles for rural cancer patients
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662`
 
-Hacker News community signal; score 331.
+Hacker News community signal; score 399.
 
 ### [Airports and AI disruption in healthcare](https://www.nature.com/articles/s41746-026-03741-9)
 
@@ -3996,7 +3996,7 @@ Functional MRI (fMRI)-based classification is limited by manually designed netwo
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.youtube.com/watch?v=YGoV73qx12c`
 
-Hacker News community signal; score 76.
+Hacker News community signal; score 84.
 
 ### [Opinion: What do students gain from the first two years of medical school?](https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss)
 
