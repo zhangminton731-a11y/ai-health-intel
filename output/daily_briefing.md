@@ -3970,9 +3970,9 @@ Distance has always been one of the greatest obstacles for rural cancer patients
 
 - Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662`
+- Event: `updated` · identity: `url:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662`
 
-Hacker News community signal; score 228.
+Hacker News community signal; score 331.
 
 ### [Airports and AI disruption in healthcare](https://www.nature.com/articles/s41746-026-03741-9)
 
@@ -3996,7 +3996,7 @@ Functional MRI (fMRI)-based classification is limited by manually designed netwo
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.youtube.com/watch?v=YGoV73qx12c`
 
-Hacker News community signal; score 47.
+Hacker News community signal; score 76.
 
 ### [Opinion: What do students gain from the first two years of medical school?](https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss)
 
