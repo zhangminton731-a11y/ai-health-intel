@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T13:20:05+00:00",
-  "as_of": "2026-12-20",
+  "generated_at": "2026-12-21T00:23:44+00:00",
+  "as_of": "2026-12-21",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
@@ -128,7 +128,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-17",
       "reasons": {
         "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
@@ -259,7 +259,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
@@ -386,7 +386,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
@@ -514,7 +514,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
@@ -642,7 +642,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
@@ -768,7 +768,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
@@ -897,7 +897,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
@@ -1026,7 +1026,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
@@ -1155,7 +1155,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "4 天前",
+      "when": "5 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
@@ -1283,7 +1283,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -1410,7 +1410,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -1533,7 +1533,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -1661,7 +1661,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
@@ -1790,7 +1790,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
@@ -1917,7 +1917,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -2045,7 +2045,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -2173,7 +2173,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -2301,7 +2301,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -2430,7 +2430,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -2557,7 +2557,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -2685,7 +2685,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -2815,7 +2815,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -2940,7 +2940,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
@@ -3068,7 +3068,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
@@ -3193,7 +3193,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
@@ -3322,7 +3322,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
@@ -3450,7 +3450,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -3579,7 +3579,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -3706,7 +3706,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
@@ -3837,7 +3837,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
@@ -3964,7 +3964,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
@@ -4091,7 +4091,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
@@ -4218,7 +4218,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -4346,7 +4346,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -4475,7 +4475,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -4601,7 +4601,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -4728,7 +4728,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -4857,7 +4857,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
@@ -4987,7 +4987,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
@@ -5114,7 +5114,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
@@ -5241,7 +5241,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
@@ -5368,7 +5368,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-02",
       "reasons": {
         "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
@@ -5496,7 +5496,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项横断面诊断准确性研究以193例组织病理确诊皮损实测10款AI皮肤癌应用，显示没有一款能同时达到可用的敏感度与特异度阈值。临床研究者可借鉴其患者层面判定规则、多操作者重复输入设计和局限性披露；但肤色代表性不足、部分应用使用打印图像照片输入，且结论仅针对特定时间点应用版本，外推需谨慎。"
@@ -5625,7 +5625,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "该随机对照试验在低外科风险TAVI人群中直接比较NOAC与ASA单药策略，以盲法核心实验室CT评估的HALT为主要疗效终点，并设置安全复合终点，为术后抗栓策略提供了可复用的终点定义与效应量估计。主要限制是样本量360例、单国三中心、开放标签设计，且安全终点文本中非劣效性结论被截断，需核对完整统计结果后再作临床推广判断。"
@@ -5754,654 +5754,10 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-01",
       "reasons": {
         "research": "这项国际多中心随机试验提供了明确证据：急性心梗PCI前启用依洛尤单抗一线治疗显著提高1年LDL-C达标率，但未观察到临床终点获益，为PCSK9抑制剂“急性多效性”假设提供了重要阴性判断。主要限制是摘要未给出临床终点具体数值与安全性细节，且为开放标签设计。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.jmir.org/article/view/jmir_v28i1e90730",
-      "t": "基于数字正念的精神疾病干预措施：系统评价和荟萃分析",
-      "te": "Digital Mindfulness–Based Interventions for Psychiatric Disorders: Systematic Review and Meta-Analysis",
-      "s": "结论：数字 MBI 对多个临床人群的精神症状产生了小到中度的减轻，10 个结果领域中的 6 个领域具有中等质量的证据。考虑到显着的异质性和广泛的预测区间，这些影响应该被解释为异质文献的平均值，而不是统一概括的单一发现。对于无法获得面对面护理的患者来说，数字 MBI 可能会提供一种可靠、成本更低、更容易融入分级护理模式的选择。未来的研究应该将数字化与面对面的 MBI 进行比较，包括针对代表性不足的疾病（例如饮食失调、人格障碍、双相情感障碍和物质使用障碍）的随机对照试验，并使用纵向设计来测试中介因素。结果：我们纳入了 64 篇论文，描述了 61 个独立样本（N=7833；",
-      "se": "Conclusions: Digital MBIs produced small-to-moderate reductions in psychiatric symptoms across multiple clinical populations, with moderate-certainty evidence for 6 of the 10 outcome domains. Given the substantial heterogeneity and wide prediction interval, these effects should be interpreted as an average across a heterogeneous body of literature rather than as a single finding that generalizes uniformly. For patients who cannot access in-person care, digital MBIs may offer a credible, lower-cost, more accessible option for integration into stepped-care models. Future research should compare digital with in-person MBIs, include RCTs for underrepresented conditions (eg, eating disorders, personality disorders, bipolar disorder, and substance use disorders), and use longitudinal designs to test mediators. Results: We included 64 papers describing 61 independent samples (N=7833;",
-      "u": "https://www.jmir.org/article/view/jmir_v28i1e90730",
-      "image": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/57dfc605221a8c783ffac7adaa8e9b47",
-      "src": "Journal of Medical Internet Research",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "consumer",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "analysis",
-        "validation"
-      ],
-      "event": "new",
-      "provenance": {
-        "image_url": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/57dfc605221a8c783ffac7adaa8e9b47",
-        "observed_in_sources": [
-          "jmir"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "jmir",
-        "upstream_id": "https://www.jmir.org/article/view/jmir_v28i1e90730"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-01T09:57:04+00:00",
-        "input_hash": "cf8fcca140e6bcdc275d14a282ca0ec1078c9b6522f1224188f6cb28914007d2",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "6c0024b0-a04d-4d1d-aa97-f092251f9e31",
-              "seconds": 1.77,
-              "usage": {
-                "completion_tokens": 183,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 997,
-                "prompt_tokens": 1893,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 2076
-              }
-            },
-            "support": "We included 64 papers describing 61 independent samples (N=7833; 544 effect sizes) published between 2008 and 2025. The overall pooled effect favored digital MBIs over control conditions (d=0.34, 95% ",
-            "total": 71
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该综述纳入61个独立样本、544个效应量，并采用GRADE分级，为数字正念干预在多个精神科结局上提供了当前较完整的效应估计与证据确定性判断；主要限制是异质性高、预测区间宽、调节因素均不显著，读者可据此设计对照研究与选择未覆盖的适应证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "be4da179-69a7-4ff5-a992-891aa7dfd096",
-              "seconds": 1.49,
-              "usage": {
-                "completion_tokens": 148,
-                "prompt_cache_hit_tokens": 1664,
-                "prompt_cache_miss_tokens": 229,
-                "prompt_tokens": 1893,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1664
-                },
-                "total_tokens": 2041
-              }
-            },
-            "support": "We included 64 papers describing 61 independent samples (N=7833; 544 effect sizes) published between 2008 and 2025.",
-            "total": 72
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-30",
-      "reasons": {
-        "research": "这是首个仅限临床人群、覆盖10个精神科结局并附GRADE分级的数字正念干预meta分析，提供了合并效应、异质性与预测区间，可帮助研究者判断证据强度设计试验；但异质性高、调节因素均不显著，效应不能直接外推。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43112883",
-      "t": "Risvutatug rezetecan 与拓扑替康治疗中国复发性小细胞肺癌患者的疗效 (ARTEMIS-008)：一项开放标签、多中心、3 期随机对照试验。",
-      "te": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.",
-      "s": "背景 在一线铂类治疗后，复发性小细胞肺癌 (SCLC) 的治疗选择仍然有限。 Risvutatug rezetecan 是一种 B7-H3 导向的抗体药物缀合物，在 1 期 ARTEMIS-001 试验中显示出有希望的抗肿瘤活性。因此，我们评估了 risvutatug rezetecan 与拓扑替康在复发性 SCLC 患者中的疗效和安全性。方法 这项多中心、开放标签、随机、3 期对照试验 (ARTEMIS-008) 在中国 20 个省或直辖市的 57 家医院进行。一线铂类治疗后进展或复发的 SCLC 成年患者被随机分配 (1:1) 接受每 3 周静脉注射 risvutatug rezetecan 8·0 mg/kg 或在每个 3 周周期的第 1-5 天静脉注射拓扑替康 1·2 mg/m 2 。",
-      "se": "Background Treatment options remain limited for relapsed small-cell lung cancer (SCLC) after first-line platinum-based therapy. Risvutatug rezetecan, a B7-H3-directed antibody-drug conjugate, showed promising antitumour activity in the phase 1 ARTEMIS-001 trial. We therefore assessed the efficacy and safety of risvutatug rezetecan versus topotecan in patients with relapsed SCLC. Methods This multicentre, open-label, randomised, phase 3 controlled trial (ARTEMIS-008) was conducted at 57 hospitals in 20 provinces or municipalities in China. Adult patients with SCLC that had progressed or relapsed after first-line platinum-based therapy were randomly assigned (1:1) to receive either intravenous risvutatug rezetecan 8·0 mg/kg every 3 weeks or intravenous topotecan 1·2 mg/m 2 on days 1-5 of each 3-week cycle.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)02194-x",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43112883",
-        "upstream_id": "43112883"
-      },
-      "tier": "must_read",
-      "freshness": "fresh",
-      "rel": 85,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-02T08:02:04+00:00",
-        "input_hash": "24c860d5012b5891abcad6f6551501970241c7a59a761aaea9a979cf50199776",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 9,
-              "novelty": 9,
-              "relevance": 9,
-              "significance": 9,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这项III期随机对照试验报告了B7-H3 ADC在复发小细胞肺癌中较拓扑替康显著延长总生存（HR 0.46），为研究者提供了新的靶点和疗效证据，并含安全性数据；但摘要未给出具体不良事件谱，且为开放标签、中期分析、单国多中心，解读时需注意这些限制。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "99692fbb-1c7c-4310-b6cf-2b6911a13950",
-              "seconds": 1.99,
-              "usage": {
-                "completion_tokens": 197,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 639,
-                "prompt_tokens": 1535,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1732
-              }
-            },
-            "support": "Median overall survival was significantly longer with risvutatug rezetecan (18·5 months, 95% CI 14·3-not estimable) than with topotecan (10·3 months, 8·6-12·2; HR 0·46, 95% CI 0·35-0·62; p",
-            "total": 89
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 9,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "1cbf9abb-6e81-4fcd-ba35-de0b960d6592",
-              "seconds": 1.69,
-              "usage": {
-                "completion_tokens": 181,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 255,
-                "prompt_tokens": 1535,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1716
-              }
-            },
-            "support": "Median overall survival was significantly longer with risvutatug rezetecan (18·5 months, 95% CI 14·3-not estimable) than with topotecan (10·3 months, 8·6-12·2; HR 0·46, 95% CI 0·35-0·62; p",
-            "total": 82
-          }
-        ],
-        "score": 85,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-30",
-      "reasons": {
-        "research": "该III期随机对照试验在复发SCLC中显示B7-H3 ADC较拓扑替康显著延长总生存（HR 0.46），为后线治疗提供了新的循证选项，研究者可关注其开放标签设计、期中分析及统计学假设对结论稳健性的影响。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43112882",
-      "t": "中度至重度活动性溃疡性结肠炎 (VERDICT) 的治疗目标：一项 4 期随机对照试验。",
-      "te": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
-      "s": "背景 观察数据支持通过更严格的溃疡性结肠炎治疗目标改善结果。",
-      "se": "Background Observational data support improved outcomes with more stringent treatment targets in ulcerative colitis.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)02036-2",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business",
-        "regulation"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43112882",
-        "upstream_id": "43112882"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 76,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-02T08:02:04+00:00",
-        "input_hash": "db86b004375644302626ccdb44f55a5c38c82abf32a386b9243378cc15d74814",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c23079c0-e7ed-4b09-a7bd-5aaf19e6b0ff",
-              "seconds": 1.74,
-              "usage": {
-                "completion_tokens": 176,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 611,
-                "prompt_tokens": 1507,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1683
-              }
-            },
-            "support": "Time to ulcerative colitis-related complication from target achievement was longer in group 3 than in group 1 (hazard ratio 0·33 [95% CI 0·17-0·67]; p=0·0014).",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "VERDICT头对头比较三种治疗目标，显示症状+内镜+组织学缓解较症状管理显著延长溃疡性结肠炎相关并发症时间，为治疗目标和试验终点设计提供随机对照证据。限制是摘要未给出各组并发症具体定义、绝对事件数及组织学判读一致性，无法评估效应量稳健性。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "7500b6ee-77e8-4c1b-85b7-c156f50ae06d",
-              "seconds": 1.97,
-              "usage": {
-                "completion_tokens": 167,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 227,
-                "prompt_tokens": 1507,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1674
-              }
-            },
-            "support": "Time to ulcerative colitis-related complication from target achievement was longer in group 3 than in group 1 (hazard ratio 0·33 [95% CI 0·17-0·67]; p=0·0014).",
-            "total": 78
-          }
-        ],
-        "score": 76,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-30",
-      "reasons": {
-        "research": "VERDICT是随机对照试验，直接比较三种治疗目标策略，发现组织学缓解目标较症状目标显著延长并发症时间（HR 0.33），可为溃疡性结肠炎治疗目标和试验终点设计提供证据。主要限制是摘要未披露组织学缓解组与其他组的完整比较、盲法与中心化判读细节，且为药企资助的4期研究。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43112877",
-      "t": "瑞典使用人工智能对被确定为高风险女性的乳腺癌进行补充 MRI 筛查 (ScreenTrustMRI)：一项随机对照试验。",
-      "te": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial.",
-      "s": "背景 筛查乳房X光检查可降低乳腺癌死亡率，但会漏掉相当大比例的临床重要癌症，包括淋巴结阳性疾病和较大的浸润性肿瘤。 MRI 提供更高的灵敏度，但受到成本和容量的限制。有效实施人口筛查需要准确识别能够获得最大利益的女性。我们的目的是证明在乳房 X 光检查阴性后补充 MRI 是否可以减少使用人工智能 (AI) 预测高风险女性的早期检测失败。方法 这项务实的随机对照试验 (ScreenTrustMRI) 在瑞典卡罗林斯卡大学医院进行。年龄在 40-74 岁、在国家乳房筛查计划中进行乳房 X 光检查呈阴性的女性，使用基于图像的工具 AISmartDensity 进行了基于人工智能的风险分层。",
-      "se": "Background Screening mammography lowers breast cancer mortality but misses a substantial proportion of clinically important cancers, including node-positive disease and larger invasive tumours. MRI offers higher sensitivity but is constrained by cost and capacity. Efficient implementation in population screening requires precise identification of women who would derive greatest benefit. We aimed to show whether supplemental MRI after negative mammography reduces early detection failure among women predicted to be at high risk by use of artificial intelligence (AI). Methods This pragmatic, randomised controlled trial (ScreenTrustMRI) was conducted at Karolinska University Hospital, Sweden. Women aged 40-74 years, with negative screening mammograms in the national breast screening programme, underwent AI-based risk stratification using AISmartDensity, an image-based tool.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01728-9",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43112877",
-        "upstream_id": "43112877"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 76,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-02T08:02:07+00:00",
-        "input_hash": "e4e381b9f889b1333a46493fdcd721040f526b3f588d8e31985db6725013a946",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "0d1d609a-a1dd-464f-b4d8-ab40c99e71b5",
-              "seconds": 1.82,
-              "usage": {
-                "completion_tokens": 132,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 675,
-                "prompt_tokens": 1571,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1703
-              }
-            },
-            "support": "Among women identified as high risk by AI, supplemental MRI resulted in a reduction in early detection failure compared with mammography alone.",
-            "total": 76
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是一项在人群筛查框架内完成的随机对照试验，给出AI风险分层后补充MRI降低早期检出失败的绝对风险差及置信区间，为筛查策略与资源配置提供可引用的试验级证据；限制在于单中心、入组参与率约三成、MRI依从性84%，且复合终点与27个月随访需结合全文评估外推性。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "f360dcf9-17ac-4f0a-a788-de2cbe4a5394",
-              "seconds": 2.54,
-              "usage": {
-                "completion_tokens": 149,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 163,
-                "prompt_tokens": 1571,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1720
-              }
-            },
-            "support": "Among women identified as high risk by AI, supplemental MRI resulted in a reduction in early detection failure compared with mammography alone.",
-            "total": 76
-          }
-        ],
-        "score": 76,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-30",
-      "reasons": {
-        "research": "该随机对照试验提供了AI风险分层筛选高危女性并补充MRI可降低早期检测失败率的直接证据，对乳腺癌筛查路径设计和MRI资源配置有参考价值；但为单中心实用试验、入组率约32%、27个月复合终点，外推与长期获益仍需验证。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43111799",
-      "t": "头孢吡肟-齐德巴坦与美罗培南治疗复杂性尿路感染或急性肾盂肾炎：一项随机临床试验。",
-      "te": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial.",
-      "s": "重要性 由多重耐药革兰氏阴性病原体引起的复杂性尿路感染 (UTI) 和急性肾盂肾炎的治疗选择有限。 Cefepime-zidebactam 是一种 β-内酰胺/β-内酰胺增强剂，对耐药革兰氏阴性菌具有活性。目的 确定对于患有复杂性尿路感染或急性肾盂肾炎的住院成人患者，头孢吡肟-齐德巴坦的整体治疗成功率是否不逊色于美罗培南。设计、设置和参与者 2022 年 8 月至 2024 年 11 月在全球 9 个国家的 44 个中心进行的第 3 期双盲随机临床试验。患有复杂性尿路感染或需要静脉抗菌治疗的急性肾盂肾炎的住院成人符合资格。干预措施 参与者以 2:1 的比例随机接受头孢吡肟-齐德巴坦治疗（每 8 小时静脉注射 3 g [2 g 头孢吡肟加 1 g 齐德巴坦]；",
-      "se": "Importance Complicated urinary tract infection (UTI) and acute pyelonephritis caused by multidrug-resistant gram-negative pathogens have limited treatment options. Cefepime-zidebactam is a β-lactam/β-lactam enhancer active against resistant gram-negative organisms. Objective To determine whether cefepime-zidebactam is noninferior to meropenem for overall treatment success in hospitalized adults with complicated UTI or acute pyelonephritis. Design, setting, and participants Phase 3, double-blind randomized clinical trial conducted at 44 centers in 9 countries worldwide from August 2022 to November 2024. Hospitalized adults with complicated UTI or acute pyelonephritis requiring intravenous antibacterial therapy were eligible. Interventions Participants were randomized 2:1 to receive cefepime-zidebactam (3 g intravenously every 8 hours [2 g of cefepime plus 1 g of zidebactam];",
-      "u": "https://doi.org/10.1001/jama.2026.22301",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43111799",
-        "upstream_id": "43111799"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 79,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-02T08:02:15+00:00",
-        "input_hash": "c82145619f9a157585c3f7bae0886d04113d6ac720e738543cf0e70b27a42f1b",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这项3期双盲随机试验为多重耐药革兰阴性菌所致复杂尿路感染和急性肾盂肾炎提供了新的β-内酰胺/β-内酰胺增强剂方案，其非劣效性设计、44中心9国样本和微生物学清除率差异可供研究者参考抗菌药物试验终点与复合终点设计；但需注意主分析仅纳入417/530例，缺失人群机制未见，且临床治愈两组接近、获益主要来自微生物学终点。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "a158c5a2-614a-4c27-a079-0059f57ffc7f",
-              "seconds": 2.1,
-              "usage": {
-                "completion_tokens": 176,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 625,
-                "prompt_tokens": 1521,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1697
-              }
-            },
-            "support": "Phase 3, double-blind randomized clinical trial conducted at 44 centers in 9 countries worldwide from August 2022 to November 2024.",
-            "total": 80
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 9,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "32684b4b-226b-4805-ac41-4f343b53a429",
-              "seconds": 1.83,
-              "usage": {
-                "completion_tokens": 210,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 241,
-                "prompt_tokens": 1521,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1731
-              }
-            },
-            "support": "Overall treatment success at the test-of-cure visit occurred in 89.0% (250/281) with cefepime-zidebactam vs 68.4% (93/136) with meropenem (difference, 20.6 [95% CI, 12.3-29.5] percentage points), meet",
-            "total": 79
-          }
-        ],
-        "score": 79,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-11-30",
-      "reasons": {
-        "research": "这项3期双盲试验为多重耐药革兰阴性菌所致复杂性尿路感染提供了新的β-内酰胺/β-内酰胺酶增强剂对照美罗培南的头对头非劣效证据，且微生物学清除率更高；但需注意主要疗效人群仅417/530、非劣效界值较宽（-15个百分点），且为单篇报告、尚无外部验证。"
       },
       "historical": true
     }
@@ -6518,17 +5874,6 @@
         "pmid:42669043"
       ],
       "minutes": 3
-    },
-    {
-      "date": "2026-11-30",
-      "item_ids": [
-        "pmid:43112883",
-        "pmid:43111799",
-        "pmid:43112877",
-        "pmid:43112882",
-        "url:https://www.jmir.org/article/view/jmir_v28i1e90730"
-      ],
-      "minutes": 4
     }
   ]
 }
