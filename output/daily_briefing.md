@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-21
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 499
+> Daily status: **complete_with_warning** · sources 28/28 · items 496
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -228,7 +228,7 @@ Background: Electronic health records (EHRs) can help emergency departments cond
 
 No items.
 
-## Archive · 472
+## Archive · 469
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -1133,14 +1133,6 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 - Event: `seen` · identity: `pmid:42988384`
 
 <h4>Objectives</h4>To evaluate the effectiveness of paravertebral blockade versus thoracic epidural during the perioperative period in reducing chronic post-thoracotomy pain.<h4>Design</h4>Open label, parallel group, superiority, multicentre, randomised controlled trial.<h4>Setting</h4>15 thoracic centres in the UK.<h4>Participants</h4>Adult patients undergoing thoracotomy randomised (1:1) to either paravertebral blockade or thoracic epidural using a web based service between January 2019 and September 2023.<h4>Interventions</h4>Participants in the paravertebral group received three single-shot paravertebral injections of local anaesthetic before incision <b>f</b>ollowed by placement of a paravertebral catheter. Participants in the epidural group had a thoracic epidural catheter placed and loaded with local anaesthetic before incision.<h4>Main outcome measure</h4>The primary outcome was incidence of chronic post-thoracotomy pain at six months after randomisation, defined as a 100 mm visual analogue score greater than or equal to 40 mm (indicating moderate pain) when considering worst chest pain over the past week. Secondary outcomes included acute pain (visual analogue score of 100 mm) and complications.<h4>Results</h4>770 patients were enrolled, of which 428 (56%) were male (mean (standard deviation, SD) age 66.6 (11.0) years). After 33 exclusions of patients after randomisation who did not proceed to thoracotomy, 737 remained in the modified intention-to-treat population (364 in the paravertebral group, 373 in the epidural group). Six months after randomisation, 59 (22%) of 272 participants in the paravertebral group and 47 (16%) of 292 participants in the epidural group developed chronic post-thoracotomy pain (adjusted risk ratio 1.32 (95% confidence interval (CI) 0.93 to 1.86), adjusted risk difference 0.05 (95% CI -0.01 to 0.11), P=0.12). During the acute phase, worst and average pain was greater on day 1 with paravertebral blockade (adjusted mean difference 7.7 mm (95% CI 2.8 to 12.5 mm) and 7.0 mm (95% CI 2.7 to 11.2 mm), respectively), but no different on days 2-3. Hypotension was less common in the paravertebral group than the epidural group (12% <i>v</i> 18%, respectively, adjusted risk ratio 0.66 (95% CI 0.46 to 0.94), adjusted risk difference -0.06 (95% CI -0.11 to -0.01)), as was pruritis (4% <i>v</i> 12%, adjusted risk ratio 0.37 (95% CI 0.21 to 0.64), adjusted risk difference -0.07 (95% CI -0.11 to -0.03)), although more participants in this group experienced urinary retention (12% <i>v</i> 6%, adjusted risk ratio 2.21 (95% CI 1.35 to 3.61), adjusted risk difference 0.05 (95% CI 0.01 to 0.09)), complications were similar otherwise.<h4>Conclusions</h4>Paravertebral blockade did not reduce chronic post-thoracotomy pain at six month follow-up compared to thoracic epidural. Thoracic epidural provided marginally better acute pain relief one day after the operation, but showed no difference thereafter. Postoperative complications were comparable between groups. The findings support the ongoing use of both techniques.<h4>Trial registration</h4>ClinicalTrials.gov NCT03677856.
-
-### [Samsung Employees Celebrate Diwali With Lights, Color, and Togetherness](https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness)
-
-- Source: `samsung_newsroom` · published `2026-11-06` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-employees-celebrate-diwali-with-lights-color-and-togetherness`
-
-Samsung Electronics employees across India celebrated Diwali, the festival of lights, with colorful decorations, traditional festivities, and activities that brought colleagues together. Celebrations took place at the company’s R&D centers, Design Center, manufacturing plants, corporate offices, and customer service teams, showcasing the local traditions and fostering a sense of community among employees. At Samsung India’s […]
 
 ### [Discontinuing Statins in Older Adults without Cardiovascular Disease.](https://doi.org/10.1056/nejmoa2606634)
 
@@ -2586,7 +2578,7 @@ Member states contact points for translations review
 
 - Source: `nature_biomedical_engineering` · published `2026-12-10` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01848-8`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01848-8`
 
 No summary supplied by the source.
 
@@ -3690,7 +3682,7 @@ Following NIH Director Jay Bhattacharya's comments that two agency papers invest
 
 - Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
 - Reading value: `69` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/`
 
 <p><a href="https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/"><img width="1024" height="614" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-1024x614.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-1024x614.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-300x180.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-767x460.jpg 767w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway.jpg 1250w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to-head test conducted by Novo. </p> <p>The post <a href="https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/">Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3834,7 +3826,7 @@ This is the last full week startups had to announce funding rounds before the ho
 
 - Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
 - Reading value: `52` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/`
 
 <p><a href="https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure.</p> <p>The post <a href="https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/">UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3842,7 +3834,7 @@ This is the last full week startups had to announce funding rounds before the ho
 
 - Source: `nih_funding` · published `2026-12-18` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html`
+- Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html`
 
 Notice NOT-OD-27-020 from the NIH Guide for Grants and Contracts
 
@@ -3866,7 +3858,7 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 
 - Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
 - Reading value: `27` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/`
 
 <p><a href="https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/"><img width="600" height="369" src="https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596-600x369.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596-600x369.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596-300x185.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2019/04/GettyImages-873104596.jpg 754w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, sometimes, what to stop doing.</p> <p>The post <a href="https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/">Why More Deals Do Not Guarantee Health System Growth</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3885,14 +3877,6 @@ What's in store for biotech in 2027? Our hosts give their predictions on this we
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss`
 
 Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.
-
-### [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
-
-- Source: `hn_ai_health_signals` · published `2026-12-19` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662`
-
-Hacker News community signal; score 462.
 
 ### [Airports and AI disruption in healthcare](https://www.nature.com/articles/s41746-026-03741-9)
 
@@ -3922,7 +3906,7 @@ Functional MRI (fMRI)-based classification is limited by manually designed netwo
 
 - Source: `npj_digital_medicine` · published `2026-12-20` · freshness `fresh`
 - Reading value: `60` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03574-6`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03574-6`
 
 Currently, most automated insulin delivery (AID) systems are “hybrid,” meaning that user input, e.g., carbohydrate counting, is needed prior to meals. This pilot/feasibility study evaluated a new artificial-intelligence (AI) module—bolus priming using reinforcement learning (BPRL)—added to a previously introduced neural-network AID system. Participants underwent 1-week home, 2-day hotel, and 1-week home use of AID. BPRL was enabled at the hotel randomly on day 1 or day 2 and remained active in week 2. Meals were standardized in the hotel and not restricted at home. The primary objective was non-inferiority of time in range (TIR, 3.9–10.0 mmol/L) with vs without BPRL during the hotel phase; secondary endpoints included TIR change from week 1 to week 2. Fifteen adults with type 1 diabetes completed the study. In the hotel, glycemic outcomes were similar with vs without BPRL (TIR 85.7% vs 86.5%, non-inferiority met). At home, BPRL contributed to improving TIR from 71.7% in week 1 to 77.0% in week 2, p = 0.02, without increasing hypoglycemia. In conclusion, fully automated closed-loop with AI-based bolus priming was safe and effective for adults with type 1 diabetes during a week of&nbsp;at-home use, achieving outcomes comparable to contemporary hybrid AID systems.
 
@@ -3930,7 +3914,7 @@ Currently, most automated insulin delivery (AID) systems are “hybrid,” meani
 
 - Source: `medcity_news` · published `2026-12-20` · freshness `fresh`
 - Reading value: `68` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/`
 
 <p><a href="https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/"><img width="1000" height="666" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/05/BeOne_Medicines_NJsite.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/05/BeOne_Medicines_NJsite.jpg 1000w, https://medcitynews.com/wp-content/uploads/sites/7/2026/05/BeOne_Medicines_NJsite-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/05/BeOne_Medicines_NJsite-768x511.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /></a></p><p>BeOne Medicines’ Brukinsa significantly improved overall survival compared to a chemotherapy regimen in previously untreated mantle cell lymphoma, meeting the main goal of its confirmatory Phase 3 trial. If approved in this setting, the BTK inhibitor would become the first chemo-free option for first-line treatment of this blood cancer. </p> <p>The post <a href="https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/">After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3938,7 +3922,7 @@ Currently, most automated insulin delivery (AID) systems are “hybrid,” meani
 
 - Source: `medcity_news` · published `2026-12-20` · freshness `fresh`
 - Reading value: `39` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/`
 
 <p><a href="https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/04/saving-money.jpg" class="attachment-large size-large wp-post-image" alt="Spotlight Circle Light Focus on the Coin Slot of a Pink Colored Piggy Bank on Pink Background Directly Above View." style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/04/saving-money.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2026/04/saving-money-300x200.jpg 300w" sizes="(max-width: 724px) 100vw, 724px" /></a></p><p>Bean&#8217;s seed round was led by Headline, with participation from SpringTide Ventures and Mother Ventures.</p> <p>The post <a href="https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/">Bean Secures $15M to Scale Childhood Obesity Care</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3946,7 +3930,7 @@ Currently, most automated insulin delivery (AID) systems are “hybrid,” meani
 
 - Source: `medcity_news` · published `2026-12-20` · freshness `fresh`
 - Reading value: `43` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/`
 
 <p><a href="https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/"><img width="799" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1324640929.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1324640929.jpg 799w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1324640929-300x164.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1324640929-768x419.jpg 768w" sizes="auto, (max-width: 799px) 100vw, 799px" /></a></p><p>Medical technology company Elucid raised an upsized $80M in Series D financing, backed by GE Healthcare and IAG Capital Partners. The money will further commercialize its FFR-IQ platform, which is an AI-powered imaging tool that helps physicians detect cardiovascular risks earlier. </p> <p>The post <a href="https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/">Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3954,23 +3938,15 @@ Currently, most automated insulin delivery (AID) systems are “hybrid,” meani
 
 - Source: `npj_digital_medicine` · published `2026-12-20` · freshness `fresh`
 - Reading value: `60` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03083-6`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03083-6`
 
 Clinical education must prepare medical students to conduct safe, coherent, and patient-centered interviews under conditions of uncertainty. Traditional standardized patient (SP) training is resource-intensive and difficult to scale, while case-based learning alone does not reproduce the real-time communicative demands of a consultation. We developed a scaffolding-oriented multi-agent Large Language Model (LLM) AI Standardized Patient (AI-SP) training platform (https://github.com/skylynf/agent-medu). The system includes a patient agent for simulated dialog, a tutor agent providing Socratic prompts for history taking, clinical reasoning, and empathic communication without disclosing diagnostic information, and a turn-level evaluator agent that monitors clinical progress without revealing summative scores. In a randomized controlled study (N = 100 medical students), participants were assigned to either a multi-agent (MA) scaffolding condition or a structured non-LLM control (CT) condition based on progressive information disclosure. All students completed two learning sessions under their assigned condition followed by an examination conducted in a patient-only environment. Performance was assessed using a standardized Objective Structured Clinical Examination (OSCE)-aligned rubric. While no significant difference was observed in final diagnostic accuracy between groups, the multi-agent AI standardized patient system improved final examination scores compared with the structured control condition; the most substantial and consistent improvements were observed in communication, observable empathic expression, and specific history-taking behaviors. These findings suggest that specialized LLM agents can enhance the process quality of simulated clinical interviews without artificially inflating diagnostic endpoints. To support future research, we release a multi-expert annotated dataset comprising transcripts, checklist annotations, turn-level evaluations, and OSCE-aligned scoring outcomes. This resource aims to facilitate the development of pedagogically grounded AI-SP systems and advance research on AI-supported clinical interview training.
-
-### [FDA approves clinical trial to inject cancer patients with bleach](https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach)
-
-- Source: `hn_ai_health_signals` · published `2026-12-20` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach`
-
-Hacker News community signal; score 5.
 
 ### [Kratom is Driving the Next Wave of the Opioid Crisis — and America Isn’t Prepared](https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/)
 
 - Source: `medcity_news` · published `2026-12-20` · freshness `fresh`
 - Reading value: `30` · status: `needs_review`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/`
 
 <p><a href="https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/"><img width="591" height="591" src="https://medcitynews.com/wp-content/uploads/sites/7/2017/09/GettyImages-166728398.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2017/09/GettyImages-166728398.jpg 591w, https://medcitynews.com/wp-content/uploads/sites/7/2017/09/GettyImages-166728398-150x150.jpg 150w, https://medcitynews.com/wp-content/uploads/sites/7/2017/09/GettyImages-166728398-300x300.jpg 300w" sizes="auto, (max-width: 591px) 100vw, 591px" /></a></p><p>Many have never touched heroin, fentanyl, or pills. They bought kratom and 7-OH products for energy or pain relief, with no idea how potent it was or that it could cause dependence. </p> <p>The post <a href="https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/">Kratom is Driving the Next Wave of the Opioid Crisis — and America Isn&#8217;t Prepared</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3978,33 +3954,33 @@ Hacker News community signal; score 5.
 
 - Source: `npj_digital_medicine` · published `2026-12-20` · freshness `fresh`
 - Reading value: `68` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03608-z`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03608-z`
 
 Capturing rare cardiovascular features in prolonged ECG recordings requires analyzing large numbers of heartbeats. Sequence pruning mitigates computational bottlenecks but irreversibly loses borderline physiological signals and disrupts temporal structure. Here, we introduce a unified framework integrating multi-criteria pruning, instance recovery, and evidence-graph reconstruction. Instead of confidence-based dropping, our model prunes unreliable, low-informativeness, and over-represented background beats. To counteract information loss, an anchor-based recovery mechanism retrieves morphologically similar beats from the reliable pool. The resulting sparse evidence is organized into evidence graphs preserving chronological ordering and morphological relationships. Validated on a large development cohort (62,514 participants, 15 diseases), evidence-graph construction substantially influenced downstream graph-learning performance. The framework achieved 91.01% AUROC, 74.96% PR-AUC, and 77.36% Macro-F1, with the largest gains in low-prevalence diseases. Stage-wise analyses showed progressive improvements in Macro-F1 and PR-AUC, with additional gains after instance recovery. On an independent external cohort (2,430 patients), the framework retained performance without threshold recalibration (89.42% AUROC, 52.33% Macro-F1) despite substantial cohort differences. These findings support recoverable evidence selection for rare-feature capture in prolonged ECG recordings.
-
-### [Numerical Irregularities in ICLR 2027 Submissions Are Likely Caused by LLMs](https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities)
-
-- Source: `hn_ai_health_signals` · published `2026-12-20` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities`
-
-Hacker News community signal; score 6.
 
 ### [Preventative Screening Can Save a Life](https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/)
 
 - Source: `medcity_news` · published `2026-12-20` · freshness `fresh`
 - Reading value: `15` · status: `needs_review`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/`
 
 <p><a href="https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/home-seniots.jpg" class="attachment-large size-large wp-post-image" alt="Senior couple having coffee in front of suburban home" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/11/home-seniots.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/11/home-seniots-300x200.jpg 300w" sizes="(max-width: 724px) 100vw, 724px" /></a></p><p>Blood tests may present a desirable alternative to traditional colonoscopies — but easier doesn’t always mean better.</p> <p>The post <a href="https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/">Preventative Screening Can Save a Life</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [STAT+: Congress passes major health package, confirms surgeon general and HHS appointees](https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-20` · freshness `fresh`
-- Reading value: `51` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss`
+- Reading value: `55` · status: `scored`
+- Event: `updated` · identity: `url:https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss`
 
-The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning
+The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.
+
+### [Samsung Unveils ‘The First Look 2027’ Teaser](https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser)
+
+- Source: `samsung_newsroom` · published `2026-12-21` · freshness `fresh`
+- Reading value: `7` · status: `scored`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser`
+
+Samsung Electronics today released a teaser video offering a glimpse of its upcoming TV lineup ahead of ‘The First Look 2027,’ its dedicated CES® 2027 showcase. The First Look will open with a press conference at 7 p.m. PST on Jan. 4, with Samsung’s Exhibition Zone being open Jan. 5–7 at Wynn Las Vegas. Centering […]
 
 ---
 
