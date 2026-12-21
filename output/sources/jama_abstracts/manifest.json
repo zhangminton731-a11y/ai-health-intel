@@ -4,17 +4,17 @@
       "count": 30,
       "hit_count": 86,
       "kind": "europe_pmc",
-      "query": "ISSN:0098-7484 AND HAS_ABSTRACT:Y AND FIRST_PDATE:[2026-09-22 TO 2026-12-21] sort_date:y"
+      "query": "ISSN:0098-7484 AND HAS_ABSTRACT:Y AND FIRST_PDATE:[2026-09-23 TO 2026-12-22] sort_date:y"
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 8504,
+  "elapsed_ms": 11806,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-21T07:16:23+00:00",
+  "generated_at": "2026-12-21T16:56:19+00:00",
   "item_count": 30,
-  "last_checked_at": "2026-12-21T07:16:23+00:00",
-  "last_success_at": "2026-12-21T07:16:23+00:00",
+  "last_checked_at": "2026-12-21T16:56:19+00:00",
+  "last_success_at": "2026-12-21T16:56:19+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",
