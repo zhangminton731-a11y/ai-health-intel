@@ -1,9 +1,283 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T11:37:47+00:00",
-  "as_of": "2026-12-22",
+  "generated_at": "2026-12-22T19:55:26+00:00",
+  "as_of": "2026-12-23",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.nature.com/articles/s41551-026-01856-8",
+      "t": "",
+      "te": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "s": "",
+      "se": "Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared with junior radiologists, and generated interpretable image sets supporting thyroid nodule risk stratification with an acquisition-dependent area under the curve of 0.849.",
+      "u": "https://www.nature.com/articles/s41551-026-01856-8",
+      "image": "",
+      "src": "Nature Biomedical Engineering",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_biomedical_engineering"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_biomedical_engineering",
+        "summary_source": "https://www.nature.com/articles/s41551-026-01856-8",
+        "upstream_id": "https://www.nature.com/articles/s41551-026-01856-8"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 71,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-22T19:56:03+00:00",
+        "input_hash": "83ce94c8db30a11da4d85cfa01c5dd6c6c5ed0e77a7cc73a236af8c3bfe71968",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 6,
+              "novelty": 7,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 6
+            },
+            "kind": "research",
+            "reason": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "0af0a248-e30f-43e3-bcab-4fb9ab537c31",
+              "seconds": 1.57,
+              "usage": {
+                "completion_tokens": 166,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 311,
+                "prompt_tokens": 1207,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1373
+              }
+            },
+            "support": "In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate",
+            "total": 66
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 8,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这是一项多中心、前瞻性随机交叉诊断研究，提供了从分诊、扫描控制到报告生成的完整机器人超声工作流证据，研究者可据此评估自主采集与人工智能诊断的整合设计及实际性能边界。但材料仅为摘要，缺少随机分组细节、参考标准、读者盲法、接受度测量方式及多中心外部验证分层结果，尚不能据此判断临床获益。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "c86ccb1e-ab72-4830-9c65-3e0cf99694da",
+              "seconds": 1.08,
+              "usage": {
+                "completion_tokens": 169,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1024,
+                "prompt_cache_miss_tokens": 183,
+                "prompt_tokens": 1207,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1024
+                },
+                "total_tokens": 1376
+              }
+            },
+            "support": "In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared ",
+            "total": 77
+          }
+        ],
+        "score": 71,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-22",
+      "reasons": {
+        "research": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。"
+      },
+      "historical": true
+    },
+    {
+      "id": "pmid:43222711",
+      "t": "",
+      "te": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.",
+      "s": "",
+      "se": "Respiratory syncytial virus (RSV) vaccines are available to adults aged 60 years and older in the United States. Although clinical efficacy and real-world effectiveness have been shown in the first season after receipt, duration of protection and the effect of updated vaccine recommendations before the 2024-2025 RSV season have not yet been established. To evaluate durability of RSV vaccine effectiveness (VE) against emergency department (ED) encounters, hospitalization, and critical illness during 2 consecutive seasons and effectiveness under updated recommendations. Test-negative case-control study design. Electronic health record data from 6 Virtual SARS-CoV-2, Influenza, and Other respiratory viruses Network sites in 8 states across 4 U.S. Department of Health and Human Services regions. Patients with RSV-like illness (RLI).",
+      "u": "https://doi.org/10.7326/annals-26-02683",
+      "image": "",
+      "src": "Annals of Internal Medicine · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "design",
+        "data"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "annals_internal_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "annals_internal_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43222711",
+        "upstream_id": "43222711"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-22T19:56:07+00:00",
+        "input_hash": "de5973cb5dd298f34bfdeaad7887c8ce1cc02a10570b39dbf363635be924918b",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "提供了美国60岁以上人群RSV疫苗在连续两个流行季对急诊、住院及危重症的真实世界保护效力，并量化接种超过一年后的衰减，对疫苗加强策略和后续研究设计有直接参考价值；但属观察性检测阴性设计，存在残余混杂与就医人群外推限制。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "提供了美国60岁以上人群RSV疫苗在连续两个流行季对急诊、住院及危重症的真实世界保护效力，并量化接种超过一年后的衰减，对疫苗加强策略和后续研究设计有直接参考价值；但属观察性检测阴性设计，存在残余混杂与就医人群外推限制。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5a4305e0-2bed-4aab-ba72-91b6fcd3f24c",
+              "seconds": 1.01,
+              "usage": {
+                "completion_tokens": 148,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 650,
+                "prompt_tokens": 1546,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1694
+              }
+            },
+            "support": "Despite observed waning effectiveness with more time since vaccination, RSV vaccination continued to provide protection against RSV-associated ED encounters, hospitalization, and critical illness acro",
+            "total": 74
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "基于6个网络站点、两季约18.5万次RSV样疾病就诊的检测阴性设计，提供了老年RSV疫苗保护持久性及超过365天保护下降的量化证据，可用于研究设计与接种策略判断；但属医疗求诊人群观察性数据，存在错分和残余混杂。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "af6d0ece-7fe0-4e28-9e64-3fab254da6f4",
+              "seconds": 3.03,
+              "usage": {
+                "completion_tokens": 193,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 138,
+                "prompt_tokens": 1546,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1739
+              }
+            },
+            "support": "Among 101 671 ED encounters and 83 760 hospitalized encounters with RLI from October 2023 to March 2024 or October 2024 to March 2025, VE was 60% (95% CI, 55% to 64%; median time since vaccination, 30",
+            "total": 77
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-22",
+      "reasons": {
+        "research": "提供了美国60岁以上人群RSV疫苗在连续两个流行季对急诊、住院及危重症的真实世界保护效力，并量化接种超过一年后的衰减，对疫苗加强策略和后续研究设计有直接参考价值；但属观察性检测阴性设计，存在残余混杂与就医人群外推限制。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
       "t": "医疗保险药品价格谈判计划：制造商在 2028 年实现最高公平价格的最终指南",
@@ -128,7 +402,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-17",
       "reasons": {
         "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
@@ -259,7 +533,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
@@ -386,7 +660,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
@@ -514,7 +788,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
@@ -642,7 +916,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
@@ -768,7 +1042,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
@@ -897,7 +1171,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
@@ -1026,7 +1300,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
@@ -1155,7 +1429,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
@@ -1283,7 +1557,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -1410,7 +1684,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -1533,7 +1807,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -1661,7 +1935,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
@@ -1790,7 +2064,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
@@ -1917,7 +2191,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -2045,7 +2319,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -2173,7 +2447,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -2301,7 +2575,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -2430,7 +2704,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -2557,7 +2831,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -2685,7 +2959,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -2815,7 +3089,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -2940,7 +3214,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
@@ -3068,7 +3342,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
@@ -3193,7 +3467,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
@@ -3322,7 +3596,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
@@ -3450,7 +3724,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -3579,7 +3853,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -3706,7 +3980,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
@@ -3837,7 +4111,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
@@ -3964,7 +4238,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
@@ -4091,7 +4365,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
@@ -4218,7 +4492,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -4346,7 +4620,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -4475,7 +4749,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
@@ -4601,7 +4875,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
@@ -4728,7 +5002,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
@@ -4857,526 +5131,23 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-03",
       "reasons": {
         "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
       },
       "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41551-026-01847-9",
-      "t": "主动、个性化和反事实指导的术中护理的基础模型",
-      "te": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
-      "s": "我们开发了 ORacle，这是一种生理学基础模型，经过 168,000 多个手术的 2900 万分钟术中训练，整合了连续的生理和药物数据。该模型准确地重建了典型的药物反应曲线，并且在生理预测方面优于替代基准模型（Pearson r = 0.70-0.83）。当与执行相同预测任务的执业麻醉师进行正面比较时，ORacle 在预测平均动脉压方面实现了较低的误差（MAEmodel = 13.3 ± 8.0% 与 MAEclinician = 18.3 ± 11.5%，P < 0.001）。该模型还在发病前检测到即将发生的低血压（AUROC = 0.90；AUPRC = 0.46）。",
-      "se": "We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug–response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70–0.83). When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieved lower error in forecasting mean arterial pressure (MAEmodel = 13.3 ± 8.0% versus MAEclinician = 18.3 ± 11.5%, P < 0.001). The model also detected impending hypotension before onset (AUROC = 0.90; AUPRC = 0.46).",
-      "u": "https://www.nature.com/articles/s41551-026-01847-9",
-      "image": "",
-      "src": "Nature Biomedical Engineering",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers",
-          "methods"
-        ]
-      },
-      "stages": [
-        "data",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_biomedical_engineering"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_biomedical_engineering",
-        "summary_source": "https://www.nature.com/articles/s41551-026-01847-9",
-        "upstream_id": "https://www.nature.com/articles/s41551-026-01847-9"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 76,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-03T12:39:19+00:00",
-        "input_hash": "c430feb3548b45a05b6f57b6985a5df5264194292462fc5eefd654d3db2f366a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "25b3196f-4759-4b5f-b0f0-724aa1f3a476",
-              "seconds": 1.45,
-              "usage": {
-                "completion_tokens": 155,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 343,
-                "prompt_tokens": 1239,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1394
-              }
-            },
-            "support": "ORacle generalized to external validation data from an independent hospital (r = 0.72–0.87)",
-            "total": 76
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该研究展示了一个基于超大规模术中数据训练的生理基础模型，在外部医院验证、头对头血压预测和人机对比中均给出具体量化结果，为术中决策支持研究提供了可复用的建模与评估范式；但反事实模拟与AKI改善仅为回顾性结果，且作者自述尚待随机试验验证，临床获益不能据此确认。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "035259e2-5126-4069-9c67-9b3e4562d341",
-              "seconds": 1.45,
-              "usage": {
-                "completion_tokens": 173,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 215,
-                "prompt_tokens": 1239,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1412
-              }
-            },
-            "support": "ORacle generalized to external validation data from an independent hospital (r = 0.72–0.87). When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieve",
-            "total": 76
-          }
-        ],
-        "score": 76,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-02",
-      "reasons": {
-        "research": "该研究报道了基于168000余台手术、2900万分钟术中数据训练的生理学基础模型，其预测性能和外部医院验证结果明确，且与麻醉医师头对头比较显示更低误差，为术中决策支持研究提供了可复用的建模与验证范式；但反事实模拟为回顾性、临床收益尚待随机试验证实，阅读时需区分预测准确性与实际改善结局。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43126528",
-      "t": "长期运动对非永久性心房颤动 (NEXAF) 患者心律失常负担的影响：随机对照试验。",
-      "te": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
-      "s": "目的 评估长期运动干预（结合监督和电子健康）对非永久性房颤患者房颤负担和生活质量的影响。在 12 个月的随访中，与常规护理组相比，运动组的峰值摄氧量有所提高（2.1（95% 置信区间 (CI) 1.2 至 2.9）mL/kg/min，P < 0.001），表明对干预有显着的心血管反应。两组总体 AFEQT 评分较基线至 12 个月均有改善，组间无显着差异（调整后平均差 1.2 分，95% CI -1.8 至 4.2，P=0.43）。",
-      "se": "Objective To evaluate the effect of a long term exercise intervention (combined supervised and e-health based) on atrial fibrillation burden and quality of life in patients with non-permanent atrial fibrillation. At 12 month follow-up, the exercise group had improved their peak oxygen uptake compared to the usual care group (2.1 (95% confidence interval (CI) 1.2 to 2.9) mL/kg/min, P < 0.001) suggesting a significant cardiovascular response to the intervention. The overall AFEQT score improved in both groups from baseline to 12 months, with no significant difference between groups (adjusted mean difference 1.2 points, 95% CI -1.8 to 4.2, P=0.43).",
-      "u": "https://doi.org/10.1136/bmj-2026-091648",
-      "image": "",
-      "src": "The BMJ · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "bmj_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "bmj_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43126528",
-        "upstream_id": "43126528"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-05T02:55:51+00:00",
-        "input_hash": "01420940572c0da9bcf9ded9d9269bd89be9d8e717eb4ffd4c840929e3dc6f7a",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "3ac45e7e-36f6-4b6e-b774-d4bd19b96ddd",
-              "seconds": 1.15,
-              "usage": {
-                "completion_tokens": 161,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 342,
-                "prompt_tokens": 1238,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1399
-              }
-            },
-            "support": "In patients with non-permanent atrial fibrillation, a long term exercise intervention resulted in a reduction in total atrial fibrillation burden over one year, with no additional benefit on patient r",
-            "total": 71
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该研究使用植入式心脏监测器客观测量，显示12个月运动干预可降低房颤负荷，但未改善生活质量，为运动作为房颤非药物干预提供了随机对照证据，并提醒以负荷为终点与以患者报告结局为终点的差异。摘要未给出具体负荷变化数值及安全性细节，需读全文核实。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "d5542f56-56e5-4c4e-aa54-0b0231b4e9ad",
-              "seconds": 1.13,
-              "usage": {
-                "completion_tokens": 163,
-                "prompt_cache_hit_tokens": 1024,
-                "prompt_cache_miss_tokens": 214,
-                "prompt_tokens": 1238,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1024
-                },
-                "total_tokens": 1401
-              }
-            },
-            "support": "In patients with non-permanent atrial fibrillation, a long term exercise intervention resulted in a reduction in total atrial fibrillation burden over one year, with no additional benefit on patient r",
-            "total": 72
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-02",
-      "reasons": {
-        "research": "多中心随机对照试验显示，12个月监督联合e-health运动干预降低了非永久性房颤患者的房颤负荷（植入式心电监测），但生活质量无额外获益，为运动干预作为房颤管理策略提供了随机证据；局限在于摘要未给出负荷效应量、置信区间及安全性数据，需读全文核实。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43123667",
-      "t": "9 至 10 岁与 11 至 12 岁开始接种 HPV 疫苗：集群随机临床试验。",
-      "te": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
-      "s": "重要性 人乳头瘤病毒 (HPV) 相关癌症会导致显着的发病率和死亡率，但 HPV 疫苗在美国并未得到充分利用。建议在 11 至 12 岁时常规接种疫苗，但也可以在 9 岁时开始接种。关于提早开始治疗是否会增加 13 岁之前完成 2 剂系列的时间存在争议。目的 确定在 9 至 10 岁时开始接种 HPV 疫苗系列的政策与在 11 至 12 岁时开始接种 HPV 疫苗系列的政策是否会导致完成疫苗系列的年龄提前。设计、设置和参与者 2021 年 10 月至 2026 年 4 月期间，在加利福尼亚州和科罗拉多州的 31 个儿科诊所进行了一项整群随机临床试验，其中包括 62 246 名患者。最后一次随访日期是2026年4月29日。",
-      "se": "Importance Human papillomavirus (HPV)-related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years. Objective To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion. Design, setting, and participants A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026.",
-      "u": "https://doi.org/10.1001/jama.2026.25893",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43123667",
-        "upstream_id": "43123667"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 73,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-05T02:55:49+00:00",
-        "input_hash": "3b69746c3d585743c859feb56e0856f263c6b7073b126c50d4dd5760f6ff40e9",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "e5a4fa44-d9eb-4eef-aee2-962fe89090bc",
-              "seconds": 1.66,
-              "usage": {
-                "completion_tokens": 165,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 796,
-                "prompt_tokens": 1692,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1857
-              }
-            },
-            "support": "A policy to initiate HPV vaccination at 9 to 10 years of age vs 11 to 12 years resulted in earlier age at vaccine series completion and a higher rate of completion by age 13 years.",
-            "total": 68
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这项集群随机试验在31家儿科诊所、逾6万名患者中显示，将HPV疫苗接种起始年龄提前至9–10岁，可使2剂程序完成年龄提前约1.1年、13岁前完成率提高16.5个百分点，为接种政策以及诊所层面的实施研究提供了直接证据；主要限制在于结果依赖于实践层面的政策与培训，IQR上限不可估计，且外推需考虑地区与人群构成。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "07fec5ab-e2d2-4824-93f5-efde25c347fa",
-              "seconds": 1.21,
-              "usage": {
-                "completion_tokens": 181,
-                "prompt_cache_hit_tokens": 1536,
-                "prompt_cache_miss_tokens": 156,
-                "prompt_tokens": 1692,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1536
-                },
-                "total_tokens": 1873
-              }
-            },
-            "support": "A policy to initiate HPV vaccination at 9 to 10 years of age vs 11 to 12 years resulted in earlier age at vaccine series completion and a higher rate of completion by age 13 years.",
-            "total": 78
-          }
-        ],
-        "score": 73,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-02",
-      "reasons": {
-        "research": "这项在31家儿科诊所开展的集群随机试验，为9–10岁启动HPV疫苗可提前完成两剂程序、提高13岁前完成率提供了对照证据，可迁移至疫苗推广政策和实施性研究设计。主要限制是仅两个州、以诊所政策为干预单位，完成率置信区间偏宽，且未报告安全性或成本数据。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43123572",
-      "t": "用于囊性纤维化携带者检测的综合测序与基于变体集的筛选。",
-      "te": "Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection.",
-      "s": "常规生殖囊性纤维化携带者筛查不包括囊性纤维化跨膜电导调节因子 (CFTR) 全基因测序和删除/重复分析，尽管它有可能识别当前变异集方法遗漏的致病或可能致病 (P/LP) 变异。将使用综合 CFTR 测序鉴定的 P/LP 变体的测试方法与 3 个常用变体集进行比较，并确定拷贝数变体对总体 P/LP 变体负担的贡献。 2023 年 3 月 17 日至 2024 年 8 月 10 日期间，对提交给单一国家商业实验室进行常规生殖囊性纤维化携带者筛查的样本进行了一项回顾性队列研究，该研究使用完整的 CFTR 基因测序和删除/重复分析，包括 175 858 名个体。",
-      "se": "Routine reproductive cystic fibrosis carrier screening does not include cystic fibrosis transmembrane conductance regulator (CFTR) full-gene sequencing with deletion/duplication analysis despite its potential to identify pathogenic or likely pathogenic (P/LP) variants missed by current variant set approaches. To compare testing approaches using P/LP variants identified by comprehensive CFTR sequencing with 3 commonly used variant sets and determine the contribution of copy number variants to the overall P/LP variant burden. A retrospective cohort study of samples submitted to a single national commercial laboratory for routine reproductive cystic fibrosis carrier screening using full CFTR gene sequencing with deletion/duplication analysis was conducted between March 17, 2023, and August 10, 2024, and included 175 858 individuals.",
-      "u": "https://doi.org/10.1001/jama.2026.22376",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "research",
-        "regulation"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design"
-      ],
-      "event": "new",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43123572",
-        "upstream_id": "43123572"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-03T12:39:28+00:00",
-        "input_hash": "5ed9db6b7ea1a8ba18082d9d25886742d8abf7548eaa1e22ebec7538c839012f",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "8242741c-c1fb-480e-9551-1ed791e43906",
-              "seconds": 2.71,
-              "usage": {
-                "completion_tokens": 148,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 244,
-                "prompt_tokens": 1524,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1672
-              }
-            },
-            "support": "For routine reproductive cystic fibrosis screening, CFTR full-gene sequencing with deletion/duplication analysis detected a higher proportion of individual carriers than guideline-recommended variant",
-            "total": 67
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该研究以175 858例常规生殖筛查样本，直接比较CFTR全基因测序与三种常用变异位点组合的携带者检出率，显示最全面的ACMG-100组合仍漏检约34%携带者，为实验室检测方案选择和携带者筛查策略提供可量化依据；限制为单实验室回顾性队列，未报告临床结局或成本效益。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "74aafc43-23b1-4207-bf2a-d561b5ef9371",
-              "seconds": 2.71,
-              "usage": {
-                "completion_tokens": 186,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 244,
-                "prompt_tokens": 1524,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1710
-              }
-            },
-            "support": "Of 6142 carriers, 3376 (55.0%), 3532 (57.5%), and 4044 (65.8%) would have been detected by the ACMG/ACOG-23, 32-variant, and ACMG-100 sets, respectively.",
-            "total": 74
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-02",
-      "reasons": {
-        "research": "基于17万余例单实验室回顾性队列，量化了全基因测序相较三种常用变异集在携带者检出和变异谱覆盖上的差距，为生殖筛查方案设计与实验室检测路径选择提供直接数据；限制在于单商业实验室、回顾性设计，未评估临床结局或成本效益。"
-      },
-      "historical": true
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-22",
+      "item_ids": [
+        "pmid:43222711",
+        "url:https://www.nature.com/articles/s41551-026-01856-8"
+      ],
+      "minutes": 5
+    },
     {
       "date": "2026-12-17",
       "item_ids": [
@@ -5469,16 +5240,6 @@
         "url:https://mhealth.jmir.org/2026/1/e95253"
       ],
       "minutes": 3
-    },
-    {
-      "date": "2026-12-02",
-      "item_ids": [
-        "url:https://www.nature.com/articles/s41551-026-01847-9",
-        "pmid:43123667",
-        "pmid:43126528",
-        "pmid:43123572"
-      ],
-      "minutes": 4
     }
   ]
 }
