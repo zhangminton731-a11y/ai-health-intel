@@ -1,9 +1,145 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T01:24:27+00:00",
+  "generated_at": "2026-12-23T11:29:20+00:00",
   "as_of": "2026-12-23",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.nature.com/articles/s41551-026-01859-5",
+      "t": "",
+      "te": "A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery",
+      "s": "",
+      "se": "Platelets are generally considered promoters of cancer progression. Here we identify a paradoxical tumour-suppressive function mediated by a population of activated platelet-derived small extracellular vesicles. Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins αIIb and β3 that selectively bound tumour cells and delivered tumour-suppressive microRNAs. Mechanistically, microRNA-127-3p induced cell-cycle arrest, whereas microRNA-145-5p suppressed epithelial–mesenchymal transition and metastatic traits. Across cell-based assays and animal models, these vesicles inhibited tumour growth and dissemination. In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural delivery vehicles.",
+      "u": "https://www.nature.com/articles/s41551-026-01859-5",
+      "image": "",
+      "src": "Nature Biomedical Engineering",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "nature_biomedical_engineering"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "nature_biomedical_engineering",
+        "summary_source": "https://www.nature.com/articles/s41551-026-01859-5",
+        "upstream_id": "https://www.nature.com/articles/s41551-026-01859-5"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 70,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-23T11:29:44+00:00",
+        "input_hash": "2abe04a5c92e84306481dbbb0a6afc31efc4b0cdfa807ad49a2d7b2e25bc82a0",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 6,
+              "novelty": 8,
+              "relevance": 6,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "22b2223c-0525-4173-941e-302e55081e8b",
+              "seconds": 1.65,
+              "usage": {
+                "completion_tokens": 160,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 299,
+                "prompt_tokens": 1195,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1355
+              }
+            },
+            "support": "In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural deliver",
+            "total": 68
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 8,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该研究提出血小板来源小细胞外囊泡具有抑瘤亚群，并作为天然载体增强化疗和免疫检查点抑制疗效，为肿瘤靶向递送提供了新候选；同时患者样本提示晚期膀胱癌中囊泡-血小板比值与货物改变，可支持液体活检方向的研究设计。但证据仍以细胞、动物及动物安全性为主，摘要级信息无法判断PDX模型规模、对照设置和临床转化可行性。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "740fc355-292d-4a17-8e7c-ce67a22cc4ad",
+              "seconds": 3.14,
+              "usage": {
+                "completion_tokens": 180,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1024,
+                "prompt_cache_miss_tokens": 171,
+                "prompt_tokens": 1195,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1024
+                },
+                "total_tokens": 1375
+              }
+            },
+            "support": "Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins αIIb and β3 that selectively bound tumour cells and delivered tumour-suppressi",
+            "total": 72
+          }
+        ],
+        "score": 70,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "今天",
+      "date": "2026-12-23",
+      "reasons": {
+        "research": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41551-026-01856-8",
       "t": "用于自主超声机器人的大型语言模型驱动的体现智能系统的大规模临床验证",
@@ -172,7 +308,7 @@
         "design",
         "data"
       ],
-      "event": "updated",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "annals_internal_abstracts"
@@ -5141,6 +5277,13 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-23",
+      "item_ids": [
+        "url:https://www.nature.com/articles/s41551-026-01859-5"
+      ],
+      "minutes": 3
+    },
     {
       "date": "2026-12-22",
       "item_ids": [
