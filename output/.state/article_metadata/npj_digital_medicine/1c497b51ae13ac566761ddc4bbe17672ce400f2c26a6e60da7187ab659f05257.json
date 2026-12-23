@@ -1,0 +1,5 @@
+{
+  "summary": "Synthetic clinical data are proposed to preserve research utility while reducing privacy risk, but high-fidelity datasets can encode sensitive patterns, inherit bias, and retain disclosure risk. We argue synthetic data should be treated as non-personal only when residual identifiability risk is contextually assessed as sufficiently low and should remain subject to proportionate governance outside data-protection law. We review generation, validation, legal and governance considerations, proposing recommendations for responsible use.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03614-1",
+  "url": "https://www.nature.com/articles/s41746-026-03614-1"
+}
