@@ -1,0 +1,5 @@
+{
+  "summary": "Artificial intelligence (AI) systems are being deployed in health settings at scale, yet the vast majority lack mechanisms for quantifying uncertainty at the individual patient level. Conformal prediction (CP) offers a principled, distribution-free framework with finite-sample coverage guarantees. This review synthesizes CP for biomedical AI and offers a tutorial-oriented framework for it, using four illustrative studies spanning across the translational spectrum.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03536-y",
+  "url": "https://www.nature.com/articles/s41746-026-03536-y"
+}

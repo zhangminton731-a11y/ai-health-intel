@@ -1,9 +1,419 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T11:29:20+00:00",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-23T19:36:13+00:00",
+  "as_of": "2026-12-24",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.nature.com/articles/s41746-026-03607-0",
+      "t": "",
+      "te": "A task-decomposed multistep agentic LLM pipeline for LI-RADS recategorization from free-text CT reports: a multicenter study",
+      "s": "",
+      "se": "We developed LiR-MAgent, a multistep agentic LLM pipeline comprising five prompt-defined agents for observation registry, tumor-in-vein assessment, LR-M classification, HCC-specific classification, and final interpretation. On the internal test set, category accuracy increased from 0.793 to 0.905 for GPT-5 and from 0.513 to 0.715 for DeepSeek-V3.2 (both P < 0.001), with significant category-distribution shifts (P = 0.030 and P < 0.001). Three-run reproducibility improved (κ = 0.893 vs 0.544 and 0.673 vs 0.437, respectively), while management concordance increased from 0.843 to 0.893 and from 0.653 to 0.832. In a crossover reader study, LiR-MAgent-first achieved 81.9% accuracy versus 75.5% for human-first and 68.7% for human-alone (P < 0.001), reducing reading time by 38.1 seconds versus human-alone (P < 0.001).",
+      "u": "https://www.nature.com/articles/s41746-026-03607-0",
+      "image": "",
+      "src": "npj Digital Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "analysis"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "npj_digital_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "npj_digital_medicine",
+        "summary_source": "https://www.nature.com/articles/s41746-026-03607-0",
+        "upstream_id": "https://www.nature.com/articles/s41746-026-03607-0"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 75,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-23T19:36:37+00:00",
+        "input_hash": "a746151ab8acf06c3877381a3e822397221350509dc0501171a73d4a33415942",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该 multicenter 研究显示任务分解式 agentic LLM 流程能在四中心真实自由文本 CT 报告上提升 LI-RADS 再分类准确率、跨运行一致性，并在交叉阅片研究中减少阅片时间，为规则密集影像决策提供可复用的设计思路。主要限制是未报告样本代表性细节、错误类型分析及前瞻性临床结局，摘要级证据不能等同于临床获益。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该 multicenter 研究显示任务分解式 agentic LLM 流程能在四中心真实自由文本 CT 报告上提升 LI-RADS 再分类准确率、跨运行一致性，并在交叉阅片研究中减少阅片时间，为规则密集影像决策提供可复用的设计思路。主要限制是未报告样本代表性细节、错误类型分析及前瞻性临床结局，摘要级证据不能等同于临床获益。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "980c5a8f-f550-4622-806f-2f0cf8578c85",
+              "seconds": 1.57,
+              "usage": {
+                "completion_tokens": 188,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 433,
+                "prompt_tokens": 1329,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1517
+              }
+            },
+            "support": "We evaluated LiR-MAgent using 1236 contrast-enhanced CT reports from four centers (2015–2024), comprising an internal test set (n = 618) and three external test sets (combined n = 618), with manual an",
+            "total": 75
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "多中心外部验证与交叉阅片研究为规则密集型影像报告任务提供了任务分解式LLM流程的可复现证据，研究者可借鉴其设计、评估指标与外部验证框架；但结论限于LI-RADS重分类这一特定任务，尚非临床获益证明。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5cb8c68c-4092-4c2f-8b05-e9f20c445fbf",
+              "seconds": 1.13,
+              "usage": {
+                "completion_tokens": 161,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1152,
+                "prompt_cache_miss_tokens": 177,
+                "prompt_tokens": 1329,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1152
+                },
+                "total_tokens": 1490
+              }
+            },
+            "support": "We evaluated LiR-MAgent using 1236 contrast-enhanced CT reports from four centers (2015–2024), comprising an internal test set (n = 618) and three external test sets (combined n = 618), with manual an",
+            "total": 75
+          }
+        ],
+        "score": 75,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-23",
+      "reasons": {
+        "research": "该 multicenter 研究显示任务分解式 agentic LLM 流程能在四中心真实自由文本 CT 报告上提升 LI-RADS 再分类准确率、跨运行一致性，并在交叉阅片研究中减少阅片时间，为规则密集影像决策提供可复用的设计思路。主要限制是未报告样本代表性细节、错误类型分析及前瞻性临床结局，摘要级证据不能等同于临床获益。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://www.nature.com/articles/s41746-026-03572-8",
+      "t": "",
+      "te": "GlobalDentBench: a multicontinental benchmark for evaluating LLM clinical reasoning in dentistry",
+      "s": "",
+      "se": "To address this gap, we introduce GlobalDentBench, a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents. Using this benchmark, we evaluated 12 frontier LLMs and found that mean performance decreased from 81.34% on multiple-choice to 64.53% on short-answer and 22.34% on case-based questions. Together, these findings highlight limitations in current LLMs’ medical reasoning and safety.",
+      "u": "https://www.nature.com/articles/s41746-026-03572-8",
+      "image": "",
+      "src": "npj Digital Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "npj_digital_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "npj_digital_medicine",
+        "summary_source": "https://www.nature.com/articles/s41746-026-03572-8",
+        "upstream_id": "https://www.nature.com/articles/s41746-026-03572-8"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 72,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-23T19:36:38+00:00",
+        "input_hash": "c90e78f8b214542bd836981bc80bdd9beea41690f94e29261d4aab329325f699",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "提供覆盖14个口腔专科、多层推理难度的专家验证基准，并量化前沿模型在病例题上的严重错误与潜在伤害，可用于模型选型与安全评估。限制是摘要仅展示基准构建设计和总体结果，未呈现具体错误类型、模型间差异或独立验证细节。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "提供覆盖14个口腔专科、多层推理难度的专家验证基准，并量化前沿模型在病例题上的严重错误与潜在伤害，可用于模型选型与安全评估。限制是摘要仅展示基准构建设计和总体结果，未呈现具体错误类型、模型间差异或独立验证细节。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "92e3c582-b13a-45c9-ad42-34aa7f3742d3",
+              "seconds": 1.58,
+              "usage": {
+                "completion_tokens": 148,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 325,
+                "prompt_tokens": 1221,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1369
+              }
+            },
+            "support": "we introduce GlobalDentBench, a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents.",
+            "total": 72
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "提供覆盖14个牙科专科、三档推理层次的多语地区基准，并报告多选、简答与病例题的性能递减及病例回答的潜在临床危害比例，可用于设计、复现牙科临床LLM安全评测。材料仅为摘要，缺少题目来源、标注者一致性、模型与评分细节及外部验证，不能据此推断临床部署效果。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "b45a6065-460f-4120-bed6-13aef1f7eab2",
+              "seconds": 1.38,
+              "usage": {
+                "completion_tokens": 154,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1024,
+                "prompt_cache_miss_tokens": 197,
+                "prompt_tokens": 1221,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1024
+                },
+                "total_tokens": 1375
+              }
+            },
+            "support": "a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents",
+            "total": 72
+          }
+        ],
+        "score": 72,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-23",
+      "reasons": {
+        "research": "提供覆盖14个口腔专科、多层推理难度的专家验证基准，并量化前沿模型在病例题上的严重错误与潜在伤害，可用于模型选型与安全评估。限制是摘要仅展示基准构建设计和总体结果，未呈现具体错误类型、模型间差异或独立验证细节。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://www.nature.com/articles/s41746-026-03549-7",
+      "t": "",
+      "te": "Real world performance of computer aided detection during routine gastroscopy",
+      "s": "",
+      "se": "Computer-aided detection (CADe) has shown promise for improving lesion recognition during gastroscopy, but its effectiveness in routine clinical practice remains uncertain. Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise unchanged clinical workflow. The study included 8901 clinically eligible examinations and 8799 mucosa-evaluable examinations. The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups. Secondary analyses suggested a possible lower pathology-confirmed gastric polyp yield in the CADe-assisted group, together with less consistent signals of lower gastric body biopsy activity.",
+      "u": "https://www.nature.com/articles/s41746-026-03549-7",
+      "image": "",
+      "src": "npj Digital Medicine",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "npj_digital_medicine"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "npj_digital_medicine",
+        "summary_source": "https://www.nature.com/articles/s41746-026-03549-7",
+        "upstream_id": "https://www.nature.com/articles/s41746-026-03549-7"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 73,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-23T19:36:38+00:00",
+        "input_hash": "e4c25c56391954494f0a6f3ad5910e8ad6ef36f74f238ff411c8a00369f7874e",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该研究以近9000例常规胃镜的前瞻性实用性比较设计评估CADe，主要终点病理确诊胃肿瘤检出率未见显著差异，并提示可能影响息肉检出和活检行为，对AI内镜研究者设计真实世界评价、避免把试验环境效能外推至临床具有直接价值；但材料仅提供摘要级结果，具体效应量、分组随机化细节和局限性仍需查原文。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该前瞻性实效研究在常规胃镜中按平台-天分配CADe，纳入近9000例检查，主要终点病理确诊胃肿瘤检出率无显著差异，对AI辅助检查的真实世界价值给出重要阴性证据；但摘要仅报告摘要级结果，缺少效应量、置信区间和具体局限性细节，需读全文评估。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "fefbc896-de08-47d9-b516-991d0de6be82",
+              "seconds": 1.21,
+              "usage": {
+                "completion_tokens": 161,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 207,
+                "prompt_tokens": 1103,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1264
+              }
+            },
+            "support": "Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise",
+            "total": 75
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该研究以近9000例常规胃镜的前瞻性实用性比较设计评估CADe，主要终点病理确诊胃肿瘤检出率未见显著差异，并提示可能影响息肉检出和活检行为，对AI内镜研究者设计真实世界评价、避免把试验环境效能外推至临床具有直接价值；但材料仅提供摘要级结果，具体效应量、分组随机化细节和局限性仍需查原文。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "90a5957a-604b-4e75-9a7f-8bfa1840a467",
+              "seconds": 1.39,
+              "usage": {
+                "completion_tokens": 153,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 207,
+                "prompt_tokens": 1103,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1256
+              }
+            },
+            "support": "The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups.",
+            "total": 72
+          }
+        ],
+        "score": 73,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-23",
+      "reasons": {
+        "research": "该研究以近9000例常规胃镜的前瞻性实用性比较设计评估CADe，主要终点病理确诊胃肿瘤检出率未见显著差异，并提示可能影响息肉检出和活检行为，对AI内镜研究者设计真实世界评价、避免把试验环境效能外推至临床具有直接价值；但材料仅提供摘要级结果，具体效应量、分组随机化细节和局限性仍需查原文。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41551-026-01859-5",
       "t": "",
@@ -133,10 +543,147 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "今天",
+      "when": "昨天",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://mhealth.jmir.org/2026/1/e104053",
+      "t": "",
+      "te": "Glycemic Control in Adults With Type 2 Diabetes Using Smartphone Apps: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "s": "",
+      "se": "Conclusions: Adults with T2D who used smartphone apps had a statistically significant and clinically meaningful decrease in HbA 1c , but the certainty of evidence was low. The effect was steady in direction across comparators and subgroups. The prediction interval indicated that the intervention may have no effect in some settings and may be harmful in others. Adherence reporting was highly inconsistent, with self-care or engagement often conflated with adherence, restricting inference. This emphasizes the need for consensus on standards for adherence measurement and reporting in digital-health RCTs. Trial Registration: OSF Registries osf.io/vwkup; https://osf.io/vwkup Results: A total of 29 RCTs comprising 25,441 adults with T2D were included. Smartphone apps showed a pooled mean difference of –0.51% (95% CI –0.68 to –0.35) in HbA 1c .",
+      "u": "https://mhealth.jmir.org/2026/1/e104053",
+      "image": "",
+      "src": "JMIR mHealth and uHealth",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "design",
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jmir_mhealth"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "jmir_mhealth",
+        "upstream_id": "https://mhealth.jmir.org/2026/1/e104053"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 70,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-23T19:36:46+00:00",
+        "input_hash": "e2baa96a3285a1780aae9276b425ea3ae4b83806a3a915fc1bc547ad7ac05732",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 6,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "23608646-2e57-4ee5-9140-cad86247348b",
+              "seconds": 1.23,
+              "usage": {
+                "completion_tokens": 174,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 742,
+                "prompt_tokens": 1638,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1812
+              }
+            },
+            "support": "A total of 11 (37.9%) among 29 studies reported an adherence-associated outcome, of which only 6 measured genuine medication adherence. Six different tools of adherence were used, and none predefined ",
+            "total": 69
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 5,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这项系统综述以29项RCT、2.5万余人为基础，量化了App对HbA1c的汇总效应并揭示高异质性与小样本偏差；同时指出依从性报告标准混乱，对数字健康试验设计、结局定义和证据评价有直接参考价值，但GRADE证据确定性低且个体情境下效果不确定。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "682b99c8-aefd-48c2-8b93-9ed5a098da06",
+              "seconds": 1.57,
+              "usage": {
+                "completion_tokens": 162,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 230,
+                "prompt_tokens": 1638,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1800
+              }
+            },
+            "support": "Adherence reporting was highly inconsistent, with self-care or engagement often conflated with adherence, restricting inference. This emphasizes the need for consensus on standards for adherence measu",
+            "total": 71
+          }
+        ],
+        "score": 70,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-23",
+      "reasons": {
+        "research": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。"
       },
       "historical": true
     },
@@ -271,7 +818,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。"
@@ -408,7 +955,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "该研究基于6个网络站点、8个州、两个季节共逾18万次急诊和住院就诊，提供RSV疫苗在接种超过一年后仍有一定保护力但随时间衰减的结局数据，对加强免疫间隔和真实世界效果评估有直接参考价值；但属观察性测试阴性设计，受残余混杂、数据缺失和就医人群外推性限制。"
@@ -539,7 +1086,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-17",
       "reasons": {
         "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
@@ -670,7 +1217,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
@@ -797,7 +1344,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
@@ -925,7 +1472,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
@@ -1053,7 +1600,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
@@ -1179,7 +1726,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
@@ -1308,7 +1855,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
@@ -1437,7 +1984,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
@@ -1566,7 +2113,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
@@ -1694,7 +2241,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -1821,7 +2368,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -1944,7 +2491,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -2072,7 +2619,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
@@ -2201,7 +2748,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
@@ -2328,7 +2875,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -2456,7 +3003,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -2584,7 +3131,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -2712,7 +3259,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -2841,7 +3388,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -2968,7 +3515,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -3096,7 +3643,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -3226,7 +3773,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -3351,7 +3898,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
@@ -3479,7 +4026,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
@@ -3604,7 +4151,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
@@ -3733,7 +4280,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "11 天前",
+      "when": "12 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
@@ -3861,7 +4408,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -3990,7 +4537,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -4117,7 +4664,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
@@ -4248,7 +4795,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
@@ -4375,7 +4922,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
@@ -4502,7 +5049,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
@@ -4629,7 +5176,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
@@ -4757,7 +5304,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-09",
       "reasons": {
         "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
@@ -4886,392 +5433,10 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-04",
       "reasons": {
         "research": "该3期随机对照试验预设中期分析显示，EGFR靶向ADC在EGFR-TKI耐药人群中PFS显著优于化疗（10.1 vs 5.7个月，HR 0.36），为后线治疗提供新的对照证据；但随访仅8.3个月，OS数据未成熟，仅摘要级信息，需读全文核验不良事件、亚组与成熟度。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41591-026-04764-1",
-      "t": "在全市部署沃尔巴克氏菌后，在高流行环境中长期控制登革热",
-      "te": "Long-term dengue control in a hyperendemic setting following a city-wide <i>Wolbachia</i> deployment",
-      "s": "需要采取有效、可持续、可扩展的干预措施来应对不断升级的全球登革热疫情。通过短期释放感染沃尔巴克氏体的伊蚊，将昆虫细菌沃尔巴克氏体（wMel 菌株）引入埃及伊蚊的野外种群。埃及伊蚊已被证明可以降低登革热发病率，但有关全市部署后长期影响的证据有限。我们在印度尼西亚日惹（第一个在全市范围内实现沃尔巴克氏菌持续建立的登革热流行城市）进行了一项前瞻性强化监测研究，该研究于 2021 年 1 月释放完成后 2 年后开始。在此，我们利用常规登革热通报数据、基于临床的病毒学监测、空间分析和人群水平血清学，显示登革热传播和病例发病率在释放后 7 年内大幅持续减少。",
-      "se": "Effective, sustainable, scalable interventions are needed to address escalating global dengue outbreaks. Introduction of the insect bacterium Wolbachia (wMel strain) into field populations of Aedes aegypti mosquitoes through short-term releases of Wolbachia-infected Ae. aegypti has been shown to reduce dengue incidence, but evidence on long-term impact following city-wide deployment is limited. We conducted a prospective enhanced surveillance study in Yogyakarta, Indonesia (the first dengue-endemic city to achieve sustained city-wide Wolbachia establishment), beginning 2 years after release was completed in January 2021. Here we show a large and sustained reduction in dengue transmission and case incidence up to 7 years post-release, using routine dengue notifications data, clinic-based virological surveillance, spatial analyses and population-level serology.",
-      "u": "https://www.nature.com/articles/s41591-026-04764-1",
-      "image": "",
-      "src": "Nature Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_medicine",
-        "summary_source": "https://www.nature.com/articles/s41591-026-04764-1",
-        "upstream_id": "https://www.nature.com/articles/s41591-026-04764-1"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 79,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-03T12:39:06+00:00",
-        "input_hash": "7da50dbf782cd6f371b94a1e143536bcd2dd27d8d3302921c1e7999fd66fa9e5",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 9,
-              "significance": 9,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这是首个超流行城市全城部署沃尔巴克氏体后长达7年的前瞻性强化监测，给出76%发病下降、儿童血清阳性率72%→34%等可量化长期效果，对登革热干预设计与外部有效性判断有直接参考；但为前后对照加未处理城市比较的非随机设计，且残余传播与多血清型共循环提示不能等同于消除。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "47f066b0-6af8-4a75-9c46-3c1546ed4382",
-              "seconds": 1.49,
-              "usage": {
-                "completion_tokens": 173,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 402,
-                "prompt_tokens": 1298,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1471
-              }
-            },
-            "support": "Dengue incidence in Yogyakarta during the 5 years following city-wide deployment was reduced by 76% compared with untreated cities in Java, and lower than in any equivalent period in the preceding thr",
-            "total": 84
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "7699c3b4-766d-48f2-b254-3db65ef7939b",
-              "seconds": 1.35,
-              "usage": {
-                "completion_tokens": 157,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 146,
-                "prompt_tokens": 1298,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1455
-              }
-            },
-            "support": "Dengue incidence in Yogyakarta during the 5 years following city-wide deployment was reduced by 76% compared with untreated cities in Java, and lower than in any equivalent period in the preceding thr",
-            "total": 74
-          }
-        ],
-        "score": 79,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-03",
-      "reasons": {
-        "research": "这是首个超流行城市全城部署后长达7年的前瞻性监测证据，显示病例较未处理城市下降76%、儿童血清阳性率从72%降至34%，并诚实报告残余传播与多血清型共循环，为研究者设计长期蚊媒干预评估和解读持续效果与局限提供直接参考。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://mhealth.jmir.org/2026/1/e95253",
-      "t": "定制患者短信以减少中国农村呼吸道感染抗生素的使用：整群随机对照试验",
-      "te": "Tailored Patient Text Messaging to Reduce Antibiotic Use for Respiratory Tract Infections in Rural China: Cluster Randomized Controlled Trial",
-      "s": "结论：针对患者会诊后抗生素使用而不是临床医生处方或一般教育的定制患者短信，减少了抗生素使用和会诊后抗生素获取的持续时间，而短期病程或症状严重程度没有统计学上显着恶化。作为一种潜在的低成本和可扩展的方法，它可以为资源有限的初级保健环境中对抗抗菌素耐药性提供实用的补充。试用注册：ISRCTN注册中心ISRCTN29801086；  结果：总共选择了 24 个 THC 作为试验地点，并按 1:1 随机分配至干预组或常规护理组。从这些 THC 中连续招募了 35 名临床诊断为 RTI 的成年患者，总共招募了 840 名患者。每组包括 12 名 THC 和 420 名患者。",
-      "se": "Conclusions: Tailored patient text messaging, which targets patients’ postconsultation antibiotic use rather than clinician prescribing or generic education, reduced the duration of antibiotic use and postconsultation antibiotic acquisition without statistically significant worsening in short-term illness duration or symptom severity. As a potentially low-cost and scalable approach, it may offer a practical complement for combating antimicrobial resistance in resource-limited primary care settings. Trial Registration: ISRCTN Registry ISRCTN29801086; https://www.isrctn.com/ISRCTN29801086 Results: A total of 24 THCs were selected as trial sites and randomized 1:1 to intervention or usual care. Thirty-five adult patients with clinically diagnosed RTIs were recruited consecutively from each of these THCs, adding up to 840 patients in total. Each arm included 12 THCs and 420 patients.",
-      "u": "https://mhealth.jmir.org/2026/1/e95253",
-      "image": "",
-      "src": "JMIR mHealth and uHealth",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jmir_mhealth"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "jmir_mhealth",
-        "upstream_id": "https://mhealth.jmir.org/2026/1/e95253"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-04T08:19:06+00:00",
-        "input_hash": "651378075821894ce34eb9bb8e262558b70956fb2f61899dc12780045faa7b95",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "fd0fade3-3419-4aed-8b03-d660b3c8d9eb",
-              "seconds": 1.61,
-              "usage": {
-                "completion_tokens": 168,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 689,
-                "prompt_tokens": 1585,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1753
-              }
-            },
-            "support": "Tailored patient text messaging, which targets patients’ postconsultation antibiotic use rather than clinician prescribing or generic education, reduced the duration of antibiotic use and postconsulta",
-            "total": 70
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该整群随机对照试验显示，在安徽乡镇卫生院开展的门诊就诊后每日短信干预，使呼吸道感染患者的抗生素使用天数从5.05天降至2.94天，并减少了后续药店购药，且未加重病情；这为患者端抗菌药管理提供了可复现的设计与结果。主要限制是干预为开放标签、地域单一，且摘要只支持短期结局判断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "6bb0a35f-b035-45fa-8c34-da19a37aa1f1",
-              "seconds": 1.79,
-              "usage": {
-                "completion_tokens": 211,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 177,
-                "prompt_tokens": 1585,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1796
-              }
-            },
-            "support": "mean duration of antibiotic use was 2.94 days (95% CI 2.82-3.05) in the intervention group vs 5.05 days (95% CI 4.95-5.16) in usual care, with an adjusted mean difference of –2.01 days (95% CI –2.28 t",
-            "total": 71
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-03",
-      "reasons": {
-        "research": "这项整群随机对照试验提供了针对患者咨询后用药行为的具体干预证据：24个乡镇卫生院、840例、意向性分析显示抗生素使用天数减少约2天，并降低零售药店后续购药，且短期病情无显著恶化。研究者可借鉴其以患者为端点的设计、短信包与结局设置；但开放标签、单地区、自报用药天数限制了因果强度和外部推广。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43132082",
-      "t": "围手术期氯胺酮预防慢性术后疼痛：一项多中心随机对照临床试验。",
-      "te": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
-      "s": "背景 慢性术后疼痛是一种常见且使人衰弱的手术并发症。氯胺酮是世界卫生组织列出的基本药物，是一种N-甲基-D-天冬氨酸受体拮抗剂，具有独特的麻醉和镇痛特性，目前广泛用于大型手术的多模态围手术期镇痛，但具有剂量限制的拟态副作用。小型试验的荟萃分析表明，它可能会阻止急性术后疼痛发展为慢性术后疼痛。我们的目的是确定围手术期氯胺酮预防大手术后慢性术后疼痛的有效性和安全性。方法 ROCKet（用氯胺酮减轻慢性术后疼痛）试验是一项多中心、安慰剂对照、优效性随机试验，在澳大利亚、新西兰和香港的 36 家急症护理医院进行。",
-      "se": "Background Chronic post-surgical pain is a common and debilitating surgical complication. Ketamine, a WHO-listed essential medicine, is an N-methyl-D-aspartate receptor antagonist with unique anaesthetic and analgesic properties, now widely used in multimodal perioperative analgesia for major surgery but with dose-limiting psychomimetic side-effects. Meta-analysis of small trials suggests it might prevent progression of acute postoperative pain to chronic post-surgical pain. We aimed to determine the effectiveness and safety of perioperative ketamine to prevent chronic post-surgical pain after major surgery. Methods The ROCKet (Reduction of Chronic Post-Surgical Pain with Ketamine) trial was a multicentre, placebo-controlled, superiority randomised trial conducted in 36 acute care hospitals in Australia, Aotearoa New Zealand, and Hong Kong.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)01764-2",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43132082",
-        "upstream_id": "43132082"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 79,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-05T02:55:49+00:00",
-        "input_hash": "95f15c7ca73f11f929eb57785912403ae7ae09d9ddd323ceface18d7676cbd99",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 9,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这是针对围术期氯胺酮预防慢性术后疼痛的大样本多中心安慰剂对照试验，明确给出阴性主结果及致幻副作用增加、提前停药比例，可帮助研究者重新评估该干预的临床价值与试验设计（样本量、终点定义、耐受性）。限制在于摘要仅报告3个月终点，长期或亚组获益未知。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "22683e3f-1f6b-4d20-97e8-09d13b2609f9",
-              "seconds": 1.27,
-              "usage": {
-                "completion_tokens": 156,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 1044,
-                "prompt_tokens": 1940,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 2096
-              }
-            },
-            "support": "Perioperative intravenous ketamine does not significantly reduce the overall incidence of chronic post-surgical pain at 3 months postoperatively in patients undergoing major noncardiac surgery.",
-            "total": 81
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 9,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "7200ab62-714a-4ae1-a41e-3eb3e05e5bbc",
-              "seconds": 1.51,
-              "usage": {
-                "completion_tokens": 214,
-                "prompt_cache_hit_tokens": 1792,
-                "prompt_cache_miss_tokens": 148,
-                "prompt_tokens": 1940,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1792
-                },
-                "total_tokens": 2154
-              }
-            },
-            "support": "Perioperative intravenous ketamine does not significantly reduce the overall incidence of chronic post-surgical pain at 3 months postoperatively in patients undergoing major noncardiac surgery.",
-            "total": 78
-          }
-        ],
-        "score": 79,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-03",
-      "reasons": {
-        "research": "这项多中心、安慰剂对照、大样本的随机对照试验（RCT）给出了明确的阴性主要结果：围术期氯胺酮未能显著降低术后3个月的慢性术后疼痛（CPSP，p=0·074），且精神类不良反应发生率翻倍，并有17%的患者因此提前停止输注。对研究者而言，这是一项相关循证证据，可用于否定小样本荟萃分析所提示的预防获益，并为后续CPSP试验设计（样本量、终点定义、副作用耐受性）提供参照；局限在于主要终点未达统计学显著，效应量接近无效且置信区间上限接近1。"
       },
       "historical": true
     }
@@ -5280,9 +5445,13 @@
     {
       "date": "2026-12-23",
       "item_ids": [
+        "url:https://www.nature.com/articles/s41746-026-03607-0",
+        "url:https://www.nature.com/articles/s41746-026-03549-7",
+        "url:https://www.nature.com/articles/s41746-026-03572-8",
+        "url:https://mhealth.jmir.org/2026/1/e104053",
         "url:https://www.nature.com/articles/s41551-026-01859-5"
       ],
-      "minutes": 3
+      "minutes": 11
     },
     {
       "date": "2026-12-22",
@@ -5375,15 +5544,6 @@
         "pmid:43139048"
       ],
       "minutes": 1
-    },
-    {
-      "date": "2026-12-03",
-      "item_ids": [
-        "pmid:43132082",
-        "url:https://www.nature.com/articles/s41591-026-04764-1",
-        "url:https://mhealth.jmir.org/2026/1/e95253"
-      ],
-      "minutes": 3
     }
   ]
 }
