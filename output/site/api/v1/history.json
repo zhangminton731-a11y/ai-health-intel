@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T01:29:09+00:00",
+  "generated_at": "2026-12-24T11:29:07+00:00",
   "as_of": "2026-12-24",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
       "id": "url:https://www.nature.com/articles/s41746-026-03607-0",
-      "t": "",
+      "t": "用于根据自由文本 CT 报告对 LI-RADS 重新分类的任务分解多步骤代理 LLM 流程：一项多中心研究",
       "te": "A task-decomposed multistep agentic LLM pipeline for LI-RADS recategorization from free-text CT reports: a multicenter study",
-      "s": "",
+      "s": "我们开发了 LiR-MAgent，这是一个多步骤代理大语言模型流程，包含五个即时定义的代理，用于观察登记、静脉肿瘤评估、LR-M 分类、HCC 特异性分类和最终解释。在内部测试集上，GPT-5 的类别准确度从 0.793 增加到 0.905，DeepSeek-V3.2 从 0.513 增加到 0.715（均 P < 0.001），类别分布变化显着（P = 0.030 和 P < 0.001）。三轮重复性得到改善（分别为 κ = 0.893 vs 0.544 和 0.673 vs 0.437），而管理一致性从 0.843 增加到 0.893，从 0.653 增加到 0.832。在一项交叉阅读器研究中，LiR-MAgent-first 的准确率达到 81.9%，而人类优先为 75.5%，人类单独为 68.7% (P < 0.001)，与单独人类相比，读取时间减少了 38.1 秒 (P < 0.001)。",
       "se": "We developed LiR-MAgent, a multistep agentic LLM pipeline comprising five prompt-defined agents for observation registry, tumor-in-vein assessment, LR-M classification, HCC-specific classification, and final interpretation. On the internal test set, category accuracy increased from 0.793 to 0.905 for GPT-5 and from 0.513 to 0.715 for DeepSeek-V3.2 (both P < 0.001), with significant category-distribution shifts (P = 0.030 and P < 0.001). Three-run reproducibility improved (κ = 0.893 vs 0.544 and 0.673 vs 0.437, respectively), while management concordance increased from 0.843 to 0.893 and from 0.653 to 0.832. In a crossover reader study, LiR-MAgent-first achieved 81.9% accuracy versus 75.5% for human-first and 68.7% for human-alone (P < 0.001), reducing reading time by 38.1 seconds versus human-alone (P < 0.001).",
       "u": "https://www.nature.com/articles/s41746-026-03607-0",
       "image": "",
@@ -143,9 +143,9 @@
     },
     {
       "id": "url:https://www.nature.com/articles/s41746-026-03572-8",
-      "t": "",
+      "t": "GlobalDentBench：评估牙科法学硕士临床推理的多洲基准",
       "te": "GlobalDentBench: a multicontinental benchmark for evaluating LLM clinical reasoning in dentistry",
-      "s": "",
+      "s": "为了弥补这一差距，我们推出了 GlobalDentBench，这是一个多洲基准，包含 8978 个经过专家验证的问题，涵盖 14 个牙科专业以及六大洲 88 个国家和地区。使用这个基准，我们评估了 12 个前沿大语言模型，发现其平均成绩从多项选择题的 81.34% 下降到简答题的 64.53%，以及基于案例的问题的 22.34%。总之，这些发现凸显了当前大语言模型的医学推理和安全性的局限性。",
       "se": "To address this gap, we introduce GlobalDentBench, a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents. Using this benchmark, we evaluated 12 frontier LLMs and found that mean performance decreased from 81.34% on multiple-choice to 64.53% on short-answer and 22.34% on case-based questions. Together, these findings highlight limitations in current LLMs’ medical reasoning and safety.",
       "u": "https://www.nature.com/articles/s41746-026-03572-8",
       "image": "",
@@ -281,9 +281,9 @@
     },
     {
       "id": "url:https://www.nature.com/articles/s41746-026-03549-7",
-      "t": "",
+      "t": "常规胃镜检查期间计算机辅助检测的真实世界性能",
       "te": "Real world performance of computer aided detection during routine gastroscopy",
-      "s": "",
+      "s": "计算机辅助检测（CADe）已显示出改善胃镜检查期间病变识别的前景，但其在常规临床实践中的有效性仍不确定。在这里，我们在 2 个指定的内窥镜平台上进行了一项为期 14 个月的前瞻性、务实的比较有效性研究，在其他方面未改变的临床工作流程中，在平台日级别分配了 CADe。该研究包括 8901 项临床合格检查和 8799 项粘膜可评估检查。主要终点，即病理证实的胃肿瘤发生率，在各组之间没有显着差异。二次分析表明，CADe 辅助组中经病理证实的胃息肉产量可能较低，并且胃体活检活动较低的信号不太一致。",
       "se": "Computer-aided detection (CADe) has shown promise for improving lesion recognition during gastroscopy, but its effectiveness in routine clinical practice remains uncertain. Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise unchanged clinical workflow. The study included 8901 clinically eligible examinations and 8799 mucosa-evaluable examinations. The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups. Secondary analyses suggested a possible lower pathology-confirmed gastric polyp yield in the CADe-assisted group, together with less consistent signals of lower gastric body biopsy activity.",
       "u": "https://www.nature.com/articles/s41746-026-03549-7",
       "image": "",
@@ -416,9 +416,9 @@
     },
     {
       "id": "url:https://www.nature.com/articles/s41551-026-01859-5",
-      "t": "",
+      "t": "血小板衍生的细胞外囊泡的有效肿瘤抑制子集能够实现靶向治疗递送",
       "te": "A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery",
-      "s": "",
+      "s": "血小板通常被认为是癌症进展的促进者。在这里，我们确定了由一群活化的血小板衍生的小细胞外囊泡介导的矛盾的肿瘤抑制功能。通过纯化、分子分析和体内验证，我们分离出了富含 P-选择素和整合素 αIIb 和 β3 的囊泡，它们选择性地结合肿瘤细胞并传递肿瘤抑制性 microRNA。从机制上讲，microRNA-127-3p 诱导细胞周期停滞，而 microRNA-145-5p 抑制上皮-间质转化和转移特征。在基于细胞的测定和动物模型中，这些囊泡抑制了肿瘤的生长和扩散。在膀胱癌和急性髓系白血病的人源化患者异种移植模型中，当用作自然递送载体时，它们还增强了化疗和免疫检查点阻断的功效。",
       "se": "Platelets are generally considered promoters of cancer progression. Here we identify a paradoxical tumour-suppressive function mediated by a population of activated platelet-derived small extracellular vesicles. Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins αIIb and β3 that selectively bound tumour cells and delivered tumour-suppressive microRNAs. Mechanistically, microRNA-127-3p induced cell-cycle arrest, whereas microRNA-145-5p suppressed epithelial–mesenchymal transition and metastatic traits. Across cell-based assays and animal models, these vesicles inhibited tumour growth and dissemination. In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural delivery vehicles.",
       "u": "https://www.nature.com/articles/s41551-026-01859-5",
       "image": "",
@@ -443,7 +443,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_biomedical_engineering"
@@ -552,9 +552,9 @@
     },
     {
       "id": "url:https://mhealth.jmir.org/2026/1/e104053",
-      "t": "",
+      "t": "使用智能手机应用程序控制成人 2 型糖尿病患者的血糖：随机对照试验的系统回顾和荟萃分析",
       "te": "Glycemic Control in Adults With Type 2 Diabetes Using Smartphone Apps: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
-      "s": "",
+      "s": "结论：使用智能手机应用程序的成年 T2D 患者的 HbA 1c 出现统计学上显着且具有临床意义的下降，但证据的质量较低。在比较者和亚组中，效果方向稳定。预测区间表明干预措施可能在某些情况下没有效果，而在其他情况下可能有害。依从性报告高度不一致，自我保健或参与常常与依从性混为一谈，限制了推理。这强调需要就数字健康随机对照试验中的依从性测量和报告标准达成共识。试用注册：OSF 注册中心 osf.io/vwkup；  结果：共纳入 29 项随机对照试验，涉及 25,441 名患有 T2D 的成人。智能手机应用程序显示 HbA1c 的汇总平均差异为 –0.51%（95% CI –0.68 至 –0.35）。",
       "se": "Conclusions: Adults with T2D who used smartphone apps had a statistically significant and clinically meaningful decrease in HbA 1c , but the certainty of evidence was low. The effect was steady in direction across comparators and subgroups. The prediction interval indicated that the intervention may have no effect in some settings and may be harmful in others. Adherence reporting was highly inconsistent, with self-care or engagement often conflated with adherence, restricting inference. This emphasizes the need for consensus on standards for adherence measurement and reporting in digital-health RCTs. Trial Registration: OSF Registries osf.io/vwkup; https://osf.io/vwkup Results: A total of 29 RCTs comprising 25,441 adults with T2D were included. Smartphone apps showed a pooled mean difference of –0.51% (95% CI –0.68 to –0.35) in HbA 1c .",
       "u": "https://mhealth.jmir.org/2026/1/e104053",
       "image": "",
@@ -689,9 +689,9 @@
     },
     {
       "id": "url:https://mhealth.jmir.org/2026/1/e103673",
-      "t": "",
+      "t": "支持腰痛患者的短信干预 (TEXT4myBACK)：随机对照试验",
       "te": "A Text Message Intervention (TEXT4myBACK) to Support People With Low Back Pain: Randomized Controlled Trial",
-      "s": "",
+      "s": "结论：TEXT4myBACK 没有改善总体分层复合结果。二次分析显示，行为和健康服务结果具有适度的短期效益，包括减少久坐时间、减少医疗保健使用以及改善 3 个月后的康复感知。研究结果表明，基于短信的干预措施可能是短期内减少腰痛患者久坐时间和医疗保健使用的有效策略。核心临床结果缺乏持续的效果和改善表明，仅靠短信不太可能提供持久的益处，可能需要与更深入或持续的支持策略相结合，以最大限度地提高长期有效性。试验注册：澳大利亚新西兰临床试验注册中心ACTRN12618001263280；",
       "se": "Conclusions: TEXT4myBACK did not improve the overall hierarchical composite outcome. Secondary analyses showed modest short-term benefits in behavioral and health service outcomes, including reduced sedentary time, lower health care use, and improved perceived recovery at 3 months. The findings suggest that text message–based interventions may be a useful strategy for reducing sedentary time and health care use in the short term among people with LBP. The absence of sustained effects and improvements in core clinical outcomes indicates that text messaging alone is unlikely to provide durable benefits and may need to be integrated with more intensive or ongoing support strategies to maximize long-term effectiveness. Trial Registration: Australian New Zealand Clinical Trials Registry ACTRN12618001263280;",
       "u": "https://mhealth.jmir.org/2026/1/e103673",
       "image": "",
@@ -716,7 +716,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jmir_mhealth"
@@ -5586,7 +5586,7 @@
         "url:https://mhealth.jmir.org/2026/1/e103673",
         "url:https://mhealth.jmir.org/2026/1/e104053"
       ],
-      "minutes": 11
+      "minutes": 4
     },
     {
       "date": "2026-12-22",

@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-24
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 500
+> Daily status: **complete_with_warning** · sources 28/28 · items 501
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -164,7 +164,7 @@ Ultrasound screening is constrained by operator-dependent acquisition and interp
 
 - Source: `nature_biomedical_engineering` · published `2026-12-23` · freshness `fresh`
 - Reading value: `70` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01859-5`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01859-5`
 
 Platelets are generally considered promoters of cancer progression. Here we identify a paradoxical tumour-suppressive function mediated by a population of activated platelet-derived small extracellular vesicles. Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins αIIb and β3 that selectively bound tumour cells and delivered tumour-suppressive microRNAs. Mechanistically, microRNA-127-3p induced cell-cycle arrest, whereas microRNA-145-5p suppressed epithelial–mesenchymal transition and metastatic traits. Across cell-based assays and animal models, these vesicles inhibited tumour growth and dissemination. In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural delivery vehicles. Analysis of patient samples showed that advanced bladder cancer was associated with increased platelet counts but reduced vesicle-to-platelet ratios and altered vesicle cargo, indicating stage-dependent remodelling of circulating vesicle profiles. Safety studies in mice, Bama pigs and cynomolgus macaques revealed no toxicities. These findings uncover a dual role for platelets in cancer and establish platelet-derived small extracellular vesicles as a candidate platform for targeted cancer therapy. Activated platelet-derived small extracellular vesicles selectively target tumour cells and deliver tumour-suppressive microRNAs, inhibiting cancer progression across tumour models.
 
@@ -172,7 +172,7 @@ Platelets are generally considered promoters of cancer progression. Here we iden
 
 - Source: `jmir_mhealth` · published `2026-12-23` · freshness `fresh`
 - Reading value: `70` · status: `scored`
-- Event: `new` · identity: `url:https://mhealth.jmir.org/2026/1/e103673`
+- Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e103673`
 
 Background: Although low back pain (LBP) is the leading cause of disability globally, scalable, low-cost interventions capable of improving outcomes and reducing the health care burden remain limited. Objective: The study aims to evaluate the efficacy of a text message–based self-management intervention (TEXT4myBACK) compared with an education control for improving clinical, behavioral, and health service outcomes in people with acute or subacute LBP. Methods: In this randomized controlled trial, 304 participants with acute or subacute LBP were allocated to receive either the TEXT4myBACK intervention or a control intervention and were followed for 12 months. TEXT4myBACK delivered 4 evidence-informed self-management messages per week for 12 weeks, targeting physical activity, sedentary behavior, reassurance, and evidence-based LBP management. The control group received a single educational text message containing general information about LBP. The primary end point was a hierarchical composite outcome comprising 11 clinically relevant domains, including mobility, pain, sedentary behavior, health care use, and recovery, assessed at 3 months using a hierarchical win ratio (WR) approach. Results: Participants had a mean age of 60.9 (SD 13.2) years, and 53.9% (n=164) were female. The primary hierarchical composite outcome favored the control group (WR 0.77, 95% CI 0.67‐0.88), driven mainly by EQ-5D visual analog scale and mobility, which accounted for about three-quarters of the net difference. However, component-level analyses using a nonhierarchical WR approach demonstrated benefits of TEXT4myBACK for sedentary behavior (WR 1.39, 95% CI 1.15‐1.68), health care use (WR 1.79, 95% CI 1.44‐2.23), and global perceived recovery (WR 1.23, 95% CI 1.02‐1.46). Prespecified secondary mixed-effects analyses showed that, compared with control, the intervention reduced sedentary time by approximately 6 hours per week (mean difference 5.76, 95% CI 1.05-10.5) and was associated with higher odds of overall improvement (odds ratio 2.10, 95% CI 1.20-3.66), and a post hoc model showed fewer health care visits (incidence rate ratio 0.64, 95% CI 0.44-0.93). No meaningful benefits were observed for pain intensity or disability, and treatment effects were not sustained over longer-term follow-up. Conclusions: TEXT4myBACK did not improve the overall hierarchical composite outcome. Secondary analyses showed modest short-term benefits in behavioral and health service outcomes, including reduced sedentary time, lower health care use, and improved perceived recovery at 3 months. The findings suggest that text message–based interventions may be a useful strategy for reducing sedentary time and health care use in the short term among people with LBP. The absence of sustained effects and improvements in core clinical outcomes indicates that text messaging alone is unlikely to provide durable benefits and may need to be integrated with more intensive or ongoing support strategies to maximize long-term effectiveness. Trial Registration: Australian New Zealand Clinical Trials Registry ACTRN12618001263280; https://anzctr.org.au/ACTRN12618001263280.aspx
 
@@ -188,7 +188,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 478
+## Archive · 479
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2838,14 +2838,6 @@ Two researchers from Samsung Electronics have been named 2027 Fellows of the Ins
 
 <p><a href="https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital.jpg" class="attachment-large size-large wp-post-image" alt="Jet trail creating dollar sign in blue sky with clouds startup capital" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD. The startup’s Series A round was announced the day after GSK struck a deal to buy Clement Therapeutics and its bispecific antibody for the two targets in early clinical development for COPD. </p> <p>The post <a href="https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/">Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Beyond Efficiency: Rethinking the Role of the Care Team](https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/)
-
-- Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
-- Reading value: `14` · status: `needs_review`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/`
-
-<p><a href="https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-768x512.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-1536x1024.jpg 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/05/GettyImages-1242485859-2048x1366.jpg 2048w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>[Sponsored] The future of healthcare should be defined not by greater efficiency alone, but by a more human approach to care.</p> <p>The post <a href="https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/">Beyond Efficiency: Rethinking the Role of the Care Team</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
 ### [Clinician Access to Clinical Documents in a Portuguese Hospital Using Routine Electronic Health Record Audit Logs: Retrospective Cohort Study](https://medinform.jmir.org/2026/1/e97613)
 
 - Source: `jmir_medinform` · published `2026-12-17` · freshness `fresh`
@@ -3518,14 +3510,6 @@ AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech 
 
 Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.
 
-### [STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya](https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `60` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss`
-
-A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.
-
 ### [STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas](https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
@@ -3534,14 +3518,6 @@ A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, sett
 
 U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.
 
-### [STAT+: HHS watchdog probes Epic over information blocking](https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `63` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss`
-
-In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.
-
 ### [STAT+: Money, access, power: The MEHA summit](https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
@@ -3549,14 +3525,6 @@ In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged in
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss`
 
 Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.
-
-### [STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more](https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `60` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss`
-
-The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer
 
 ### [Supervised drug consumption site in Rhode Island is sued by Justice Department](https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss)
 
@@ -3682,7 +3650,7 @@ The translation of medical artificial intelligence (AI) research into clinical p
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
 - Reading value: `23` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/`
 
 <p><a href="https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction.</p> <p>The post <a href="https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/">Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3698,7 +3666,7 @@ The translation of medical artificial intelligence (AI) research into clinical p
 
 - Source: `jmir` · published `2026-12-23` · freshness `fresh`
 - Reading value: `53` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e104097`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e104097`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Diagnosing and managing pediatric disorders of gut-brain interaction (DGBIs) is challenging for clinicians, patients, and families due to the interplay of complex symptom histories, perceived stigma, and contextual information. Further, timely access to patients’ medical records and data is essential for effective collaborative decision-making and treatment planning. Despite advances in electronic health record (EHR) interoperability and patient portals for collecting information, these existing tools may be inadequate in the care of patients with DGBI. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to examine clinicians’ reported barriers to providing care for pediatric patients with DGBI with the ultimate goal of informing future design of digital intervention strategies and supports. &lt;strong&gt;Methods:&lt;/strong&gt; We conducted semistructured interviews with 13 clinicians and 10 qualitative observations of clinicians within a specialty pediatric gastroenterology division. Specifically, we inquired about clinicians’ EHR use, barriers to accessing and interpreting patient data, and strategies for addressing patient and family needs in gastrointestinal (GI) specialty care. We analyzed data using reflexive thematic analysis to identify common themes among clinicians. &lt;strong&gt;Results:&lt;/strong&gt; Clinicians identified three primary barriers to effective care for pediatric DGBI in their subspecialty context: (1) fragmented, incomplete, and inaccurate patient information across systems and clinicians; (2) time and workflow constraints that limit clinicians’ understanding of patients’ and families’ priorities and care needs; and (3) gaps in understanding among patients and families regarding DGBI diagnosis and management. Existing technologies were often acknowledged as inadequate for supporting the data collection, collaboration, and expectation-setting necessary for pediatric DGBI care. &lt;strong&gt;Conclusions:&lt;/strong&gt; Prior literature and clinician-identified information and workflow gaps suggest that digital interventions may offer potential to bridge gaps in DGBI subspecialty clinicians’ workflow and ability to engage in better collaborative care and improved DGBI management. Implications for the design of these interventions for subspecialty care include EHRs to integrate and summarize patient history information prior to clinicians’ previsit preparation; a previsit agenda-setting tool deployed via a patient portal to support clinicians’ anticipation of patients’ and families’ expectations; and a patient and family-facing educational resource to support clinicians in addressing expectation gaps. Future work is needed to explore transferability of these findings to other care settings, including pediatric GI care beyond patients with DGBI. &lt;strong&gt;Trial Registration:&lt;/strong&gt; <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/3c49fa415b5d6f647a08db7569e7eee7" />
 
@@ -3706,7 +3674,7 @@ The translation of medical artificial intelligence (AI) research into clinical p
 
 - Source: `jmir` · published `2026-12-23` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e105525`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e105525`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Rapid advances in AI, particularly natural language processing and machine learning, have expanded the potential for automated and adaptive smoking cessation support. Digital smoking cessation interventions vary substantially in how participant-specific or contextual information is used to determine subsequent intervention actions. However, their comparative efficacy across decision and adaptation mechanisms remains uncertain. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to compare and rank digital smoking cessation intervention packages categorized by their decision and adaptation mechanisms and to examine factors associated with intervention effectiveness. Exploratory analyses compared delivery platforms and mechanism-platform combinations. &lt;strong&gt;Methods:&lt;/strong&gt; We searched 15 bibliographic databases, trial registries, and gray literature sources from inception to May 1, 2026. Randomized controlled trials evaluating digital interventions for smoking cessation were eligible. In the primary network meta-analysis, digital smoking cessation intervention packages were classified by decision and adaptation mechanisms as static preprogrammed, human-directed adaptive, rule-based adaptive, AI-based adaptive, or hybrid interventions. Exploratory analyses classified interventions by delivery platform and mechanism-platform combination. Random-effects frequentist network meta-analyses were conducted for 7-day point-prevalence abstinence (PPA), continuous abstinence rate, and quit attempts. Relative effects were expressed as risk ratios (RRs) with 95% CIs, and rankings were summarized using &lt;i&gt;P&lt;/i&gt; scores. Certainty of evidence was assessed using the Confidence in Network Meta-Analysis (CINeMA) framework. &lt;strong&gt;Results:&lt;/strong&gt; A total of 118 randomized controlled trials from 23 countries were included to evaluate digital interventions for smoking abstinence and quit attempts. In the primary networks, AI-based adaptive interventions were associated with higher 7-day PPA (RR 1.73, 95% CI 1.20-2.51; &lt;i&gt;P&lt;/i&gt; score=0.87) and continuous abstinence rate (RR 6.74, 95% CI 1.44-31.65; &lt;i&gt;P&lt;/i&gt; score=0.96) than the blank control. Rule-based adaptive interventions were also associated with higher 7-day PPA (RR 1.45, 95% CI 1.21-1.74; &lt;i&gt;P&lt;/i&gt; score=0.58) and continuous abstinence rate (RR 1.96, 95% CI 1.33-2.88; &lt;i&gt;P&lt;/i&gt; score=0.71). Interventions in the other decision and adaptation mechanisms showed benefits for one or more abstinence outcomes, while no intervention significantly increased quit attempts. In the delivery platform networks, social media showed the largest effect estimates for both 7-day PPA (RR 1.68, 95% CI 1.33-2.12; &lt;i&gt;P&lt;/i&gt; score=0.96) and continuous abstinence rate (RR 2.22, 95% CI 1.48-3.33; &lt;i&gt;P&lt;/i&gt; score=0.93) compared with the blank control. Meta-regression suggested intervention effects attenuated with longer follow-up and were larger in populations with higher educational attainment and in low- and middle-income countries. &lt;strong&gt;Conclusions:&lt;/strong&gt; Several digital interventions were associated with higher smoking abstinence than blank control, with differences observed across decision and adaptation mechanisms. These findings support the potential value of adaptive digital cessation strategies but should be interpreted alongside the certainty and amount of available evidence. Larger, rigorously designed long-term trials are needed to confirm the effectiveness of AI-enabled cessation strategies. &lt;strong&gt;Trial Registration:&lt;/strong&gt; PROSPERO CRD420251089935; https://tinyurl.com/bdy4cawe <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/1f8279c113bc12a4fadda4f7c7376b21" />
 
@@ -3722,7 +3690,7 @@ Artificial intelligence (AI) systems are being deployed in health settings at sc
 
 - Source: `jmir` · published `2026-12-23` · freshness `fresh`
 - Reading value: `46` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e118466`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e118466`
 
 Background: Accurate COVID-19 incidence estimates, including undiagnosed cases, are vital for epidemic management but are often unavailable in real time. Participatory surveillance can capture community illness episodes; however, quantifying undiagnosed infections remains difficult. We assessed a Singaporean cohort to estimate medically unattended COVID-19 infections by combining symptom models with proxy epidemic indicators. Objective: This study aims to estimate COVID-19 incidence and medically attended fractions using participatory surveillance data and to evaluate the consistency of these estimates against independently derived serological measures of infection in a community cohort in Singapore. Methods: We analyzed 11 survey waves (September 2021 to November 2022) from the SOCRATEs (Strengthening Our Community’s Resilience Against Threats from Emerging Infections) community cohort (n=1899), spanning Delta and Omicron variant waves. Respondents reported recent illness, symptoms, health care use, and COVID-19 diagnoses. Multilevel logistic regression of medically attended episodes estimated the probability of COVID-19 in unattended episodes, incorporating symptoms and external indicators—wastewater viral-load index and health care staff surveillance. The estimates of total infections and medically attended fractions were validated against independent serological survey results. Results: Among 2284 illness episodes, 756 were diagnosed with COVID-19, of which 62.4% (472/756) were medically attended. Health care–seeking declined from 83.9% (26/31) of COVID-19 episodes early in 2022 to 55.3% (47/85) by late 2022. Regression models demonstrated strong associations between COVID-19 infection and key symptoms and epidemic activity indicators. Estimated total infections were substantially higher than notified cases, reaching 1.0 to 2.9 times the reported incidence across successive variant waves. Model-based estimates of medically attended fractions were broadly consistent with serological benchmarks. Incidence estimates closely matched serological estimates in earlier intervals, with slight overestimation in later periods due to reinfection. Conclusions: Participatory surveillance, when combined with probabilistic modeling and external indicators of epidemic activity, can generate robust estimates of infection incidence and health care use. Agreement with serological data supports the validity of this integrated framework, although discrepancies persist in later epidemic phases due to reinfection dynamics. This approach provides a scalable and timely complement to traditional and serological surveillance systems.
 
@@ -3730,15 +3698,15 @@ Background: Accurate COVID-19 incidence estimates, including undiagnosed cases, 
 
 - Source: `hn_ai_health_signals` · published `2026-12-23` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e`
+- Event: `updated` · identity: `url:https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e`
 
-Hacker News community signal; score 97.
+Hacker News community signal; score 221.
 
 ### [Decision Stability Under Conflicting Evidence in AI-Assisted Clinical Decision Systems: Experimental Study](https://medinform.jmir.org/2026/1/e99809)
 
 - Source: `jmir_medinform` · published `2026-12-23` · freshness `fresh`
 - Reading value: `53` · status: `scored`
-- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e99809`
+- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e99809`
 
 Background: AI-assisted clinical decision systems are increasingly operating in conditions where evidence conflicts. However, a system may produce plausible answers while changing its decisions across repeated inferences. The stability of these decisions and the points within the decision process at which instability occurs remain poorly understood. Objective: This study aimed to characterize decision stability across models and decision fields under structured evidentiary conflict and to evaluate whether structured evidence attribution modifies these stability profiles. Methods: Controlled repeated-run experiments compared a conflict condition (E1) featuring structured evidentiary tension with a standardized condition (E2) across general and clinical decision contexts. Primary analyses used revised 20-run experiments with newer model versions. Variability was quantified using Shannon entropy for policy framing, operational strategy, operational interval, and evidence priority. Normalized entropy was used to account for differing category counts across decision fields. Verbalized confidence and the effects of a structured evidence-attribution intervention were also evaluated. Results: Stability profiles differed substantially across models and decision fields. Under E1, ChatGPT showed minimal variability in policy decisions (0.0000 bits), operational strategy (0.0521 bits), and operational interval (0.0521 bits), whereas Gemini showed greater variability (0.6511, 0.5999, and 0.3164 bits, respectively). Evidence priority entropy was 0.2683 bits for ChatGPT and 0.2082 bits for Gemini. Under E2, entropy for operational strategy, operational interval, and evidence priority was zero for both models, whereas entropy for policy decisions remained 0.1595 bits for ChatGPT and 0.6648 bits for Gemini. Verbalized confidence scores were lower in E1 than in E2 for both ChatGPT (mean 82.35, SD 7.45 vs mean 92.91, SD 4.98; Cohen −1.95) and Gemini (mean 76.56, SD 8.53 vs mean 91.62, SD 3.22; Cohen =−3.38). Structured evidence attribution reduced Gemini’s policy decision entropy by 52.6%, from 0.6511 to 0.3083 bits (a change of –0.3428, 95% CI −0.565 to −0.094 bits), but did not uniformly reduce entropy across models or decision fields. Conclusions: Decision stability was not a single property of a generative system but varied by model, decision field, and experimental condition. Structured evidence attribution also produced field-specific rather than uniformly stabilizing effects. Evaluating whether an AI system yields a plausible answer may therefore be insufficient. Reproducibility should also be examined across the components of the decision itself.
 
@@ -3770,7 +3738,7 @@ Background: Bullying is a significant problem in the United States. The majority
 
 - Source: `jmir_mhealth` · published `2026-12-23` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://mhealth.jmir.org/2026/1/e106213`
+- Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e106213`
 
 <strong>Background:</strong> Poor adherence to topical ocular medication is a major driver of uncontrolled glaucoma, and objective adherence monitoring remains an unmet need in mobile and connected health. Accelerometer-based smart eye drop bottles that use AI to classify bottle-motion waveforms can record instillation motions automatically. However, a bottle motion that resembles instillation does not establish that a drop reached the ocular surface, and this dose-delivery gap has rarely been tested. <strong>Objective:</strong> This study aimed to quantify the agreement between AI/sensor-classified instillation motions from a smart eye drop bottle and a fluorescein-based reference standard for ocular-surface delivery, primarily the proportion of sensor-positive events with delivery (positive predictive value [PPV]) and its complement, the false-assurance rate. <strong>Methods:</strong> In this prospective cross-sectional validation study, 100 consecutive ophthalmology outpatients each made 1 unaided instillation attempt with a sensor-equipped bottle containing 0.2% fluorescein. Bottle-motion waveforms were classified by previously developed bidirectional long short-term memory models. Blue-light slit-lamp photographs of the ocular surface obtained immediately before and within 30 seconds after instillation served as the reference standard; after an initial judgment by 1 ophthalmologist, they were graded again by that ophthalmologist and a second ophthalmologist, working independently and masked to the AI/sensor output and to each other’s grades. Each paired observation was classified as concordant, false negative (delivery without a sensor-positive event), or false assurance (a sensor-positive event without delivery). The primary outcome was the PPV. Exact 95% CIs were calculated. Reporting followed the Standards for Reporting of Diagnostic Accuracy Studies 2015 statement. <strong>Results:</strong> The 2 graders agreed on the delivery classification for all 100 participants (Cohen κ=1.00). There were 98 concordant positive observations, 1 false negative, 1 false-assurance event, and no concordant negative observation. The PPV was 99% (98/99; 95% CI 94.5%-99.97%). The false-assurance rate was 1% (1/99). Because it rested on a single event, its 95% CI was wide (0.03%-5.5%); the upper limit corresponds to approximately 20 credited but undelivered doses per year in a once-daily regimen. Sensitivity was 99% (98/99; 95% CI 94.5%-99.97%), and overall agreement was 98% (98/100; 95% CI 93%-99.8%). Both discordant events occurred with bilateral instillation. <strong>Conclusions:</strong> Under supervised clinic conditions, a sensor-positive event from this smart eye drop bottle corresponded to fluorescein-confirmed ocular-surface delivery in 98 of 99 cases. Because 99 of 100 attempts delivered the drop, this reflects concordance under high-delivery conditions and not the sensor’s ability to detect nondelivery. The false-assurance rate was low but imprecisely estimated, and a true rate several times higher than the observed 1% cannot be excluded. These findings support, but do not yet establish, the use of sensor records as evidence of delivered doses; longitudinal home-use studies in patients with glaucoma are needed before such records guide individual treatment decisions. <strong>Trial Registration:</strong> UMIN Clinical Trials Registry UMIN000061457; https://tinyurl.com/4z5etbcd
 
@@ -3794,7 +3762,7 @@ Alan made $100,000 a year as a truck driver before he nearly died due to a Covid
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
 - Reading value: `40` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/`
 
 <p><a href="https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/"><img width="1024" height="576" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/MF040-WIDE-1024x576.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/MF040-WIDE-1024x576.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/MF040-WIDE-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/MF040-WIDE-768x432.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/MF040-WIDE-1536x864.jpg 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/MF040-WIDE.jpg 1920w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>In this episode, we’re joined by Dr. Geeta Nayyar, chief medical officer of Jiro. We discuss the company’s recent report analyzing payment gaps between female and male procedures, as well as women’s health predictions for 2027.</p> <p>The post <a href="https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/">MedCity FemFwd: Analyzing Payment Gaps Between Female and Male Procedures</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3802,9 +3770,9 @@ Alan made $100,000 a year as a truck driver before he nearly died due to a Covid
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
 - Reading value: `62` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/`
 
-<p><a href="https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications. </p> <p>The post <a href="https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/">MediciNova&#8217;s Molecule Fails to Beat Placebo in Late-Stage Test in ALS</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications. </p> <p>The post <a href="https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/">MediciNova&#8217;s Molecule Fails to Beat Placebo in Late-Stage Test in ALS</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Metadata Schema Based on the Data Catalog Vocabulary (DCAT) for the National Health Data Catalogue: Implementation Study](https://medinform.jmir.org/2026/1/e94304)
 
@@ -3818,7 +3786,7 @@ Background: Rich, standardized metadata are essential for improving the findabil
 
 - Source: `jmir_medinform` · published `2026-12-23` · freshness `fresh`
 - Reading value: `64` · status: `scored`
-- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e93953`
+- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e93953`
 
 <strong>Background:</strong> Harnessing longitudinal data for time-to-event analysis can provide valuable insights into disease progression and help plan clinical interventions for individual patients, with the goal of improving clinical outcomes and quality of life. However, real-world clinical data are characterized by missingness, inconsistencies, and heterogeneity, especially when datasets are aggregated from different sources. <strong>Objective:</strong> To address the challenges of missingness, inconsistency, and heterogeneity in multisource data of degenerative disease, we propose a framework for explaining time-to-event predictions using multivariate longitudinal trajectories and apply it to time to gastrostomy in patients with amyotrophic lateral sclerosis (ALS). <strong>Methods:</strong> We analyzed data from 8586 patients with ALS using a 2-stage analytical approach. Joint latent class growth–discrete-time survival analysis was used to identify data-driven reference trajectories of functional decline. New patient markers were mapped to these clusters using Fréchet distances. Two survival models (Cox-PH and Cox XGBoost) and a regression model (XGBoost MAE-margin), using baseline demographics and functional decline features, were used to predict time to gastrostomy. <strong>Results:</strong> Distinct classes of functional decline revealed that rapid deterioration in bulbar and swallowing functions is the most critical indicator for intervention, reaching a 50% probability of gastrostomy within 16 to 18 months. Bulbar, swallow, and ALSFRS-R (Revised ALS Functional Rating Scale) onset slopes were the primary predictors of time to gastrostomy. First, we fitted models using only 1 feature, determining that bulbar and swallow early “onset slopes” outperformed any model trained on baseline demographics alone, increasing the concordance index by 0.116 to 0.133 and decreasing the median absolute error by 38 to 73 days. The XGBoost MAE-margin regression model using onset slope was the best overall classifier, achieving a concordance index of 0.847 (IQR 0.835-0.860) and a median absolute error of 381 (IQR 361-401) days, which outperformed the clinical standard of identifying patients with more than 10% weight loss from baseline. <strong>Conclusions:</strong> Our framework addresses clinical data heterogeneity through principled feature extraction and unsupervised trajectory mapping, translating individual predictions into interpretable clinical narratives that support timely gastrostomy decisions and, more generally, time to intervention in degenerative diseases.
 
@@ -3862,14 +3830,6 @@ Your AI remembers your health history. You should be able to take it with you, w
 
 <p>AdaptDx, a subsidiary of ophthalmic medical device company OpZira, has submitted an application for CE marking of its AdaptDx Pro diagnostic device under the EU MDR.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/opzira-adaptdx-pros-ce-mark/">OpZira submits application for AdaptDx Pro’s CE mark</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
-### [Personalized treatment recommendations for hip fractures using causal AI in a multicenter real-world study](https://www.nature.com/articles/s41746-026-03576-4)
-
-- Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
-- Reading value: `60` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03576-4`
-
-Hip fractures are among the most critical and costly injuries in orthopedic practice. Perioperative decision-making remains protocol-driven and fails to account for complex, patient-specific factors. Causal inference incorporating machine learning and artificial intelligence (AI) can provide counterfactual outcome predictions. In this international multicenter retrospective study, we used electronic health records (EHR) data from three medical centers (2008–2024). The generalized T-learner and Double Machine Learning (DML) Causal Forest combined semantic representations of EHR with causal inference to deliver recommendations at eleven decision junctions. Two co-primary endpoints were prespecified: (1) a composite clinical outcome comprising reoperation, intensive care unit/step-down unit transfer, 30-day readmission, 30-day mortality, or hospital stay (&gt;12 days); and (2) a resource utilization outcome. Recommendations were evaluated using off-policy evaluation. We analyzed 23,684 admissions from 21,550 patients (mean age 77.7 (SD 14.4), 63.7% females). The composite outcome occurred in 5278 (22.3%) of admissions. Compared with historical practice, the more conservative generalized T-learner recommendations were associated with a reduction of up to 15% in adverse outcomes per single recommendation. When applied across decision junctions, the policy reduced adverse outcomes by 25% and shortened hospital stay by 0.8 days (95% CI, 0.61–0.86). These findings suggest causal AI can move care beyond protocol-driven “one-size-fits-all” approaches toward personalized, data-driven strategies.
-
 ### [Remote Patient Monitoring for Neonates Discharged on Home Nasogastric Feedings: User-Centered Design Study](https://www.jmir.org/article/view/jmir_v28i1e96090)
 
 - Source: `jmir` · published `2026-12-23` · freshness `fresh`
@@ -3882,9 +3842,9 @@ Background: Many neonates have difficulty advancing oral feeding due to prematur
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
 - Reading value: `37` · status: `needs_review`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/`
 
-<p><a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571.jpg 683w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. </p> <p>The post <a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/">Robotic Procedures On the Rise, But OR Infrastructure Still Lags</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571.jpg 683w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. </p> <p>The post <a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/">Robotic Procedures On the Rise, But OR Infrastructure Still Lags</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Scientists show a surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss)
 
@@ -3900,7 +3860,7 @@ A small study suggests surgery to revise previous limb amputations could enhance
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://github.com/erfanzar/inferrex`
 
-Hacker News community signal; score 297.
+Hacker News community signal; score 321.
 
 ### [STAT+: AstraZeneca licenses RNA therapy for respiratory diseases](https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss)
 
@@ -3994,7 +3954,7 @@ Last year, there were four months in which AI startups raised more money than al
 
 - Source: `jmir_mhealth` · published `2026-12-23` · freshness `fresh`
 - Reading value: `50` · status: `scored`
-- Event: `new` · identity: `url:https://mhealth.jmir.org/2026/1/e101669`
+- Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e101669`
 
 <strong>Background:</strong> The global HIV/AIDS epidemic remains uncontrolled. Women living with HIV face heavy physical burdens, social stigma, and discrimination, leading to unmet demands for professional mental health services. Digital AI tools with anonymous interactions have become promising psychological support interventions, yet few localized AI empathy tools target ethnic minority women living with HIV in China’s high-prevalence HIV regions such as Yunnan. <strong>Objective:</strong> This pilot study aimed to evaluate the acceptability and usability of the Mandarin-only HOPES+ AI Empathy Agent among ethnic minority women living with HIV in Yunnan. We further identified operational barriers and functional optimization demands to inform the design of localized AI mental health interventions for this population. <strong>Methods:</strong> We adopted a parallel convergent mixed methods design and recruited 41 eligible participants. Quantitative data included task completion time and scores from the Post-Study System Usability Questionnaire (PSSUQ); semistructured interviews were conducted to collect qualitative data, which were subsequently analyzed using Colaizzi 7-step phenomenological analysis (not conventional content analysis) to extract core themes related to usability and stigma-related experiences. We further performed a comprehensive usability evaluation aligned with the ISO 9241-11 standards covering 3 dimensions: effectiveness, efficiency, and subjective satisfaction. <strong>Results:</strong> A total of 41 participants completed one-off task testing, of whom 56% (n=23) identified as ethnic minorities. One-sample <i>t</i> tests demonstrated that all 3 PSSUQ subscale scores were significantly lower than the neutral midpoint of 4 (all <i>P</i>&lt;.001): interface quality (mean 1.24, 95% CI 1.09-1.40), system usefulness (mean 1.26, 95% CI 1.12-1.40), and information quality (mean 1.32, 95% CI 1.14-1.50). The mean age of participants was 43.93 (SD 11.62) years, with 56% (n=23) being ethnic minorities and 85% (n=35) having suppressed viral loads (&lt;200 copies/mL). Qualitative themes highlighted favorable interaction experiences, while participants requested ethnic minority language functionality. No validated stigma scales were administered pre- or posttest to quantify changes in perceived stigma. <strong>Conclusions:</strong> This single-session pilot found the Mandarin-only HOPES+ AI Empathy Agent exhibited favorable acceptability and usability among ethnic minority women living with HIV/AIDS under controlled one-time testing. Critical limitations include the absence of pre– or post–perceived stigma measurements and lack of multilingual support; substantial optimization (including ethnic minority language modules) and long-term longitudinal trials are required before widespread clinical deployment for this vulnerable group.
 
@@ -4006,13 +3966,61 @@ Last year, there were four months in which AI startups raised more money than al
 
 <p><a href="https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/"><img width="747" height="467" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266.jpg 747w, https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266-300x188.jpg 300w" sizes="auto, (max-width: 747px) 100vw, 747px" /></a></p><p>A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use. </p> <p>The post <a href="https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/">What if Healthcare Didn&#8217;t Have to Wait for Frontier Models to Improve?</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
+### [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+
+- Source: `hn_ai_health_signals` · published `2026-12-24` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.science.org/content/blog-post/clinical-trial-nightmare`
+
+Hacker News community signal; score 42.
+
+### [Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety](https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/)
+
+- Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
+- Reading value: `41` · status: `needs_review`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/`
+
+<p><a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>A Kaiser Permanente nurse who works in the health system&#8217;s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses. Another suggested patient privacy is being threatened as AI listens to patient calls and then is used on one-on-one reviews of nurse interaction with patients. </p> <p>The post <a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/">Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Opinion: Women’s health needs more than recognition. It needs science](https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
+- Reading value: `33` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss`
+
+Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.
+
 ### [Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries](https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries)
 
 - Source: `samsung_newsroom` · published `2026-12-24` · freshness `fresh`
 - Reading value: `14` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries`
 
 Samsung Electronics is expanding its K-content offerings in this holiday season. Samsung TV Plus, its free ad-supported streaming TV service, will exclusively stream Seoul Ballet Theatre’s “The Nutcracker” and the Korean percussion comedy “NANTA” in 30 countries. The two productions add Korean performing arts to the service’s lineup of dramas, variety shows, and K-pop performances. […]
+
+### [STAT+: 3 hurdles to major health care reforms that could trip up the new Congress](https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
+- Reading value: `38` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss`
+
+The realities of legislating are likely to complicate Democrats' bold health care ambitions.
+
+### [STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’](https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
+- Reading value: `45` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss`
+
+Wyden is teaming up with Sanders to push for a much larger government role in health care.
+
+### [The scale-performance gap in personalized medicine](https://www.nature.com/articles/s41746-026-03625-y)
+
+- Source: `npj_digital_medicine` · published `2026-12-24` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03625-y`
+
+No summary supplied by the source.
 
 ---
 
