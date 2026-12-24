@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2026-12-24
+# Scientific Information Brief · 2026-12-25
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 501
+> Daily status: **complete_with_warning** · sources 27/28 · items 496
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -14,7 +14,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 <h4>Background</h4>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.<h4>Methods</h4>REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.<h4>Findings</h4>Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03-4·52) for the 5-day oseltamivir group and 2·17 (1·05-4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.<h4>Interpretation</h4>For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.<h4>Funding</h4>Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.
 
-## Scan · 21
+## Scan · 19
 
 ### [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.](https://doi.org/10.1016/s0140-6736(26)01478-9)
 
@@ -23,14 +23,6 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 - Event: `seen` · identity: `pmid:43198584`
 
 <h4>Background</h4>The sudden impact of the COVID-19 pandemic exposed a lack of health data infrastructure for responding to whole-system civil emergencies. Some underlying diseases were linked to severe COVID-19 infection, but clinical practice, research, and policy have largely considered diseases one at a time or in small groups, leaving knowledge across thousands of diseases missing or fragmented. We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England.<h4>Methods</h4>We developed a framework to study the nation as a health cohort analysing health burdens and opportunities across all common, rare, and genetic diseases recorded using four-character codes from ICD-10. The framework incorporated measures of population frequency, age, sex, socioeconomic inequalities, geography, multimorbidity, pain, prognosis, prevention, medical and surgical treatment, and research activity. Diseases were classified by organ system (n=30) and pathology (n=30). We implemented the framework using linked longitudinal health data for 56 949 935 people alive in England on Jan 23, 2020. Cohorts were defined for every disease recorded in the national register, with past medical history (median 12 years), recent drug history (past 12 months), and follow-up for 12-month mortality from any cause and COVID-19 outcomes such as hospitalisation. Findings were independently reviewed by clinicians across a representative set of 100 diseases.<h4>Findings</h4>We identified 5249 disease diagnoses captured in ICD-10. Overall, 4230 (80·6%) of 5249 diseases were rare by the European threshold of 500 people per 1 million population, and together these diseases affect 10·2 million people (18·0% of the population). The median age of COVID-19 hospitalisation (67 years) was higher than that of 94% of all other diseases. Among diseases affecting both sexes, there was a near-perfectly symmetrical distribution between females and males. We identified 1381 underlying diseases from across the entire continuum of population frequency that were associated with COVID-19 death. Diseases of the brain showed systematically stronger associations with COVID-19 mortality than diseases of the lung, which in turn showed stronger associations than diseases of the heart. Complex multimorbidity involving more than five organs was common and showed marked geographical inequality across England. We show how common diseases, such as type 2 diabetes, are non-randomly associated with common and rare diseases. Clinician review of more than 30 000 disease-level results judged findings relevant to practice and policy in 90% of diseases.<h4>Interpretation</h4>A single, simultaneous, whole-system analysis of a nation's health data generates radically different understanding of population health compared with that obtained from thousands of isolated small studies. By leaving out no person and no disease, the Atlas for Health offers a framework to learn from the COVID-19 pandemic, prepare for the next pandemic, and respond to enduring challenges, including multimorbidity, inequalities, obesity, and pressures on health care sustainability.<h4>Funding</h4>National Institute for Health and Care Research, British Heart Foundation, UK Research and Innovation Medical Research Council, European Research Council, Health Data Research UK, and Wellcome Trust.
-
-### [Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.23329)
-
-- Source: `jama_abstracts` · published `2026-12-14` · freshness `fresh`
-- Reading value: `80` · status: `scored`
-- Event: `seen` · identity: `pmid:43185215`
-
-<h4>Importance</h4>Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy.<h4>Objective</h4>To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone.<h4>Design, setting, and participants</h4>Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purified protein derivative reactivity between February 7, 2017, and December 15, 2020. Data were analyzed from November 6, 2025, through September 12, 2026.<h4>Interventions</h4>Intravesical Tokyo strain BCG with or without intradermal Tokyo strain BCG or intravesical BCG live.<h4>Main outcomes and measures</h4>The primary end point was HG recurrence-free survival (HGRFS). Additional end points included safety, patient-reported Bladder Cancer Index scores, and correlation of purified protein derivative conversion with HGRFS.<h4>Results</h4>Among 1000 patients enrolled, 984 were eligible (median age, 70 years [IQR, 63-77]; 816 were males [82.9%]). After a median follow-up of 4.6 years (IQR, 3.6-5.0 years), HG cancer recurrence or death occurred in 108 of 327 participants (33%) randomized to priming, 104 of 327 (32%) randomized to Tokyo strain BCG, and 130 of 330 (39%) randomized to BCG live. Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33). Grade 3 to 4 adverse events were higher with Tokyo BCG (35 of 325 [10.8%]) vs BCG live (21 of 327 [6.4%]). Compared with Tokyo BCG, BCG live resulted in a 3.7-point (95% CI, 1.75-5.62 points) improvement in patient-reported Bladder Cancer Index score at 6 months that was below the clinically meaningful threshold. Purified protein derivative conversion at 3 months was higher with the Tokyo strain, unaffected by intradermal BCG, and not correlated with HGRFS.<h4>Conclusions and relevance</h4>Tokyo BCG was statistically noninferior to BCG live for treating HG NMIBC based on HGRFS at a median of 4.6 years. Intradermal BCG did not improve intravesical BCG efficacy.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT03091660.
 
 ### [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://www.nature.com/articles/s41591-026-04802-y)
 
@@ -103,14 +95,6 @@ Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectu
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03549-7`
 
 Computer-aided detection (CADe) has shown promise for improving lesion recognition during gastroscopy, but its effectiveness in routine clinical practice remains uncertain. Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise unchanged clinical workflow. The study included 8901 clinically eligible examinations and 8799 mucosa-evaluable examinations. The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups. Secondary analyses suggested a possible lower pathology-confirmed gastric polyp yield in the CADe-assisted group, together with less consistent signals of lower gastric body biopsy activity. These findings support further evaluation of the real-world clinical impact of CADe on gastric neoplasm detection and highlight the need to better understand the potentially complex ways in which AI may influence endoscopist behavior in routine practice.
-
-### [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.](https://doi.org/10.1016/s0140-6736(26)02412-8)
-
-- Source: `lancet_abstracts` · published `2026-12-14` · freshness `fresh`
-- Reading value: `72` · status: `scored`
-- Event: `seen` · identity: `pmid:43186684`
-
-<h4>Background</h4>The benefit of thrombolytic therapy for patients with intermediate-risk pulmonary embolism remains uncertain. We investigated the efficacy and safety of reduced-dose intravenous thrombolysis compared with anticoagulation alone.<h4>Methods</h4>PEITHO-3 was an academic, randomised, placebo-controlled, double-blind, adaptive-design trial conducted in 58 hospitals across ten countries (France, Germany, Italy, Spain, Poland, Switzerland, Slovenia, Austria, Canada, and the Netherlands). Patients aged 18 years and older with intermediate-risk pulmonary embolism (right-to-left ventricular diameter ratio [RV:LV] >1·0 by either CT pulmonary angiography or echocardiography plus elevated troponin) and at least one clinical severity criterion (systolic blood pressure <110 mm Hg; respiratory rate >20 breaths per minute or hypoxaemia; or chronic heart failure) were eligible. Patients were randomly assigned (1:1) within 6 h after the last eligibility criterion was confirmed to receive intravenous reduced-dose alteplase (0·6 mg/kg to a maximum of 50 mg, delivered in 15 min) or placebo, with therapeutic anticoagulation given in both groups. Rescue reperfusion therapy was permitted in case of haemodynamic decompensation. Randomisation used a centralised procedure with an interactive web response system and was stratified by country and age (≥75 years or <75 years). A computerised random-number generator produced the allocation sequence, with randomly varying block sizes. The primary efficacy outcome was the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary embolism within 30 days. Major bleeding was defined as fatal or severe or life-threatening level according to the Global Use of Strategies to Open Occluded Coronary Arteries (GUSTO) criteria. Patients, investigators, and independent outcome adjudicators were masked to treatment allocation. This trial is registered with ClinicalTrials.gov, NCT04430569, and is closed to new participants.<h4>Findings</h4>Between Aug 4, 2021, and March 13, 2026, 800 patients were randomly assigned; 798 were included in the intention-to-treat population (399 in each group). The median age was 70·2 years (IQR 59·6-77·9), and 383 (48%) patients were women and 415 (52%) men. The primary efficacy outcome occurred in 14 (4%) patients in the alteplase group and 20 (5%) in the placebo group (adjusted absolute risk difference -1·5 percentage points [95·1% CI -4·3 to 1·3]; odds ratio [OR] 0·69 [95·1% CI 0·34 to 1·38]; p=0·29). In the safety population, fatal or GUSTO severe or life-threatening bleeding occurred within 30 days in six (2%) of 395 patients in the alteplase group and none of 400 patients in the placebo group (OR 13·39 [95% CI 0·82 to 217·59]). There were two instances of intracranial haemorrhage, four of bleeding leading to haemodynamic compromise, and none of fatal bleeding.<h4>Interpretation</h4>Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary embolism. The number of events in both treatment groups was lower than expected. Major bleeding was numerically more frequent in the alteplase group.<h4>Funding</h4>French Ministry of Health, German Research Foundation, Canadian Institutes of Health Research, CanVECTOR, and Boehringer Ingelheim.
 
 ### [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.](https://doi.org/10.1056/nejmoa2613294)
 
@@ -188,7 +172,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 479
+## Archive · 476
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -245,14 +229,6 @@ No items.
 - Event: `seen` · identity: `url:https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/`
 
 <p>The large-scale study of nearly 12,000 hospitalized patients highlights continuous multiparameter vital sign monitoring resulted in significant positive impact on patient outcomes BioIntelliSense, a continuous health monitoring and clinical intelligence...</p> <p>The post <a href="https://www.biointellisense.com/biointellisense-announces-observational-study-in-journal-of-clinical-medicine/">BioIntelliSense Announces Observational Study in Journal of Clinical Medicine</a> appeared first on <a href="https://www.biointellisense.com">BioIntelliSense</a>.</p>
-
-### [AI-generated sensors open new paths for early cancer detection](https://news.mit.edu/2026/ai-generated-sensors-open-new-paths-early-cancer-detection-0106)
-
-- Source: `mit_health` · published `2026-01-06` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.mit.edu/2026/ai-generated-sensors-open-new-paths-early-cancer-detection-0106`
-
-Nanoparticles coated with molecular sensors could be used to develop at-home tests for many types of cancer.
 
 ### [Cancer’s secret safety net](https://news.mit.edu/2026/cancers-secret-safety-net-0123)
 
@@ -2382,27 +2358,11 @@ Member states contact points for translations review
 
 Samsung Electronics and Verizon today announced the successful launch of commercial sites using Samsung’s virtualized RAN (vRAN) powered by the Intel Xeon 6 SoC featuring up to 72 cores. The deployment underscores Verizon’s commitment to advancing its software-driven network through Samsung’s vRAN, delivering greater capacity and energy efficiency while enabling native AI inference and training […]
 
-### [Author Correction: Immune impacts of fire smoke exposure](https://www.nature.com/articles/s41591-026-04840-6)
-
-- Source: `nature_medicine` · published `2026-12-11` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04840-6`
-
-No summary supplied by the source.
-
 ### [Author Correction: Tension-induced directional migration of hepatic stellate cells potentially coordinates liver fibrosis progression](https://www.nature.com/articles/s41551-026-01883-5)
 
 - Source: `nature_biomedical_engineering` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01883-5`
-
-No summary supplied by the source.
-
-### [Delivering on the promise of cancer vaccines](https://www.nature.com/articles/s41591-026-04827-3)
-
-- Source: `nature_medicine` · published `2026-12-11` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04827-3`
 
 No summary supplied by the source.
 
@@ -2430,14 +2390,6 @@ The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate deh
 
 <h4>Importance</h4>Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia.<h4>Objective</h4>To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke.<h4>Design, setting, and participants</h4>Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of 6 or higher were eligible. Of 310 patients screened, 262 were randomized between January 23 and June 11, 2025, with follow-up through September 9, 2025.<h4>Interventions</h4>Intra-arterial 4 °C saline (350 mL; 50 mL before and 300 mL after EVT; n = 129) vs room-temperature (22 °C-25 °C; n = 133) saline administered identically.<h4>Main outcomes and measures</h4>Primary outcome was 90-day functional independence (modified Rankin Scale score 0-2) in the intention-to-treat population. Safety outcomes included symptomatic intracranial hemorrhage at 72 hours, pneumonia, cerebral herniation, and all-cause mortality at 90 days.<h4>Results</h4>Among 262 patients (median age, 70 years; 112 [42.7%] female; mean National Institutes of Health Stroke Scale score, 15), 261 (99.6%) completed the trial. Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI, 2.7-26.4]; adjusted risk ratio, 1.36 [95% CI, 1.05-1.76]). An excellent functional outcome (modified Rankin Scale score 0-1) occurred in 49 of 128 patients (38.3%) in the cooled saline group and 35 of 133 patients (26.3%) in the room-temperature saline group. Symptomatic intracranial hemorrhage occurred in 9 (7.0%) vs 12 (9.0%), pneumonia in 55 (42.6%) vs 50 (37.6%), cerebral herniation in 16 (12.4%) vs 17 (12.8%), and death in 17 (13.3%) vs 24 (18.0%) patients in the cooled and room-temperature saline groups, respectively.<h4>Conclusions and relevance</h4>In anterior circulation large vessel occlusion stroke, adjunctive intra-arterial cooled saline during EVT was associated with a higher rate of 90-day functional independence than room-temperature saline. Independent confirmation is required before clinical adoption.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT06758609.
 
-### [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial](https://www.nature.com/articles/s41591-026-04841-5)
-
-- Source: `nature_medicine` · published `2026-12-11` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04841-5`
-
-No summary supplied by the source.
-
 ### [Samsung Expands Smart Home Savings to 42 US States](https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states)
 
 - Source: `samsung_newsroom` · published `2026-12-11` · freshness `stale`
@@ -2461,22 +2413,6 @@ Samsung Electronics today announced that Smart Home Savings, a service developed
 - Event: `seen` · identity: `pmid:43183165`
 
 <h4>Background</h4>Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. In a phase 1 study, anito-cel showed promising efficacy and safety results in patients with heavily pretreated relapsed or refractory multiple myeloma.<h4>Methods</h4>We conducted a phase 2, open-label, single-group study involving patients with relapsed or refractory multiple myeloma who had received at least three previous lines of therapy (with disease that was refractory to their last therapy). A single infusion of anito-cel was administered at a target dose of 115×10<sup>6</sup> (±10×10<sup>6</sup>) CAR+ T cells (the recommended phase 2 dose). The primary end point was overall response (defined as a partial response or better) as assessed by an independent review committee. Key secondary end points were a complete or stringent complete response among patients who could be evaluated for efficacy and overall response among patients who had received three previous lines of therapy.<h4>Results</h4>A total of 117 patients received anito-cel at the recommended phase 2 dose and were able to be evaluated for efficacy. The median follow-up was 23.5 months (range, 0.3 to 41.9). The percentage of patients who had a response as assessed by the independent review committee was 96% (97.5% confidence interval [CI], 89 to 99), with a complete or stringent complete response in 76% (97.5% CI, 66 to 84). Among the 65 patients who had received three previous lines of therapy, 95% had a response (97.5% CI, 86 to 99). Adverse events of grade 3 or higher, most of which were cytopenias, occurred in 100 patients (85%). Cytokine release syndrome occurred in 100 patients (85%; 1 had an event of grade ≥3 [grade 5]). Immune effector cell-associated neurotoxicity syndrome (ICANS) occurred in 9 patients (8%; 1 had an event of grade ≥3 [grade 3]). No patients had immune effector cell-associated parkinsonism, cranial-nerve palsies, or polyneuropathies, and no cases of immune effector cell-associated enterocolitis were reported.<h4>Conclusions</h4>Among patients with heavily pretreated relapsed or refractory multiple myeloma who received anito-cel, the incidence of response and complete response was high, with rare occurrences of cytokine release syndrome and ICANS of grade 3 or higher. (Funded by Kite, a Gilead company; iMMagine-1 ClinicalTrials.gov number, NCT05396885.).
-
-### [Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial](https://www.nature.com/articles/s41591-026-04848-y)
-
-- Source: `nature_medicine` · published `2026-12-12` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04848-y`
-
-No summary supplied by the source.
-
-### [Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination](https://www.nature.com/articles/s41591-026-04847-z)
-
-- Source: `nature_medicine` · published `2026-12-12` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04847-z`
-
-No summary supplied by the source.
 
 ### [Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.](https://doi.org/10.1016/s0140-6736(26)02411-6)
 
@@ -2520,104 +2456,120 @@ No summary supplied by the source.
 
 ### [10 things to try with Siri AI](https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/)
 
-- Source: `apple_newsroom` · published `2026-12-14` · freshness `fresh`
-- Reading value: `3` · status: `scored`
+- Source: `apple_newsroom` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/`
 
 With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.
 
 ### [2026 in review](https://www.nature.com/articles/s41551-026-01879-1)
 
-- Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `fresh`
-- Reading value: `10` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01879-1`
+- Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01879-1`
 
-As 2026 draws to a close, we look back at some of the most exciting content to grace our pages across disciplines in Nature Biomedical Engineering.
+No summary supplied by the source.
 
 ### [[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience](https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience)
 
-- Source: `samsung_newsroom` · published `2026-12-14` · freshness `fresh`
-- Reading value: `21` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience`
 
 A siren heightens suspense in a drama, while a dog’s bark adds energy to a variety show. Yet the very sounds that enrich content can also become barriers for some viewers. Everyone perceives and responds to sensory stimuli differently, and even an everyday activity like watching TV can cause discomfort. For people with autism spectrum […]
 
 ### [Aldehyde-scavenging nanogels for alcohol detoxification and protection from chronic liver injury](https://www.nature.com/articles/s41551-026-01852-y)
 
-- Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `fresh`
-- Reading value: `55` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01852-y`
+- Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01852-y`
 
-Excessive alcohol consumption causes acute intoxication and progressive liver disease. Although current interventions can support physiological function and manage complications, they do not directly eliminate the toxic aldehydes generated during alcohol metabolism, which form damaging protein adducts and promote oxidative stress and inflammation. Here we report liver-targeted hyaluronic acid nanogels functionalized with oxyamine groups that rapidly and selectively capture aldehydes through the formation of stable oxime adducts. Following liver accumulation, the nanogels efficiently removed circulating aldehydes in mice with alcohol-induced injury, reducing blood aldehyde concentrations by approximately 70%. The design also incorporates a diselenide crosslinker that scavenges reactive oxygen species, thereby mitigating oxidative stress and inflammation. This dual mechanism reduced biochemical and histopathological markers of liver injury in models of both acute alcohol intoxication and chronic alcohol-associated liver disease. By combining targeted aldehyde sequestration with antioxidant activity, this strategy addresses a pathogenic mechanism not targeted by current therapies and provides protection against both the immediate toxic effects of alcohol exposure and the long-term progression of liver damage. Liver-targeted hyaluronic acid nanogels functionalized with oxyamine groups that rapidly and selectively capture aldehydes reduce alcohol-induced toxicity and liver injury through aldehyde sequestration and antioxidant activity.
+No summary supplied by the source.
 
 ### [Apple expands Siri AI to be even more helpful with 27.3 software updates](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/)
 
-- Source: `apple_newsroom` · published `2026-12-14` · freshness `fresh`
-- Reading value: `10` · status: `scored`
+- Source: `apple_newsroom` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/`
 
 Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.
 
 ### [Author Correction: Oncolytic mineralized bacteria as potent locally administered immunotherapeutics](https://www.nature.com/articles/s41551-026-01884-4)
 
-- Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
+- Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01884-4`
 
 No summary supplied by the source.
 
+### [Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.23329)
+
+- Source: `jama_abstracts` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43185215`
+
+<h4>Importance</h4>Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy.<h4>Objective</h4>To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone.<h4>Design, setting, and participants</h4>Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purified protein derivative reactivity between February 7, 2017, and December 15, 2020. Data were analyzed from November 6, 2025, through September 12, 2026.<h4>Interventions</h4>Intravesical Tokyo strain BCG with or without intradermal Tokyo strain BCG or intravesical BCG live.<h4>Main outcomes and measures</h4>The primary end point was HG recurrence-free survival (HGRFS). Additional end points included safety, patient-reported Bladder Cancer Index scores, and correlation of purified protein derivative conversion with HGRFS.<h4>Results</h4>Among 1000 patients enrolled, 984 were eligible (median age, 70 years [IQR, 63-77]; 816 were males [82.9%]). After a median follow-up of 4.6 years (IQR, 3.6-5.0 years), HG cancer recurrence or death occurred in 108 of 327 participants (33%) randomized to priming, 104 of 327 (32%) randomized to Tokyo strain BCG, and 130 of 330 (39%) randomized to BCG live. Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33). Grade 3 to 4 adverse events were higher with Tokyo BCG (35 of 325 [10.8%]) vs BCG live (21 of 327 [6.4%]). Compared with Tokyo BCG, BCG live resulted in a 3.7-point (95% CI, 1.75-5.62 points) improvement in patient-reported Bladder Cancer Index score at 6 months that was below the clinically meaningful threshold. Purified protein derivative conversion at 3 months was higher with the Tokyo strain, unaffected by intradermal BCG, and not correlated with HGRFS.<h4>Conclusions and relevance</h4>Tokyo BCG was statistically noninferior to BCG live for treating HG NMIBC based on HGRFS at a median of 4.6 years. Intradermal BCG did not improve intravesical BCG efficacy.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: NCT03091660.
+
 ### [Beyond Output Quality: Introducing Transactional Evaluation of eHealth Literate AI (TEHL-AI) as a Bidirectional Framework for Generative AI in Health](https://ai.jmir.org/2026/1/e102372/)
 
-- Source: `jmir_ai` · published `2026-12-14` · freshness `fresh`
-- Reading value: `43` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e102372/`
 
 Millions of people use generative AI to access, negotiate, evaluate, and apply health information for everyday wellness and clinical decisions. With the evolving nature of digital health, responsible AI practitioners are actively fine-tuning foundational models to ensure clinical accuracy and positive human-centered experiences. However, even models meeting intrinsic quality benchmarks can fail humans by providing outputs that are technically accurate but not helpful to achieving the human’s intended goal. This failure is rooted in the human-AI transaction, which is asymmetric and goal-oriented; humans use AI to seek knowledge or support to inform an action, and the AI system is expected to deliver accurate information equitably with minimal harm. Humans who cannot recognize and navigate this asymmetry may risk dissatisfaction, unsafe decisions, and uninformed action despite the technical quality of generative AI-powered outputs. Likewise, AI systems that neither detect nor address transactional barriers may never achieve their potential to deliver clinically accurate and reliable outputs for real-world impact. Transactional evaluation of eHealth literate AI (TEHL-AI; pronounced “Tell AI”) is proposed as a bidirectional evaluation framework for assessing the degree to which human-AI transactions create the conditions for goal-concordant, literacy-aligned information acquisition. As an adaptation of the transactional model of eHealth literacy, TEHL-AI centralizes functional, communicative, critical, and translational domains across human-AI exchanges. The central premise is that human-AI transactional behaviors function as either noise-inducing or noise-mitigating factors to support a human’s transactional goal. TEHL-AI is intended to complement (not replace) existing intrinsic benchmark evaluations, expert reviews, and user experience research. It is designed to help product teams, clinical specialists, and sociotechnical researchers identify which transactional behaviors contribute to or compromise the clinical integrity of the human-AI transaction and their degree of influence. This viewpoint article provides a conceptual overview of TEHL-AI, including transactional domain definitions, baseline transactional behaviors to be validated, and two illustrative case studies to demonstrate its application. TEHL-AI has the potential to inform cross-sector digital efforts in discovery, commercialization, and social impact sectors, including digital companions and chatbots. TEHL-AI can offer product managers, AI researchers, and sociotechnical scientists a practical tool to identify interaction-level risks across populations and conversational AI systems to optimize both upstream and downstream efforts for scalable performance. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/2446a67e74612adabe34fabb91a92c5f" />
 
 ### [Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.](https://doi.org/10.1136/bmj-2026-101491)
 
-- Source: `bmj_abstracts` · published `2026-12-14` · freshness `fresh`
-- Reading value: `60` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43187193`
 
 <b>Objective</b>To determine whether offering ice lollies to patients in the postanaesthesia care unit shortens the time to discharge to the general ward.<b>Design</b>Cluster randomised, single blind (to primary outcome) trial with anonymised data collection.<b>Setting</b>A 25 bed postanaesthesia care unit of LMU University Hospital, Munich, Germany, between 28 July 2025 and 20 January 2026.<b>Participants</b>3220 patients from the age of 2 years, treated over 108 study days (55 randomised to ice lolly days, 53 to control days), after surgery.<b>Intervention</b>Availability of a commercially available, orange flavoured ice lolly on intervention days, offered in addition to standard refreshments and care in the postanaesthesia care unit.<b>Main outcome measures</b>The primary outcome was time from admission to the postanaesthesia care unit to the decision to discharge, based on institutionally defined discharge criteria, in the intention-to-treat population. Exploratory secondary outcomes included incidence of postoperative nausea and vomiting, administration of antiemetic, pain scores, analgesic consumption, and delirium.<b>Results</b>Of 3220 patients (1627 on ice lolly days, 1593 on control days), time to discharge decision did not differ between groups (median 92 min (interquartile range 65-129) on ice lolly days <i>v</i> 90 min (67-123) on control days; adjusted mean difference of ice lolly minus control was 1.4 min (95% confidence interval -4.4 to 7.3); P=0.63). In an exploratory analysis, antiemetic medication was administered less often on ice lolly days (1318/1627 (81.0%) <i>v</i> 1359/1593 (85.3%); risk difference -4.3 percentage points (95% CI -7.3 to -1.3); odds ratio 0.73 (95% CI 0.56 to 0.95)). Evidence showed no clear differences in nausea, vomiting, pain scores, analgesic consumption, or delirium.<b>Conclusions</b>Offering ice lollies in the postanaesthesia care unit did not accelerate recovery from anaesthesia. Lower antiemetic use on ice lolly days was an exploratory finding that requires confirmation. Whether this result reflects a physiological or psychological effect of the intervention could not be determined from this trial.<b>Trial registration</b>German Clinical Trials Register DRKS00037179 (https://drks.de:443/search/de/trial/DRKS00037179).
 
 ### [Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027](https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-14` · freshness `fresh`
-- Reading value: `11` · status: `scored`
+- Source: `crunchbase_news_feed` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/`
 
 Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace companies in our analysis as likely to raise again. [&#8230;]
 
 ### [From Daily Scores to Long-Term Trends: How to Use Your Wearable Data to Improve Your Health](https://ouraring.wpengine.com/wearable-for-long-term-health/)
 
-- Source: `oura_blog` · published `2026-12-14` · freshness `fresh`
-- Reading value: `20` · status: `needs_review`
+- Source: `oura_blog` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/wearable-for-long-term-health/`
 
 <p>Wearables are no longer just step trackers; they can help us better understand patterns across stress, sleep, and cycle health—seeing how everyday choices show up in those patterns. Oura’s Chief Medical Officer, Dr. Ricky Bloomfield, recently joined Dr. Sanjay Gupta and Ben Tinker on CNN&#8217;s Chasing Life to discuss what wearables can tell us, and [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/wearable-for-long-term-health/">From Daily Scores to Long-Term Trends: How to Use Your Wearable Data to Improve Your Health</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
 ### [Measuring AI-Related Ability, Motivation, and Opportunity Among Health Care Professionals: Scoping Review of Instruments and Scales](https://ai.jmir.org/2026/1/e105085/)
 
-- Source: `jmir_ai` · published `2026-12-14` · freshness `fresh`
-- Reading value: `62` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e105085/`
 
 &lt;strong&gt;Background:&lt;/strong&gt; To optimize AI in health care, there is a strong need to better understand AI acceptance and its antecedents among (prospective) health care professionals. This requires adequate measurement instruments and scales tailored specifically to AI applications in health care. To the best of our knowledge, no such overview currently exists. To address this gap, this scoping review used the Ability, Motivation, and Opportunity (AMO) framework to provide researchers with a comprehensive overview of available measurement instruments and scales to assess predictors of AI acceptance in health care settings. &lt;strong&gt;Objective:&lt;/strong&gt; This review aimed to synthesize questionnaires used to measure (prospective) health care professionals’ ability, motivation, and/or opportunity related to AI tools in the workplace. A secondary goal was to report the psychometric properties of the included questionnaires and highlight gaps for future research. &lt;strong&gt;Methods:&lt;/strong&gt; We conducted a scoping review in accordance with JBI’s (Joanna Briggs Institute) manual for scoping reviews and PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and preregistered the protocol on OSF (Open Science Framework). First, we systematically searched PubMed, Web of Science, APA PsycINFO, APA PsycArticles, MEDLINE, and Scopus for English-language studies published between January 1, 2020, and February 5, 2025. Citation tracking was conducted on June 2, 2025, including studies identified up to that date. Second, 2 reviewers independently screened 30 titles and abstracts and 20 full texts to validate the eligibility criteria, after which the first reviewer screened the remaining records. Third, the first reviewer, in collaboration with the other reviewers, extracted data using a template and synthesized the data narratively. &lt;strong&gt;Results:&lt;/strong&gt; This review included 75 studies, comprising 49 measurement instruments and scales. These instruments and scales fell into three categories: validated instruments, scales based on general technology acceptance frameworks, and scales outside these frameworks (which are occasionally treated as extensions of existing scales). Despite this diversity, no single instrument spanned all three AMO domains, and no development or validation study specifically addressed the opportunity domain. Coverage was similarly incomplete at the construct level: while literacy and attitudes were assessed using a range of standardized instruments, studies did not consistently operationalize trust and risk perception. Regarding psychometric quality, most instruments and scales (n=36) met only the baseline criteria of one reliability and one validity estimate. &lt;strong&gt;Conclusions:&lt;/strong&gt; Future research should work toward a validated, convergent set of measures for AI acceptance among health care professionals, one that builds on established technology acceptance frameworks such as the Unified Theory of Acceptance and Use of Technology (UTAUT), provides standardized measures for underassessed constructs including trust and risk perception, and has been evaluated across the full range of Consensus-Based Standards for the Selection of Health Measurement Instruments (COSMIN)–recommended psychometric properties. &lt;strong&gt;Trial Registration:&lt;/strong&gt; <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/2ca14cf15950422ca07bb2e9a78bce7f" />
 
+### [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.](https://doi.org/10.1016/s0140-6736(26)02412-8)
+
+- Source: `lancet_abstracts` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43186684`
+
+<h4>Background</h4>The benefit of thrombolytic therapy for patients with intermediate-risk pulmonary embolism remains uncertain. We investigated the efficacy and safety of reduced-dose intravenous thrombolysis compared with anticoagulation alone.<h4>Methods</h4>PEITHO-3 was an academic, randomised, placebo-controlled, double-blind, adaptive-design trial conducted in 58 hospitals across ten countries (France, Germany, Italy, Spain, Poland, Switzerland, Slovenia, Austria, Canada, and the Netherlands). Patients aged 18 years and older with intermediate-risk pulmonary embolism (right-to-left ventricular diameter ratio [RV:LV] >1·0 by either CT pulmonary angiography or echocardiography plus elevated troponin) and at least one clinical severity criterion (systolic blood pressure <110 mm Hg; respiratory rate >20 breaths per minute or hypoxaemia; or chronic heart failure) were eligible. Patients were randomly assigned (1:1) within 6 h after the last eligibility criterion was confirmed to receive intravenous reduced-dose alteplase (0·6 mg/kg to a maximum of 50 mg, delivered in 15 min) or placebo, with therapeutic anticoagulation given in both groups. Rescue reperfusion therapy was permitted in case of haemodynamic decompensation. Randomisation used a centralised procedure with an interactive web response system and was stratified by country and age (≥75 years or <75 years). A computerised random-number generator produced the allocation sequence, with randomly varying block sizes. The primary efficacy outcome was the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary embolism within 30 days. Major bleeding was defined as fatal or severe or life-threatening level according to the Global Use of Strategies to Open Occluded Coronary Arteries (GUSTO) criteria. Patients, investigators, and independent outcome adjudicators were masked to treatment allocation. This trial is registered with ClinicalTrials.gov, NCT04430569, and is closed to new participants.<h4>Findings</h4>Between Aug 4, 2021, and March 13, 2026, 800 patients were randomly assigned; 798 were included in the intention-to-treat population (399 in each group). The median age was 70·2 years (IQR 59·6-77·9), and 383 (48%) patients were women and 415 (52%) men. The primary efficacy outcome occurred in 14 (4%) patients in the alteplase group and 20 (5%) in the placebo group (adjusted absolute risk difference -1·5 percentage points [95·1% CI -4·3 to 1·3]; odds ratio [OR] 0·69 [95·1% CI 0·34 to 1·38]; p=0·29). In the safety population, fatal or GUSTO severe or life-threatening bleeding occurred within 30 days in six (2%) of 395 patients in the alteplase group and none of 400 patients in the placebo group (OR 13·39 [95% CI 0·82 to 217·59]). There were two instances of intracranial haemorrhage, four of bleeding leading to haemodynamic compromise, and none of fatal bleeding.<h4>Interpretation</h4>Reduced-dose alteplase plus anticoagulation was not superior to placebo plus anticoagulation for the composite of death from any cause, haemodynamic decompensation, or symptomatic recurrent pulmonary embolism. The number of events in both treatment groups was lower than expected. Major bleeding was numerically more frequent in the alteplase group.<h4>Funding</h4>French Ministry of Health, German Research Foundation, Canadian Institutes of Health Research, CanVECTOR, and Boehringer Ingelheim.
+
 ### [The redesigned Apple Health app is now available](https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/)
 
-- Source: `apple_newsroom` · published `2026-12-14` · freshness `fresh`
-- Reading value: `18` · status: `needs_review`
+- Source: `apple_newsroom` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/`
 
 New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.
 
 ### [Validity of the Spinal Tap curse among heavy metal drummers: retrospective cohort study.](https://doi.org/10.1136/bmj-2026-101536)
 
-- Source: `bmj_abstracts` · published `2026-12-14` · freshness `fresh`
-- Reading value: `49` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-12-14` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43187181`
 
 <h4>Objective</h4>To determine whether drummers die at a higher rate than other band members as the curse of the drummer in <i>This Is Spinal Tap</i> (1984) asserts.<h4>Design</h4>Retrospective cohort study.<h4>Setting</h4>Encyclopaedia Metallum, a collectively maintained archive recording the worldwide population of heavy metal bands, members, instrument roles, and deaths, 1950-2025.<h4>Participants</h4>614 340 full band members of 172 769 bands followed from first membership to death or censoring at the end of 2025 (13 131 586 person years; 7696 deaths).<h4>Main outcome measures</h4>Mortality by instrument role expressed as rate ratios compared with guitarists (the most common instrument) derived from a joint Poisson regression of six instrument roles adjusted for gender, career time, calendar period, and entry cohort, with standard errors clustered by band. The secondary outcome was death by one of the causes the film gives its drummers (reported as counts).<h4>Results</h4>Drummers died at a rate of 58.4 per 100 000 person years, guitarists at 61.1 (adjusted rate ratio for drummers <i>v</i> guitarists 1.02, 95% confidence interval 0.96 to 1.08), and bassists also at 61.1 (1.00, 0.94 to 1.06). Vocalists died at a rate of 72.5 per 100 000 person years, 1.25 times the rate of guitarists (1.17 to 1.34; drummers <i>v</i> vocalists 0.81, 0.76 to 0.87). The excess was greater in men (1.26, 1.18 to 1.35) than in women (0.89, 0.66 to 1.21; ratio of rate ratios, women to men 0.71, 0.52 to 0.96) and it persisted within bands, at every level of band prominence, across reporting eras, and after adjusting for age in the 13% of musicians with a recorded birth year (1.21, 1.11 to 1.32). Because vocalists may be more famous than their bandmates, the study tested whether their deaths were more likely to be recorded in the archive. A comparison with the Swedish Death Index (<i>Sveriges dödbok</i>) showed no evidence of this, and the excess mortality among vocalists persisted after correction for measured completeness (1.30, 1.19 to 1.42).<h4>Conclusions</h4>There is no curse of the drummer. Vocalists appear to have the highest mortality in heavy metal bands, and the excess is concentrated in men. Limitations include incomplete death records in the archive and limited adjustment for other factors that may affect mortality.
@@ -2830,22 +2782,6 @@ Two researchers from Samsung Electronics have been named 2027 Fellows of the Ins
 
 <h4>Objective</h4>To illustrate three common statistical errors in clinical research by reviewing the list of naughty and nice children compiled by Santa, from inception to revision.<h4>Design</h4>Simulation study as a narrative statistical primer built on a simple model.<h4>Setting</h4>North Pole, with clinical parallels drawn to routine practice.<h4>Participants</h4>Hypothetical children in two simulated cohorts of 251 226 and 400 participants.<h4>Main outcome measures</h4>Correlation retained after dichotomisation, agreement between assessors and accuracy of the resulting lists, and change in scores after selection on an extreme baseline.<h4>Results</h4>Making the list discards about a third of the statistical information in a child's conduct score (equivalent to losing a third of the study cohort) even when the cut is at the median. Checking it twice confirms far less than is apparent: in 251 226 simulated children, two assessors reading the same conduct logbook agreed on 89% of classifications (222 468 of 251 226 children) and two assessors observing the children afresh agreed on 80% (201 364 of 251 226 children); however, 65% (32 899 of 50 245) and 72% (35 976 of 50 245), respectively, of the children on the resulting naughty lists were among the naughtiest fifth of all children by underlying disposition. In 400 simulated children whose underlying disposition did not change, 30 of the 61 selected as naughtiest in one year were classified as nice the next. All three errors were easier to visualise once a score was recognised as a noisy measurement of a continuous trait.<h4>Conclusions</h4>The life of the list-made, checked, and revised-reproduces three errors that recur in the medical literature. Analysing continuous measurements on their original scale rather than as categories, seeking confirmation in new observations, and judging change in an extreme group against a concurrent control can avoid these errors.
 
-### [Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug](https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/)
-
-- Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
-- Reading value: `56` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/`
-
-<p><a href="https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital.jpg" class="attachment-large size-large wp-post-image" alt="Jet trail creating dollar sign in blue sky with clouds startup capital" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/Startup-capital-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD. The startup’s Series A round was announced the day after GSK struck a deal to buy Clement Therapeutics and its bispecific antibody for the two targets in early clinical development for COPD. </p> <p>The post <a href="https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/">Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [Clinician Access to Clinical Documents in a Portuguese Hospital Using Routine Electronic Health Record Audit Logs: Retrospective Cohort Study](https://medinform.jmir.org/2026/1/e97613)
-
-- Source: `jmir_medinform` · published `2026-12-17` · freshness `fresh`
-- Reading value: `63` · status: `scored`
-- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e97613`
-
-Background: Clinician access to clinical documents follows complex temporal patterns, with implications for electronic health record infrastructure, result notification, and retrieval. Objective: We aimed to quantify document access half-lives, classify access phenotypes, and characterize long-tail use across 26 clinical categories. Methods: This retrospective cohort study used routinely collected electronic health record audit logs and report attributes to analyze 2,745,782 clinical reports from 195,140 patients and 6,362,747 access events at Hospital Pedro Hispano, Portugal. Reports were created from 2018 to 2021, with accesses observed through 2022. The primary analysis retained every eligible event; user-report and native-session collapsing were sensitivity analyses. A report-level multinomial classifier predicted last-access timing using a patient-grouped held-out split. Results: Median report-level t50 (the 50th percentile of access delays for each report) was 5.5 (IQR 1.0‐42.1) days, and median t90 (the 90th percentile of access delays for each report) was 7.7 (IQR 1.4‐66.5) days. Among categories with at least 30 reports, t50 ranged from 1.4 days in nuclear medicine to 118.4 days in immunoallergology. Overall, among 6,362,747 access events, 26.0% (n=1,657,074) occurred after 30 days and 5.1% (n=325,195) occurred after 1 year. Collapsing accesses within 30 minutes removed 12.8% of events and increased the overall median report-level t50 by 0.11 days. Classifier discrimination was modest: macro–area under the receiver operating characteristic curve 0.606 (95% CI 0.603‐0.609) and macro–area under the precision-recall curve 0.427 (95% CI 0.424‐0.430). Conclusions: Clinical reports exhibit category-specific retrieval patterns and a substantial long tail. These findings support the evaluation of category-aware caching and retrieval, while the modest classifier performance cautions against individual prediction from category and age alone. Access patterns do not determine medico-legal retention requirements.
-
 ### [Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder](https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217)
 
 - Source: `mit_health` · published `2026-12-17` · freshness `fresh`
@@ -2861,14 +2797,6 @@ Findings pave way to clinical testing of a potential treatment for Phelan-McDerm
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/how-oura-members-manage-stress-tags/`
 
 <p>Stress is a normal response to physical, mental, or emotional challenges, whether they come from within you or your surroundings. This response can help you meet those challenges as part of your everyday life, so the goal isn’t to eliminate stress but to balance it with recovery. Understanding your body’s signals can help you recognize [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/how-oura-members-manage-stress-tags/">How Oura Members Manage Stress &#038; Recovery: What 1.1M Tags Reveal</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
-
-### [Is Big MedTech Selling the Category Short?](https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/)
-
-- Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
-- Reading value: `26` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/`
-
-<p><a href="https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/"><img width="600" height="339" src="https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-600x339.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-600x339.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976-768x433.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2022/09/GettyImages-1277730976.jpg 787w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Pharma has learned to sell the dramatic. MedTech has yet to learn to sell stability.</p> <p>The post <a href="https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/">Is Big MedTech Selling the Category Short?</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Is Sweatier Always Better? 5 Fitness Myths, Debunked](https://ouraring.wpengine.com/fitness-myths-debunked/)
 
@@ -2893,14 +2821,6 @@ Samsung Electronics today announced that a clinical study, led by the Stanford U
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027`
 
 Samsung Electronics today announced that it will showcase its latest kitchen appliance lineup for the North American market at the Exhibition Zone of its dedicated CES® 2027 space, “The First Look,” at Wynn Las Vegas from Jan. 5-7. The lineup is designed to make everyday meal preparation easier by reducing the effort involved in keeping […]
-
-### [Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits](https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/)
-
-- Source: `medcity_news` · published `2026-12-17` · freshness `fresh`
-- Reading value: `32` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/`
-
-<p><a href="https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg" class="attachment-large size-large wp-post-image" alt="money growth fundraise" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/money-growth-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Smirk Health&#8217;s seed round included support from Stand Together Ventures Lab, City Light Capital, Stellar Fund, Plug and Play and Brainstorm Ventures.</p> <p>The post <a href="https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/">Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Watch the 2026 MLS Cup live on Apple TV](https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/)
 
@@ -3045,14 +2965,6 @@ This is the last full week startups had to announce funding rounds before the ho
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/`
 
 <p><a href="https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/05/healthcare-prescription-costs-cagkansayin.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure.</p> <p>The post <a href="https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/">UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [Volta Medical launches rhythm measurement tool for AF ablation](https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/)
-
-- Source: `medical_device_network` · published `2026-12-18` · freshness `fresh`
-- Reading value: `28` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/`
-
-<p>Volta's Organization Index adds a signal-based score to cardiologists’ own judgement of how a patient’s cardiac rhythm is evolving during an AF procedure.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/">Volta Medical launches rhythm measurement tool for AF ablation</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Why More Deals Do Not Guarantee Health System Growth](https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/)
 
@@ -3326,14 +3238,6 @@ The European Commission has approved Boston Scientific’s planned $14.5 billion
 
 <h4>Background</h4>Breast cancer survivors have elevated cardiovascular disease (CVD) risk, and prediction of this risk is understudied.<h4>Objective</h4>To evaluate whether the Predicting Risk of Cardiovascular Disease EVENTs (PREVENT) equations, which predict CVD risk for the general population, accurately predict CVD risk for breast cancer survivors.<h4>Design</h4>Application of the PREVENT equations and modifications of the PREVENT equations to breast cancer survivors.<h4>Setting</h4>National Cancer Institute (NCI)-Kaiser Permanente Breast Cancer Survivors Cohort.<h4>Participants</h4>12 408 women with breast cancer diagnosed at age 30 to 79 years who survived at least 1 year without a second cancer or CVD.<h4>Measurements</h4>Total CVD, heart failure, coronary heart disease, and stroke.<h4>Results</h4>During a median follow-up of 4.3 years, 1237 women developed CVD. PREVENT underestimated risk for 1-year survivors with estimated/observed risk of 0.50 (95% CI, 0.47 to 0.54) for total CVD, 0.71 (CI, 0.65 to 0.79) for heart failure, 0.33 (CI, 0.30 to 0.36) for coronary heart disease, and 0.34 (CI, 0.31 to 0.38) for stroke. A modified PREVENT model that included recalibration and added age at breast cancer diagnosis and treatment with anthracyclines and/or trastuzumab improved calibration (estimated/observed events for total CVD, 0.96 [CI, 0.92 to 1.01]) and net benefit across a range of risk thresholds. Results for 5-year survivors were similar.<h4>Limitation</h4>Generalization to other patients with breast cancer is limited by Kaiser Permanente membership and restriction to 1-year survivors.<h4>Conclusion</h4>PREVENT equations underestimated CVD risk among breast cancer survivors, particularly for younger women and those treated with anthracyclines and/or trastuzumab. Recalibration and inclusion of age and the type of cancer treatment improved prediction. These results suggest that larger studies with independent replication across more diverse populations and clinical settings could lead to modified PREVENT equations for clinical use in women with breast cancer.<h4>Primary funding source</h4>National Institutes of Health.
 
-### [Deaths caused by infectious diseases are falling, study reports](https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `48` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss`
-
-Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.
-
 ### [Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.](https://doi.org/10.7326/annals-26-00190)
 
 - Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `fresh`
@@ -3373,14 +3277,6 @@ Over the last three decades, deaths caused by infectious diseases have fallen fr
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e104972/`
 
 Background: With the widespread use of clinical text data in digital forms such as electronic health records, a large volume of textual information about patients’ psychological states has been accumulated. Natural language processing (NLP) and machine learning (ML) can efficiently extract key information to assist in identifying mental health issues such as depression and anxiety, thereby improving the accuracy and efficiency of early screening and intervention, and advancing the development of precision mental health care. Objective: This study aimed to systematically map the current status of ML-based clinical text analysis in the field of mental health detection, comprehensively analyzing algorithmic architectures, diagnostic performance, data representation, and methodological limitations to provide a scientific basis for future research and practical applications. Methods: This study adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and adopted the Population-Concept-Context framework. A comprehensive search was conducted across 5 databases (Web of Science Core Collection, Scopus, PubMed, American Psychological Association PsycInfo, and Institute of Electrical and Electronics Engineers Xplore) through April 7, 2026. A total of 18 studies were included. Results: The field has shown emerging interest since 2021 and is directly driven by the structural maturity of deep learning and NLP. The analysis revealed significant linguistic homogeneity across 18 studies, with English-language texts accounting for 72.2% (13/18) of all studies. Clinically, research has explored various mental health disorders. However, the majority of this research focused on mood disorders, specifically depressive disorders, which accounted for 44.4% (8/18) of all cases, while mapping the boundaries of complex, multilabel psychiatric conditions remains a substantial challenge. Conclusions: Architecturally, the field has been revolutionized by hierarchical attention mechanisms and contextual transformers designed to handle clinical sequence complexities. Nevertheless, the stable performance and explainability of traditional ensemble models such as random forest and extreme gradient boosting make them indispensable. Recent literature has also marked a paradigm shift toward zero-shot large language models. Despite strong internal predictive metrics, the current landscape is hindered by a lack of external validation and a high risk of institutional overfitting. Future work should focus on developing localized, multilingual NLP pipelines, mandating robust external validation frameworks, and integrating rigorous explainable AI to ensure the transparency, generalizability, and global equity required to translate these predictive tools into standard clinical practice. Trial Registration: INPLASY INPLASY202690118; https://inplasy.com/inplasy-2026-9-0118/ International Registered Report Identifier (IRRID): RR2-10.37766/inplasy2026.5.0010 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/2fcdd8eb7328e4c6f9a1cc9583bc0cea" />
-
-### [Multimodal Wearable Devices for Health Monitoring: Scoping Review](https://www.jmir.org/article/view/jmir_v28i1e98713)
-
-- Source: `jmir` · published `2026-12-22` · freshness `fresh`
-- Reading value: `65` · status: `scored`
-- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e98713`
-
-Background: Mobile and wearable devices such as smartwatches, smart rings, earbuds, virtual and augmented reality headsets, and smart glasses are increasingly used to monitor health in daily life. A single sensor captures only part of a person’s physiological or behavioral state, whereas combining multiple sensors may provide a fuller view. Existing reviews often focus on particular devices or conditions, leaving limited synthesis across health domains of monitoring targets, wearable system designs, and available datasets. Objective: This scoping review examined how multimodal data from commercially available mobile and wearable devices are used to detect, predict, or classify health outcomes. We addressed 3 questions: how wearable devices are used across health domains, what fusion techniques and machine/deep learning methods handle heterogeneous sensor data, and what public datasets support multimodal health research. Methods: We conducted a 2-phase search across JMIR Publications, PubMed, IEEE Xplore, ACM Digital Library, Web of Science, and MDPI. The search covered studies published from 2015 through 2026 that used commercially available devices or existing datasets recorded with equivalent research-grade sensors and that combined at least 2 sensing modalities to detect, predict, or classify health outcomes. Each study was classified according to 2 dimensions: monitoring target and wearable system design. The latter was further characterized by sensing modality, device ecosystem and configuration, fusion architecture, and model selection and evaluation. The review followed PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. Results: We included 177 studies, of which 104 addressed mental health, 40 physical health and chronic diseases, 17 sleep and fatigue, and 16 general health. Many studies reported better performance from combining modalities than from single-sensor approaches within their own experimental settings. In 117 studies, features from different sensors were combined before modeling; others combined information later in the modeling process or combined model predictions. Traditional machine learning models were used with summarized features, while deep learning models analyzed continuous sensor data. Device form also reflected the monitoring task: smart rings supported nighttime monitoring, earbuds cardiac monitoring, and smart glasses dietary monitoring. We cataloged 71 datasets, but few combined long-term recordings, reliable clinical labels, and diverse participants. Small samples, short study durations, and self-reported labels were common limitations. Only 67 studies used fully subject-independent evaluation, limiting confidence that reported performance would generalize to new users. Conclusions: Multimodal wearable sensing offers promise for health monitoring across different tasks, but current evidence is limited by small samples, short study durations, and reliance on self-reported labels. Future studies should use larger and more diverse datasets, evaluate models on participants and settings not seen during training, and validate performance in real-world and clinical settings. Privacy-preserving methods and coordinated sensing across devices may help support broader use. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/15188efaccff521ac230a0aea46d3207" />
 
 ### [Notice of Early Expiration of PAR-25-059 "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"](http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html)
 
@@ -3550,14 +3446,6 @@ Background: Early maladaptive schemas (EMS) are persistent, dysfunctional belief
 
 <p>New technologies, recalls and leadership changes made for a busy year across the diabetes technology sector.</p>
 
-### [Trends and Disparities in Telehealth Use for Mental Health Treatment Among US Adults From 2022 to 2024 Using Nationally Representative Data: Repeated Cross-Sectional Study](https://www.jmir.org/article/view/jmir_v28i1e107029)
-
-- Source: `jmir` · published `2026-12-22` · freshness `fresh`
-- Reading value: `66` · status: `scored`
-- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e107029`
-
-Background: Telehealth has become an enduring component of mental health care in the United States after the COVID-19 public health emergency, but access to broadband, digital devices and skills, and insurance coverage remains uneven. National evidence on postpandemic telehealth equity remains limited. Objective: This study examined temporal trends in telehealth-based mental health and substance use treatment among US adults from 2022 to 2024 and disparities in mental health telehealth use among all adults and mental health service users. Methods: We conducted a repeated cross-sectional analysis of the 2022 to 2024 National Survey on Drug Use and Health public-use files, comprising 139,532 adults, including 33,624 past-year mental health service users. Survey-weighted logistic regression estimated annual trends and adjusted odds ratios (AORs) for telehealth-based substance use services. Modified Poisson regression and logistic-model predictive margins estimated adjusted prevalence ratios, percentages, and percentage-point (pp) differences for telehealth-based mental health treatment. Models adjusted for access-related, clinical, and sociodemographic characteristics and survey year. Rurality-by-age interactions were explored. Results: Telehealth-based mental health treatment prevalence was 11.9% (95% CI 11.3%‐12.5%) in 2022 and 12.7% (95% CI 12.1%-13.2%) in 2024, with no significant linear trend (odds ratio per year 1.03, 95% CI 0.99‐1.08; =.14; minimum detectable 2022‐2024 change, 1.35 pp). Among mental health service users, adjusted prevalence was lower among nonmetropolitan residents than among large metropolitan residents (45.3%, 95% CI 42.1%-48.5% vs 56.6%, 95% CI 54.9%-58.3%; difference −11.3, 95% CI −14.8 to −7.8 pp), uninsured adults than privately insured adults (45.7%, 95% CI 41.9%-49.5% vs 52.6%, 95% CI 51.2%-54.0%; difference −6.9, 95% CI −10.7 to −3.0 pp), and among adults aged 65 years or older than those aged 18 to 25 years (38.2%, 95% CI 34.8%-41.5% vs 61.0%, 95% CI 58.3%-63.7%; difference −22.8, 95% CI −27.3 to −18.4 pp). Prevalence increased monotonically with mental illness severity (serious vs no mental illness: +16.9 pp, 95% CI 14.5‐19.4). Rurality-related differences were descriptively larger among adults younger than 65 years (interaction =.10). Telehealth-based substance use services were uncommon (1.3%, 95% CI 1.2%-1.5%‐1.5%, 95% CI 1.3%-1.7%) and strongly associated with substance use disorder (AOR 7.63, 95% CI 6.40‐9.09). Conclusions: Telehealth-based mental health treatment remained stable from 2022 to 2024, while geographic, insurance-related, and age-related disparities persisted even among mental health service users. Sustained telehealth coverage should be accompanied by targeted investments in rural connectivity, digital support for older adults, and coverage pathways for uninsured populations. Telehealth equity should be evaluated among service users rather than by aggregate volume alone. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/530a24d4814e6400741fc99d048d5223" />
-
 ### [What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence](https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/)
 
 - Source: `medcity_news` · published `2026-12-22` · freshness `fresh`
@@ -3650,9 +3538,9 @@ The translation of medical artificial intelligence (AI) research into clinical p
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
 - Reading value: `23` · status: `scored`
-- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/`
 
-<p><a href="https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction.</p> <p>The post <a href="https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/">Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/02/healthcare-merger-Getty-PeopleImages.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction.</p> <p>The post <a href="https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/">Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Clinical AI in 2027: What Will Scale & What Will Stall](https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/)
 
@@ -3700,7 +3588,7 @@ Background: Accurate COVID-19 incidence estimates, including undiagnosed cases, 
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e`
 
-Hacker News community signal; score 221.
+Hacker News community signal; score 261.
 
 ### [Decision Stability Under Conflicting Evidence in AI-Assisted Clinical Decision Systems: Experimental Study](https://medinform.jmir.org/2026/1/e99809)
 
@@ -3770,7 +3658,7 @@ Alan made $100,000 a year as a truck driver before he nearly died due to a Covid
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
 - Reading value: `62` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/`
 
 <p><a href="https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/06/brain-image.jpg 633w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications. </p> <p>The post <a href="https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/">MediciNova&#8217;s Molecule Fails to Beat Placebo in Late-Stage Test in ALS</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3844,7 +3732,7 @@ Background: Many neonates have difficulty advancing oral feeding due to prematur
 - Reading value: `37` · status: `needs_review`
 - Event: `updated` · identity: `url:https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/`
 
-<p><a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571.jpg 683w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. </p> <p>The post <a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/">Robotic Procedures On the Rise, But OR Infrastructure Still Lags</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571.jpg 683w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. </p> <p>The post <a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/">Robotic Procedures On the Rise, But OR Infrastructure Still Lags</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Scientists show a surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss)
 
@@ -3853,14 +3741,6 @@ Background: Many neonates have difficulty advancing oral feeding due to prematur
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss`
 
 A small study suggests surgery to revise previous limb amputations could enhance the feeling of "embodiment" for above-the-knee prosthesis users.
-
-### [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
-
-- Source: `hn_ai_health_signals` · published `2026-12-23` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://github.com/erfanzar/inferrex`
-
-Hacker News community signal; score 321.
 
 ### [STAT+: AstraZeneca licenses RNA therapy for respiratory diseases](https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss)
 
@@ -3966,29 +3846,77 @@ Last year, there were four months in which AI startups raised more money than al
 
 <p><a href="https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/"><img width="747" height="467" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266.jpg 747w, https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266-300x188.jpg 300w" sizes="auto, (max-width: 747px) 100vw, 747px" /></a></p><p>A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use. </p> <p>The post <a href="https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/">What if Healthcare Didn&#8217;t Have to Wait for Frontier Models to Improve?</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+### [A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 
 - Source: `hn_ai_health_signals` · published `2026-12-24` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.science.org/content/blog-post/clinical-trial-nightmare`
+- Event: `updated` · identity: `url:https://www.science.org/content/blog-post/clinical-trial-nightmare`
 
-Hacker News community signal; score 42.
+Hacker News community signal; score 109.
+
+### [A Five-Star Hospital Is Not a Five-Star Surgeon](https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/)
+
+- Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
+- Reading value: `17` · status: `needs_review`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/`
+
+<p><a href="https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/"><img width="788" height="443" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care.jpg" class="attachment-large size-large wp-post-image" alt="Businessman Hand shows the sign of the top service the best Quality assurance, Guarantee, Standards, ISO certification and standardization concept. guarantee product and ISO service concept." style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care.jpg 788w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care-768x432.jpg 768w" sizes="(max-width: 788px) 100vw, 788px" /></a></p><p>Many of the hospitals on these lists are genuinely excellent, but it&#8217;s important to examine what these rankings look at and what they leave out. </p> <p>The post <a href="https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/">A Five-Star Hospital Is Not a Five-Star Surgeon</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [Evidence and Applications of Artificial Intelligence in Target Trial Emulation: Scoping Review](https://www.jmir.org/article/view/jmir_v28i1e107144)
+
+- Source: `jmir` · published `2026-12-24` · freshness `fresh`
+- Reading value: `68` · status: `scored`
+- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e107144`
+
+Background: Target trial emulation (TTE) provides a framework for designing observational studies to emulate the design and analysis of a target randomized trial using real-world data. AI may support both procedural tasks and causal estimation within TTE, but its methodological value and implications for causal validity depend on the specific application. A systematic synthesis is needed to characterize these applications and the evidence supporting their use and distinguish observed findings from anticipated methodological benefits. Objective: This scoping review aimed to examine how AI is used or proposed across the 7 TTE components, synthesizing empirical, methodological, and conceptual evidence to clarify its roles in study implementation and causal estimation; evaluate the evidence supporting its methodological contributions; and identify implications for causal validity and reproducibility. Methods: We searched MEDLINE, Embase, Scopus, Web of Science, IEEE Xplore, and ACM Digital Library for English-language, peer-reviewed publications from January 2016 to October 2026, supplemented by backward and forward citation searching. Eligible reports substantively linked AI to TTE. Two reviewers independently screened records, and extracted data were independently verified. Reports were classified as , , or . We mapped AI methods, models, and functions across the 7 TTE components and distinguished involvement in causal estimation, coverage across multiple components, and explicit workflow orchestration. Descriptive statistics and narrative synthesis examined reported findings, evaluation practices, methodological limitations, and transparency and reproducibility reporting. Results: We included 110 reports, comprising 92 , 11 , and 7 reports. AI applications concentrated on propensity score estimation and outcome modeling, with conventional machine learning predominating in reports. AI contributed to causal estimation in 66 of 92 reports (72%), while the remaining 26 (28%) used AI for supporting tasks outside the causal estimator. Although 47 reports (51%) covered multiple TTE components, only 1 explicitly coordinated the workflow. Generative AI featured more often in conceptual discussions than in implemented applications. Reported methodological benefits were mixed, and improvements in prediction or covariate balance did not consistently correspond to closer agreement with randomized trial estimates. Nearly half of the reports (44/92, 48%) reported no internal AI evaluation procedure, and most (67/92, 73%) reported neither evaluation using independent data nor comparison with randomized trial findings. Reporting on transparency and reproducibility remained incomplete. Conclusions: This review provides an AI-focused, component-based synthesis across the TTE framework, distinguishing , , and evidence. AI has the potential to improve the scalability, efficiency, and reproducibility of TTE, while fundamental challenges, such as unmeasured confounding, remain. Future evaluations should assess whether individual AI components improve treatment-effect estimation and under what conditions. Transparent implementation and rigorous validation are needed to establish the methodological value of AI for generating credible causal evidence to inform clinical and health care decision-making. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/cb3cc1d56578c13e1cb5271f38343bbf" />
+
+### [Feasibility of Practice-Initiated, Roster-Based, Two-Way Primary Care Patient Digital Engagement for PREMs and PROMs Collection Using the Canadian Primary Care Information Network: Results From Cross-Sectional Surveys](https://www.jmir.org/article/view/jmir_v28i1e84905)
+
+- Source: `jmir` · published `2026-12-24` · freshness `fresh`
+- Reading value: `57` · status: `scored`
+- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e84905`
+
+Background: With an increased adoption of digital tools in primary care, practice-initiated collection of patient-reported measures may contribute to a learning health system. In this context, the Canadian Primary Care Information Network (CPIN) was developed to study methods for digital patient engagement. Objective: To describe CPIN’s practice-initiated, roster-based, two-way digital patient engagement methodology and investigate its feasibility of implementation using five metrics spanning different steps of the CPIN workflow: (1) clinic enrollment, (2) clinic retention, (3) data aggregation, (4) survey response rates, and (5) minimum reach. Methods: CPIN enables primary care providers (PCPs) to send digital health messages and linked surveys to their patients by 1 of 3 delivery modes: emails or text messages via the Cliniconex software (Cliniconex Inc), emails via the Qualtrics software (Qualtrics, LLC), or directly through the clinics’ secure patient portals. Patients were invited to participate in the studies through the receipt of a digital health message and linked survey from their CPIN-affiliated PCP. Patients could ignore the survey link or provide consent and complete it. Survey answers were linked to electronic medical record (EMR)–extracted data and aggregated across all 3 delivery modes. Results: Since 2021, 5 selected surveys, conducted as part of 3 distinct studies, were distributed through 90,077 digital health messages to patients of 101 PCPs across 20 clinics in Canada (Quebec, Ontario, Alberta, and British Columbia). Across surveys and delivery modes, CPIN’s median clinic-level response rate was 15.2% (IQR 11.0%‐21.2%). Compared to nonrespondents, respondents tended to be older, female, and have a higher number of medical conditions. Patients who answered the surveys also primarily self-reported as being Anglophones, White or Caucasian, and having at least a college or university level of education. A range of other sociodemographic groups were found among respondents. The feasibility metrics for clinic retention, data aggregation, and survey response rates met their established thresholds, whereas the clinic enrollment rate did not. Similarly, 3 of the 4 variables used to assess minimum reach—age, sex, and mean neighborhood income—met their thresholds, while educational attainment fell below it. Conclusions: Although CPIN’s implementation is subject to clinic recruitment challenges commonly encountered in primary care research, our findings suggest that it could be feasible to implement and sustain among participating clinics and patients. While evidence of sampling biases was observed across studies, CPIN may have the potential to engage patient populations that are often underrepresented in primary care surveys and research. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/3795eb96a32ce99186797a5f1bc9ad89" />
+
+### [Health Canada amends Diagnos’ CARA System licence for retinal outputs](https://www.medicaldevice-network.com/news/health-canada-diagnos-cara-system-licence/)
+
+- Source: `medical_device_network` · published `2026-12-24` · freshness `fresh`
+- Reading value: `40` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/health-canada-diagnos-cara-system-licence/`
+
+<p>Health Canada has granted an amended Class II Medical Device Licence for new features in Diagnos’ CARA System software platform.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/health-canada-diagnos-cara-system-licence/">Health Canada amends Diagnos’ CARA System licence for retinal outputs</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety](https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/)
 
 - Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
 - Reading value: `41` · status: `needs_review`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/`
+- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/`
 
-<p><a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587.jpg 724w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>A Kaiser Permanente nurse who works in the health system&#8217;s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses. Another suggested patient privacy is being threatened as AI listens to patient calls and then is used on one-on-one reviews of nurse interaction with patients. </p> <p>The post <a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/">Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+<p><a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>A Kaiser Permanente nurse who works in the health system&#8217;s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses. Another suggested patient privacy is being threatened as AI listens to patient calls and then is used on one-on-one reviews of nurse interaction with patients. </p> <p>The post <a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/">Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [One VC Firm’s 5 Healthcare Predictions for 2027](https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/)
+
+- Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
+- Reading value: `14` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/`
+
+<p><a href="https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/"><img width="600" height="424" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-600x424.jpg" class="attachment-large size-large wp-post-image" alt="trend predictions outlook" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-600x424.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-300x212.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914.jpg 703w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Executives at LRVHealth shared their top expectations for 2027.</p> <p>The post <a href="https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/">One VC Firm’s 5 Healthcare Predictions for 2027</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Opinion: Women’s health needs more than recognition. It needs science](https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
 - Reading value: `33` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss`
 
 Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.
+
+### [Real-World Use and Perceptions of Large Language Models Among Emergency Physicians in the Context of International Governance Trends: Cross-Sectional Survey](https://medinform.jmir.org/2026/1/e96996)
+
+- Source: `jmir_medinform` · published `2026-12-24` · freshness `fresh`
+- Reading value: `50` · status: `scored`
+- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e96996`
+
+Background: Large language models (LLMs) are rapidly being adopted across the medical field. Emergency medicine is characterized by the need for critical decision-making under high uncertainty, incomplete information, and severe time constraints, facing challenges in LLM implementation distinct from those of other departments. While surveys targeting general physicians or other specialties exist, large-scale surveys specifically targeting emergency physicians are scarce. Objective: This study aimed to assess the use patterns and perceived issues of LLMs among emergency physicians through a web-based survey conducted by the Japanese Association for Acute Medicine. This study provides foundational knowledge on the current status of LLM use among emergency physicians to promote their safe and effective implementation. Methods: An anonymous, cross-sectional, web-based survey was sent to 9990 physicians registered with the Japanese Association for Acute Medicine between June and August 2025. A total of 3.7% (371/9990) of responses were received, and the analysis included 362 emergency physicians. Survey items comprised respondent attributes, LLM use experience, frequency, purposes of use, service names, and perceived issues (free text). Free-text responses (n=208) were classified into 6 themes (multilabel) using a rule-based text classification workflow, which was validated against blinded manual coding of a random subsample. Multivariable ordered logistic regression and logistic regression analyses were performed to evaluate the associations between sex, age, and years of clinical experience and multiple LLM-related outcomes, and odds ratios (ORs) were calculated. Results: The mean age of the 362 participants was 49.2 (SD 11.5) years. In total, 80.1% (290/362) of the physicians had experience using LLMs. Of the 289 users who reported their use frequency, 46.4% (n=134) used them “daily,” and 33.9% (n=98) used them “weekly,” meaning that 80.3% used them at least once a week. Use rates were higher among younger generations: 95.3% for those aged 39 years or younger vs 69.0% for those aged 60 years or older. Purposes included personal use (208/290, 71.7%), academic activities (189/290, 65.2%), education and training (166/290, 57.2%), operational efficiency and administrative tasks (143/290, 49.3%), and clinical decision support (125/290, 43.1%). The regression analyses showed that for each 1-year increase in age, the odds of use frequency decreased (OR 0.97, 95% CI 0.95-0.99; =.01), as did the use for clinical decision support (OR 0.97, 95% CI 0.95-0.99; =.02). The rule-based thematic classification identified “accuracy/reliability” (126/208, 60.6%) as the most frequent concern. Conclusions: LLM use was commonly reported among the surveyed emergency physicians, particularly among younger physicians and for clinical decision support. Respondents with an interest in LLMs may have been more likely to participate, so the use rate should not be read as a population prevalence estimate. This study helps understand the current status of LLM use in emergency settings and discuss future directions for the development of LLMs and use guidelines tailored to emergency medicine.
 
 ### [Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries](https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries)
 
@@ -3998,29 +3926,61 @@ Advancing women’s health research requires more than simply recognizing that t
 
 Samsung Electronics is expanding its K-content offerings in this holiday season. Samsung TV Plus, its free ad-supported streaming TV service, will exclusively stream Seoul Ballet Theatre’s “The Nutcracker” and the Korean percussion comedy “NANTA” in 30 countries. The two productions add Korean performing arts to the service’s lineup of dramas, variety shows, and K-pop performances. […]
 
+### [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
+
+- Source: `hn_ai_health_signals` · published `2026-12-24` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://github.com/guilt/buse`
+
+Hacker News community signal; score 61.
+
 ### [STAT+: 3 hurdles to major health care reforms that could trip up the new Congress](https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
 - Reading value: `38` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss`
 
 The realities of legislating are likely to complicate Democrats' bold health care ambitions.
+
+### [STAT+: AI chatbots can give safe medical advice — until they get pushback](https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
+- Reading value: `58` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss`
+
+Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.
 
 ### [STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’](https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
 - Reading value: `45` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss`
 
 Wyden is teaming up with Sanders to push for a much larger government role in health care.
+
+### [Surfacing the hidden architecture of synapses](https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224)
+
+- Source: `mit_health` · published `2026-12-24` · freshness `fresh`
+- Reading value: `40` · status: `scored`
+- Event: `new` · identity: `url:https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224`
+
+MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;
 
 ### [The scale-performance gap in personalized medicine](https://www.nature.com/articles/s41746-026-03625-y)
 
 - Source: `npj_digital_medicine` · published `2026-12-24` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03625-y`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03625-y`
 
 No summary supplied by the source.
+
+### [When “Yes” Means No, or Maybe](https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/)
+
+- Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
+- Reading value: `23` · status: `scored`
+- Event: `new` · identity: `url:https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/`
+
+<p><a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/"><img width="802" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg 802w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-300x163.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-768x418.jpg 768w" sizes="(max-width: 802px) 100vw, 802px" /></a></p><p>“Would you use this in your practice?” Even in the most enthusiastic case, the response to a question like this tells you what someone intends to do and that may not always be true.</p> <p>The post <a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/">When &#8220;Yes&#8221; Means No, or Maybe</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ---
 
