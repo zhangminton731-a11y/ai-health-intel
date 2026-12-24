@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T19:36:13+00:00",
+  "generated_at": "2026-12-24T01:29:09+00:00",
   "as_of": "2026-12-24",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -34,7 +34,7 @@
         "data",
         "analysis"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
@@ -172,7 +172,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
@@ -307,7 +307,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
@@ -581,7 +581,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jmir_mhealth"
@@ -635,7 +635,7 @@
                 "total_tokens": 1812
               }
             },
-            "support": "A total of 11 (37.9%) among 29 studies reported an adherence-associated outcome, of which only 6 measured genuine medication adherence. Six different tools of adherence were used, and none predefined ",
+            "support": "A total of 11 (37.9%) among 29 studies reported an adherence-associated outcome, of which only 6 measured genuine medication adherence. Six different tools of adherence were used, and none predefined",
             "total": 69
           },
           {
@@ -684,6 +684,141 @@
       "date": "2026-12-23",
       "reasons": {
         "research": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。"
+      },
+      "historical": true
+    },
+    {
+      "id": "url:https://mhealth.jmir.org/2026/1/e103673",
+      "t": "",
+      "te": "A Text Message Intervention (TEXT4myBACK) to Support People With Low Back Pain: Randomized Controlled Trial",
+      "s": "",
+      "se": "Conclusions: TEXT4myBACK did not improve the overall hierarchical composite outcome. Secondary analyses showed modest short-term benefits in behavioral and health service outcomes, including reduced sedentary time, lower health care use, and improved perceived recovery at 3 months. The findings suggest that text message–based interventions may be a useful strategy for reducing sedentary time and health care use in the short term among people with LBP. The absence of sustained effects and improvements in core clinical outcomes indicates that text messaging alone is unlikely to provide durable benefits and may need to be integrated with more intensive or ongoing support strategies to maximize long-term effectiveness. Trial Registration: Australian New Zealand Clinical Trials Registry ACTRN12618001263280;",
+      "u": "https://mhealth.jmir.org/2026/1/e103673",
+      "image": "",
+      "src": "JMIR mHealth and uHealth",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jmir_mhealth"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "jmir_mhealth",
+        "upstream_id": "https://mhealth.jmir.org/2026/1/e103673"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 70,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-24T01:29:32+00:00",
+        "input_hash": "6477fce1d5682a87f4c78973250619cec783fd83ca51bdc1b745391ac4ed44c4",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "这是304人、随访12个月的随机对照试验，核心为阴性结果：整体复合终点反而偏向对照组，仅久坐、医疗利用和感知恢复有短期获益且未持续。对数字健康与行为干预研究者有较高方法学价值，尤其是层级复合终点与组成分析结果不一致的解读，以及短信干预的边界条件；但未提供成本与服务端实施细节。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 6,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "这是304人、随访12个月的随机对照试验，核心为阴性结果：整体复合终点反而偏向对照组，仅久坐、医疗利用和感知恢复有短期获益且未持续。对数字健康与行为干预研究者有较高方法学价值，尤其是层级复合终点与组成分析结果不一致的解读，以及短信干预的边界条件；但未提供成本与服务端实施细节。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "9a39dc5e-e055-44a6-af3f-6764f012a749",
+              "seconds": 1.25,
+              "usage": {
+                "completion_tokens": 174,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 724,
+                "prompt_tokens": 1620,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1794
+              }
+            },
+            "support": "TEXT4myBACK did not improve the overall hierarchical composite outcome. Secondary analyses showed modest short-term benefits in behavioral and health service outcomes, including reduced sedentary time",
+            "total": 69
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 7,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "一项样本量充足、12个月随访的随机对照试验，报告短信自我管理未改善预设层级复合终点，但短期行为与就医使用有改善、核心临床结局无获益且效果不持续，为设计类似数字行为干预的终点选择、层级复合指标解释与随访时长提供了直接参照。局限在于摘要级信息，部分获益来自非层级WR及事后模型，不能等同于临床获益。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "d4340ff0-c132-4d96-896e-ed852c1d71a5",
+              "seconds": 1.85,
+              "usage": {
+                "completion_tokens": 179,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 212,
+                "prompt_tokens": 1620,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1799
+              }
+            },
+            "support": "TEXT4myBACK did not improve the overall hierarchical composite outcome. Secondary analyses showed modest short-term benefits in behavioral and health service outcomes, including reduced sedentary time",
+            "total": 72
+          }
+        ],
+        "score": 70,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-23",
+      "reasons": {
+        "research": "这是304人、随访12个月的随机对照试验，核心为阴性结果：整体复合终点反而偏向对照组，仅久坐、医疗利用和感知恢复有短期获益且未持续。对数字健康与行为干预研究者有较高方法学价值，尤其是层级复合终点与组成分析结果不一致的解读，以及短信干预的边界条件；但未提供成本与服务端实施细节。"
       },
       "historical": true
     },
@@ -5448,8 +5583,8 @@
         "url:https://www.nature.com/articles/s41746-026-03607-0",
         "url:https://www.nature.com/articles/s41746-026-03549-7",
         "url:https://www.nature.com/articles/s41746-026-03572-8",
-        "url:https://mhealth.jmir.org/2026/1/e104053",
-        "url:https://www.nature.com/articles/s41551-026-01859-5"
+        "url:https://mhealth.jmir.org/2026/1/e103673",
+        "url:https://mhealth.jmir.org/2026/1/e104053"
       ],
       "minutes": 11
     },
