@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2026-12-25
+# Scientific Information Brief · 2026-12-26
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 491
+> Daily status: **complete_with_warning** · sources 25/28 · items 488
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -14,7 +14,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 <h4>Background</h4>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.<h4>Methods</h4>REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.<h4>Findings</h4>Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03-4·52) for the 5-day oseltamivir group and 2·17 (1·05-4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.<h4>Interpretation</h4>For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.<h4>Funding</h4>Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.
 
-## Scan · 20
+## Scan · 13
 
 ### [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.](https://doi.org/10.1016/s0140-6736(26)01478-9)
 
@@ -32,30 +32,6 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 Background: Large language models (LLMs) are increasingly used for mental health support, yet standards for evaluating their safety and competence remain unsettled. Benchmarks, standardized tests with predetermined scoring criteria, are the most widely shared and reusable form of evaluation, but this landscape has not been systematically mapped. Objective: This study aimed to map publicly available mental health benchmarks for LLMs, characterizing what they measure, how they are constructed, and how model performance is evaluated. Methods: Following the JBI (formerly known as the Joanna Briggs Institute) methodology and PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) reporting guidance, PubMed and MEDLINE, PsycInfo, Web of Science Core Collection, and the Web of Science Preprint Citation Index were searched from inception through February 19, 2026, supplemented by machine learning repositories, gray literature, and citation chaining. Records were screened by paired independent reviewers. For each included benchmark, 2 reviewers independently coded 48 fields covering content, construction, and evaluation. The 2 lead authors then reviewed independent codings and re-extracted every benchmark through consensus to produce the final dataset. The protocol was prospectively registered on the Open Science Framework. Results: Of 1548 unique records screened, 173 publicly available mental health benchmarks for LLMs released between January 2012 and February 2026 were included; nearly 70% (120/173) appeared in 2024 or later. The most common content areas were risk and safety (69/173, 40%), therapeutic skills (52/173, 30%), diagnosis (52/173, 30%), and knowledge assessment (40/173, 23%), while bias and stigma appeared in only 8% (13/173). Social media (67/173, 39%) and LLM-simulated content (56/173, 32%) were the leading data sources; clinical interviews (20/173, 12%) and clinical records (11/173, 6%) were uncommon. Ethics review was documented for 30% (52/173) of benchmarks, human performance baselines were documented for 16% (28/173), dataset demographics were documented for 14% (24/173), and hidden test sets were documented for 2% (3/173). Overall, 47.4% (82/173) involved an LLM or other automated method in generating items, annotating labels, or judging outputs, a share that rose by year of release, from 40% (8/20) in 2023 to 59.4% (41/69) in 2025 and 90% (9/10) in the partial 2026 window (January 1 to February 19, 2026). An LLM was used as a judge in 27.2% (47/173) of benchmarks. Conclusions: The distribution of data sources and task formats suggests a landscape shaped more by data availability and ease of scoring than by clinical relevance. Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence. Shared reporting standards, clinically grounded data, and stronger methodological safeguards are needed before benchmark performance can support clinical or regulatory claims about LLMs in mental health care. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7907b1cb50b95ae9010278b85349c0fd" />
 
-### [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://www.nature.com/articles/s41591-026-04802-y)
-
-- Source: `nature_medicine` · published `2026-12-15` · freshness `fresh`
-- Reading value: `76` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04802-y`
-
-Exagamglogene autotemcel (exa-cel) is a one-time, nonviral cell therapy that reactivates fetal hemoglobin production via ex vivo CRISPR–Cas9 gene editing of autologous CD34+ hematopoietic stem and progenitor cells at the erythroid-specific enhancer region of BCL11A. Here we report final results from the 24-month, phase 3 CLIMB SCD-121 trial of exa-cel in patients with severe sickle cell disease (SCD). Patients who completed the trial enrolled into a 13-year extension study (CLIMB-131). Forty-six patients received exa-cel in CLIMB SCD-121; mean follow-up was 4.6 years (range 2.9–7.0). All patients (100.0%; 95% confidence interval 92.1–100.0%) achieved freedom from severe vaso-occlusive crises (VOCs) for ≥12 months (VF12; primary endpoint) and freedom from hospitalizations for severe VOCs ≥12 months (key secondary endpoint) in both studies combined. Mean VOC-free duration was 3.9 years (range 1.3–6.8). Following achievement of VF12, eight patients (18%), seven of whom were adults, experienced VOC by the data cutoff date, and four required hospitalization. Allelic editing proved stable through follow-up. Biomarkers of intravascular hemolysis improved, with mean LDH and haptoglobin levels normalizing. Renal and cardiopulmonary function remained stable or improved, and patient-reported quality-of-life measures had clinically meaningful improvements. In CLIMB SCD-121, 46 patients (100%) had grade 3 or above adverse events, the most common of which (&gt;40% of patients) were febrile neutropenia (54.3%), stomatitis (54.3%) and a decreased platelet count (45.7%). The safety profile was consistent with myeloablative busulfan conditioning and autologous hematopoietic stem and progenitor cell transplantation. Exa-cel infusion resulted in VOC avoidance, clinically meaningful reductions in hemolysis, stabilized end-organ function and improved quality of life in patients with SCD. ClinicalTrials.gov identifier: NCT03745287 and NCT04208529 . The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46 patients with severe sickle cell disease.
-
-### [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://www.nature.com/articles/s41591-026-04801-z)
-
-- Source: `nature_medicine` · published `2026-12-15` · freshness `fresh`
-- Reading value: `75` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04801-z`
-
-Exagamglogene autotemcel (exa-cel) is a one-time, non-viral cell therapy that reactivates fetal hemoglobin (HbF) production via ex vivo CRISPR–Cas9 gene-editing of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) at the erythroid-specific enhancer region of BCL11A. Here we report the final results from the 24-month, phase 3 CLIMB THAL-111 trial of exa-cel in patients with transfusion-dependent β-thalassemia (TDT). Patients who completed the trial enrolled into a 13-year extension (CLIMB-131). Fifty-six patients received exa-cel in CLIMB THAL-111, with a mean follow-up of 4.9 years (range, 2.5–7.4). Fifty-five patients (98.2%; 95% CI, 90.4–100.0) achieved the primary endpoint of transfusion independence, defined as maintaining a weighted-average hemoglobin of ≥9 g dl−1 without red-blood-cell transfusions for ≥12 consecutive months, in CLIMB THAL-111 and CLIMB-131, with total hemoglobin composed primarily of HbF. Allelic editing remained stable through follow-up. Although all patients restarted iron-removal therapy (IRT) following transplant, 45 (80.4%) had ceased IRT for ≥6 months with no evidence of iron reaccumulation. Markers of erythropoiesis and iron homeostasis improved. All assessed patient-reported outcome measures improved. In CLIMB THAL-111, 50 patients (89.3%) experienced grade ≥3 adverse events. Events reported in ≥30% of patients were febrile neutropenia (60.7%), stomatitis (42.9%), anemia (39.3%), decreased platelet count (37.5%), thrombocytopenia (32.1%), mucosal inflammation (30.4%) and decreased neutrophil count (30.4%). The safety profile was consistent with myeloablative busulfan conditioning and autologous HSPC transplantation. Exa-cel infusion resulted in transfusion independence, effective erythropoietic activity, and improved quality of life in patients with TDT. ClinicalTrial.gov identifiers: NCT03655678 and NCT04208529 . The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved transfusion independence with a positive safety profile in 56 patients with transfusion-dependent β-thalassemia.
-
-### [Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.](https://doi.org/10.1016/s0140-6736(26)02364-0)
-
-- Source: `lancet_abstracts` · published `2026-12-15` · freshness `fresh`
-- Reading value: `75` · status: `scored`
-- Event: `seen` · identity: `pmid:43192597`
-
-<h4>Background</h4>Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma. Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown. We aimed to evaluate the efficacy and safety of mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide in patients with relapsed or refractory follicular lymphoma.<h4>Methods</h4>The open-label, randomised, phase 3 CELESTIMO trial was conducted in 110 academic and community medical centres in 15 countries and territories across five regions. Eligible patients were aged 18 years or older and had relapsed or refractory follicular lymphoma after at least one previous line of therapy. Patients were randomly assigned 1:1, via an interactive voice or web response system, to receive either mosunetuzumab plus lenalidomide or rituximab plus lenalidomide. Randomisation was stratified by progression of disease within 24 months, number of previous lines of therapy, and refractoriness to previous anti-CD20 therapy. Patients and investigators were not masked to treatment assignments. Patients received up to 12 cycles of therapy, with those in the mosunetuzumab plus lenalidomide group receiving intravenous mosunetuzumab (1 mg on day 1, 2 mg on day 8, and 30 mg on day 15 of cycle 1, and 30 mg on day 1 of cycles 2-12) plus oral lenalidomide (20 mg on days 1-21 of cycles 2-12), and patients in the rituximab plus lenalidomide group receiving intravenous rituximab (375 mg/m<sup>2</sup> on days 1, 8, 15, and 22 of cycle 1, and on day 1 of cycles 3, 5, 7, 9, and 11) plus oral lenalidomide (20 mg on days 1-21 of cycles 1-12). The primary endpoint was progression-free survival, as assessed by a masked independent review committee (IRC), and was analysed in the intention-to-treat population. A prespecified interim analysis was conducted when approximately 90% of the planned 170 IRC-assessed events were observed. Adverse events were analysed in the safety population, defined as all randomly assigned patients who received at least one dose of study drug. This study is registered with ClinicalTrials.gov (NCT04712097) and EudraCT (2020-005239-53), and is ongoing but closed to new participants.<h4>Findings</h4>Between Oct 26, 2021, and Aug 21, 2023, 573 patients with relapsed or refractory follicular lymphoma were assessed for eligibility, of whom 404 were enrolled and randomly assigned. 224 (55%) patients were male and 180 (45%) were female. 204 patients were randomly assigned to receive mosunetuzumab plus lenalidomide and 200 to receive rituximab plus lenalidomide, of whom 203 and 195 began treatment, respectively. The median follow-up was 42·9 months (IQR 38·2-47·7; range 0-55). Progression-free survival was significantly longer with mosunetuzumab plus lenalidomide than with rituximab plus lenalidomide (hazard ratio 0·70 [95% CI 0·51-0·96]; p=0·027). Median progression-free survival was not reached (95% CI 49·1-not evaluable; 74 [36%] events in 204 patients) in the mosunetuzumab plus lenalidomide group and was 41·1 months (33·2-not evaluable; 83 [42%] events in 200 patients) in the rituximab plus lenalidomide group. The 36-month estimated progression-free survival rate was 64·0% (95% CI 57·1 to 71·0) in the mosunetuzumab plus lenalidomide group versus 54·7% (46·9 to 62·5) in the rituximab plus lenalidomide group (absolute difference 9·3% [95% CI -1·2 to 19·8]). Grade 3 or higher adverse events were more frequent with mosunetuzumab plus lenalidomide (159 [78%] of 203 patients) than with rituximab plus lenalidomide (126 [65%] of 195 patients), the most common of which were neutropenia (102 [50%] of 203 and 83 [43%] of 195), COVID-19 or COVID-19 pneumonia (39 [19%] of 203 and 13 [7%] of 195), and pneumonia (27 [13%] of 203 and nine [5%] of 195). In the mosunetuzumab plus lenalidomide group, cytokine release syndrome events occurred in 79 (39%) of 203 patients, all of which resolved, and most were low grade (grade 1 in 66 [33%] of 203 patients, grade 2 in 11 [5%], and grade 3 in two [1%]). 12 (6%) of 203 patients who received mosunetuzumab plus lenalidomide and ten (5%) of 195 patients who received rituximab plus lenalidomide died as a result of adverse events, most commonly from infections.<h4>Interpretation</h4>Mosunetuzumab plus lenalidomide showed durable progression-free survival in patients with relapsed or refractory follicular lymphoma. The median follow-up period of 42·9 months is, to our knowledge, the longest reported to date among related recent trials of antibody therapy in this disease. These findings suggest that mosunetuzumab plus lenalidomide-a chemotherapy-free, convenient doublet regimen that can be administered on an outpatient basis-could represent a new standard of care for patients with relapsed or refractory follicular lymphoma.<h4>Funding</h4>F Hoffmann-La Roche.
-
 ### [Current validation practice undermines surgical AI development](https://www.nature.com/articles/s41551-026-01841-1)
 
 - Source: `nature_biomedical_engineering` · published `2026-12-16` · freshness `fresh`
@@ -71,22 +47,6 @@ Surgical data science (SDS) is rapidly advancing, yet clinical adoption of artif
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03607-0`
 
 Reliable LI-RADS recategorization remains challenging because of complex rule dependencies and unstructured free-text reports. Conventional large language model (LLM) inference performs suboptimally on this sequential, hierarchical, rule-based reasoning task. We developed LiR-MAgent, a multistep agentic LLM pipeline comprising five prompt-defined agents for observation registry, tumor-in-vein assessment, LR-M classification, HCC-specific classification, and final interpretation. We evaluated LiR-MAgent using 1236 contrast-enhanced CT reports from four centers (2015–2024), comprising an internal test set (n = 618) and three external test sets (combined n = 618), with manual annotation as the reference standard. GPT-5 and DeepSeek-V3.2 were compared using conventional inference and LiR-MAgent. On the internal test set, category accuracy increased from 0.793 to 0.905 for GPT-5 and from 0.513 to 0.715 for DeepSeek-V3.2 (both P &lt; 0.001), with significant category-distribution shifts (P = 0.030 and P &lt; 0.001). Three-run reproducibility improved (κ = 0.893 vs 0.544 and 0.673 vs 0.437, respectively), while management concordance increased from 0.843 to 0.893 and from 0.653 to 0.832. In a crossover reader study, LiR-MAgent-first achieved 81.9% accuracy versus 75.5% for human-first and 68.7% for human-alone (P &lt; 0.001), reducing reading time by 38.1 seconds versus human-alone (P &lt; 0.001). LiR-MAgent improved LI-RADS recategorization from real-world free-text reports across centers, supporting clinically aligned task decomposition for rule-intensive radiologic decision-making.
-
-### [Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.](https://doi.org/10.1016/s0140-6736(26)02292-0)
-
-- Source: `lancet_abstracts` · published `2026-12-15` · freshness `fresh`
-- Reading value: `74` · status: `scored`
-- Event: `seen` · identity: `pmid:43192596`
-
-<h4>Background</h4>Bruton tyrosine kinase (BTK) is a key mediator of signalling pathways involved in the pathogenesis of many B-cell malignancies. Unmet needs remain in treated patients after disease progression. Tacabrutideg is a potential first-in-class BTK degrader that targets both wild-type and mutant BTK through the proteasome pathway. We aimed to investigate the safety and efficacy of escalating tacabrutideg doses in patients with relapsed or refractory chronic lymphocytic leukaemia (CLL) or small lymphocytic lymphoma (SLL), Waldenström macroglobulinaemia (WM), follicular lymphoma (FL), marginal zone lymphoma (MZL), diffuse large B-cell lymphoma (DLBCL), mantle cell lymphoma (MCL), and Richter transformation.<h4>Methods</h4>CaDAnCe-101 is an ongoing, open-label, multicentre, international, phase 1/2 trial. Key inclusion criteria were age 18 years or older; diagnosed CLL or SLL, WM, FL, MZL, non-germinal centre B-cell-like DLBCL, MCL, or Richter transformation to DLBCL, with measurable disease and requiring treatment; relapsed or refractory disease after at least two previous lines of therapy (≥1 for Richter transformation); and previous BTK inhibitor in regions where BTK inhibitors are available (except for FL and DLBCL). Oral tacabrutideg was administered once daily continuously, with planned doses of 50, 100, 200, 350, 500, and 600 mg. The primary endpoints were adverse event incidence and severity, followed up from the first dose of tacabrutideg until 30 days after the last dose or before initiation of subsequent anticancer therapy, whichever occurred first; maximum tolerated dose and maximum assessed dose, assessed from first day of study treatment until day 28; and recommended doses for expansion. Key secondary endpoints to support clinical interpretation were BTK degradation and investigator-assessed overall response rate (ORR). Missing data were not imputed. This trial is registered with ClinicalTrials.gov, NCT05006716.<h4>Findings</h4>Between March 29, 2022, and March 23, 2026, we screened 289 participants, of whom 60 were excluded. The median age was 70·0 years (IQR 62·5-76·0), most patients were White (n=173 [76%]), 76 (33%) were women, and 152 (67%) were men; median follow-up was 16·2 months (8·0-26·3). 228 participants received tacabrutideg across 16 countries and 140 sites (67 [29%] with CLL or SLL, 43 [19%] with WM, 24 [11%] with FL, 38 [17%] with MZL, 16 [7%] with DLBCL, 15 [7%] with MCL, and 25 [11%] with Richter transformation). Dose escalation to 500 mg/day was completed. One case of dose-limiting toxicity (grade 3 maculopapular rash in a participant with CLL) was observed at 200 mg. Maximum tolerated dose was not reached. Most common adverse events of grade 3 or worse were neutropenia (50 [22%] of 228), pneumonia (23 [10%]), and anaemia (16 [7%]). Four (2%) participants died following an adverse event considered to be treatment-related by the investigator. BTK was fully degraded in whole blood and tumour tissue with doses 200 mg and greater. ORR was 85% (95% CI 74-93) in participants with CLL or SLL and 81% (67-92) with WM (median prior lines of therapy 4 and 3, respectively), with responses observed across all high-risk subgroups in descriptive analyses. 15-month duration of response was 67% for CLL or SLL and 72% for WM.<h4>Interpretation</h4>Tacabrutideg showed promising efficacy and was tolerable across B-cell malignancies in heavily pretreated participants. These results support the ongoing clinical assessment of tacabrutideg in patients with B-cell malignancies and provide proof-of-concept that the novel mechanism of targeted protein degradation might overcome resistance seen with kinase inhibitors in these patients.<h4>Funding</h4>BeOne Medicines.
-
-### [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.](https://doi.org/10.1056/nejmoa2613896)
-
-- Source: `nejm_abstracts` · published `2026-12-15` · freshness `fresh`
-- Reading value: `73` · status: `scored`
-- Event: `seen` · identity: `pmid:43190641`
-
-<h4>Background</h4>Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed.<h4>Methods</h4>In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked protoporphyria to receive 60 mg of bitopertin, a glycine transporter type 1 inhibitor, or placebo once daily for 24 weeks. The two primary efficacy end points were the total time in sunlight between 10 a.m. and 6 p.m. on days without pain from a phototoxic reaction during the last month of the 24-week treatment period and the percent change from baseline in the whole-blood metal-free protoporphyrin IX level at week 24.<h4>Results</h4>A total of 183 participants underwent randomization; 91 were assigned to receive bitopertin and 92 to receive placebo. The total time in sunlight on days without pain from a phototoxic reaction during the last month of the treatment period was significantly higher in the bitopertin group than in the placebo group (41.1 hours vs. 28.9 hours), which corresponds to a between-group difference of 12.2 hours (95% confidence interval [CI], 5.0 to 19.5; P = 0.001). Bitopertin led to a significantly greater reduction in the protoporphyrin IX level from baseline to week 24 than placebo (between-group difference, -41.4 percentage points; 95% CI, -49.5 to -33.3; P<0.001). The most common adverse event with bitopertin was dizziness, with 78% of the events being mild and 22% moderate in severity.<h4>Conclusions</h4>Among adolescents and adults with erythropoietic protoporphyria or X-linked protoporphyria, treatment with bitopertin increased light tolerance and led to a significantly greater reduction in the whole-blood metal-free protoporphyrin IX level than placebo, with mainly low-grade adverse events. (Funded by Disc Medicine; APOLLO ClinicalTrials.gov number, NCT06910358.).
 
 ### [Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028](https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price)
 
@@ -104,14 +64,6 @@ Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectu
 
 Computer-aided detection (CADe) has shown promise for improving lesion recognition during gastroscopy, but its effectiveness in routine clinical practice remains uncertain. Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise unchanged clinical workflow. The study included 8901 clinically eligible examinations and 8799 mucosa-evaluable examinations. The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups. Secondary analyses suggested a possible lower pathology-confirmed gastric polyp yield in the CADe-assisted group, together with less consistent signals of lower gastric body biopsy activity. These findings support further evaluation of the real-world clinical impact of CADe on gastric neoplasm detection and highlight the need to better understand the potentially complex ways in which AI may influence endoscopist behavior in routine practice.
 
-### [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.](https://doi.org/10.1056/nejmoa2613294)
-
-- Source: `nejm_abstracts` · published `2026-12-15` · freshness `fresh`
-- Reading value: `72` · status: `scored`
-- Event: `seen` · identity: `pmid:43190629`
-
-<h4>Background</h4>Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.<h4>Methods</h4>We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review. The key secondary end point was overall survival. Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity. Here, we report the results from the prespecified second interim analysis.<h4>Results</h4>Overall, 263 patients were assigned to elranatamab and 260 to combination therapy. At a median follow-up of 9.6 months, treatment with elranatamab significantly prolonged progression-free survival as compared with combination therapy (P<0.001); 12-month progression-free survival was 74.1% with elranatamab and 48.3% with combination therapy. The results appeared to favor elranatamab across most clinically relevant subgroups. Data on overall survival remain immature. A complete response or better occurred in 42.6% of patients with elranatamab and in 7.7% with combination therapy; MRD negativity was reported in 26.6% and 1.2%, respectively. Grade 3 or 4 adverse events occurred in 72.9% and 66.9%, and fatal adverse events in 2.7% and 3.6%. Among elranatamab-treated patients, cytokine release syndrome occurred in 69.8% and immune effector cell-associated neurotoxicity syndrome in 3.9%. Grade 3 or 4 infections occurred in 26.7% of patients with elranatamab and in 18.1% with combination therapy.<h4>Conclusions</h4>In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants monitoring and proactive management. (Funded by Pfizer; MagnetisMM-32 ClinicalTrials.gov number, NCT06152575.).
-
 ### [Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.](https://doi.org/10.7326/annals-26-02683)
 
 - Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `fresh`
@@ -127,14 +79,6 @@ Computer-aided detection (CADe) has shown promise for improving lesion recogniti
 - Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03572-8`
 
 While large language models (LLMs) hold transformative potential for medicine, their reasoning robustness and safety in clinically oriented scenarios remain underexplored, particularly in dentistry. To address this gap, we introduce GlobalDentBench, a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents. It integrates multiple-choice, short-answer and case-based questions across three reasoning levels: knowledge recall (L1), routine reasoning (L2) and individualized reasoning (L3). To ensure data quality, six experienced dentists reviewed all 1590 case-based questions. Using this benchmark, we evaluated 12 frontier LLMs and found that mean performance decreased from 81.34% on multiple-choice to 64.53% on short-answer and 22.34% on case-based questions. Furthermore, covariate-adjusted within-question-type analyses supported inverse associations between reasoning level and performance. More critically, risk analysis showed that 31.01% of case-based LLM-generated responses contained errors, omissions or inappropriate recommendations with potential to introduce additional clinical harm, including 4.51% with potential for irreversible or life-threatening harm. Together, these findings highlight limitations in current LLMs’ medical reasoning and safety. GlobalDentBench thus provides a scalable foundation for trustworthy clinical AI evaluation, underscoring the urgent need for rigorous validation before the safe deployment of these models in healthcare.
-
-### [First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older)
-
-- Source: `fda_press` · published `2026-12-15` · freshness `fresh`
-- Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
-
-The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
 
 ### [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.](https://doi.org/10.1016/s0140-6736(26)02283-x)
 
@@ -180,7 +124,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 470
+## Archive · 474
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2552,128 +2496,168 @@ New health and fitness features and experiences are available today with iOS 27.
 
 ### [[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI](https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai)
 
-- Source: `samsung_newsroom` · published `2026-12-15` · freshness `fresh`
-- Reading value: `28` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai`
 
 As AI moves beyond massive data centers and into the smartphones and PCs we use every day, the demands placed on memory are becoming more specialized. In Edge AI environments — where physical space and battery capacity are tightly constrained — memory must deliver on three fronts at once: ultra-high performance, low power consumption, and […]
 
 ### [Apple begins Mac mini final assembly in Houston](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/)
 
-- Source: `apple_newsroom` · published `2026-12-15` · freshness `fresh`
-- Reading value: `12` · status: `scored`
+- Source: `apple_newsroom` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/`
 
 Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.
 
 ### [Apple Music introduces Selfie Sing](https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/)
 
-- Source: `apple_newsroom` · published `2026-12-15` · freshness `fresh`
-- Reading value: `10` · status: `scored`
+- Source: `apple_newsroom` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/`
 
 Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.
 
 ### [Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change](https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change)
 
-- Source: `samsung_newsroom` · published `2026-12-15` · freshness `fresh`
-- Reading value: `13` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change`
 
 Every day, Galaxy users turn a few spare moments into support for causes that matter. Through the Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP), users can contribute by making direct donations or by watching in-app ads, with Samsung Electronics matching the funds generated from ad revenue. The impact […]
 
+### [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.](https://doi.org/10.1056/nejmoa2613896)
+
+- Source: `nejm_abstracts` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43190641`
+
+<h4>Background</h4>Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed.<h4>Methods</h4>In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked protoporphyria to receive 60 mg of bitopertin, a glycine transporter type 1 inhibitor, or placebo once daily for 24 weeks. The two primary efficacy end points were the total time in sunlight between 10 a.m. and 6 p.m. on days without pain from a phototoxic reaction during the last month of the 24-week treatment period and the percent change from baseline in the whole-blood metal-free protoporphyrin IX level at week 24.<h4>Results</h4>A total of 183 participants underwent randomization; 91 were assigned to receive bitopertin and 92 to receive placebo. The total time in sunlight on days without pain from a phototoxic reaction during the last month of the treatment period was significantly higher in the bitopertin group than in the placebo group (41.1 hours vs. 28.9 hours), which corresponds to a between-group difference of 12.2 hours (95% confidence interval [CI], 5.0 to 19.5; P = 0.001). Bitopertin led to a significantly greater reduction in the protoporphyrin IX level from baseline to week 24 than placebo (between-group difference, -41.4 percentage points; 95% CI, -49.5 to -33.3; P<0.001). The most common adverse event with bitopertin was dizziness, with 78% of the events being mild and 22% moderate in severity.<h4>Conclusions</h4>Among adolescents and adults with erythropoietic protoporphyria or X-linked protoporphyria, treatment with bitopertin increased light tolerance and led to a significantly greater reduction in the whole-blood metal-free protoporphyrin IX level than placebo, with mainly low-grade adverse events. (Funded by Disc Medicine; APOLLO ClinicalTrials.gov number, NCT06910358.).
+
 ### [Efficacy of Arch Contouring Foot Orthoses for Midfoot Osteoarthritis : A Randomized Controlled Trial.](https://doi.org/10.7326/annals-26-01085)
 
-- Source: `annals_internal_abstracts` · published `2026-12-15` · freshness `fresh`
-- Reading value: `69` · status: `scored`
+- Source: `annals_internal_abstracts` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43186244`
 
 <h4>Background</h4>Midfoot osteoarthritis is a common and disabling condition. Arch contouring foot orthoses are frequently used, but their efficacy is unknown.<h4>Objective</h4>To evaluate the efficacy of arch contouring foot orthoses for reducing pain in people with midfoot osteoarthritis.<h4>Design</h4>Parallel-group randomized controlled superiority trial. (Australian New Zealand Clinical Trials Registry: ACTRN12623000953639).<h4>Setting</h4>Community.<h4>Participants</h4>146 adults with symptomatic, radiographically confirmed midfoot osteoarthritis.<h4>Intervention</h4>Prefabricated molded inserts (<i>n</i> = 73) or flat sham inserts (<i>n</i> = 73). All participants received an educational package derived from osteoarthritis clinical guidelines.<h4>Measurements</h4>The primary end point was average midfoot pain while walking for the past 7 days, measured on an 11-point numerical rating scale at 12 weeks. Secondary outcomes included participants' function, perception of overall treatment effect, physical activity, health-related quality of life, use of co-interventions, and adverse events.<h4>Results</h4>146 participants (mean age, 66.3 years [SD, 8.2]; 120 [82%] women) were randomly assigned between September 2023 and September 2024, with 144 (99%) completing the trial. At 12 weeks, the prefabricated molded inserts provided no greater pain relief than flat sham inserts (mean difference, -0.4 [95% CI, -1.0 to 0.3]). More nonserious adverse events occurred with the prefabricated molded inserts (relative risk, 2.8 [CI, 1.5 to 5.2]). No differences were observed between groups for other secondary outcomes.<h4>Limitation</h4>Research personnel delivering the interventions were not blinded.<h4>Conclusion</h4>Prefabricated molded inserts did not provide additional pain reduction over flat sham inserts and were associated with a higher risk for nonserious adverse events. This trial does not support the use of this type of insert for midfoot osteoarthritis.<h4>Primary funding source</h4>Australian Podiatry Education and Research Foundation.
 
+### [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.](https://doi.org/10.1056/nejmoa2613294)
+
+- Source: `nejm_abstracts` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43190629`
+
+<h4>Background</h4>Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.<h4>Methods</h4>We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review. The key secondary end point was overall survival. Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity. Here, we report the results from the prespecified second interim analysis.<h4>Results</h4>Overall, 263 patients were assigned to elranatamab and 260 to combination therapy. At a median follow-up of 9.6 months, treatment with elranatamab significantly prolonged progression-free survival as compared with combination therapy (P<0.001); 12-month progression-free survival was 74.1% with elranatamab and 48.3% with combination therapy. The results appeared to favor elranatamab across most clinically relevant subgroups. Data on overall survival remain immature. A complete response or better occurred in 42.6% of patients with elranatamab and in 7.7% with combination therapy; MRD negativity was reported in 26.6% and 1.2%, respectively. Grade 3 or 4 adverse events occurred in 72.9% and 66.9%, and fatal adverse events in 2.7% and 3.6%. Among elranatamab-treated patients, cytokine release syndrome occurred in 69.8% and immune effector cell-associated neurotoxicity syndrome in 3.9%. Grade 3 or 4 infections occurred in 26.7% of patients with elranatamab and in 18.1% with combination therapy.<h4>Conclusions</h4>In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants monitoring and proactive management. (Funded by Pfizer; MagnetisMM-32 ClinicalTrials.gov number, NCT06152575.).
+
 ### [EMA procedural advice for medicinal products intended exclusively for markets outside the European Union in the context of co-operation with the World Health Organisation (WHO)](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/ema-procedural-advice-medicinal-products-intended-exclusively-markets-outside-european-union-context-co-operation-world-health-organisation-who_en.pdf)
 
-- Source: `ema_guidance` · published `2026-12-15` · freshness `fresh`
-- Reading value: `34` · status: `scored`
+- Source: `ema_guidance` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/ema-procedural-advice-medicinal-products-intended-exclusively-markets-outside-european-union-context-co-operation-world-health-organisation-who_en.pdf`
 
 EMA procedural advice for medicinal products intended exclusively for markets outside the European Union in the context of co-operation with the World Health Organisation (WHO)
 
 ### [European Medicines Agency post-authorisation procedural advice for users of the centralised procedure](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-post-authorisation-procedural-advice-users-centralised-procedure_en.pdf)
 
-- Source: `ema_guidance` · published `2026-12-15` · freshness `fresh`
-- Reading value: `34` · status: `scored`
+- Source: `ema_guidance` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-post-authorisation-procedural-advice-users-centralised-procedure_en.pdf`
 
 European Medicines Agency post-authorisation procedural advice for users of the centralised procedure
 
 ### [European Medicines Agency post-authorisation procedural advice for users of the centralised procedure: document with tracked changes](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-post-authorisation-procedural-advice-users-centralised-procedure-document-tracked-changes_en.pdf)
 
-- Source: `ema_guidance` · published `2026-12-15` · freshness `fresh`
-- Reading value: `22` · status: `scored`
+- Source: `ema_guidance` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-post-authorisation-procedural-advice-users-centralised-procedure-document-tracked-changes_en.pdf`
 
 European Medicines Agency post-authorisation procedural advice for users of the centralised procedure: document with tracked changes
 
 ### [European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-pre-authorisation-procedural-advice-users-centralised-procedure_en.pdf)
 
-- Source: `ema_guidance` · published `2026-12-15` · freshness `fresh`
-- Reading value: `25` · status: `scored`
+- Source: `ema_guidance` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-pre-authorisation-procedural-advice-users-centralised-procedure_en.pdf`
 
 European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure
 
 ### [European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure: document with tracked changes](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-pre-authorisation-procedural-advice-users-centralised-procedure-document-tracked-changes_en.pdf)
 
-- Source: `ema_guidance` · published `2026-12-15` · freshness `fresh`
-- Reading value: `33` · status: `needs_review`
+- Source: `ema_guidance` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-pre-authorisation-procedural-advice-users-centralised-procedure-document-tracked-changes_en.pdf`
 
 European Medicines Agency pre-authorisation procedural advice for users of the centralised procedure: document with tracked changes
 
 ### [FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition)
 
-- Source: `fda_press` · published `2026-12-15` · freshness `fresh`
-- Reading value: `65` · status: `scored`
+- Source: `fda_press` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
 
 FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
 
+### [First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older)
+
+- Source: `fda_press` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+
+The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
+
 ### [Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal](https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-15` · freshness `fresh`
-- Reading value: `38` · status: `scored`
+- Source: `crunchbase_news_feed` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/`
 
 Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 [&#8230;]
 
 ### [How to Use Oura to Support Weight Management](https://ouraring.wpengine.com/how-to-use-oura-to-support-weight-management/)
 
-- Source: `oura_blog` · published `2026-12-15` · freshness `fresh`
-- Reading value: `14` · status: `needs_review`
+- Source: `oura_blog` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/how-to-use-oura-to-support-weight-management/`
 
 <p>Weight fluctuations are normal, and a lower number on the scale isn&#8217;t automatically healthier. Health looks different to everybody. If you&#8217;re looking to lose weight or improve your metabolic health, a smart ring like Oura can help you spot and change the everyday habits that support your wellbeing. A 2022 review of nearly 400 studies [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/how-to-use-oura-to-support-weight-management/">How to Use Oura to Support Weight Management</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
+### [Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.](https://doi.org/10.1016/s0140-6736(26)02364-0)
+
+- Source: `lancet_abstracts` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43192597`
+
+<h4>Background</h4>Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma. Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown. We aimed to evaluate the efficacy and safety of mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide in patients with relapsed or refractory follicular lymphoma.<h4>Methods</h4>The open-label, randomised, phase 3 CELESTIMO trial was conducted in 110 academic and community medical centres in 15 countries and territories across five regions. Eligible patients were aged 18 years or older and had relapsed or refractory follicular lymphoma after at least one previous line of therapy. Patients were randomly assigned 1:1, via an interactive voice or web response system, to receive either mosunetuzumab plus lenalidomide or rituximab plus lenalidomide. Randomisation was stratified by progression of disease within 24 months, number of previous lines of therapy, and refractoriness to previous anti-CD20 therapy. Patients and investigators were not masked to treatment assignments. Patients received up to 12 cycles of therapy, with those in the mosunetuzumab plus lenalidomide group receiving intravenous mosunetuzumab (1 mg on day 1, 2 mg on day 8, and 30 mg on day 15 of cycle 1, and 30 mg on day 1 of cycles 2-12) plus oral lenalidomide (20 mg on days 1-21 of cycles 2-12), and patients in the rituximab plus lenalidomide group receiving intravenous rituximab (375 mg/m<sup>2</sup> on days 1, 8, 15, and 22 of cycle 1, and on day 1 of cycles 3, 5, 7, 9, and 11) plus oral lenalidomide (20 mg on days 1-21 of cycles 1-12). The primary endpoint was progression-free survival, as assessed by a masked independent review committee (IRC), and was analysed in the intention-to-treat population. A prespecified interim analysis was conducted when approximately 90% of the planned 170 IRC-assessed events were observed. Adverse events were analysed in the safety population, defined as all randomly assigned patients who received at least one dose of study drug. This study is registered with ClinicalTrials.gov (NCT04712097) and EudraCT (2020-005239-53), and is ongoing but closed to new participants.<h4>Findings</h4>Between Oct 26, 2021, and Aug 21, 2023, 573 patients with relapsed or refractory follicular lymphoma were assessed for eligibility, of whom 404 were enrolled and randomly assigned. 224 (55%) patients were male and 180 (45%) were female. 204 patients were randomly assigned to receive mosunetuzumab plus lenalidomide and 200 to receive rituximab plus lenalidomide, of whom 203 and 195 began treatment, respectively. The median follow-up was 42·9 months (IQR 38·2-47·7; range 0-55). Progression-free survival was significantly longer with mosunetuzumab plus lenalidomide than with rituximab plus lenalidomide (hazard ratio 0·70 [95% CI 0·51-0·96]; p=0·027). Median progression-free survival was not reached (95% CI 49·1-not evaluable; 74 [36%] events in 204 patients) in the mosunetuzumab plus lenalidomide group and was 41·1 months (33·2-not evaluable; 83 [42%] events in 200 patients) in the rituximab plus lenalidomide group. The 36-month estimated progression-free survival rate was 64·0% (95% CI 57·1 to 71·0) in the mosunetuzumab plus lenalidomide group versus 54·7% (46·9 to 62·5) in the rituximab plus lenalidomide group (absolute difference 9·3% [95% CI -1·2 to 19·8]). Grade 3 or higher adverse events were more frequent with mosunetuzumab plus lenalidomide (159 [78%] of 203 patients) than with rituximab plus lenalidomide (126 [65%] of 195 patients), the most common of which were neutropenia (102 [50%] of 203 and 83 [43%] of 195), COVID-19 or COVID-19 pneumonia (39 [19%] of 203 and 13 [7%] of 195), and pneumonia (27 [13%] of 203 and nine [5%] of 195). In the mosunetuzumab plus lenalidomide group, cytokine release syndrome events occurred in 79 (39%) of 203 patients, all of which resolved, and most were low grade (grade 1 in 66 [33%] of 203 patients, grade 2 in 11 [5%], and grade 3 in two [1%]). 12 (6%) of 203 patients who received mosunetuzumab plus lenalidomide and ten (5%) of 195 patients who received rituximab plus lenalidomide died as a result of adverse events, most commonly from infections.<h4>Interpretation</h4>Mosunetuzumab plus lenalidomide showed durable progression-free survival in patients with relapsed or refractory follicular lymphoma. The median follow-up period of 42·9 months is, to our knowledge, the longest reported to date among related recent trials of antibody therapy in this disease. These findings suggest that mosunetuzumab plus lenalidomide-a chemotherapy-free, convenient doublet regimen that can be administered on an outpatient basis-could represent a new standard of care for patients with relapsed or refractory follicular lymphoma.<h4>Funding</h4>F Hoffmann-La Roche.
+
 ### [Quality Indicators and Core Performance Measures for Cancer Screening: A Critical Appraisal by the American College of Physicians.](https://doi.org/10.7326/annals-26-02302)
 
-- Source: `annals_internal_abstracts` · published `2026-12-15` · freshness `fresh`
-- Reading value: `59` · status: `scored`
+- Source: `annals_internal_abstracts` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43186245`
 
 Cancer screening is a vital component of early detection, diagnosis, and timely management that can significantly lower morbidity and mortality rates for some types of cancer. Numerous performance measures are currently used to assess cancer screening. The American College of Physicians (ACP) supports the utilization of performance measures to enhance patient care. ACP believes performance measures should be considered for inclusion in reporting, accountability, or payment programs only if they are methodologically sound and supported by rigorous statistical analyses at the relevant level of attribution. ACP also believes that core performance measures should arise from the subset of supported performance measures and further be aligned with clinical topics most impactful to internal medicine practice. This article reviews the 4 existing performance measures among the topics of breast, cervical, colorectal, lung, and prostate cancer screenings and identifies ACP core performance measures. ACP did not support any of the performance measures for cancer screening and, as such, no performance measure was identified as a core performance measure.
 
 ### [Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition](https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition)
 
-- Source: `samsung_newsroom` · published `2026-12-15` · freshness `fresh`
-- Reading value: `12` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition`
 
 Accessibility is woven into the TV viewing experience in ways that may not always be obvious. From reading subtitles aloud and enlarging sign language windows to letting family members watch the same program at different volumes, Samsung Smart TVs help break down barriers so users can enjoy content in ways that suit their needs. In […]
 
+### [Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.](https://doi.org/10.1016/s0140-6736(26)02292-0)
+
+- Source: `lancet_abstracts` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43192596`
+
+<h4>Background</h4>Bruton tyrosine kinase (BTK) is a key mediator of signalling pathways involved in the pathogenesis of many B-cell malignancies. Unmet needs remain in treated patients after disease progression. Tacabrutideg is a potential first-in-class BTK degrader that targets both wild-type and mutant BTK through the proteasome pathway. We aimed to investigate the safety and efficacy of escalating tacabrutideg doses in patients with relapsed or refractory chronic lymphocytic leukaemia (CLL) or small lymphocytic lymphoma (SLL), Waldenström macroglobulinaemia (WM), follicular lymphoma (FL), marginal zone lymphoma (MZL), diffuse large B-cell lymphoma (DLBCL), mantle cell lymphoma (MCL), and Richter transformation.<h4>Methods</h4>CaDAnCe-101 is an ongoing, open-label, multicentre, international, phase 1/2 trial. Key inclusion criteria were age 18 years or older; diagnosed CLL or SLL, WM, FL, MZL, non-germinal centre B-cell-like DLBCL, MCL, or Richter transformation to DLBCL, with measurable disease and requiring treatment; relapsed or refractory disease after at least two previous lines of therapy (≥1 for Richter transformation); and previous BTK inhibitor in regions where BTK inhibitors are available (except for FL and DLBCL). Oral tacabrutideg was administered once daily continuously, with planned doses of 50, 100, 200, 350, 500, and 600 mg. The primary endpoints were adverse event incidence and severity, followed up from the first dose of tacabrutideg until 30 days after the last dose or before initiation of subsequent anticancer therapy, whichever occurred first; maximum tolerated dose and maximum assessed dose, assessed from first day of study treatment until day 28; and recommended doses for expansion. Key secondary endpoints to support clinical interpretation were BTK degradation and investigator-assessed overall response rate (ORR). Missing data were not imputed. This trial is registered with ClinicalTrials.gov, NCT05006716.<h4>Findings</h4>Between March 29, 2022, and March 23, 2026, we screened 289 participants, of whom 60 were excluded. The median age was 70·0 years (IQR 62·5-76·0), most patients were White (n=173 [76%]), 76 (33%) were women, and 152 (67%) were men; median follow-up was 16·2 months (8·0-26·3). 228 participants received tacabrutideg across 16 countries and 140 sites (67 [29%] with CLL or SLL, 43 [19%] with WM, 24 [11%] with FL, 38 [17%] with MZL, 16 [7%] with DLBCL, 15 [7%] with MCL, and 25 [11%] with Richter transformation). Dose escalation to 500 mg/day was completed. One case of dose-limiting toxicity (grade 3 maculopapular rash in a participant with CLL) was observed at 200 mg. Maximum tolerated dose was not reached. Most common adverse events of grade 3 or worse were neutropenia (50 [22%] of 228), pneumonia (23 [10%]), and anaemia (16 [7%]). Four (2%) participants died following an adverse event considered to be treatment-related by the investigator. BTK was fully degraded in whole blood and tumour tissue with doses 200 mg and greater. ORR was 85% (95% CI 74-93) in participants with CLL or SLL and 81% (67-92) with WM (median prior lines of therapy 4 and 3, respectively), with responses observed across all high-risk subgroups in descriptive analyses. 15-month duration of response was 67% for CLL or SLL and 72% for WM.<h4>Interpretation</h4>Tacabrutideg showed promising efficacy and was tolerable across B-cell malignancies in heavily pretreated participants. These results support the ongoing clinical assessment of tacabrutideg in patients with B-cell malignancies and provide proof-of-concept that the novel mechanism of targeted protein degradation might overcome resistance seen with kinase inhibitors in these patients.<h4>Funding</h4>BeOne Medicines.
+
 ### [Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results](https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-15` · freshness `fresh`
-- Reading value: `15` · status: `scored`
+- Source: `crunchbase_news_feed` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/`
 
 Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.
@@ -3826,7 +3810,7 @@ Background: With an increased adoption of digital tools in primary care, practic
 
 - Source: `medical_device_network` · published `2026-12-24` · freshness `fresh`
 - Reading value: `20` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/`
+- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/`
 
 <p>For medtech OEMs, consolidating their manufacturing provision can realise significant benefits but requires careful consideration.</p> <p>The post <a href="https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/">Medtech OEMs and their CMOs: the consolidation question</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
@@ -3878,14 +3862,6 @@ Background: Large language models (LLMs) are rapidly being adopted across the me
 
 Samsung Electronics is expanding its K-content offerings in this holiday season. Samsung TV Plus, its free ad-supported streaming TV service, will exclusively stream Seoul Ballet Theatre’s “The Nutcracker” and the Korean percussion comedy “NANTA” in 30 countries. The two productions add Korean performing arts to the service’s lineup of dramas, variety shows, and K-pop performances. […]
 
-### [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
-
-- Source: `hn_ai_health_signals` · published `2026-12-24` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://github.com/guilt/buse`
-
-Hacker News community signal; score 80.
-
 ### [STAT+: 3 hurdles to major health care reforms that could trip up the new Congress](https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
@@ -3934,13 +3910,13 @@ No summary supplied by the source.
 
 <p><a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/"><img width="802" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg 802w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-300x163.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-768x418.jpg 768w" sizes="auto, (max-width: 802px) 100vw, 802px" /></a></p><p>“Would you use this in your practice?” Even in the most enthusiastic case, the response to a question like this tells you what someone intends to do and that may not always be true.</p> <p>The post <a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/">When &#8220;Yes&#8221; Means No, or Maybe</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [LLMs love explaining my own work to me](https://www.mattkeeter.com/blog/2026-12-24-recruiters/)
+### [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 
 - Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.mattkeeter.com/blog/2026-12-24-recruiters/`
+- Event: `new` · identity: `url:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a`
 
-Hacker News community signal; score 17.
+Hacker News community signal; score 59.
 
 ---
 
