@@ -2,64 +2,54 @@
   "checks": [
     {
       "attempt": 1,
-      "bytes_read": 0,
-      "content_type": "text/plain",
-      "elapsed_ms": 110,
-      "error_code": null,
+      "content_type": "text/html",
+      "elapsed_ms": 57,
+      "error_code": "server_error",
       "final_url": "https://www.nature.com/npjdigitalmed.rss",
-      "http_status": 304,
+      "http_status": 503,
       "kind": "rss_fetch",
-      "response_kind": "not_modified"
+      "retry_after_seconds": 0,
+      "retry_delay_seconds": 5.244,
+      "retry_not_before": "2026-12-25T11:32:16.956422+00:00"
     },
     {
-      "kind": "article_metadata",
-      "status": "unavailable"
+      "attempt": 2,
+      "content_type": "text/html",
+      "elapsed_ms": 53,
+      "error_code": "server_error",
+      "final_url": "https://www.nature.com/npjdigitalmed.rss",
+      "http_status": 503,
+      "kind": "rss_fetch",
+      "retry_after_seconds": 0,
+      "retry_delay_seconds": 10.673,
+      "retry_not_before": "2026-12-25T11:32:22.254025+00:00"
     },
     {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "kind": "article_metadata",
-      "status": "cached"
-    },
-    {
-      "count": 8,
-      "kind": "rss_atom"
+      "attempt": 3,
+      "content_type": "text/html",
+      "elapsed_ms": 52,
+      "error_code": "server_error",
+      "final_url": "https://www.nature.com/npjdigitalmed.rss",
+      "http_status": 503,
+      "kind": "rss_fetch",
+      "retry_after_seconds": 0,
+      "retry_not_before": "2026-12-25T11:32:32.978732+00:00"
     }
   ],
-  "consecutive_failures": 0,
-  "elapsed_ms": 12746,
+  "consecutive_failures": 1,
+  "elapsed_ms": 16080,
   "enabled": true,
-  "error": "",
-  "generated_at": "2026-12-25T01:20:41+00:00",
-  "item_count": 8,
-  "last_checked_at": "2026-12-25T01:20:41+00:00",
+  "error": "RSS server_error after 3 attempt(s)",
+  "error_code": "server_error",
+  "generated_at": "2026-12-25T11:32:16+00:00",
+  "item_count": 0,
+  "last_checked_at": "2026-12-25T11:32:16+00:00",
   "last_success_at": "2026-12-25T01:20:41+00:00",
   "recovered": false,
   "required": false,
+  "retry_not_before": "2026-12-25T11:32:32.978732+00:00",
   "role": "supplemental",
   "source_id": "npj_digital_medicine",
   "source_kind": "rss",
-  "status": "ok"
+  "status": "failed"
 }

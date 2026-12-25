@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T01:20:41+00:00",
+  "generated_at": "2026-12-25T11:32:16+00:00",
   "as_of": "2026-12-25",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
       "id": "url:https://www.jmir.org/article/view/jmir_v28i1e108791",
-      "t": "",
+      "t": "大型语言模型的心理健康基准：系统范围综述",
       "te": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
-      "s": "",
+      "s": "结论：数据源和任务格式的分布表明，数据可用性和评分的难易程度更多地影响了景观，而不是临床相关性。关于基准开发和评分方法的有限报告使得很难将评分解释为临床安全性或能力的证据。在基准表现能够支持精神卫生保健大语言模型的临床或监管主张之前，需要共享报告标准、临床基础数据和更强有力的方法保障。结果：在筛选的 1548 条独特记录中，包含 173 条 2012 年 1 月至 2026 年 2 月期间发布的大语言模型公开心理健康基准；近 70% (120/173) 出现在 2024 年或之后。",
       "se": "Conclusions: The distribution of data sources and task formats suggests a landscape shaped more by data availability and ease of scoring than by clinical relevance. Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence. Shared reporting standards, clinically grounded data, and stronger methodological safeguards are needed before benchmark performance can support clinical or regulatory claims about LLMs in mental health care. Results: Of 1548 unique records screened, 173 publicly available mental health benchmarks for LLMs released between January 2012 and February 2026 were included; nearly 70% (120/173) appeared in 2024 or later.",
       "u": "https://www.jmir.org/article/view/jmir_v28i1e108791",
       "image": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7907b1cb50b95ae9010278b85349c0fd",
@@ -37,7 +37,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "image_url": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7907b1cb50b95ae9010278b85349c0fd",
         "observed_in_sources": [
@@ -179,7 +179,9 @@
         "observed_in_sources": [
           "npj_digital_medicine"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-25T01:20:41+00:00",
         "source_id": "npj_digital_medicine",
         "summary_source": "https://www.nature.com/articles/s41746-026-03607-0",
         "upstream_id": "https://www.nature.com/articles/s41746-026-03607-0"
@@ -317,7 +319,9 @@
         "observed_in_sources": [
           "npj_digital_medicine"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-25T01:20:41+00:00",
         "source_id": "npj_digital_medicine",
         "summary_source": "https://www.nature.com/articles/s41746-026-03572-8",
         "upstream_id": "https://www.nature.com/articles/s41746-026-03572-8"
@@ -452,7 +456,9 @@
         "observed_in_sources": [
           "npj_digital_medicine"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-25T01:20:41+00:00",
         "source_id": "npj_digital_medicine",
         "summary_source": "https://www.nature.com/articles/s41746-026-03549-7",
         "upstream_id": "https://www.nature.com/articles/s41746-026-03549-7"
@@ -5603,7 +5609,7 @@
       "item_ids": [
         "url:https://www.jmir.org/article/view/jmir_v28i1e108791"
       ],
-      "minutes": 3
+      "minutes": 1
     },
     {
       "date": "2026-12-23",

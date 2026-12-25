@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-25
 
-> Daily status: **complete_with_warning** · sources 26/28 · items 491
+> Daily status: **complete_with_warning** · sources 25/28 · items 491
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -28,7 +28,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 - Source: `jmir` · published `2026-12-24` · freshness `fresh`
 - Reading value: `79` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e108791`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e108791`
 
 Background: Large language models (LLMs) are increasingly used for mental health support, yet standards for evaluating their safety and competence remain unsettled. Benchmarks, standardized tests with predetermined scoring criteria, are the most widely shared and reusable form of evaluation, but this landscape has not been systematically mapped. Objective: This study aimed to map publicly available mental health benchmarks for LLMs, characterizing what they measure, how they are constructed, and how model performance is evaluated. Methods: Following the JBI (formerly known as the Joanna Briggs Institute) methodology and PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) reporting guidance, PubMed and MEDLINE, PsycInfo, Web of Science Core Collection, and the Web of Science Preprint Citation Index were searched from inception through February 19, 2026, supplemented by machine learning repositories, gray literature, and citation chaining. Records were screened by paired independent reviewers. For each included benchmark, 2 reviewers independently coded 48 fields covering content, construction, and evaluation. The 2 lead authors then reviewed independent codings and re-extracted every benchmark through consensus to produce the final dataset. The protocol was prospectively registered on the Open Science Framework. Results: Of 1548 unique records screened, 173 publicly available mental health benchmarks for LLMs released between January 2012 and February 2026 were included; nearly 70% (120/173) appeared in 2024 or later. The most common content areas were risk and safety (69/173, 40%), therapeutic skills (52/173, 30%), diagnosis (52/173, 30%), and knowledge assessment (40/173, 23%), while bias and stigma appeared in only 8% (13/173). Social media (67/173, 39%) and LLM-simulated content (56/173, 32%) were the leading data sources; clinical interviews (20/173, 12%) and clinical records (11/173, 6%) were uncommon. Ethics review was documented for 30% (52/173) of benchmarks, human performance baselines were documented for 16% (28/173), dataset demographics were documented for 14% (24/173), and hidden test sets were documented for 2% (3/173). Overall, 47.4% (82/173) involved an LLM or other automated method in generating items, annotating labels, or judging outputs, a share that rose by year of release, from 40% (8/20) in 2023 to 59.4% (41/69) in 2025 and 90% (9/10) in the partial 2026 window (January 1 to February 19, 2026). An LLM was used as a judge in 27.2% (47/173) of benchmarks. Conclusions: The distribution of data sources and task formats suggests a landscape shaped more by data availability and ease of scoring than by clinical relevance. Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence. Shared reporting standards, clinically grounded data, and stronger methodological safeguards are needed before benchmark performance can support clinical or regulatory claims about LLMs in mental health care. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7907b1cb50b95ae9010278b85349c0fd" />
 
@@ -3086,14 +3086,6 @@ Elucid has upsized its Series D financing, securing investment from organization
 
 Background: Medication safety is a critical aspect of health care, as adverse drug events (ADEs) can result in severe patient harm or even death. Antithrombotics are among the medication classes most frequently implicated in (fatal) ADEs. In Dutch community and outpatient pharmacies, computerized decision support systems (CDSSs) generate medication safety alerts to help prevent ADEs. However, current CDSSs have low specificity due to limited personalization and lack of clinical context. The extent to which this hampers CDSS efficiency remains largely unexplored in primary care settings for CDSS alerts in general, and for antithrombotic alerts in particular. Objective: This study aimed to determine the proportion of CDSS alerts on antithrombotics and on any medication that result in an intervention in Dutch community and hospital-based outpatient pharmacies. Methods: A multicenter, cross-sectional observational study was conducted using a flash mob design. All community and outpatient pharmacies in the Netherlands were invited to participate. Pharmacy staff was asked to collect the following data during routine activities during 1 daytime shift: the number and type of alerts (eg, drug-drug interactions) on antithrombotics and on any medication, the number of interventions on these alerts, and the estimated time spent on assessing alert relevance. An intervention was defined as giving advice as a result of an alert, for example, to a prescriber to prescribe alternative medication or to the patient to keep sufficient time between the intake of 2 interacting medications. The primary outcome was the efficiency of CDSS alerts involving antithrombotics, defined as the proportion of alerts needing an intervention. Secondary outcomes included the efficiency of alerts on any medication, the efficiency per alert type, and the estimated time spent on assessing the alert relevance. Data analysis was performed using descriptive statistics. Results: Of the 2004 pharmacies invited (1928 community and 76 outpatient), 82 pharmacies (50 community and 32 outpatient) participated (response rate 2.6% and 42.1%, respectively). Two community pharmacies were excluded due to incomplete data. On antithrombotics, 2463 alert assessments were reported (median 25 per pharmacy, IQR width 42), and on any medication, 36,508 alert assessments were reported (median 382 per pharmacy, IQR width 369). CDSS efficiency was 0.0% (IQR width 2.4%) for alerts on antithrombotics and 1.9% (IQR width 2.9%) for alerts on any medication. For alerts on any medication, drug-drug interaction alerts showed the highest efficiency (4.0%, IQR width 9.5%). Among the 29 of 80 (36%) pharmacies that estimated the time taken to assess alert relevance, 25 (31%) contributed to the total time per pharmacy, which was almost 2 hours (1 hour and 54 minutes, IQR width 1 hour and 38 minutes). Conclusions: Efficiency of CDSS alerts on both antithrombotics and any medication is low in community and hospital-based outpatient pharmacies. CDSS optimization is necessary to improve efficiency and medication safety.
 
-### [Medtech’s 2027 outlook: AI ROI and integrated care take centre stage](https://www.medicaldevice-network.com/features/medtech-2027-outlook-ai-roi-and-integrated-care-take-centre-stage/)
-
-- Source: `medical_device_network` · published `2026-12-21` · freshness `fresh`
-- Reading value: `28` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/features/medtech-2027-outlook-ai-roi-and-integrated-care-take-centre-stage/`
-
-<p>For the medtech industry, the integration of AI into devices continues at pace, but hospitals are becoming more selective about their procurements.</p> <p>The post <a href="https://www.medicaldevice-network.com/features/medtech-2027-outlook-ai-roi-and-integrated-care-take-centre-stage/">Medtech’s 2027 outlook: AI ROI and integrated care take centre stage</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
 ### [Prompt Sensitivity and Reproducibility in Large Language Model–Based Clinical Response Evaluation: Experimental Study](https://ai.jmir.org/2026/1/e112349/)
 
 - Source: `jmir_ai` · published `2026-12-21` · freshness `fresh`
@@ -3782,19 +3774,11 @@ Last year, there were four months in which AI startups raised more money than al
 
 <p><a href="https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/"><img width="747" height="467" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266.jpg 747w, https://medcitynews.com/wp-content/uploads/sites/7/2025/07/GettyImages-2163707266-300x188.jpg 300w" sizes="auto, (max-width: 747px) 100vw, 747px" /></a></p><p>A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use. </p> <p>The post <a href="https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/">What if Healthcare Didn&#8217;t Have to Wait for Frontier Models to Improve?</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
-
-- Source: `hn_ai_health_signals` · published `2026-12-24` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.science.org/content/blog-post/clinical-trial-nightmare`
-
-Hacker News community signal; score 115.
-
 ### [A Five-Star Hospital Is Not a Five-Star Surgeon](https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/)
 
 - Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
 - Reading value: `17` · status: `needs_review`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/`
 
 <p><a href="https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/"><img width="788" height="443" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care.jpg" class="attachment-large size-large wp-post-image" alt="Businessman Hand shows the sign of the top service the best Quality assurance, Guarantee, Standards, ISO certification and standardization concept. guarantee product and ISO service concept." style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care.jpg 788w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/quality-care-768x432.jpg 768w" sizes="auto, (max-width: 788px) 100vw, 788px" /></a></p><p>Many of the hospitals on these lists are genuinely excellent, but it&#8217;s important to examine what these rankings look at and what they leave out. </p> <p>The post <a href="https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/">A Five-Star Hospital Is Not a Five-Star Surgeon</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3802,7 +3786,7 @@ Hacker News community signal; score 115.
 
 - Source: `jmir_mhealth` · published `2026-12-24` · freshness `fresh`
 - Reading value: `55` · status: `scored`
-- Event: `new` · identity: `url:https://mhealth.jmir.org/2026/1/e101184`
+- Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e101184`
 
 Background: Noncommunicable diseases (NCDs) increasingly strain European health systems and disproportionately affect lower socioeconomic status (SES) groups and migrant and minority populations. Addressing modifiable behaviors such as diet, physical activity, smoking, and alcohol use is warranted. While mobile health (mHealth) is promising for promoting healthy lifestyles, its effectiveness and uptake among these populations remain underexplored. Objective: The objective of this review is to map existing evidence on the effectiveness and use of mHealth, as well as the facilitators and barriers to app use in promoting healthy behaviors among European populations with low SES or migration and minority backgrounds. Methods: A scoping review was conducted based on the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. Three identical database searches were conducted in August 2024, July 2025, and August 2026 in Medline, Embase, and Web of Science. Search terms were related to mHealth, disadvantaged populations, and health behavior change. Studies were included if they examined effectiveness, use, or facilitators and barriers to the use of smartphone app–based mHealth interventions for health behaviors among adults with low SES or a migration and minority background. A total of 2049 English-language, peer-reviewed papers published from January 2007 to August 2026 were screened for titles and abstracts, with 213 undergoing full-text screening by 2 researchers working independently. Results: Of the 24 included studies, 5 reported on effectiveness, 17 on app use, and 7 on facilitators and barriers. Evidence on effectiveness was limited and varied by study design. One randomized controlled trial among low-SES participants found improved physical activity, while other studies reported longitudinal changes following app use or mixed associations across SES levels. No consistent SES-related patterns emerged for intention to use or adoption. Some studies reported greater engagement or adherence among higher-SES individuals, while others found no SES differences. Evidence on maintenance was limited to one study, which reported greater early dropout among individuals with lower educational levels. Common barriers included limited digital literacy, cultural misalignment with app content, and lack of human interaction, while facilitators included engaging app design, coaching, and social support features. Evidence regarding migration and minority backgrounds was scarce across effectiveness and use outcomes, and migration and minority-specific barriers and facilitators could not be clearly distinguished from SES-related factors. Conclusions: Evidence on mHealth effectiveness and use among low-SES populations remains limited and mixed, while evidence for migrant and minority populations is particularly scarce, warranting further research into both mHealth use and effectiveness in these populations. Trial Registration: OSF Registries osf.io/bvcnx; https://osf.io/bvcnx/
 
@@ -3838,11 +3822,19 @@ Background: With an increased adoption of digital tools in primary care, practic
 
 <p><a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/"><img width="600" height="400" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-600x400.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/04/GettyImages-1257425587.jpg 724w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>A Kaiser Permanente nurse who works in the health system&#8217;s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses. Another suggested patient privacy is being threatened as AI listens to patient calls and then is used on one-on-one reviews of nurse interaction with patients. </p> <p>The post <a href="https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/">Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
+### [Medtech OEMs and their CMOs: the consolidation question](https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/)
+
+- Source: `medical_device_network` · published `2026-12-24` · freshness `fresh`
+- Reading value: `20` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/`
+
+<p>For medtech OEMs, consolidating their manufacturing provision can realise significant benefits but requires careful consideration.</p> <p>The post <a href="https://www.medicaldevice-network.com/features/medtech-oems-and-their-cmos-the-consolidation-question/">Medtech OEMs and their CMOs: the consolidation question</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
 ### [New Legislation Aims to Get Breakthrough Medtech to Patients Faster](https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/)
 
 - Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
 - Reading value: `62` · status: `needs_review`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/`
 
 <p><a href="https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/"><img width="600" height="337" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/02/GettyImages-1403846937-600x337.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" fetchpriority="high" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/02/GettyImages-1403846937-600x337.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/02/GettyImages-1403846937-300x169.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/02/GettyImages-1403846937-768x432.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2023/02/GettyImages-1403846937.jpg 788w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>The House and Senate approved legislation earlier this week which would allow for faster Medicare coverage approval for new medical technologies, meaning that patients could benefit sooner. </p> <p>The post <a href="https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/">New Legislation Aims to Get Breakthrough Medtech to Patients Faster</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3850,7 +3842,7 @@ Background: With an increased adoption of digital tools in primary care, practic
 
 - Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
 - Reading value: `49` · status: `scored`
-- Event: `new` · identity: `url:https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/`
 
 <p><a href="https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/"><img width="600" height="401" src="https://medcitynews.com/wp-content/uploads/sites/7/2023/07/GettyImages-1249143054-600x401.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2023/07/GettyImages-1249143054-600x401.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2023/07/GettyImages-1249143054-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2023/07/GettyImages-1249143054-768x513.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2023/07/GettyImages-1249143054.jpg 1024w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Oak Hill Bio calls its drug, rugonersen, potentially best in its class of medicines in development for Angelman syndrome. The ongoing Phase 3 trial will be financed with $176 million secured following the SPAC merger that took the young biotech public. </p> <p>The post <a href="https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/">Newly Public Oak Hill Bio Aims to Succeed Where a Rival Failed in a Rare Genetic Disease</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3858,7 +3850,7 @@ Background: With an increased adoption of digital tools in primary care, practic
 
 - Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
 - Reading value: `14` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/`
 
 <p><a href="https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/"><img width="600" height="424" src="https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-600x424.jpg" class="attachment-large size-large wp-post-image" alt="trend predictions outlook" style="max-width: 100%; height: auto!important;" decoding="async" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-600x424.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914-300x212.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2020/12/GettyImages-1158546914.jpg 703w" sizes="(max-width: 600px) 100vw, 600px" /></a></p><p>Executives at LRVHealth shared their top expectations for 2027.</p> <p>The post <a href="https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/">One VC Firm’s 5 Healthcare Predictions for 2027</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
@@ -3892,7 +3884,7 @@ Samsung Electronics is expanding its K-content offerings in this holiday season.
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://github.com/guilt/buse`
 
-Hacker News community signal; score 72.
+Hacker News community signal; score 80.
 
 ### [STAT+: 3 hurdles to major health care reforms that could trip up the new Congress](https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss)
 
@@ -3938,9 +3930,17 @@ No summary supplied by the source.
 
 - Source: `medcity_news` · published `2026-12-24` · freshness `fresh`
 - Reading value: `23` · status: `scored`
-- Event: `updated` · identity: `url:https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/`
+- Event: `seen` · identity: `url:https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/`
 
 <p><a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/"><img width="802" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg 802w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-300x163.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-768x418.jpg 768w" sizes="auto, (max-width: 802px) 100vw, 802px" /></a></p><p>“Would you use this in your practice?” Even in the most enthusiastic case, the response to a question like this tells you what someone intends to do and that may not always be true.</p> <p>The post <a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/">When &#8220;Yes&#8221; Means No, or Maybe</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [LLMs love explaining my own work to me](https://www.mattkeeter.com/blog/2026-12-24-recruiters/)
+
+- Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.mattkeeter.com/blog/2026-12-24-recruiters/`
+
+Hacker News community signal; score 17.
 
 ---
 
