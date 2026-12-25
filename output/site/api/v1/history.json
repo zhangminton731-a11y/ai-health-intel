@@ -1,9 +1,149 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T19:31:00+00:00",
+  "generated_at": "2026-12-25T01:20:41+00:00",
   "as_of": "2026-12-25",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://www.jmir.org/article/view/jmir_v28i1e108791",
+      "t": "",
+      "te": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
+      "s": "",
+      "se": "Conclusions: The distribution of data sources and task formats suggests a landscape shaped more by data availability and ease of scoring than by clinical relevance. Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence. Shared reporting standards, clinically grounded data, and stronger methodological safeguards are needed before benchmark performance can support clinical or regulatory claims about LLMs in mental health care. Results: Of 1548 unique records screened, 173 publicly available mental health benchmarks for LLMs released between January 2012 and February 2026 were included; nearly 70% (120/173) appeared in 2024 or later.",
+      "u": "https://www.jmir.org/article/view/jmir_v28i1e108791",
+      "image": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7907b1cb50b95ae9010278b85349c0fd",
+      "src": "Journal of Medical Internet Research",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "regulation"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "design",
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "image_url": "https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/7907b1cb50b95ae9010278b85349c0fd",
+        "observed_in_sources": [
+          "jmir"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "jmir",
+        "upstream_id": "https://www.jmir.org/article/view/jmir_v28i1e108791"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 79,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-25T01:24:39+00:00",
+        "input_hash": "1b6908088c3190c5e7dc3725a6772a666da3942bbfd5c177520b9a2b95a77bb3",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "系统绘制173个心理健康LLM基准的内容、构建与评分方法，量化了临床数据稀少、伦理审查与隐藏测试集记录不足等结构性缺陷，对评估研究设计、采购与监管沟通具有直接参考价值；但为范围综述而非基准性能比较，无法据此判断任何具体模型的临床安全性。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 8,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "系统绘制173个心理健康LLM基准的内容、构建与评分方法，量化了临床数据稀少、伦理审查与隐藏测试集记录不足等结构性缺陷，对评估研究设计、采购与监管沟通具有直接参考价值；但为范围综述而非基准性能比较，无法据此判断任何具体模型的临床安全性。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "b06d5e77-4a3c-4157-af17-4dbba5a69c2e",
+              "seconds": 1.73,
+              "usage": {
+                "completion_tokens": 134,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 831,
+                "prompt_tokens": 1599,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1733
+              }
+            },
+            "support": "Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence.",
+            "total": 79
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 7,
+              "relevance": 9,
+              "significance": 8,
+              "usefulness": 9
+            },
+            "kind": "research",
+            "reason": "系统梳理173个精神健康LLM基准的构建与评测方式，揭示临床访谈和病历数据稀缺、隐藏测试集与伦理审查披露不足等可操作缺口，对研究者选择或设计评测工具、医院评估产品临床证据均有直接价值；但作为范围综述只能描述基准现状，不能验证各基准本身的有效性或临床安全等级。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "b9922ca5-fb72-4b80-9bcf-3ea6a80cc68e",
+              "seconds": 1.26,
+              "usage": {
+                "completion_tokens": 142,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 191,
+                "prompt_tokens": 1599,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1741
+              }
+            },
+            "support": "Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence.",
+            "total": 80
+          }
+        ],
+        "score": 79,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-24",
+      "reasons": {
+        "research": "系统绘制173个心理健康LLM基准的内容、构建与评分方法，量化了临床数据稀少、伦理审查与隐藏测试集记录不足等结构性缺陷，对评估研究设计、采购与监管沟通具有直接参考价值；但为范围综述而非基准性能比较，无法据此判断任何具体模型的临床安全性。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.nature.com/articles/s41746-026-03607-0",
       "t": "用于根据自由文本 CT 报告对 LI-RADS 重新分类的任务分解多步骤代理 LLM 流程：一项多中心研究",
@@ -448,7 +588,9 @@
         "observed_in_sources": [
           "nature_biomedical_engineering"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-24T19:31:00+00:00",
         "source_id": "nature_biomedical_engineering",
         "summary_source": "https://www.nature.com/articles/s41551-026-01859-5",
         "upstream_id": "https://www.nature.com/articles/s41551-026-01859-5"
@@ -858,7 +1000,9 @@
         "observed_in_sources": [
           "nature_biomedical_engineering"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-24T19:31:00+00:00",
         "source_id": "nature_biomedical_engineering",
         "summary_source": "https://www.nature.com/articles/s41551-026-01856-8",
         "upstream_id": "https://www.nature.com/articles/s41551-026-01856-8"
@@ -1265,7 +1409,9 @@
         "observed_in_sources": [
           "nature_biomedical_engineering"
         ],
+        "retained_during_source_outage": true,
         "retrieved_via": "rss",
+        "snapshot_observed_at": "2026-12-24T19:31:00+00:00",
         "source_id": "nature_biomedical_engineering",
         "summary_source": "https://www.nature.com/articles/s41551-026-01841-1",
         "upstream_id": "https://www.nature.com/articles/s41551-026-01841-1"
@@ -5452,6 +5598,13 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-24",
+      "item_ids": [
+        "url:https://www.jmir.org/article/view/jmir_v28i1e108791"
+      ],
+      "minutes": 3
+    },
     {
       "date": "2026-12-23",
       "item_ids": [
