@@ -3906,17 +3906,17 @@ No summary supplied by the source.
 
 - Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://news.ycombinator.com/item?id=51053043`
+- Event: `updated` · identity: `url:https://news.ycombinator.com/item?id=51053043`
 
-Hacker News community signal; score 19.
+Hacker News community signal; score 29.
 
 ### [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 
 - Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms`
+- Event: `updated` · identity: `url:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms`
 
-Hacker News community signal; score 20.
+Hacker News community signal; score 164.
 
 ### [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 
@@ -3924,7 +3924,7 @@ Hacker News community signal; score 20.
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a`
 
-Hacker News community signal; score 69.
+Hacker News community signal; score 74.
 
 ---
 
