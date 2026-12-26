@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-26
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 488
+> Daily status: **complete_with_warning** · sources 25/28 · items 489
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -124,7 +124,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 474
+## Archive · 475
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2966,14 +2966,6 @@ This is the last full week startups had to announce funding rounds before the ho
 
 <p><a href="https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/physician-burnout.jpg" class="attachment-large size-large wp-post-image" alt="Concerned doctor taking a break, leaning against the wall in a hospital corridor, dealing with work stress. Healthcare lifestyle concept" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/physician-burnout.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/physician-burnout-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Every draft also forces a small decision: send it, edit it, or discard it and start again. Across a full inbox, those decisions add up to constant switching that rarely shows up in time logs.</p> <p>The post <a href="https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/">AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an <i>APOE3</i> Christchurch homozygote: a case report](https://www.nature.com/articles/s41591-026-04865-x)
-
-- Source: `nature_medicine` · published `2026-12-21` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04865-x`
-
-No summary supplied by the source.
-
 ### [Base‑optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery](https://www.nature.com/articles/s41551-026-01835-z)
 
 - Source: `nature_biomedical_engineering` · published `2026-12-21` · freshness `fresh`
@@ -3910,13 +3902,29 @@ No summary supplied by the source.
 
 <p><a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/"><img width="802" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg 802w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-300x163.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-768x418.jpg 768w" sizes="auto, (max-width: 802px) 100vw, 802px" /></a></p><p>“Would you use this in your practice?” Even in the most enthusiastic case, the response to a question like this tells you what someone intends to do and that may not always be true.</p> <p>The post <a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/">When &#8220;Yes&#8221; Means No, or Maybe</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
+### [Ask HN: How to use left over tokens of LLM subscriptions](https://news.ycombinator.com/item?id=51053043)
+
+- Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://news.ycombinator.com/item?id=51053043`
+
+Hacker News community signal; score 19.
+
+### [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
+
+- Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms`
+
+Hacker News community signal; score 20.
+
 ### [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 
 - Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a`
+- Event: `updated` · identity: `url:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a`
 
-Hacker News community signal; score 59.
+Hacker News community signal; score 69.
 
 ---
 
