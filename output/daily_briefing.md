@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-27
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 476
+> Daily status: **complete_with_warning** · sources 25/28 · items 475
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -54,7 +54,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 471
+## Archive · 470
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -3814,15 +3814,7 @@ MIT neuroscientists shed new light on the features and function of the brain’s
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F`
 
-Hacker News community signal; score 205.
-
-### [zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0](https://github.com/MuhammadSadiyev/zllm)
-
-- Source: `hn_ai_health_signals` · published `2026-12-26` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://github.com/MuhammadSadiyev/zllm`
-
-Hacker News community signal; score 22.
+Hacker News community signal; score 213.
 
 ---
 
