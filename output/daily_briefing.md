@@ -3814,15 +3814,15 @@ MIT neuroscientists shed new light on the features and function of the brain’s
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F`
 
-Hacker News community signal; score 179.
+Hacker News community signal; score 205.
 
 ### [zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0](https://github.com/MuhammadSadiyev/zllm)
 
 - Source: `hn_ai_health_signals` · published `2026-12-26` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://github.com/MuhammadSadiyev/zllm`
+- Event: `updated` · identity: `url:https://github.com/MuhammadSadiyev/zllm`
 
-Hacker News community signal; score 10.
+Hacker News community signal; score 22.
 
 ---
 
