@@ -1,28 +1,14 @@
-# Scientific Information Brief · 2026-12-26
+# Scientific Information Brief · 2026-12-27
 
 > Daily status: **complete_with_warning** · sources 25/28 · items 476
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
-## Priority · 1
+## Priority · 0
 
-### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.](https://doi.org/10.1016/s0140-6736(26)02249-x)
+No items.
 
-- Source: `lancet_abstracts` · published `2026-12-16` · freshness `fresh`
-- Reading value: `85` · status: `scored`
-- Event: `seen` · identity: `pmid:43198583`
-
-<h4>Background</h4>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.<h4>Methods</h4>REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.<h4>Findings</h4>Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03-4·52) for the 5-day oseltamivir group and 2·17 (1·05-4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.<h4>Interpretation</h4>For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.<h4>Funding</h4>Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.
-
-## Scan · 7
-
-### [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.](https://doi.org/10.1016/s0140-6736(26)01478-9)
-
-- Source: `lancet_abstracts` · published `2026-12-16` · freshness `fresh`
-- Reading value: `84` · status: `scored`
-- Event: `seen` · identity: `pmid:43198584`
-
-<h4>Background</h4>The sudden impact of the COVID-19 pandemic exposed a lack of health data infrastructure for responding to whole-system civil emergencies. Some underlying diseases were linked to severe COVID-19 infection, but clinical practice, research, and policy have largely considered diseases one at a time or in small groups, leaving knowledge across thousands of diseases missing or fragmented. We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England.<h4>Methods</h4>We developed a framework to study the nation as a health cohort analysing health burdens and opportunities across all common, rare, and genetic diseases recorded using four-character codes from ICD-10. The framework incorporated measures of population frequency, age, sex, socioeconomic inequalities, geography, multimorbidity, pain, prognosis, prevention, medical and surgical treatment, and research activity. Diseases were classified by organ system (n=30) and pathology (n=30). We implemented the framework using linked longitudinal health data for 56 949 935 people alive in England on Jan 23, 2020. Cohorts were defined for every disease recorded in the national register, with past medical history (median 12 years), recent drug history (past 12 months), and follow-up for 12-month mortality from any cause and COVID-19 outcomes such as hospitalisation. Findings were independently reviewed by clinicians across a representative set of 100 diseases.<h4>Findings</h4>We identified 5249 disease diagnoses captured in ICD-10. Overall, 4230 (80·6%) of 5249 diseases were rare by the European threshold of 500 people per 1 million population, and together these diseases affect 10·2 million people (18·0% of the population). The median age of COVID-19 hospitalisation (67 years) was higher than that of 94% of all other diseases. Among diseases affecting both sexes, there was a near-perfectly symmetrical distribution between females and males. We identified 1381 underlying diseases from across the entire continuum of population frequency that were associated with COVID-19 death. Diseases of the brain showed systematically stronger associations with COVID-19 mortality than diseases of the lung, which in turn showed stronger associations than diseases of the heart. Complex multimorbidity involving more than five organs was common and showed marked geographical inequality across England. We show how common diseases, such as type 2 diabetes, are non-randomly associated with common and rare diseases. Clinician review of more than 30 000 disease-level results judged findings relevant to practice and policy in 90% of diseases.<h4>Interpretation</h4>A single, simultaneous, whole-system analysis of a nation's health data generates radically different understanding of population health compared with that obtained from thousands of isolated small studies. By leaving out no person and no disease, the Atlas for Health offers a framework to learn from the COVID-19 pandemic, prepare for the next pandemic, and respond to enduring challenges, including multimorbidity, inequalities, obesity, and pressures on health care sustainability.<h4>Funding</h4>National Institute for Health and Care Research, British Heart Foundation, UK Research and Innovation Medical Research Council, European Research Council, Health Data Research UK, and Wellcome Trust.
+## Scan · 5
 
 ### [Mental Health Benchmarks for Large Language Models: Systematic Scoping Review](https://www.jmir.org/article/view/jmir_v28i1e108791)
 
@@ -48,14 +34,6 @@ Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectu
 
 <h4>Background</h4>Respiratory syncytial virus (RSV) vaccines are available to adults aged 60 years and older in the United States. Although clinical efficacy and real-world effectiveness have been shown in the first season after receipt, duration of protection and the effect of updated vaccine recommendations before the 2024-2025 RSV season have not yet been established.<h4>Objective</h4>To evaluate durability of RSV vaccine effectiveness (VE) against emergency department (ED) encounters, hospitalization, and critical illness during 2 consecutive seasons and effectiveness under updated recommendations.<h4>Design</h4>Test-negative case-control study design.<h4>Setting</h4>Electronic health record data from 6 Virtual SARS-CoV-2, Influenza, and Other respiratory viruses Network sites in 8 states across 4 U.S. Department of Health and Human Services regions.<h4>Patients</h4>Patients with RSV-like illness (RLI).<h4>Measurements</h4>RSV VE against RSV-associated ED visits, hospitalization, and critical illness.<h4>Results</h4>Among 101 671 ED encounters and 83 760 hospitalized encounters with RLI from October 2023 to March 2024 or October 2024 to March 2025, VE was 60% (95% CI, 55% to 64%; median time since vaccination, 300 days [IQR, 84 to 415 days]) against RSV-associated ED encounters, 61% (CI, 56% to 66%; 299 days [IQR, 88 to 416 days]) against RSV-associated hospitalization, and 70% (CI, 58% to 79%; 297 days [IQR, 87 to 415 days]) against RSV-associated critical illness. Estimates of VE seemed to decline with increasing time since vaccination. Vaccine effectiveness against RSV-associated ED encounters was 38% (CI, 28% to 46%; median time since vaccination, 433 days [IQR, 401 to 470 days], maximum 596 days) and 42% (CI, 31% to 52%; median time since vaccination, 437 days [IQR, 401 to 475 days], maximum 602 days) against RSV-associated hospitalization among patients vaccinated more than 365 days prior. During the 2024-2025 season, VE was 81% (CI, 69% to 88%; median time since vaccination, 84 days [IQR, 50 to 125 days]) against RSV-associated hospitalization.<h4>Limitations</h4>Misclassification based on incomplete or missing data and residual confounding are possible. Analyses of a medical care-seeking population may limit generalizability.<h4>Conclusion</h4>Despite observed waning effectiveness with more time since vaccination, RSV vaccination continued to provide protection against RSV-associated ED encounters, hospitalization, and critical illness across 2 RSV seasons. Continued monitoring of VE is warranted to inform considerations around optimal RSV revaccination intervals.<h4>Primary funding source</h4>Centers for Disease Control and Prevention.
 
-### [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.](https://doi.org/10.1016/s0140-6736(26)02283-x)
-
-- Source: `lancet_abstracts` · published `2026-12-16` · freshness `fresh`
-- Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `pmid:43198585`
-
-<h4>Background</h4>Infection can cause implant loss after breast reconstruction. We aimed to assess whether intraoperative triple-antibiotic implant irrigation reduces all-cause explantation.<h4>Methods</h4>BREAST-AB was a multicentre, double-blind, placebo-controlled, randomised superiority trial done at six Danish university hospitals and included adult women undergoing implant-based or expander-based reconstruction. Women undergoing unilateral reconstruction were randomly assigned (1:1) to antibiotic irrigation, comprising 80 mg gentamicin, 1 g cefazolin, and 1 g vancomycin in 500 mL saline, or saline placebo. For bilateral reconstructions, antibiotic irrigation was randomly assigned to one breast and placebo to the contralateral breast. All participants received systemic antibiotic prophylaxis. Central randomisation was stratified by site, unilateral or bilateral, immediate or delayed reconstruction, and radiotherapy. Participants, clinical staff, and assessors were masked using indistinguishable solutions. The primary outcome was all-cause explantation within 180 days after surgery, analysed per breast in all randomly assigned participants with valid consent. Harms were assessed in treated participants. The trial is registered at ClinicalTrials.gov, NCT04731025, and is closed to recruitment.<h4>Findings</h4>Between Jan 26, 2021, and March 26, 2026, 2106 patients were assessed for eligibility, 1028 women were enrolled, 1017 were randomly assigned, and 1007 were analysed after ten withdrew consent before treatment. Primary outcome data were complete. The median participant age was 47·8 years (IQR 39·5-54·6). Among 538 participants undergoing unilateral reconstruction, explantation occurred in 40 (15%) of 275 assigned to placebo and 27 (10%) of 263 assigned to antibiotic irrigation. Among 469 participants undergoing bilateral reconstruction, 34 (7%) were explanted only on the placebo-allocated breast, 19 (4%) only on the antibiotic-allocated breast, and eight (2%) had bilateral explantation. The adjusted odds ratio was 0·64 (95% CI 0·45-0·91, p=0·014) and the adjusted absolute risk reduction was 3·7 percentage points (95% CI 0·9-6·4). There were 101 adverse events (53 placebo-treated vs 48 antibiotic-treated breasts), mainly delayed wound healing, and 378 serious adverse events (178 serious adverse events in 174 placebo-treated breasts vs 127 events in 124 antibiotic-treated breasts, and 73 events could not be attributed to a specific breast), most commonly explantation. No deaths occurred.<h4>Interpretation</h4>Irrigation with gentamicin, cefazolin, and vancomycin reduced all-cause implant loss after breast reconstruction compared with placebo. Reductions in both infection-related secondary outcomes suggest the effect is at least partly infection-mediated. These findings support considering this regimen as an adjunct to systemic antibiotic prophylaxis, while antimicrobial stewardship remains important.<h4>Funding</h4>Novo Nordisk Foundation, Danish Regions, and Lundbeck Foundation.
-
 ### [A Text Message Intervention (TEXT4myBACK) to Support People With Low Back Pain: Randomized Controlled Trial](https://mhealth.jmir.org/2026/1/e103673)
 
 - Source: `jmir_mhealth` · published `2026-12-23` · freshness `fresh`
@@ -76,7 +54,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 468
+## Archive · 471
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2616,72 +2594,96 @@ Though SpaceX and Anthropic shares are up since their debuts, aftermarket perfor
 
 ### [Active Recovery: How to Balance Training and Recovery](https://ouraring.wpengine.com/active-recovery/)
 
-- Source: `oura_blog` · published `2026-12-16` · freshness `fresh`
-- Reading value: `15` · status: `needs_review`
+- Source: `oura_blog` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/active-recovery/`
 
 <p>Taking a day off from the gym doesn&#8217;t have to mean spending it on the couch. Active recovery is low-intensity movement—typically at 30-60% of your max heart rate—following a strenuous workout or on a rest day. Active recovery can support your muscle repair and blood flow without adding additional strain. Your Oura Activity Score can [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/active-recovery/">Active Recovery: How to Balance Training and Recovery</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
 ### [Apple Home Collection available starting today](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)
 
-- Source: `apple_newsroom` · published `2026-12-16` · freshness `fresh`
-- Reading value: `12` · status: `scored`
+- Source: `apple_newsroom` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/`
 
 Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.
 
+### [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.](https://doi.org/10.1016/s0140-6736(26)01478-9)
+
+- Source: `lancet_abstracts` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43198584`
+
+<h4>Background</h4>The sudden impact of the COVID-19 pandemic exposed a lack of health data infrastructure for responding to whole-system civil emergencies. Some underlying diseases were linked to severe COVID-19 infection, but clinical practice, research, and policy have largely considered diseases one at a time or in small groups, leaving knowledge across thousands of diseases missing or fragmented. We aimed to establish a systematic, agnostic approach to assessing health across all diseases in an entire national population and to implement this approach on the eve of the pandemic in England.<h4>Methods</h4>We developed a framework to study the nation as a health cohort analysing health burdens and opportunities across all common, rare, and genetic diseases recorded using four-character codes from ICD-10. The framework incorporated measures of population frequency, age, sex, socioeconomic inequalities, geography, multimorbidity, pain, prognosis, prevention, medical and surgical treatment, and research activity. Diseases were classified by organ system (n=30) and pathology (n=30). We implemented the framework using linked longitudinal health data for 56 949 935 people alive in England on Jan 23, 2020. Cohorts were defined for every disease recorded in the national register, with past medical history (median 12 years), recent drug history (past 12 months), and follow-up for 12-month mortality from any cause and COVID-19 outcomes such as hospitalisation. Findings were independently reviewed by clinicians across a representative set of 100 diseases.<h4>Findings</h4>We identified 5249 disease diagnoses captured in ICD-10. Overall, 4230 (80·6%) of 5249 diseases were rare by the European threshold of 500 people per 1 million population, and together these diseases affect 10·2 million people (18·0% of the population). The median age of COVID-19 hospitalisation (67 years) was higher than that of 94% of all other diseases. Among diseases affecting both sexes, there was a near-perfectly symmetrical distribution between females and males. We identified 1381 underlying diseases from across the entire continuum of population frequency that were associated with COVID-19 death. Diseases of the brain showed systematically stronger associations with COVID-19 mortality than diseases of the lung, which in turn showed stronger associations than diseases of the heart. Complex multimorbidity involving more than five organs was common and showed marked geographical inequality across England. We show how common diseases, such as type 2 diabetes, are non-randomly associated with common and rare diseases. Clinician review of more than 30 000 disease-level results judged findings relevant to practice and policy in 90% of diseases.<h4>Interpretation</h4>A single, simultaneous, whole-system analysis of a nation's health data generates radically different understanding of population health compared with that obtained from thousands of isolated small studies. By leaving out no person and no disease, the Atlas for Health offers a framework to learn from the COVID-19 pandemic, prepare for the next pandemic, and respond to enduring challenges, including multimorbidity, inequalities, obesity, and pressures on health care sustainability.<h4>Funding</h4>National Institute for Health and Care Research, British Heart Foundation, UK Research and Innovation Medical Research Council, European Research Council, Health Data Research UK, and Wellcome Trust.
+
+### [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.](https://doi.org/10.1016/s0140-6736(26)02283-x)
+
+- Source: `lancet_abstracts` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43198585`
+
+<h4>Background</h4>Infection can cause implant loss after breast reconstruction. We aimed to assess whether intraoperative triple-antibiotic implant irrigation reduces all-cause explantation.<h4>Methods</h4>BREAST-AB was a multicentre, double-blind, placebo-controlled, randomised superiority trial done at six Danish university hospitals and included adult women undergoing implant-based or expander-based reconstruction. Women undergoing unilateral reconstruction were randomly assigned (1:1) to antibiotic irrigation, comprising 80 mg gentamicin, 1 g cefazolin, and 1 g vancomycin in 500 mL saline, or saline placebo. For bilateral reconstructions, antibiotic irrigation was randomly assigned to one breast and placebo to the contralateral breast. All participants received systemic antibiotic prophylaxis. Central randomisation was stratified by site, unilateral or bilateral, immediate or delayed reconstruction, and radiotherapy. Participants, clinical staff, and assessors were masked using indistinguishable solutions. The primary outcome was all-cause explantation within 180 days after surgery, analysed per breast in all randomly assigned participants with valid consent. Harms were assessed in treated participants. The trial is registered at ClinicalTrials.gov, NCT04731025, and is closed to recruitment.<h4>Findings</h4>Between Jan 26, 2021, and March 26, 2026, 2106 patients were assessed for eligibility, 1028 women were enrolled, 1017 were randomly assigned, and 1007 were analysed after ten withdrew consent before treatment. Primary outcome data were complete. The median participant age was 47·8 years (IQR 39·5-54·6). Among 538 participants undergoing unilateral reconstruction, explantation occurred in 40 (15%) of 275 assigned to placebo and 27 (10%) of 263 assigned to antibiotic irrigation. Among 469 participants undergoing bilateral reconstruction, 34 (7%) were explanted only on the placebo-allocated breast, 19 (4%) only on the antibiotic-allocated breast, and eight (2%) had bilateral explantation. The adjusted odds ratio was 0·64 (95% CI 0·45-0·91, p=0·014) and the adjusted absolute risk reduction was 3·7 percentage points (95% CI 0·9-6·4). There were 101 adverse events (53 placebo-treated vs 48 antibiotic-treated breasts), mainly delayed wound healing, and 378 serious adverse events (178 serious adverse events in 174 placebo-treated breasts vs 127 events in 124 antibiotic-treated breasts, and 73 events could not be attributed to a specific breast), most commonly explantation. No deaths occurred.<h4>Interpretation</h4>Irrigation with gentamicin, cefazolin, and vancomycin reduced all-cause implant loss after breast reconstruction compared with placebo. Reductions in both infection-related secondary outcomes suggest the effect is at least partly infection-mediated. These findings support considering this regimen as an adjunct to systemic antibiotic prophylaxis, while antimicrobial stewardship remains important.<h4>Funding</h4>Novo Nordisk Foundation, Danish Regions, and Lundbeck Foundation.
+
 ### [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 
-- Source: `apple_newsroom` · published `2026-12-16` · freshness `fresh`
-- Reading value: `20` · status: `scored`
+- Source: `apple_newsroom` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/`
 
 Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
 
 ### [New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard](https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-16` · freshness `fresh`
-- Reading value: `15` · status: `scored`
+- Source: `crunchbase_news_feed` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/`
 
 A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with it. Thirteen of November’s [&#8230;]
 
+### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.](https://doi.org/10.1016/s0140-6736(26)02249-x)
+
+- Source: `lancet_abstracts` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43198583`
+
+<h4>Background</h4>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.<h4>Methods</h4>REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.<h4>Findings</h4>Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03-4·52) for the 5-day oseltamivir group and 2·17 (1·05-4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.<h4>Interpretation</h4>For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.<h4>Funding</h4>Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.
+
 ### [Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution](https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution)
 
-- Source: `samsung_newsroom` · published `2026-12-16` · freshness `fresh`
-- Reading value: `20` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution`
 
 Samsung Electronics today announced a strategic partnership agreement with KDDI to continue modernizing its network across Japan, accelerating KDDI’s adoption of AI-native RAN capabilities through a software-driven platform designed to support evolving AI workloads while also laying a 6G-ready foundation. Under the agreement, Samsung will support the widespread deployment of KDDI’s AI-native Open RAN. This […]
 
 ### [Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets](https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets)
 
-- Source: `samsung_newsroom` · published `2026-12-16` · freshness `fresh`
-- Reading value: `21` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets`
 
 Samsung Electronics today announced that it has entered into a strategic partnership with Meritage Homes Corporation, one of the largest homebuilders in the United States. Samsung will be the exclusive provider of major home appliances for all new homes built by Meritage beginning in 2027. “Today’s homebuyers expect a home that supports how they live […]
 
 ### [Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies](https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies)
 
-- Source: `samsung_newsroom` · published `2026-12-16` · freshness `fresh`
-- Reading value: `23` · status: `needs_review`
+- Source: `samsung_newsroom` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies`
 
 Two researchers from Samsung Electronics have been named 2027 Fellows of the Institute of Electrical and Electronics Engineers (IEEE), the highest grade of membership in one of the world’s largest and most prestigious technical professional organizations. They are Kwangpyo Choi, Master and Head of the Connectivity Standards Group within the Tech Standardization Research Team at […]
 
 ### [Spotting missed concussions in Home Alone wet bandits using FIFA injury criteria: cross sectional analysis.](https://doi.org/10.1136/bmj-2026-101551)
 
-- Source: `bmj_abstracts` · published `2026-12-16` · freshness `fresh`
-- Reading value: `21` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43198968`
 
 <h4>Objectives</h4>To determine whether video analysis of the head impacts sustained by the so-called wet bandits (Harry and Marv) during attempted burglary in the popular festive film <i>Home Alone</i>, identified visible signs of suspected concussion according to the FIFA (Fédération Internationale de Football Association) injury spotter criteria, and to identify missed opportunities for recognising concussion, clinical assessment, and removal from burglary.<h4>Design</h4>Retrospective illustrative analysis.<h4>Setting</h4>Video based analysis of an attempted residential festive burglary spree in suburban Chicago, USA.<h4>Participants</h4>Two adult male burglars sustaining 15 identifiable head impacts. All observable craniofacial impacts were included.<h4>Main outcome measures</h4>Red and yellow flag signs of possible concussion, opportunities for formal head injury assessment, and indications for immediate removal from burglary, as assessed by FIFA injury spotters.<h4>Results</h4>Two experienced FIFA injury spotters who independently reviewed each head impact, based on the FIFA 2026 World Cup injury spotter framework, identified 15 head impact events. After the initial independent assessments, seven observations were identified as equivocal and discussed further to reach a consensus interpretation. One red flag and 27 yellow flags were observed. Impact mechanisms of concern occurred in 14 of 15 (93%) events, lying motionless in eight of 15 (53%), and dazed or confused facial expression in five of 15 (33%). One red flag sign (one of 15, 7%) of absent protective action on falling after the head impact met the criteria for immediate and permanent removal from burglary. Despite repeated opportunities for intervention, neither participant underwent formal assessment for concussion or removal from criminal activity after any head impact (0/15, 0%). Instead, both adopted an ignore and persist strategy until compulsory removal by law enforcement.<h4>Conclusions</h4>Using the FIFA injury spotter criteria identified repeated visible signs of possible concussion and multiple missed opportunities for clinical assessment and removal from burglary. Broader adoption of the World Health Organization's and FIFA's Suspect and Protect approach may have prevented further craniofacial trauma and, perhaps, a sequel. This study introduces the new concept of return to burglary, for which no validated guidelines currently exist.
 
 ### [Statistical issues with Santa's annual classification of children: simulation study.](https://doi.org/10.1136/bmj-2026-101438)
 
-- Source: `bmj_abstracts` · published `2026-12-16` · freshness `fresh`
-- Reading value: `57` · status: `scored`
+- Source: `bmj_abstracts` · published `2026-12-16` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43198992`
 
 <h4>Objective</h4>To illustrate three common statistical errors in clinical research by reviewing the list of naughty and nice children compiled by Santa, from inception to revision.<h4>Design</h4>Simulation study as a narrative statistical primer built on a simple model.<h4>Setting</h4>North Pole, with clinical parallels drawn to routine practice.<h4>Participants</h4>Hypothetical children in two simulated cohorts of 251 226 and 400 participants.<h4>Main outcome measures</h4>Correlation retained after dichotomisation, agreement between assessors and accuracy of the resulting lists, and change in scores after selection on an extreme baseline.<h4>Results</h4>Making the list discards about a third of the statistical information in a child's conduct score (equivalent to losing a third of the study cohort) even when the cut is at the median. Checking it twice confirms far less than is apparent: in 251 226 simulated children, two assessors reading the same conduct logbook agreed on 89% of classifications (222 468 of 251 226 children) and two assessors observing the children afresh agreed on 80% (201 364 of 251 226 children); however, 65% (32 899 of 50 245) and 72% (35 976 of 50 245), respectively, of the children on the resulting naughty lists were among the naughtiest fifth of all children by underlying disposition. In 400 simulated children whose underlying disposition did not change, 30 of the 61 selected as naughtiest in one year were classified as nice the next. All three errors were easier to visualise once a score was recognised as a noisy measurement of a continuous trait.<h4>Conclusions</h4>The life of the list-made, checked, and revised-reproduces three errors that recur in the medical literature. Analysing continuous measurements on their original scale rather than as categories, seeking confirmation in new observations, and judging change in an extreme group against a concurrent control can avoid these errors.
@@ -3806,21 +3808,21 @@ MIT neuroscientists shed new light on the features and function of the brain’s
 
 <p><a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/"><img width="802" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg 802w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-300x163.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-768x418.jpg 768w" sizes="auto, (max-width: 802px) 100vw, 802px" /></a></p><p>“Would you use this in your practice?” Even in the most enthusiastic case, the response to a question like this tells you what someone intends to do and that may not always be true.</p> <p>The post <a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/">When &#8220;Yes&#8221; Means No, or Maybe</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
-
-- Source: `hn_ai_health_signals` · published `2026-12-25` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms`
-
-Hacker News community signal; score 231.
-
 ### [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
 
 - Source: `hn_ai_health_signals` · published `2026-12-26` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F`
+- Event: `updated` · identity: `url:https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F`
 
-Hacker News community signal; score 111.
+Hacker News community signal; score 179.
+
+### [zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0](https://github.com/MuhammadSadiyev/zllm)
+
+- Source: `hn_ai_health_signals` · published `2026-12-26` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://github.com/MuhammadSadiyev/zllm`
+
+Hacker News community signal; score 10.
 
 ---
 
