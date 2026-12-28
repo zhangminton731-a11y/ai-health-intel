@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2026-12-28
+# Scientific Information Brief · 2026-12-29
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 472
+> Daily status: **complete_with_warning** · sources 25/28 · items 473
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -46,7 +46,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 468
+## Archive · 469
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2336,14 +2336,6 @@ Millions of people use generative AI to access, negotiate, evaluate, and apply h
 
 <b>Objective</b>To determine whether offering ice lollies to patients in the postanaesthesia care unit shortens the time to discharge to the general ward.<b>Design</b>Cluster randomised, single blind (to primary outcome) trial with anonymised data collection.<b>Setting</b>A 25 bed postanaesthesia care unit of LMU University Hospital, Munich, Germany, between 28 July 2025 and 20 January 2026.<b>Participants</b>3220 patients from the age of 2 years, treated over 108 study days (55 randomised to ice lolly days, 53 to control days), after surgery.<b>Intervention</b>Availability of a commercially available, orange flavoured ice lolly on intervention days, offered in addition to standard refreshments and care in the postanaesthesia care unit.<b>Main outcome measures</b>The primary outcome was time from admission to the postanaesthesia care unit to the decision to discharge, based on institutionally defined discharge criteria, in the intention-to-treat population. Exploratory secondary outcomes included incidence of postoperative nausea and vomiting, administration of antiemetic, pain scores, analgesic consumption, and delirium.<b>Results</b>Of 3220 patients (1627 on ice lolly days, 1593 on control days), time to discharge decision did not differ between groups (median 92 min (interquartile range 65-129) on ice lolly days <i>v</i> 90 min (67-123) on control days; adjusted mean difference of ice lolly minus control was 1.4 min (95% confidence interval -4.4 to 7.3); P=0.63). In an exploratory analysis, antiemetic medication was administered less often on ice lolly days (1318/1627 (81.0%) <i>v</i> 1359/1593 (85.3%); risk difference -4.3 percentage points (95% CI -7.3 to -1.3); odds ratio 0.73 (95% CI 0.56 to 0.95)). Evidence showed no clear differences in nausea, vomiting, pain scores, analgesic consumption, or delirium.<b>Conclusions</b>Offering ice lollies in the postanaesthesia care unit did not accelerate recovery from anaesthesia. Lower antiemetic use on ice lolly days was an exploratory finding that requires confirmation. Whether this result reflects a physiological or psychological effect of the intervention could not be determined from this trial.<b>Trial registration</b>German Clinical Trials Register DRKS00037179 (https://drks.de:443/search/de/trial/DRKS00037179).
 
-### [Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027](https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/)
-
-- Source: `crunchbase_news_feed` · published `2026-12-14` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/`
-
-Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace companies in our analysis as likely to raise again. [&#8230;]
-
 ### [From Daily Scores to Long-Term Trends: How to Use Your Wearable Data to Improve Your Health](https://ouraring.wpengine.com/wearable-for-long-term-health/)
 
 - Source: `oura_blog` · published `2026-12-14` · freshness `stale`
@@ -2722,120 +2714,120 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 
 ### [FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues](http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through)
 
-- Source: `fda_press` · published `2026-12-18` · freshness `fresh`
-- Reading value: `59` · status: `needs_review`
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
 
 The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
 
 ### [FDA Grants First Authorizations for Xylazine Detection Tests for Human Use](http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use)
 
-- Source: `fda_press` · published `2026-12-18` · freshness `fresh`
-- Reading value: `63` · status: `scored`
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
 
 FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
 
 ### [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
 
-- Source: `fda_press` · published `2026-12-18` · freshness `fresh`
-- Reading value: `54` · status: `needs_review`
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
 
 Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
 ### [Four MIT students named 2027 Marshall Scholars](https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218)
 
-- Source: `mit_health` · published `2026-12-18` · freshness `fresh`
-- Reading value: `17` · status: `needs_review`
+- Source: `mit_health` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218`
 
 Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.
 
 ### [GE HealthCare names CEO of MR and women’s health](https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/)
 
-- Source: `medtech_dive_primary` · published `2026-12-18` · freshness `fresh`
-- Reading value: `22` · status: `scored`
+- Source: `medtech_dive_primary` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/`
 
 <p>Jyoti Gera started the new role this week after leading the company&rsquo;s cardiovascular and interventional solutions business.</p>
 
 ### [How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick](https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-18` · freshness `fresh`
-- Reading value: `17` · status: `scored`
+- Source: `crunchbase_news_feed` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/`
 
 Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.
 
 ### [Latent Trajectory Dynamics in Recurrent Graph Embeddings of Fast Healthcare Interoperability Resources–Based Oncology Records: Controlled Representation Analysis](https://ai.jmir.org/2026/1/e108742/)
 
-- Source: `jmir_ai` · published `2026-12-18` · freshness `fresh`
-- Reading value: `60` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e108742/`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Electronic health records (EHRs) contain longitudinal clinical histories, but movement in learned latent patient representations is difficult to interpret. A large latent step may reflect documented clinical change, documentation volume, patient identity, model architecture, or recurrent temporal structure. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to determine what encounter-to-encounter movement represents in recurrent graph embeddings learned from Fast Healthcare Interoperability Resources (FHIR)–based patient graphs, separating semantic alignment with documented clinical content, recurrent temporal structure, and prior-sensitive static geometry. &lt;strong&gt;Methods:&lt;/strong&gt; We analyzed a retrospective single-institution melanoma cohort from a German university hospital. Patient histories were represented as FHIR-based longitudinal graphs with encounter nodes connected to &lt;i&gt;ICD-10-GM&lt;/i&gt; (&lt;i&gt;International Statistical Classification of Diseases, Tenth Revision, German Modification&lt;/i&gt;) diagnosis codes, OPS (Operationen- und Prozedurenschlüssel) procedure codes, and encounter-type tokens. A graph neural variational autoencoder with graph attention message passing and a recurrent encounter module produced 256-dimensional patient-state trajectories. We analyzed 51,538 encounter states from 2990 patients (48,548 consecutive transitions). For each transition, we measured update magnitude, code-set Jaccard distance, persistence, postupdate direction, and Lyapunov-style divergence. We compared the trained encoder with 5 untrained encoders and with global and within-patient temporal shuffles under identical update-size conditioning, used patient-level bootstrap inference, evaluated held-out patients, and tested component attribution with separately trained matched controls. &lt;strong&gt;Results:&lt;/strong&gt; The latent point cloud showed low-dimensional, regime-like phase-space organization, but controls classified intrinsic dimensionality, silhouette structure, and dwell-like occupancy as prior-sensitive. Code-set Jaccard distance correlated with update magnitude (Spearman &lt;i&gt;ρ&lt;/i&gt;=0.278, 95% CI 0.262-0.295; untrained encoders &lt;i&gt;ρ&lt;/i&gt;=0.023) and was the strongest independent predictor in a standardized attribution model (β=0.229, 95% CI 0.208-0.251), also after adjustment for interencounter interval and calendar year. Large updates were not documentation-density artifacts: they had fewer target codes than small updates but higher code-set dissimilarity (0.632 vs 0.561). Generic encounter-class change was not enriched among large updates (0.306 vs 0.309; odds ratio [OR] 0.99, 95% CI 0.91-1.07). On the recurrent state, persistence of displacement after large updates (Cohen &lt;i&gt;d&lt;/i&gt;=1.01) and Lyapunov-style divergence (&lt;i&gt;λ&lt;/i&gt;=0.100) exceeded both untrained encoders (&lt;i&gt;d&lt;/i&gt;=0.35; &lt;i&gt;λ&lt;/i&gt;=0.071) and within-patient shuffles (&lt;i&gt;d&lt;/i&gt;=0.49; &lt;i&gt;λ&lt;/i&gt;=0.000), also in held-out patients, whereas postupdate reorientation was largely explained by update-size conditioning. Matched component controls showed that removing recurrent history preserved Jaccard-step calibration but reduced persistence, and an unordered bag-of-codes model reproduced the calibration. &lt;strong&gt;Conclusions:&lt;/strong&gt; Recurrent FHIR graph embeddings are best interpreted through patient-state updates rather than static latent regimes. Encounter content calibrates how far the latent state moves, whereas ordered recurrent history shapes how long the resulting displacement persists over subsequent encounters. Static clusters and dwell-like occupancy are not validated clinical regimes. Instead, latent states encode learned, content-calibrated, and temporally persistent dynamics of coded documentation. Their clinical interpretation requires identically conditioned controls and validation against independently ascertained clinical events. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/17f8f2a72974d00523a2176b60d2b239" />
 
 ### [Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price](https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/)
 
-- Source: `medcity_news` · published `2026-12-18` · freshness `fresh`
-- Reading value: `69` · status: `scored`
+- Source: `medcity_news` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/`
 
 <p><a href="https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/"><img width="1024" height="614" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-1024x614.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-1024x614.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-300x180.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway-767x460.jpg 767w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Novo_Glemway.jpg 1250w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to-head test conducted by Novo. </p> <p>The post <a href="https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/">Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Quest scales up consumer push with lab tests on Apple Health](https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/)
 
-- Source: `medtech_dive_primary` · published `2026-12-18` · freshness `fresh`
-- Reading value: `62` · status: `scored`
+- Source: `medtech_dive_primary` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/`
 
 Quest Diagnostics said this week that its laboratory test panel containing more than 50 biomarkers is now available in the Apple Health app on the iPhone and iPad in the U.S. Biomarkers include cholesterol, cardiac and glucose labs. The lab panel is intended to provide preventive health insights, the company said, and includes biomarkers for assessing cardiometabolic health and organ function as well as biometric readings that measure blood pressure, height, weight and waist and hip circumferences. For $119, a person can buy the panel through the app and schedule a blood draw and biometric readings at a Quest patient service center. Test results are delivered via the app. Quest has more than 2,000 service centers in the U.S.
 
 ### [Real-World Electronic Patient-Reported Outcome Monitoring Engagement and Avoidable Emergency Department Use Among Patients Enrolled in a Virtual Oncology Care Platform: Retrospective Cohort Study](https://mhealth.jmir.org/2026/1/e110725)
 
-- Source: `jmir_mhealth` · published `2026-12-18` · freshness `fresh`
-- Reading value: `65` · status: `scored`
+- Source: `jmir_mhealth` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e110725`
 
 <strong>Background:</strong> Emergency department (ED) visits driven by cancer and treatment-related symptoms are common, costly, and potentially preventable. Electronic patient-reported outcome (ePRO) monitoring has reduced ED usage in clinical trials, but real-world evidence is limited, few studies have distinguished avoidable from all-cause ED visits, and engagement with SMS-delivered ePRO has not been characterized. <strong>Objective:</strong> This study aimed to examine real-world engagement with SMS-delivered ePRO symptom monitoring and its association with ED usage among patients enrolled in a virtual oncology care platform. <strong>Methods:</strong> This retrospective cohort study included 2343 patients enrolled for at least 180 days in Cureety, a virtual oncology care platform that delivers weekly ePRO assessments by SMS. We described ePRO completion and the patient characteristics associated with it. Associations between ePRO completion and avoidable and all-cause ED visits within 180 days were examined using negative binomial regression. Mixed-effects logistic regression across 30-day periods separated within- from between-patient variation in engagement, with within-patient engagement measured in the period before each outcome period. Exploratory models examined whether severe reports preceded avoidable ED visits. <strong>Results:</strong> Patients completed a mean of 11.9 (SD 9.5) surveys within 180 days, and 366 of 2343 (15.6%) completed none; completion was largely similar across patient characteristics. Across 180 days, each additional completed survey was associated with fewer all-cause ED visits (commercial: incidence rate ratio [IRR] 0.956, 95% CI 0.943-0.969; Medicare: IRR 0.984, 95% CI 0.973-0.995). Completion was associated with fewer avoidable ED visits among commercial patients (IRR 0.964, 95% CI 0.941-0.986) but not Medicare patients (IRR 1.003, 95% CI 0.979-1.028). Associations persisted under a narrower avoidable definition for the cumulative models among Commercial patients. In 30-day models, patients with higher average completion had lower odds of an all-cause ED visit (odds ratio [OR] 0.832, 95% CI 0.785-0.882; <i>P</i>&lt;.001). However, completing more surveys than usual in one period was not associated with ED visits in the following period (all-cause: OR 1.114, 95% CI 0.981-1.265; avoidable: OR 1.080, 95% CI 0.830-1.405). High-risk status was associated with approximately twice the rate of ED visits. Severe symptom reports were not associated with subsequent avoidable ED visits. <strong>Conclusions:</strong> SMS-delivered ePRO monitoring may be a feasible way to engage patients across subgroups in routine oncology care. Because cumulative completion counts cannot distinguish a sustained monitoring benefit from patient selection, real-world evaluations of ePRO monitoring should use comparison groups or preenrollment usage baselines and should measure the clinical response to symptom reports.
 
 ### [Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW](https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now)
 
-- Source: `samsung_newsroom` · published `2026-12-18` · freshness `fresh`
-- Reading value: `9` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now`
 
 Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027. GeForce NOW is NVIDIA’s cloud gaming service and runs games on remote servers, streaming them over the internet. Through it, users can play games on a […]
 
 ### [Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming](https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming)
 
-- Source: `samsung_newsroom` · published `2026-12-18` · freshness `fresh`
-- Reading value: `17` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming`
 
 Samsung Electronics today announced that Grand Theft Auto VI is now playable on Samsung Smart TVs through XBOX Cloud Gaming on Samsung Gaming Hub, making Samsung the first Smart TV brand to offer the game through cloud streaming. With this integration, players can now stream the game directly on their TV without a console. “We […]
 
 ### [Spatiotemporal Heterogeneity of Brain Aging in Mild Cognitive Impairment and Probable Alzheimer Disease: Longitudinal Study Integrating Multimodal MRI and Region-Specific Brain Age Modeling](https://medinform.jmir.org/2026/1/e104412)
 
-- Source: `jmir_medinform` · published `2026-12-18` · freshness `fresh`
-- Reading value: `63` · status: `scored`
+- Source: `jmir_medinform` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e104412`
 
 <strong>Background:</strong> Alzheimer disease (AD) is characterized by heterogeneous neurodegeneration and accelerated brain aging. However, regional and longitudinal patterns of multimodal brain age remain unclear. <strong>Objective:</strong> This study aimed to develop region-specific brain age models and to characterize spatiotemporal trajectories across the spectrum of mild cognitive impairment (MCI) and probable AD dementia. <strong>Methods:</strong> We analyzed 1156 imaging sessions from 409 participants in the Alzheimer’s Disease Neuroimaging Initiative (ADNI), including 188 cognitively normal (CN) participants, 173 participants with MCI, and 48 participants with probable AD dementia. Region-specific brain age models were developed for 90 gray matter regions and 48 white matter tracts using gray matter and fractional anisotropy (FA) maps. Within each region or tract, elastic net regression was used to select voxels, and Gaussian process regression was used to predict brain age. Models were trained in 113 CN participants and then applied to an independent group of 75 CN participants and to the MCI and probable AD dementia groups. Brain age gap was calculated and compared between each clinical group and the independent CN test group by using generalized estimating equations. Structures that survived Bonferroni correction and ranked in the top 10% by z statistic in both clinical groups were then examined longitudinally. Finally, 22 machine learning classifiers were evaluated using clinical variables with or without regional brain age gaps to classify subsequent cognitive decline. <strong>Results:</strong> In the independent CN test dataset, the median mean absolute error before age-bias correction was 5.40 (IQR 5.10-5.67) years for gray matter models and 5.59 (IQR 5.28-5.83) years for FA models. After correction, the corresponding values were 3.06 (IQR 2.90-3.30) years and 2.71 (IQR 2.57-2.94) years, respectively. Compared with the independent CN group, higher brain age gaps were observed in 13 of 90 gray matter regions and 5 of 48 white matter tracts in MCI after Bonferroni correction, and in 81 of 90 regions and 29 of 48 tracts in probable AD dementia. The 6 shared top-ranked structures were the left hippocampus, bilateral parahippocampal gyri, left amygdala, right external capsule, and right cingulum (hippocampus). Brain age gap was already elevated at baseline in these structures, whereas no group difference in the rate of change remained significant after correction for multiple comparisons. Adding baseline regional brain age gaps to clinical variables increased the cross-validated area under the receiver operating characteristic curve (AUC) for subsequent cognitive decline from 0.66 to 0.77. In the independent test dataset, the selected Gaussian naive Bayes classifier achieved an AUC of 0.80, compared with 0.77 using clinical variables alone. <strong>Conclusions:</strong> Our findings provide an age-referenced characterization of regional structural abnormalities in MCI and probable AD dementia and support further evaluation of regional brain age measures for risk stratification.
 
 ### [The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup](https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-18` · freshness `fresh`
-- Reading value: `17` · status: `needs_review`
+- Source: `crunchbase_news_feed` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/`
 
 This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.
 
 ### [Your Health History, All in One Place: Introducing Oura Health Records](https://ouraring.wpengine.com/oura-health-records/)
 
-- Source: `oura_blog` · published `2026-12-18` · freshness `fresh`
-- Reading value: `28` · status: `needs_review`
+- Source: `oura_blog` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/oura-health-records/`
 
 <p>Your Oura Ring knows a lot about you: how you slept last night, how many steps you’ve taken today, or how your HRV has shifted over the years. But it doesn&#8217;t know the things your doctor knows, such as a health condition, new medication you’re taking, or a recent surgery you’ve had. That context matters. [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/oura-health-records/">Your Health History, All in One Place: Introducing Oura Health Records</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
@@ -3215,46 +3207,6 @@ Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new mode
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/`
 
 <p><a href="https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Arul Health&#8217;s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors.</p> <p>The post <a href="https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/">Startup Raises $2M To Help Patients Navigate Healthcare with AI</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [STAT+: AbbVie licenses obesity drug from Chinese company](https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `52` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss`
-
-AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.
-
-### [STAT+: CDC releases plan to eliminate measles again — but says it will take years](https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `55` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss`
-
-Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.
-
-### [STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas](https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `67` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss`
-
-U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.
-
-### [STAT+: Money, access, power: The MEHA summit](https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `22` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss`
-
-Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.
-
-### [Supervised drug consumption site in Rhode Island is sued by Justice Department](https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `54` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss`
-
-The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.
 
 ### [Targeting Early Maladaptive Schemas With AI-Generated Personalized Peak Experiences: Randomized, Blinded Study of State-Level Negativity Reduction in a General-Population Sample](https://ai.jmir.org/2026/1/e57317/)
 
@@ -3772,25 +3724,81 @@ MIT neuroscientists shed new light on the features and function of the brain’s
 
 - Source: `samsung_newsroom` · published `2026-12-28` · freshness `fresh`
 - Reading value: `7` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai`
 
 For decades, television has been one of the most influential technologies in our lives, bringing families together, connecting people to the world, and transforming how we experience entertainment, information, and culture. The evolution of the TV has been remarkable. From advances in display technology to the emergence of Smart TVs and streaming platforms, each generation […]
+
+### [California extending genetic privacy protections to life and disability insurance on Jan. 1](https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
+- Reading value: `53` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss`
+
+A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.
+
+### [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+
+- Source: `hn_ai_health_signals` · published `2026-12-28` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://github.com/LayoutXML/Umber-Finch-check`
+
+Hacker News community signal; score 4.
 
 ### [Doctors rolls out Arbitra Health for US residents](https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/)
 
 - Source: `medical_device_network` · published `2026-12-28` · freshness `fresh`
 - Reading value: `35` · status: `scored`
-- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/`
+- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/`
 
 <p>Doctors, Inc has launched Arbitra Health across the US, offering a membership-based service that coordinates medical treatment for eligible residents in the country at hospitals in Japan.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/">Doctors rolls out Arbitra Health for US residents</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026](https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/)
+
+- Source: `crunchbase_news_feed` · published `2026-12-28` · freshness `fresh`
+- Reading value: `25` · status: `scored`
+- Event: `new` · identity: `url:https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/`
+
+From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year.
+
+### [Opinion: HIV prevention is being held back by American health policy](https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
+- Reading value: `39` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss`
+
+“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”
+
+### [Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic](https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
+- Reading value: `26` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss`
+
+“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”
 
 ### [Samsung To Showcase Diverse HVAC Solutions at CES 2027](https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027)
 
 - Source: `samsung_newsroom` · published `2026-12-28` · freshness `fresh`
 - Reading value: `12` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027`
 
 Samsung Electronics today announced that it will showcase heating, ventilation, and air conditioning (HVAC) solutions designed to enhance energy efficiency and indoor comfort at CES 2027 in Las Vegas, Nevada. This year’s exhibition will highlight the company’s core HVAC technologies, including the heat recovery capabilities of its air-to-water (ATW) heat pump solution and the on-device […]
+
+### [STAT+: 3 major trends to watch in telehealth](https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
+- Reading value: `31` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss`
+
+3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.
+
+### [We wish we’d written that: STAT staffers share their favorite stories of 2026](https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
+- Reading value: `11` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss`
+
+STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.
 
 ---
 
