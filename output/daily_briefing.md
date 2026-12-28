@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-28
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 474
+> Daily status: **complete_with_warning** · sources 25/28 · items 472
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -46,7 +46,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 470
+## Archive · 468
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -1232,14 +1232,6 @@ Apple announced the finalists for the 2026 App Store Awards, recognizing 45 deve
 
 <h4>Objective</h4>To evaluate the effectiveness of a physical activity coaching intervention compared with text messaging intervention and waitlist control in adults with mobility limitations.<h4>Design</h4>Three arm, pragmatic, superiority, hybrid type 1 effectiveness implementation randomised controlled trial.<h4>Setting</h4>Health services and general communities across five Australian states, 19 December 2018 to 7 March 2023.<h4>Participants</h4>512 community dwelling adults (≥18 years) who self-reported mobility limitations (difficulty or inability to walk 800 m, with or without a walking aid) but were still able to leave home without physical assistance from another person.<h4>Interventions</h4>Participants were randomly assigned in a 1:1:1 allocation ratio to: a six month, multicomponent intervention including fortnightly physiotherapist delivered telephone coaching (coaching group, n=172); a six month, multicomponent intervention including regular unidirectional text messages (texting group, n=171); and no intervention for six months, followed by the six month text messaging intervention (waitlist control group, n=169). Participants and physiotherapists were unmasked to group allocation.<h4>Main outcome measure</h4>The primary outcome was device measured mean daily steps at six months, analysed according to treatment allocation using all available data. Outcome assessors and data analysts were masked to group allocation.<h4>Results</h4>Participants' mean age was 69 years (standard deviation (SD) 10 years) and 76% (n=388/511) were women. More than half (n=263/508, 51%) of participants reported multiple long term conditions as the main reason for their mobility limitation. At six months, mean daily steps were 931 higher (95% confidence interval 409 to 1452 steps; P=0.001) in the coaching group (mean 7256 (SD 3736) steps) compared with waitlist group (6526 (3003) steps); and 571 steps higher (58 to 1084, P=0.03) compared with the texting group (6529 (3029) steps). Mean daily steps in the texting group were 359 higher (-91 to 810, P=0.12) compared with the waitlist group, but this was not statistically significant. The number of adverse events was similar between groups (11/172 (6%) in the coaching group<i>,</i> 7/171 (4%) in the texting group, and 13/169 (8%) in the waitlist group) and none were serious.<h4>Conclusion</h4>A person centred coaching intervention produced modest increases in physical activity and was more effective than a less intensive texting intervention or no intervention among adults with mobility limitations.<h4>Trial registration</h4>Australian New Zealand Clinical Trials Registry ACTRN12618001983291.
 
-### [Samsung Begins One UI 9.5 Beta Program](https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program)
-
-- Source: `samsung_newsroom` · published `2026-11-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program`
-
-Samsung has launched the One UI 9.5 beta program, giving users an early look at One UI 9.5 ahead of its official debut. The One UI 9.5 beta introduces more precise camera controls, personalized health insights, improved accessibility features, and stronger privacy protections for everyday use. Enhanced Pro and Pro video modes put finer settings […]
-
 ### [Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series](https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/)
 
 - Source: `apple_newsroom` · published `2026-11-19` · freshness `stale`
@@ -1263,14 +1255,6 @@ Apple and F1 ACADEMY™ today announced that the all-female racing series will s
 - Event: `seen` · identity: `pmid:43057276`
 
 <h4>Background</h4>Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024.<h4>Methods</h4>Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024). Using 3198 Natsal-4 probability sample participants (assigned female at birth, aged 16-54 years, and reported vaginal sex ever), we estimated weighted prevalences of key health indicators of reproductive autonomy: reporting no effective contraception use, hormonal contraception use, abortion, unplanned or ambivalent pregnancy, infertility, help-seeking for infertility, and fertility intentions, and compared these with Natsal-3. Age-adjusted regression assessed changes between Natsal-3 and Natsal-4 by sociodemographic subgroups. Using Natsal-4 combined probability and non-probability samples (N=7053), we examined associations with age, education, area-level deprivation, ethnicity, and country of birth.<h4>Findings</h4>In Natsal-4, 18·5% (95% CI 16·6-20·7) of women at risk of unintended pregnancy reported not using any effective contraception, and 41·9% (33·8-50·6) of past-year pregnancies were scored as unplanned or ambivalent. The prevalence of ever having had an abortion increased from Natsal-3 to Natsal-4 (from 16·0% to 20·7%, age-adjusted odds ratio [OR] 1·35, 95% CI 1·18-1·55), whereas overall prevalences of other indicators were stable. Subgroup analyses showed declining overall hormonal contraception use in those younger than 35 years (eg, from 64·6% to 50·3% for those aged 16-24 years, OR 0·55, 95% CI 0·39-0·79). The proportion of those aged 16-44 years reporting definitely not wanting children more than doubled from Natsal-3 to Natsal-4 (from 7·7% to 16·6%; adjusted OR 1·66, 95% CI 1·28-2·16), driven by women younger than 35 years. In Natsal-4, women with below degree-level education, living in more deprived areas, or of Black, African, Caribbean, or Black British ethnicity were more likely to report no effective contraception use and ever having had an abortion. Women living outside the most affluent areas or reporting below degree-level education were less likely to seek help for infertility.<h4>Interpretation</h4>The increase in women not intending to have children has major demographic implications and, alongside the persistent unmet need for effective contraception, underscores the importance of high-quality, easily accessible contraceptive services. The paucity of improvement in women's reproductive health in Britain and its entrenched inequalities demand person-centred, culturally competent policies and integrated services that uphold reproductive autonomy.<h4>Funding</h4>The Wellcome Trust, the Economic and Social Research Council, and the National Institute for Health and Care Research.
-
-### [Samsung TV Plus Brings 2026 MAMA AWARDS to K-pop Fans Around the World](https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world)
-
-- Source: `samsung_newsroom` · published `2026-11-19` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world`
-
-Samsung Electronics is once again connecting K-pop fans worldwide by livestreaming 2026 MAMA AWARDS. Through a partnership with CJ ENM, a leading Korean entertainment company, Samsung TV Plus will broadcast the entire two-day event, with CHAPTER 1 taking place on November 20 and CHAPTER 2 on November 21. 2026 MAMA AWARDS will air live on […]
 
 ### [Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.](https://doi.org/10.1016/s0140-6736(26)01562-x)
 
@@ -1503,22 +1487,6 @@ The holidays are a time for giving back, and for Galaxy users, one of the easies
 - Event: `seen` · identity: `url:https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127`
 
 MIT researchers have found a way to make existing drug compounds safer for human cells, potentially making it easier to develop new antibiotics.
-
-### [EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 2: Format for the electronic submission of veterinary medicinal product information](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eu-implementation-guide-ig-veterinary-medicines-product-data-union-product-database-chapter-2-format-electronic-submission-veterinary-medicinal-product-information_en.pdf)
-
-- Source: `ema_guidance` · published `2026-11-27` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eu-implementation-guide-ig-veterinary-medicines-product-data-union-product-database-chapter-2-format-electronic-submission-veterinary-medicinal-product-information_en.pdf`
-
-EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 2: Format for the electronic submission of veterinary medicinal product information
-
-### [EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 5: Technical specifications](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eu-implementation-guide-ig-veterinary-medicines-product-data-union-product-database-chapter-5-technical-specifications_en.pdf)
-
-- Source: `ema_guidance` · published `2026-11-27` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eu-implementation-guide-ig-veterinary-medicines-product-data-union-product-database-chapter-5-technical-specifications_en.pdf`
-
-EU Implementation Guide (IG) on veterinary medicines product data in the Union Product Database - Chapter 5: Technical specifications
 
 ### [Apple Music Replay launches redesigned highlight reel and all-time view](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/)
 
@@ -2968,14 +2936,6 @@ Elucid has upsized its Series D financing, securing investment from organization
 
 <p><a href="https://medcitynews.com/2026/12/uncontrolled-hypertension-fda-approval-mineralys-aldosterone-synthase-inhibitor-lorundrostat-lohypto-mlys/"><img width="1000" height="667" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/lohypto-25mg-50mg-bottles_cropped.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/lohypto-25mg-50mg-bottles_cropped.jpg 1000w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/lohypto-25mg-50mg-bottles_cropped-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/lohypto-25mg-50mg-bottles_cropped-768x512.jpg 768w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></a></p><p>Mineralys Therapeutics’ Lohypto is now approved for treating uncontrolled hypertension. It’s the second aldosterone synthase inhibitor approved this year, joining AstraZeneca’s Baxfendy, which cleared the regulatory bar this past spring. </p> <p>The post <a href="https://medcitynews.com/2026/12/uncontrolled-hypertension-fda-approval-mineralys-aldosterone-synthase-inhibitor-lorundrostat-lohypto-mlys/">FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [Foxconn, Rakuten Medical to develop AI cancer planning tool](https://www.medicaldevice-network.com/news/foxconn-rakuten-medical-ai-cancer-tool/)
-
-- Source: `medical_device_network` · published `2026-12-21` · freshness `fresh`
-- Reading value: `36` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/foxconn-rakuten-medical-ai-cancer-tool/`
-
-<p>Foxconn and Rakuten Medical have partnered to jointly create AI-driven 3D planning software for Alluminox’s photoimmunotherapy directed at head and neck cancer.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/foxconn-rakuten-medical-ai-cancer-tool/">Foxconn, Rakuten Medical to develop AI cancer planning tool</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
 ### [How Can Understaffed Hospitals, Healthcare Facilities Improve Staff Retention, Avoid Clinician Burnout and Maintain Patient Safety?](https://medcitynews.com/2026/12/how-can-understaffed-hospitals-healthcare-facilities-improve-staff-retention-avoid-clinician-burnout-and-maintain-patient-safety/)
 
 - Source: `medcity_news` · published `2026-12-21` · freshness `fresh`
@@ -3807,6 +3767,30 @@ MIT neuroscientists shed new light on the features and function of the brain’s
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/`
 
 <p><a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/"><img width="802" height="436" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912.jpg 802w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-300x163.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/09/GettyImages-1658718912-768x418.jpg 768w" sizes="auto, (max-width: 802px) 100vw, 802px" /></a></p><p>“Would you use this in your practice?” Even in the most enthusiastic case, the response to a question like this tells you what someone intends to do and that may not always be true.</p> <p>The post <a href="https://medcitynews.com/2026/12/when-yes-means-no-or-maybe/">When &#8220;Yes&#8221; Means No, or Maybe</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
+
+### [[Editorial] Reimagining Television in the Age of Agentic AI](https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai)
+
+- Source: `samsung_newsroom` · published `2026-12-28` · freshness `fresh`
+- Reading value: `7` · status: `scored`
+- Event: `new` · identity: `url:https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai`
+
+For decades, television has been one of the most influential technologies in our lives, bringing families together, connecting people to the world, and transforming how we experience entertainment, information, and culture. The evolution of the TV has been remarkable. From advances in display technology to the emergence of Smart TVs and streaming platforms, each generation […]
+
+### [Doctors rolls out Arbitra Health for US residents](https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/)
+
+- Source: `medical_device_network` · published `2026-12-28` · freshness `fresh`
+- Reading value: `35` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/`
+
+<p>Doctors, Inc has launched Arbitra Health across the US, offering a membership-based service that coordinates medical treatment for eligible residents in the country at hospitals in Japan.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/">Doctors rolls out Arbitra Health for US residents</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Samsung To Showcase Diverse HVAC Solutions at CES 2027](https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027)
+
+- Source: `samsung_newsroom` · published `2026-12-28` · freshness `fresh`
+- Reading value: `12` · status: `scored`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027`
+
+Samsung Electronics today announced that it will showcase heating, ventilation, and air conditioning (HVAC) solutions designed to enhance energy efficiency and indoor comfort at CES 2027 in Las Vegas, Nevada. This year’s exhibition will highlight the company’s core HVAC technologies, including the heat recovery capabilities of its air-to-water (ATW) heat pump solution and the on-device […]
 
 ---
 
