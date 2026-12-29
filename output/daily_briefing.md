@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-29
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 474
+> Daily status: **complete_with_warning** · sources 25/28 · items 477
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -46,7 +46,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 470
+## Archive · 473
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -2528,14 +2528,6 @@ Accessibility is woven into the TV viewing experience in ways that may not alway
 
 <h4>Background</h4>Bruton tyrosine kinase (BTK) is a key mediator of signalling pathways involved in the pathogenesis of many B-cell malignancies. Unmet needs remain in treated patients after disease progression. Tacabrutideg is a potential first-in-class BTK degrader that targets both wild-type and mutant BTK through the proteasome pathway. We aimed to investigate the safety and efficacy of escalating tacabrutideg doses in patients with relapsed or refractory chronic lymphocytic leukaemia (CLL) or small lymphocytic lymphoma (SLL), Waldenström macroglobulinaemia (WM), follicular lymphoma (FL), marginal zone lymphoma (MZL), diffuse large B-cell lymphoma (DLBCL), mantle cell lymphoma (MCL), and Richter transformation.<h4>Methods</h4>CaDAnCe-101 is an ongoing, open-label, multicentre, international, phase 1/2 trial. Key inclusion criteria were age 18 years or older; diagnosed CLL or SLL, WM, FL, MZL, non-germinal centre B-cell-like DLBCL, MCL, or Richter transformation to DLBCL, with measurable disease and requiring treatment; relapsed or refractory disease after at least two previous lines of therapy (≥1 for Richter transformation); and previous BTK inhibitor in regions where BTK inhibitors are available (except for FL and DLBCL). Oral tacabrutideg was administered once daily continuously, with planned doses of 50, 100, 200, 350, 500, and 600 mg. The primary endpoints were adverse event incidence and severity, followed up from the first dose of tacabrutideg until 30 days after the last dose or before initiation of subsequent anticancer therapy, whichever occurred first; maximum tolerated dose and maximum assessed dose, assessed from first day of study treatment until day 28; and recommended doses for expansion. Key secondary endpoints to support clinical interpretation were BTK degradation and investigator-assessed overall response rate (ORR). Missing data were not imputed. This trial is registered with ClinicalTrials.gov, NCT05006716.<h4>Findings</h4>Between March 29, 2022, and March 23, 2026, we screened 289 participants, of whom 60 were excluded. The median age was 70·0 years (IQR 62·5-76·0), most patients were White (n=173 [76%]), 76 (33%) were women, and 152 (67%) were men; median follow-up was 16·2 months (8·0-26·3). 228 participants received tacabrutideg across 16 countries and 140 sites (67 [29%] with CLL or SLL, 43 [19%] with WM, 24 [11%] with FL, 38 [17%] with MZL, 16 [7%] with DLBCL, 15 [7%] with MCL, and 25 [11%] with Richter transformation). Dose escalation to 500 mg/day was completed. One case of dose-limiting toxicity (grade 3 maculopapular rash in a participant with CLL) was observed at 200 mg. Maximum tolerated dose was not reached. Most common adverse events of grade 3 or worse were neutropenia (50 [22%] of 228), pneumonia (23 [10%]), and anaemia (16 [7%]). Four (2%) participants died following an adverse event considered to be treatment-related by the investigator. BTK was fully degraded in whole blood and tumour tissue with doses 200 mg and greater. ORR was 85% (95% CI 74-93) in participants with CLL or SLL and 81% (67-92) with WM (median prior lines of therapy 4 and 3, respectively), with responses observed across all high-risk subgroups in descriptive analyses. 15-month duration of response was 67% for CLL or SLL and 72% for WM.<h4>Interpretation</h4>Tacabrutideg showed promising efficacy and was tolerable across B-cell malignancies in heavily pretreated participants. These results support the ongoing clinical assessment of tacabrutideg in patients with B-cell malignancies and provide proof-of-concept that the novel mechanism of targeted protein degradation might overcome resistance seen with kinase inhibitors in these patients.<h4>Funding</h4>BeOne Medicines.
 
-### [Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results](https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/)
-
-- Source: `crunchbase_news_feed` · published `2026-12-15` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/`
-
-Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.
-
 ### [Active Recovery: How to Balance Training and Recovery](https://ouraring.wpengine.com/active-recovery/)
 
 - Source: `oura_blog` · published `2026-12-16` · freshness `stale`
@@ -2960,14 +2952,6 @@ Background: Medication safety is a critical aspect of health care, as adverse dr
 
 Background: Large language models (LLMs) are increasingly used to evaluate model-generated clinical responses, yet the reliability of LLM evaluators remains insufficiently characterized. An evaluator may reproduce its own scores consistently while differing systematically from other evaluators, and controlled reformulation of the evaluation prompt may introduce additional variability. Objective: This study examined within-evaluator reproducibility and prompt sensitivity in LLM-based clinical benchmarking. Methods: We reused 160 fixed vignette-response pairs derived from 40 clinical vignettes across 5 endovascular domains and responses from 4 LLMs. Claude Sonnet 4.6 (Anthropic) evaluated each pair under 4 controlled prompt conditions intended to preserve semantic content, with 3 independent runs per condition, yielding 1920 scheduled evaluations. The semantic equivalence of prompts P2 to P4 relative to the P1 condition was subsequently verified independently by both authors based on 5 protocol-defined criteria. Because this verification occurred after the data collection rather than prospectively as specified in the protocol, it was reported as a protocol deviation. Single-pass within-evaluator reproducibility was assessed using intraclass coefficients (ICCs), specifically ICC(1,1), with a prespecified adequacy threshold of 0.90. Prompt effects were tested using a hierarchical mixed-effects model, with an absolute difference of 0.30 points on a 0 to 12 scale prespecified as the minimum practically relevant effect. Response-specific prompt sensitivity was examined as a secondary, estimation-focused objective. Results: Valid numerical scores were obtained for 1910 of the 1920 scheduled evaluations; 10 were classified as malformed/nonscoring. ICC(1,1) estimates ranged from 0.9963 (95% CI 0.9952‐0.9972) to 0.9981 (95% CI 0.9975‐0.9985) across prompt conditions, exceeding the prespecified adequacy threshold of 0.90. Across evaluable pair-prompt cells, 90.1% (575/638) produced identical scores across all valid repeated runs. Prompt condition had a statistically detectable omnibus effect on the total score (²=53.3, &lt;.001), driven primarily by the P3 vs P1 (+0.115, 95% CI 0.076‐0.154 points) comparison. No estimated prompt effect reached the prespecified 0.30-point threshold for practical relevance. Larger prompt-related variations occurred in some individual responses, but uncertainty around the random slope variance estimates precluded strong inferential conclusions regarding response-specific heterogeneity. Conclusions: The LLM evaluator demonstrated very high within-evaluator reproducibility under fixed evaluation conditions. Prompt reformulations, subsequently verified as semantically equivalent, produced statistically detectable but small differences in population-average scores. These findings indicate that within-evaluator reproducibility and prompt robustness are distinct measurement characteristics and, when considered alongside previously observed between-evaluator disagreement, they support the separate evaluation of evaluator dependency and evaluator instability in clinical LLM benchmarking. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/8861d8744444ef5eeb2211e03616bf53" />
 
-### [Samsara Vision receives FDA IDE for SING IMT study](https://www.medicaldevice-network.com/news/samsara-vision-fda-sing-imt-study/)
-
-- Source: `medical_device_network` · published `2026-12-21` · freshness `fresh`
-- Reading value: `42` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/samsara-vision-fda-sing-imt-study/`
-
-<p>The US FDA has approved an investigational device exemption (IDE) clinical study for Samsara Vision's SING IMT.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/samsara-vision-fda-sing-imt-study/">Samsara Vision receives FDA IDE for SING IMT study</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
 ### [Samsung Unveils ‘The First Look 2027’ Teaser](https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser)
 
 - Source: `samsung_newsroom` · published `2026-12-21` · freshness `fresh`
@@ -3055,14 +3039,6 @@ The European Commission has approved Boston Scientific’s planned $14.5 billion
 - Event: `seen` · identity: `pmid:43222715`
 
 <h4>Background</h4>Evidence is limited on the effectiveness and safety of statins for primary atherosclerotic cardiovascular disease (ASCVD) prevention in young adults relative to older adult populations.<h4>Objective</h4>To evaluate the effects of statin therapy on all-cause mortality and ASCVD in high-risk adults aged 18 to 39 years.<h4>Design</h4>Sequential target trial emulation with a per protocol approach.<h4>Setting</h4>Electronic medical records in Hong Kong.<h4>Participants</h4>Adults aged 18 to 39 years with high ASCVD risk.<h4>Intervention</h4>Sustained statin use.<h4>Measurements</h4>All-cause mortality, ASCVD (stroke, myocardial infarction, or heart failure), and adverse events (myopathy or liver dysfunction).<h4>Results</h4>Among 351 994 eligible person-trials, 7383 statin initiators and 344 611 noninitiators were identified. Under the per protocol approach, the 5-year absolute risk reduction for ASCVD was 0.52 percentage point (95% CI, 0.05 to 1.00 percentage point) among continuous statin users compared with continuous nonusers (risk ratio [RR], 0.74 [CI, 0.51 to 0.97]). The estimated 5-year risk difference for all-cause mortality was -0.48 percentage point (CI, -0.98 to 0.21 percentage point) (RR, 0.75 [CI, 0.49 to 1.11]). For myopathy, the estimated risk difference was 0.44 percentage point (CI, -0.13 to 1.46 percentage point) among continuous statin users compared with continuous nonusers (RR, 1.34 [CI, 0.90 to 2.14]).<h4>Limitation</h4>Potential residual confounding.<h4>Conclusion</h4>Among young adults with high cardiovascular risk, sustained statin use was associated with lower estimated 5-year risk for ASCVD despite a modest increase in risk for myopathy, emphasizing the value of continuous adherence for primary ASCVD prevention.<h4>Primary funding source</h4>National Natural Science Foundation of China; Health Bureau of the Government of the Hong Kong Special Administrative Region.
-
-### [FDA clears GE HealthCare’s anaesthesia delivery system](https://www.medicaldevice-network.com/news/fda-510k-ge-anaesthesia-system/)
-
-- Source: `medical_device_network` · published `2026-12-22` · freshness `fresh`
-- Reading value: `37` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/fda-510k-ge-anaesthesia-system/`
-
-<p>GE HealthCare has received 510(k) clearance from the US FDA for its Carestation 850 anaesthesia delivery system</p> <p>The post <a href="https://www.medicaldevice-network.com/news/fda-510k-ge-anaesthesia-system/">FDA clears GE HealthCare’s anaesthesia delivery system</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition](https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/)
 
@@ -3224,14 +3200,6 @@ Background: Early maladaptive schemas (EMS) are persistent, dysfunctional belief
 
 <p><a href="https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-768x576.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c.jpg 800w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>FDA’s guidance highlights five areas where sponsors can coordinate those decisions from the start.</p> <p>The post <a href="https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/">What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
-### [3 numbers to watch in the struggle against chronic disease](https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `20` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss`
-
-Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.
-
 ### [[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television](https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television)
 
 - Source: `samsung_newsroom` · published `2026-12-23` · freshness `fresh`
@@ -3263,14 +3231,6 @@ Background: Prenatal ultrasound reports document fetal findings with varying deg
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/`
 
 <p><a href="https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/"><img width="1024" height="668" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-1024x668.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-1024x668.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-300x196.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-768x501.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-1536x1002.jpg 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-2048x1335.jpg 2048w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>Implemented properly, AI provides a way to increase operational efficiency, address chronic staffing challenges, and improve patient outcomes – throwing rural hospitals the lifeline they need to keep their heads above water, financially and operationally.</p> <p>The post <a href="https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/">AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [Alan Behm had health insurance through his truck driving job. It failed him when he needed it most](https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `45` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss`
-
-Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.
 
 ### [Breakthrough device policy passes in Congress’ healthcare package](https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/)
 
@@ -3424,14 +3384,6 @@ Background: Intestinal stricture is a complication of ulcerative colitis (UC) th
 
 “Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.
 
-### [Opinion: Your AI remembers your health history. Can you take it with you?](https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `36` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss`
-
-Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.
-
 ### [OpZira submits application for AdaptDx Pro’s CE mark](https://www.medicaldevice-network.com/news/opzira-adaptdx-pros-ce-mark/)
 
 - Source: `medical_device_network` · published `2026-12-23` · freshness `fresh`
@@ -3487,14 +3439,6 @@ Italian regulators found that four drugmakers reached illegal agreements to divi
 - Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss`
 
 Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs
-
-### [STAT’s most memorable photos of 2026](https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `6` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss`
-
-This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of&#8230;
 
 ### [Tanner Health joins forces with AEYE Health on eye screening](https://www.medicaldevice-network.com/news/tanner-health-aeye-health-eye-screening/)
 
@@ -3726,7 +3670,7 @@ A California law going into effect on January 1 will make it the second state to
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://github.com/LayoutXML/Umber-Finch-check`
 
-Hacker News community signal; score 761.
+Hacker News community signal; score 1009.
 
 ### [Doctors rolls out Arbitra Health for US residents](https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/)
 
@@ -3744,11 +3688,19 @@ Hacker News community signal; score 761.
 
 From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year.
 
+### [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
+
+- Source: `hn_ai_health_signals` · published `2026-12-28` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://iamtechartist.com/medical-imaging/`
+
+Hacker News community signal; score 50.
+
 ### [Online Health Information Seeking Strategies Among Kidney Transplant Recipients in Southwest China: Qualitative Interview Study](https://www.jmir.org/article/view/jmir_v28i1e103463)
 
 - Source: `jmir` · published `2026-12-28` · freshness `fresh`
 - Reading value: `43` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e103463`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e103463`
 
 Background: Kidney transplantation is the most effective treatment for end-stage kidney disease, yet it still necessitates long-term postoperative health management. Online health information seeking (OHIS) offers a new opportunity to support self-management among kidney transplant recipients. However, current research lacks an in-depth insight into the strategies that kidney transplant recipients adopt during OHIS. A more nuanced understanding of these strategies may facilitate recipients’ participation in the management of their health. Objective: This study explores the specific experiences and strategies of online health information seeking among kidney transplant recipients, systematically revealing their OHIS characteristics, thus providing a reference from the recipients’ perspective. Methods: This study adopted a qualitative approach. We conducted semistructured, face-to-face, in-depth individual interviews with 34 kidney transplant recipients from October 2025 to February 2026. Thematic analysis was applied to analyze the data. Results: This study identified 3 themes and 9 subthemes, which include (1) motivations and triggers for OHIS, comprising internal drivers and external triggers; (2) channel preferences and behavioral characteristics of OHIS, comprising OHIS channels, OHIS content, and OHIS behavior patterns; and (3) online health information processing strategies, comprising information browsing, information evaluation, information trust, and information verification. Conclusions: The OHIS behavior of kidney transplant recipients comprises a multistage dynamic process that internal motivations and external events jointly drive, covering both information seeking and information processing. Online health information evaluation and trust exhibit a dual-process nature characterized by both heuristic and systematic processing, while some participants’ verification strategies tended to follow a stepwise pattern. Future research can optimize the posttransplant information support from a supply-side perspective on the basis of patients’ varying information processing strategies, providing stratified health guidance to promote safe and informed OHIS, thereby encouraging their active engagement in health management. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/a2e1d7d0b82d29e003e27f1220d03b50" />
 
@@ -3772,9 +3724,9 @@ Background: Kidney transplantation is the most effective treatment for end-stage
 
 - Source: `hn_ai_health_signals` · published `2026-12-28` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://github.com/Aligned-Institute/owasp-llm-procurement-checklist`
+- Event: `updated` · identity: `url:https://github.com/Aligned-Institute/owasp-llm-procurement-checklist`
 
-Hacker News community signal; score 33.
+Hacker News community signal; score 38.
 
 ### [Samsung To Showcase Diverse HVAC Solutions at CES 2027](https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027)
 
@@ -3800,13 +3752,85 @@ Samsung Electronics today announced that it will showcase heating, ventilation, 
 
 STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.
 
+### [3 questions about drug and addiction policy to watch](https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-29` · freshness `fresh`
+- Reading value: `39` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss`
+
+Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.
+
+### [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+
+- Source: `hn_ai_health_signals` · published `2026-12-29` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner`
+
+Hacker News community signal; score 71.
+
+### [FDA approves InspireMD’s CGuard system for carotid stenting](https://www.medicaldevice-network.com/news/fda-inspiremds-cguard-system/)
+
+- Source: `medical_device_network` · published `2026-12-29` · freshness `fresh`
+- Reading value: `56` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/fda-inspiremds-cguard-system/`
+
+<p>The US FDA has approved InspireMD’s original CGuard Carotid Stent System for use in carotid artery stenting (CAS) procedures.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/fda-inspiremds-cguard-system/">FDA approves InspireMD’s CGuard system for carotid stenting</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Opinion: STAT+: Why I’m so hopeful about the future of dementia](https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-29` · freshness `fresh`
+- Reading value: `22` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss`
+
+“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.
+
+### [Opinion: We taught Americans to quit smoking. We can do the same for drugs](https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-29` · freshness `fresh`
+- Reading value: `18` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss`
+
+Access to drug prevention education often depends on where a young person goes to school.
+
+### [Qiwam – A health and fitness app built for Arabic speaker](https://apps.apple.com/us/app/qiwam-%D9%82%D9%88%D8%A7%D9%85-calorie-tracker/id6792245686)
+
+- Source: `hn_ai_health_signals` · published `2026-12-29` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://apps.apple.com/us/app/qiwam-%D9%82%D9%88%D8%A7%D9%85-calorie-tracker/id6792245686`
+
+Hacker News community signal; score 4.
+
 ### [Samsung To Showcase C-Lab Startups at CES 2027](https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027)
 
 - Source: `samsung_newsroom` · published `2026-12-29` · freshness `fresh`
 - Reading value: `18` · status: `needs_review`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027`
 
 Samsung Electronics today announced that it will operate a C-Lab exhibition at CES® 2027, taking place Jan. 6–9 in Las Vegas, to support the global expansion of startups nurtured through its C-Lab programs. The C-Lab exhibition at Eureka Park in Venetian Expo Hall G will feature 15 startups showcasing technologies and services across AI, robotics, […]
+
+### [STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence](https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-29` · freshness `fresh`
+- Reading value: `30` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss`
+
+STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.
+
+### [The EU MDR countdown: are compliance obligations about to grow steeper?](https://www.medicaldevice-network.com/features/the-eu-mdr-countdown-are-compliance-obligation-about-to-grow-steeper/)
+
+- Source: `medical_device_network` · published `2026-12-29` · freshness `fresh`
+- Reading value: `40` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/features/the-eu-mdr-countdown-are-compliance-obligation-about-to-grow-steeper/`
+
+<p>Following multiple delays since its 2017 introduction, the MDR’s transition period for legacy devices ends on 31 December 2028.</p> <p>The post <a href="https://www.medicaldevice-network.com/features/the-eu-mdr-countdown-are-compliance-obligation-about-to-grow-steeper/">The EU MDR countdown: are compliance obligations about to grow steeper?</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance](https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/)
+
+- Source: `crunchbase_news_feed` · published `2026-12-29` · freshness `fresh`
+- Reading value: `36` · status: `scored`
+- Event: `new` · identity: `url:https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/`
+
+Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.
 
 ---
 
