@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-29
 
-> Daily status: **complete_with_warning** · sources 25/28 · items 473
+> Daily status: **complete_with_warning** · sources 25/28 · items 474
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -46,7 +46,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 469
+## Archive · 470
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -1295,14 +1295,6 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/longevity-and-healthy-aging/`
 
 <p>Americans are starting to take their health into their own hands—spending more time and money on longevity. But what does longevity really mean? Most people think of longevity as living longer, but there’s another aspect to consider: healthspan, the years you spend in good health, free from chronic disease and serious illness. Between 2009 and [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/longevity-and-healthy-aging/">Longevity and the Biomarkers of Healthy Aging</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
-
-### [Samsung Electronics Announces New Leadership](https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5)
-
-- Source: `samsung_newsroom` · published `2026-11-20` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5`
-
-Samsung Electronics today announced new leadership for the next phase of the Company’s growth and to strengthen its future competitiveness on the semiconductor business. Sang Joon Hwang was promoted to President and will become the Head of Memory Business, while Sangyeun Cho was also promoted to President and will lead the System LSI Business. Jong […]
 
 ### [FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years](http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)
 
@@ -3344,14 +3336,6 @@ Background: Accurate COVID-19 incidence estimates, including undiagnosed cases, 
 
 Background: AI-assisted clinical decision systems are increasingly operating in conditions where evidence conflicts. However, a system may produce plausible answers while changing its decisions across repeated inferences. The stability of these decisions and the points within the decision process at which instability occurs remain poorly understood. Objective: This study aimed to characterize decision stability across models and decision fields under structured evidentiary conflict and to evaluate whether structured evidence attribution modifies these stability profiles. Methods: Controlled repeated-run experiments compared a conflict condition (E1) featuring structured evidentiary tension with a standardized condition (E2) across general and clinical decision contexts. Primary analyses used revised 20-run experiments with newer model versions. Variability was quantified using Shannon entropy for policy framing, operational strategy, operational interval, and evidence priority. Normalized entropy was used to account for differing category counts across decision fields. Verbalized confidence and the effects of a structured evidence-attribution intervention were also evaluated. Results: Stability profiles differed substantially across models and decision fields. Under E1, ChatGPT showed minimal variability in policy decisions (0.0000 bits), operational strategy (0.0521 bits), and operational interval (0.0521 bits), whereas Gemini showed greater variability (0.6511, 0.5999, and 0.3164 bits, respectively). Evidence priority entropy was 0.2683 bits for ChatGPT and 0.2082 bits for Gemini. Under E2, entropy for operational strategy, operational interval, and evidence priority was zero for both models, whereas entropy for policy decisions remained 0.1595 bits for ChatGPT and 0.6648 bits for Gemini. Verbalized confidence scores were lower in E1 than in E2 for both ChatGPT (mean 82.35, SD 7.45 vs mean 92.91, SD 4.98; Cohen −1.95) and Gemini (mean 76.56, SD 8.53 vs mean 91.62, SD 3.22; Cohen =−3.38). Structured evidence attribution reduced Gemini’s policy decision entropy by 52.6%, from 0.6511 to 0.3083 bits (a change of –0.3428, 95% CI −0.565 to −0.094 bits), but did not uniformly reduce entropy across models or decision fields. Conclusions: Decision stability was not a single property of a generative system but varied by model, decision field, and experimental condition. Structured evidence attribution also produced field-specific rather than uniformly stabilizing effects. Evaluating whether an AI system yields a plausible answer may therefore be insufficient. Reproducibility should also be examined across the components of the decision itself.
 
-### [Effects of Digital Health–Enabled Interventions in Community-Dwelling Older Adults With Physical Frailty: Systematic Review and Meta-Analysis of Randomized Controlled Trials](https://www.jmir.org/article/view/jmir_v28i1e93064)
-
-- Source: `jmir` · published `2026-12-23` · freshness `fresh`
-- Reading value: `53` · status: `scored`
-- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e93064`
-
-Background: Physical frailty is associated with increased risks of disability, hospitalization, and mortality among older adults. Digital health–enabled interventions (DHEIs) may offer accessible and scalable approaches to support older adults with prefrailty or frailty. However, their effectiveness remains uncertain, particularly across different comparator conditions. Objective: This study aimed to evaluate the effectiveness of DHEIs in improving physical function and related health outcomes among community-dwelling older adults with prefrailty or frailty and to examine whether effects differed by comparator type. Methods: Eight electronic databases (PubMed, Embase, CINAHL, Web of Science, MEDLINE, CENTRAL, Wanfang, and CNKI) and ClinicalTrials.gov were searched from inception to October 1, 2026. Peer-reviewed, parallel-group randomized controlled trials (RCTs) of DHEIs involving community-dwelling older adults with prefrailty or frailty were eligible. Studies were categorized by comparator type: usual care or minimal intervention, content-matched nondigital interventions, or other active interventions. Risk of bias was assessed using the Cochrane Risk of Bias 2 tool, and certainty of evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) approach. Random-effects meta-analyses used restricted maximum likelihood estimation and the Hartung-Knapp-Sidik-Jonkman adjustment. Prediction intervals were estimated when appropriate, and leave-one-out sensitivity analyses were performed when sufficient studies were available. Meta-analyses were conducted using R (version 4.2.2). Results: Fifteen RCTs involving 1034 participants were included. Compared with usual care or minimal intervention, DHEIs improved gait speed measured in meters per second (mean difference 0.18, 95% CI 0.09‐0.28; =.02). However, this finding was sensitive to the inclusion of individual studies. No statistically significant pooled effects were observed for handgrip strength, total Short Physical Performance Battery (SPPB) score, gait speed measured in seconds, Timed Up and Go Test (TUGT), SPPB balance score, Five-Times Sit-to-Stand Test, nutritional risk, or quality of life (QoL). Compared with content-matched nondigital interventions, DHEIs did not significantly improve TUGT, gait speed, or 30-second Chair Stand Test performance. Comparisons with other active interventions showed no consistent superiority of DHEIs. Individual trials reported improvements in selected physical function outcomes, but pooled frailty status and QoL findings did not show statistically significant between-group differences. Certainty of evidence was low or very low for most pooled outcomes. Conclusions: DHEIs showed a potentially beneficial effect on gait speed compared with usual care or minimal intervention, but this finding was not robust to sensitivity analyses. Evidence supporting benefits for other physical function and related outcomes was inconsistent, and superiority over content-matched nondigital or other active interventions was not established. Further adequately powered RCTs using standardized outcome measures, appropriate comparators, and clinically meaningful thresholds are needed to determine when DHEIs provide meaningful additional benefits for older adults with prefrailty or frailty. Trial Registration: PROSPERO CRD42024611048; https://www.crd.york.ac.uk/PROSPERO/view/CRD42024611048 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/84bd69c84fc332fbb1a7255aabfb929c" />
-
 ### [Efficacy of a Brief Bullying Bystander Intervention App (STAC-T) Among Students Trained to Defend Targets of Bullying: Group-Randomized Controlled Trial](https://mhealth.jmir.org/2026/1/e89332)
 
 - Source: `jmir_mhealth` · published `2026-12-23` · freshness `fresh`
@@ -3732,17 +3716,17 @@ For decades, television has been one of the most influential technologies in our
 
 - Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
 - Reading value: `53` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss`
 
 A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.
 
-### [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+### [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
 
 - Source: `hn_ai_health_signals` · published `2026-12-28` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://github.com/LayoutXML/Umber-Finch-check`
+- Event: `updated` · identity: `url:https://github.com/LayoutXML/Umber-Finch-check`
 
-Hacker News community signal; score 4.
+Hacker News community signal; score 761.
 
 ### [Doctors rolls out Arbitra Health for US residents](https://www.medicaldevice-network.com/news/doctors-rolls-out-arbitra-health/)
 
@@ -3756,15 +3740,23 @@ Hacker News community signal; score 4.
 
 - Source: `crunchbase_news_feed` · published `2026-12-28` · freshness `fresh`
 - Reading value: `25` · status: `scored`
-- Event: `new` · identity: `url:https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/`
+- Event: `seen` · identity: `url:https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/`
 
 From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year.
+
+### [Online Health Information Seeking Strategies Among Kidney Transplant Recipients in Southwest China: Qualitative Interview Study](https://www.jmir.org/article/view/jmir_v28i1e103463)
+
+- Source: `jmir` · published `2026-12-28` · freshness `fresh`
+- Reading value: `43` · status: `scored`
+- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e103463`
+
+Background: Kidney transplantation is the most effective treatment for end-stage kidney disease, yet it still necessitates long-term postoperative health management. Online health information seeking (OHIS) offers a new opportunity to support self-management among kidney transplant recipients. However, current research lacks an in-depth insight into the strategies that kidney transplant recipients adopt during OHIS. A more nuanced understanding of these strategies may facilitate recipients’ participation in the management of their health. Objective: This study explores the specific experiences and strategies of online health information seeking among kidney transplant recipients, systematically revealing their OHIS characteristics, thus providing a reference from the recipients’ perspective. Methods: This study adopted a qualitative approach. We conducted semistructured, face-to-face, in-depth individual interviews with 34 kidney transplant recipients from October 2025 to February 2026. Thematic analysis was applied to analyze the data. Results: This study identified 3 themes and 9 subthemes, which include (1) motivations and triggers for OHIS, comprising internal drivers and external triggers; (2) channel preferences and behavioral characteristics of OHIS, comprising OHIS channels, OHIS content, and OHIS behavior patterns; and (3) online health information processing strategies, comprising information browsing, information evaluation, information trust, and information verification. Conclusions: The OHIS behavior of kidney transplant recipients comprises a multistage dynamic process that internal motivations and external events jointly drive, covering both information seeking and information processing. Online health information evaluation and trust exhibit a dual-process nature characterized by both heuristic and systematic processing, while some participants’ verification strategies tended to follow a stepwise pattern. Future research can optimize the posttransplant information support from a supply-side perspective on the basis of patients’ varying information processing strategies, providing stratified health guidance to promote safe and informed OHIS, thereby encouraging their active engagement in health management. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/a2e1d7d0b82d29e003e27f1220d03b50" />
 
 ### [Opinion: HIV prevention is being held back by American health policy](https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
 - Reading value: `39` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss`
 
 “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”
 
@@ -3772,9 +3764,17 @@ From the largest IPO to the biggest funding round, investors, founders and start
 
 - Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
 - Reading value: `26` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss`
 
 “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”
+
+### [OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist)
+
+- Source: `hn_ai_health_signals` · published `2026-12-28` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://github.com/Aligned-Institute/owasp-llm-procurement-checklist`
+
+Hacker News community signal; score 33.
 
 ### [Samsung To Showcase Diverse HVAC Solutions at CES 2027](https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027)
 
@@ -3788,7 +3788,7 @@ Samsung Electronics today announced that it will showcase heating, ventilation, 
 
 - Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
 - Reading value: `31` · status: `needs_review`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss`
 
 3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.
 
@@ -3796,9 +3796,17 @@ Samsung Electronics today announced that it will showcase heating, ventilation, 
 
 - Source: `stat_news_feed` · published `2026-12-28` · freshness `fresh`
 - Reading value: `11` · status: `scored`
-- Event: `new` · identity: `url:https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss`
+- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss`
 
 STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.
+
+### [Samsung To Showcase C-Lab Startups at CES 2027](https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027)
+
+- Source: `samsung_newsroom` · published `2026-12-29` · freshness `fresh`
+- Reading value: `18` · status: `needs_review`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027`
+
+Samsung Electronics today announced that it will operate a C-Lab exhibition at CES® 2027, taking place Jan. 6–9 in Las Vegas, to support the global expansion of startups nurtured through its C-Lab programs. The C-Lab exhibition at Eureka Park in Venetian Expo Hall G will feature 15 startups showcasing technologies and services across AI, robotics, […]
 
 ---
 
