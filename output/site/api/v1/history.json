@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T12:33:53+00:00",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-29T20:47:29+00:00",
+  "as_of": "2026-12-30",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
@@ -137,7 +137,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "5 天前",
+      "when": "6 天前",
       "date": "2026-12-24",
       "reasons": {
         "research": "系统绘制173个心理健康LLM基准的内容、构建与评分方法，量化了临床数据稀少、伦理审查与隐藏测试集记录不足等结构性缺陷，对评估研究设计、采购与监管沟通具有直接参考价值；但为范围综述而非基准性能比较，无法据此判断任何具体模型的临床安全性。"
@@ -174,14 +174,12 @@
         "data",
         "analysis"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "rss",
-        "snapshot_observed_at": "2026-12-25T01:20:41+00:00",
         "source_id": "npj_digital_medicine",
         "summary_source": "https://www.nature.com/articles/s41746-026-03607-0",
         "upstream_id": "https://www.nature.com/articles/s41746-026-03607-0"
@@ -276,7 +274,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该 multicenter 研究显示任务分解式 agentic LLM 流程能在四中心真实自由文本 CT 报告上提升 LI-RADS 再分类准确率、跨运行一致性，并在交叉阅片研究中减少阅片时间，为规则密集影像决策提供可复用的设计思路。主要限制是未报告样本代表性细节、错误类型分析及前瞻性临床结局，摘要级证据不能等同于临床获益。"
@@ -314,14 +312,12 @@
         "analysis",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "rss",
-        "snapshot_observed_at": "2026-12-25T01:20:41+00:00",
         "source_id": "npj_digital_medicine",
         "summary_source": "https://www.nature.com/articles/s41746-026-03572-8",
         "upstream_id": "https://www.nature.com/articles/s41746-026-03572-8"
@@ -416,7 +412,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "提供覆盖14个口腔专科、多层推理难度的专家验证基准，并量化前沿模型在病例题上的严重错误与潜在伤害，可用于模型选型与安全评估。限制是摘要仅展示基准构建设计和总体结果，未呈现具体错误类型、模型间差异或独立验证细节。"
@@ -451,14 +447,12 @@
       "stages": [
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "rss",
-        "snapshot_observed_at": "2026-12-25T01:20:41+00:00",
         "source_id": "npj_digital_medicine",
         "summary_source": "https://www.nature.com/articles/s41746-026-03549-7",
         "upstream_id": "https://www.nature.com/articles/s41746-026-03549-7"
@@ -553,7 +547,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究以近9000例常规胃镜的前瞻性实用性比较设计评估CADe，主要终点病理确诊胃肿瘤检出率未见显著差异，并提示可能影响息肉检出和活检行为，对AI内镜研究者设计真实世界评价、避免把试验环境效能外推至临床具有直接价值；但材料仅提供摘要级结果，具体效应量、分组随机化细节和局限性仍需查原文。"
@@ -589,14 +583,12 @@
         "analysis",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nature_biomedical_engineering"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "rss",
-        "snapshot_observed_at": "2026-12-24T19:31:00+00:00",
         "source_id": "nature_biomedical_engineering",
         "summary_source": "https://www.nature.com/articles/s41551-026-01859-5",
         "upstream_id": "https://www.nature.com/articles/s41551-026-01859-5"
@@ -691,7 +683,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。"
@@ -828,7 +820,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。"
@@ -963,7 +955,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "6 天前",
+      "when": "7 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "这是304人、随访12个月的随机对照试验，核心为阴性结果：整体复合终点反而偏向对照组，仅久坐、医疗利用和感知恢复有短期获益且未持续。对数字健康与行为干预研究者有较高方法学价值，尤其是层级复合终点与组成分析结果不一致的解读，以及短信干预的边界条件；但未提供成本与服务端实施细节。"
@@ -1001,14 +993,12 @@
         "analysis",
         "validation"
       ],
-      "event": "seen",
+      "event": "new",
       "provenance": {
         "observed_in_sources": [
           "nature_biomedical_engineering"
         ],
-        "retained_during_source_outage": true,
         "retrieved_via": "rss",
-        "snapshot_observed_at": "2026-12-24T19:31:00+00:00",
         "source_id": "nature_biomedical_engineering",
         "summary_source": "https://www.nature.com/articles/s41551-026-01856-8",
         "upstream_id": "https://www.nature.com/articles/s41551-026-01856-8"
@@ -1103,7 +1093,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。"
@@ -1240,7 +1230,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "该研究基于6个网络站点、8个州、两个季节共逾18万次急诊和住院就诊，提供RSV疫苗在接种超过一年后仍有一定保护力但随时间衰减的结局数据，对加强免疫间隔和真实世界效果评估有直接参考价值；但属观察性测试阴性设计，受残余混杂、数据缺失和就医人群外推性限制。"
@@ -1371,7 +1361,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "12 天前",
+      "when": "13 天前",
       "date": "2026-12-17",
       "reasons": {
         "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
@@ -1504,7 +1494,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
@@ -1631,7 +1621,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
@@ -1759,7 +1749,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
@@ -1887,7 +1877,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
@@ -2013,7 +2003,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
@@ -2142,7 +2132,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
@@ -2271,7 +2261,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
@@ -2400,7 +2390,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "13 天前",
+      "when": "14 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
@@ -2530,7 +2520,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -2659,7 +2649,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -2782,7 +2772,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -2910,7 +2900,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
@@ -3039,7 +3029,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
@@ -3166,7 +3156,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -3294,7 +3284,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -3422,7 +3412,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -3550,7 +3540,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -3679,7 +3669,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -3806,7 +3796,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -3934,7 +3924,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -4064,7 +4054,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -4189,7 +4179,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
@@ -4317,7 +4307,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
@@ -4442,7 +4432,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
@@ -4571,7 +4561,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
@@ -4699,7 +4689,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
@@ -4828,7 +4818,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
@@ -4955,650 +4945,10 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-11",
       "reasons": {
         "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41591-026-04765-0",
-      "t": "用于罕见疾病诊断的推理大语言模型：随机人工智能医生辅助试验",
-      "te": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
-      "s": "在这里，我们介绍 RaDaR（罕见疾病导航器），这是一种用于罕见疾病诊断的开源推理大语言模型（320 亿个参数）。在一项随机医生辅助试验中，与单独的互联网搜索相比，RaDaR 辅助将医生的罕见疾病诊断准确性（主要结果）提高了 21.4 个百分点 (P < 0.0001)。在一项随机医生辅助试验中，与单独使用互联网搜索相比，新开发的用于罕见疾病诊断的大型语言模型极大地提高了医生的诊断准确性。",
-      "se": "Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alone (P < 0.0001). In a randomized physician-assistance trial, a newly developed large language model for rare-disease diagnosis strongly improved physicians’ diagnostic accuracy compared to the use of internet search alone.",
-      "u": "https://www.nature.com/articles/s41591-026-04765-0",
-      "image": "",
-      "src": "Nature Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers",
-          "methods"
-        ]
-      },
-      "stages": [
-        "design",
-        "data",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_medicine",
-        "summary_source": "https://www.nature.com/articles/s41591-026-04765-0",
-        "upstream_id": "https://www.nature.com/articles/s41591-026-04765-0"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 72,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-09T22:28:25+00:00",
-        "input_hash": "1ab41bd1f8aed60e4f59dc60bba52e1d2e461c7ad190e88b099ddbc793712282",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "该研究提供随机医师辅助试验与外部验证，量化了推理LLM对罕见病诊断准确率的提升（21.4个百分点），并给出开源模型与合成数据训练框架，研究者可借鉴其试验设计、消融与回顾性队列评估路径；限制在于摘要未披露样本量、医师资历、对照设置细节与外部验证规模，临床落地效果仍需全文核实。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "507107d9-b512-486c-8300-e06fe5c7a132",
-              "seconds": 1.71,
-              "usage": {
-                "completion_tokens": 176,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 428,
-                "prompt_tokens": 1324,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1500
-              }
-            },
-            "support": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alon",
-            "total": 75
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 6,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "4288b0cc-7575-419a-8a6d-8f68353b4d4e",
-              "seconds": 1.35,
-              "usage": {
-                "completion_tokens": 156,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 172,
-                "prompt_tokens": 1324,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1480
-              }
-            },
-            "support": "In a randomized physician-assistance trial, RaDaR assistance improved physicians’ rare-disease diagnostic accuracy, the primary outcome, by 21.4 percentage points as compared with internet search alon",
-            "total": 69
-          }
-        ],
-        "score": 72,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-09",
-      "reasons": {
-        "research": "该研究提供了随机医师辅助试验与前瞻性回溯队列的量化结果，并公开开源模型和训练框架，为数据稀缺场景下的诊断AI研究与评价设计提供可复用参考；但材料为摘要，缺乏试验样本、终点定义与外部验证细节，临床落地价值仍需全文核实。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43159668",
-      "t": "阿奇霉素预防霍乱患者儿童接触者的感染。",
-      "te": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
-      "s": "背景 阿奇霉素预防是否能有效预防霍乱患者家庭接触者的霍乱弧菌感染尚不确定。阿奇霉素组有 27 名儿童 (8.6%) 发生霍乱弧菌感染，安慰剂组有 67 名儿童 (21.4%) 发生霍乱弧菌感染（风险比，0.41；95% 置信区间 [CI]，0.25 至 0.68；P < 0.001）。",
-      "se": "Background Whether azithromycin prophylaxis is effective in preventing Vibrio cholerae infection among household contacts of patients with cholera is uncertain. V. cholerae infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68; P < 0.001).",
-      "u": "https://doi.org/10.1056/nejmoa2600885",
-      "image": "",
-      "src": "NEJM · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nejm_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "nejm_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43159668",
-        "upstream_id": "43159668"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 70,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-12T00:32:07+00:00",
-        "input_hash": "3f7c2977ad1651c6ef9d8ed8b80be6577b26163fc54f187fd069d102e39c6ed4",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项家庭随机、双盲、安慰剂对照试验显示，单剂阿奇霉素使霍乱家庭接触儿童7天内培养确诊感染从21.4%降至8.6%（HR 0.41），并同步评估了耐药基因的短暂变化，为暴露后预防决策提供了直接证据。限制在于结果仅针对孟加拉国家庭接触儿童、单次暴发场景，耐药宏基因组变化的临床意义与6个月后的长期影响仍需进一步验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "ce596773-f331-4ee6-a5dd-a6a85a3fbd99",
-              "seconds": 1.37,
-              "usage": {
-                "completion_tokens": 207,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 460,
-                "prompt_tokens": 1356,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1563
-              }
-            },
-            "support": "V. cholerae infection occurred in 27 children (8.6%) in the azithromycin group and in 67 (21.4%) in the placebo group (hazard ratio, 0.41; 95% confidence interval [CI], 0.25 to 0.68",
-            "total": 71
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 6,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "1b0efb75-0827-4be2-89ec-dba11a43c259",
-              "seconds": 1.35,
-              "usage": {
-                "completion_tokens": 159,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 204,
-                "prompt_tokens": 1356,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1515
-              }
-            },
-            "support": "Among children who were household contacts of patients with cholera, a single dose of azithromycin resulted in a significantly lower risk of V. cholerae infection than placebo. Changes in the abundanc",
-            "total": 70
-          }
-        ],
-        "score": 70,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-09",
-      "reasons": {
-        "research": "这项家庭随机双盲安慰剂对照试验为霍乱家庭接触者中的儿童提供了单剂阿奇霉素预防可降低感染风险的直接证据，并同步评估了耐药基因的短期与6个月变化；限制在于单国单地区、随访7天为主的感染结局及耐药基因组学解释仍需外部验证。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43159101",
-      "t": "他汀类药物对男性初级心血管疾病预防的长期作用：苏格兰西部冠状动脉预防研究。",
-      "te": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
-      "s": "重要性 他汀类药物长期疗效和安全性的不确定性可能导致心血管疾病一级预防的摄取不理想。通过与常规电子健康记录的链接来确定事件事件和长期试验后他汀类药物的使用（n = 6567 [99.6%]）。",
-      "se": "Importance Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease. Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]).",
-      "u": "https://doi.org/10.1001/jama.2026.22665",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43159101",
-        "upstream_id": "43159101"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-12T00:32:08+00:00",
-        "input_hash": "97a6e16d2b377a971bd53b1a1f2bbf259a7c62a01bafcc64bf315f39c09cdd8b",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项针对随机试验的超长期随访研究，在30年尺度上提供了他汀类药物治疗后遗留心血管获益的观察性证据，可帮助研究者理解长期随访设计中试验后用药混杂与全因死亡终点解读的问题；但试验后大量交叉用药限制了因果归因，主要结局为观察性关联。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "ccd75aec-b4d6-459f-a448-2bae9eacf8cd",
-              "seconds": 1.24,
-              "usage": {
-                "completion_tokens": 160,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 666,
-                "prompt_tokens": 1562,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1722
-              }
-            },
-            "support": "In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of n",
-            "total": 73
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 6,
-              "significance": 7,
-              "usefulness": 6
-            },
-            "kind": "research",
-            "reason": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c032c8af-be28-4358-82cc-48ab5bfedf77",
-              "seconds": 1.39,
-              "usage": {
-                "completion_tokens": 190,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 154,
-                "prompt_tokens": 1562,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1752
-              }
-            },
-            "support": "In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of n",
-            "total": 69
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-09",
-      "reasons": {
-        "research": "这项随机试验的长期随访，时间跨度达30年，为该类试验中所见，显示约5年普伐他汀治疗在高危男性中持续降低心血管事件和心血管死亡率，而全因死亡率未显著下降。该结果可帮助研究者理解长期遗留效应，以及试验后他汀广泛使用对结果解读的影响；但受限于仅纳入男性、单一药物，且为观察性随访，证据并不等同于继续用药的随机证据。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43158682",
-      "t": "脐带挤奶与早期脐带夹闭对无活力的晚期早产儿和足月婴儿的影响：CORDMILK 随机临床试验。",
-      "te": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
-      "s": "重要性 无活力的婴儿可能会受益于胎盘输血，但当需要立即复苏时，延迟脐带结扎通常是不可行的。干预措施 医院随机进行脐带挤奶（在 2 秒内向婴儿挤出约 20 厘米的脐带，并在让脐带重新充满后重复 3 次）或早期脐带夹闭（出生后 60 秒内），持续 6 个月，或直到达到目标样本量的 50%，然后再进行替代干预，此过程持续到达到样本量。",
-      "se": "Importance Nonvigorous infants may benefit from placental transfusion, but delayed cord clamping is often not feasible when immediate resuscitation is required. Interventions Hospitals were randomized to perform either umbilical cord milking (approximately 20 cm of umbilical cord was milked toward the infant over 2 seconds and repeated 3 more times after allowing the cord to refill) or early cord clamping (within 60 seconds after birth) for 6 months or until 50% of the target sample size was reached before crossing over to the alternate intervention, with this process continued until sample size was achieved.",
-      "u": "https://doi.org/10.1001/jama.2026.24529",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43158682",
-        "upstream_id": "43158682"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-10T11:18:30+00:00",
-        "input_hash": "79f2eded461b6a573ddf9282ce88bee393c8a9f2330414dbcef2e9e0e2faa7ad",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项大型多中心整群随机交叉试验在3448例无活力晚期早产儿和足月儿中显示，脐带挤奶相较早断脐未降低中重度HIE或死亡风险，为此前证据有限的急救场景提供了明确的阴性结论；限制在于整群设计、单一国家实施，且摘要未披露具体校正变量与亚组。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "f6702b8f-b8a6-4495-a52d-a17d1279a772",
-              "seconds": 1.86,
-              "usage": {
-                "completion_tokens": 165,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 709,
-                "prompt_tokens": 1605,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1770
-              }
-            },
-            "support": "Among nonvigorous late preterm and term infants, umbilical cord milking did not reduce the risk of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization compared",
-            "total": 72
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "b1115c98-bd76-4288-b848-f075ce3d9f6a",
-              "seconds": 1.66,
-              "usage": {
-                "completion_tokens": 161,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 197,
-                "prompt_tokens": 1605,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1766
-              }
-            },
-            "support": "Among nonvigorous late preterm and term infants, umbilical cord milking did not reduce the risk of moderate to severe hypoxic-ischemic encephalopathy or death during the birth hospitalization compared",
-            "total": 71
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-09",
-      "reasons": {
-        "research": "这项多中心整群随机交叉试验在3448例无活力晚期早产与足月儿中显示，脐带挤奶相比早断脐未降低中重度HIE或死亡风险，为新生儿复苏场景提供了明确的阴性证据；但整群随机设计、印度单地域人群及复合结局限制了向其他人群的直接外推。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43158512",
-      "t": "Sacituzumab Tirumotecan 治疗未经治疗的晚期三阴性乳腺癌。",
-      "te": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
-      "s": "背景 Sacituzumab tirumotecan 是一种滋养层细胞表面抗原 2 定向抗体药物偶联物，对既往接受过治疗的晚期三阴性乳腺癌患者具有临床活性。在中位随访 13.2 个月时，沙妥珠单抗替鲁莫特康组的中位无进展生存期为 12.1 个月，化疗组为 6.0 个月（疾病进展或死亡的风险比，0.41；95% 置信区间 [CI]，0.32 至 0.52；P < 0.001）；基于治疗政策策略的预先指定的补充分析结果相似（风险比，0.41；95% CI，0.32 至 0.52）。",
-      "se": "Background Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer. At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death, 0.41; 95% confidence interval [CI], 0.32 to 0.52; P < 0.001); results were similar in a prespecified supplementary analysis based on a treatment-policy strategy (hazard ratio, 0.41; 95% CI, 0.32 to 0.52).",
-      "u": "https://doi.org/10.1056/nejmoa2611997",
-      "image": "",
-      "src": "NEJM · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nejm_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "nejm_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43158512",
-        "upstream_id": "43158512"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 75,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-10T11:18:31+00:00",
-        "input_hash": "bbff901594699890978ba93a82f027529ac2553583c094597b133578b9345ecc",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是一项在中国71个中心开展的3期随机对照试验，首次报告sacituzumab tirumotecan一线治疗晚期TNBC的PFS显著获益（12.1 vs 6.0个月，HR 0.41），研究设计、分层因素与期中分析边界清晰，可供研究者判断该ADC在一线治疗中的定位与后续试验设计参考；主要限制是随访仅13.2个月、OS尚未成熟且几乎全部患者PD-L1 CPS<10，外推需谨慎。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "5d09212a-b2ac-4ddc-bb10-16a304388885",
-              "seconds": 2.46,
-              "usage": {
-                "completion_tokens": 227,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 447,
-                "prompt_tokens": 1343,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1570
-              }
-            },
-            "support": "At a median follow-up of 13.2 months, the median progression-free survival was 12.1 months with sacituzumab tirumotecan and 6.0 months with chemotherapy (hazard ratio for disease progression or death,",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "aba6c7d6-70a8-48e4-9068-cf8901bf3076",
-              "seconds": 1.99,
-              "usage": {
-                "completion_tokens": 183,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 191,
-                "prompt_tokens": 1343,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1526
-              }
-            },
-            "support": "Among 537 patients who underwent randomization (267 to sacituzumab tirumotecan and 270 to chemotherapy), 536 (99.8%) had a PD-L1 combined positive score of less than 10.",
-            "total": 74
-          }
-        ],
-        "score": 75,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-09",
-      "reasons": {
-        "research": "这项III期随机对照试验显示，在未经治疗的晚期三阴性乳腺癌中，sacituzumab tirumotecan较化疗显著延长无进展生存期（12.1 vs 6.0个月，HR 0.41），为TROP2 ADC一线应用提供了直接随机证据，研究者可关注其开放标签设计、PD-L1 CPS≥10人群占比极低及OS仅达首次期中分析界限等限制。"
       },
       "historical": true
     }
@@ -5693,17 +5043,6 @@
         "pmid:43172233",
         "pmid:43170720",
         "url:https://www.nature.com/articles/s41591-026-04766-z"
-      ],
-      "minutes": 3
-    },
-    {
-      "date": "2026-12-09",
-      "item_ids": [
-        "pmid:43158512",
-        "url:https://www.nature.com/articles/s41591-026-04765-0",
-        "pmid:43158682",
-        "pmid:43159101",
-        "pmid:43159668"
       ],
       "minutes": 3
     }

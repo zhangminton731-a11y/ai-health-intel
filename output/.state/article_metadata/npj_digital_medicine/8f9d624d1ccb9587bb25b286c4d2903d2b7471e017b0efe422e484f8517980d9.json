@@ -1,0 +1,5 @@
+{
+  "summary": "Advances in multi-omics and molecular profiling have increased the resolution at which diseases can be studied, yet this has not translated into better prediction or clinical benefit. We examine the scale-performance gap—the disconnect between biological granularity and predictive utility—and argue that macro-level phenotypic features often outperform micro-level data such as polygenic risk scores. We introduce marginal predictive efficiency as a framework to identify which biological scales offer the greatest clinical impact in personalized medicine.",
+  "summary_source": "https://www.nature.com/articles/s41746-026-03625-y",
+  "url": "https://www.nature.com/articles/s41746-026-03625-y"
+}
