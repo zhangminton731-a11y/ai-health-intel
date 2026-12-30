@@ -54,7 +54,7 @@ While large language models (LLMs) hold transformative potential for medicine, t
 
 - Source: `annals_internal_abstracts` · published `2026-12-29` · freshness `fresh`
 - Reading value: `72` · status: `scored`
-- Event: `new` · identity: `pmid:43250283`
+- Event: `seen` · identity: `pmid:43250283`
 
 <h4>Background</h4>Endoscopist adenoma detection rate (ADR) is a colonoscopy quality measure inversely associated with postcolonoscopy risk for colorectal cancer (CRC). Whether this relationship varies across baseline colonoscopy findings is unclear.<h4>Objective</h4>To evaluate the association between endoscopist ADR and postcolonoscopy CRC incidence across baseline colonoscopy finding groups (that is, no adenoma and low-, intermediate-, and high-risk adenomas).<h4>Design</h4>Retrospective cohort study.<h4>Setting</h4>Kaiser Permanente Northern California.<h4>Patients</h4>Average-risk patients aged 50 to 75 years in 2010 to 2017 with a baseline colonoscopy with either normal findings or adenoma removal.<h4>Measurements</h4>A cancer registry was used to ascertain CRC diagnoses. Low detectors had ADRs below 25%, and high detectors had ADRs of at least 25%. Fine-Gray subdistribution hazards models were used to estimate adjusted CRC cumulative incidence functions and multivariable subdistribution hazard ratios comparing patients of low (referent) versus high detectors while accounting for clustering by endoscopist and adjusting for age, sex, race and ethnicity, body mass index, Charlson Comorbidity Index score, tobacco smoking history, alcohol use history, baseline colonoscopy indication, and procedure year.<h4>Results</h4>Among 137 289 eligible patients, median follow-up time was 8.9 years (IQR, 6.5 to 11.2 years). Adjusted 10-year estimates of CRC cumulative incidence for high versus low detectors were 0.2% versus 0.4% in the no adenoma group (difference, 0.2 percentage point [95% CI, 0.1 to 0.3 percentage point]), 0.3% versus 0.6% in the low-risk adenoma group (difference, 0.3 percentage point [CI, 0.1 to 0.5 percentage point]), 0.2% versus 1.1% in the intermediate-risk adenoma group (difference, 0.9 percentage point [CI, 0.1 to 1.8 percentage point]), and 0.9% versus 1.3% in the high-risk adenoma group (difference, 0.4 percentage point [CI, -0.1 to 1.0 percentage point]). Multivariable CRC subdistribution hazards were consistently lower among patients of high versus low detectors across baseline colonoscopy findings.<h4>Limitation</h4>Unmeasured confounding.<h4>Conclusion</h4>Higher endoscopist ADR was strongly associated with lower postcolonoscopy CRC incidence across baseline colonoscopy findings.<h4>Primary funding source</h4>National Cancer Institute and Permanente Medical Group.
 
@@ -660,7 +660,7 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
 
 FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
 
@@ -668,7 +668,7 @@ FDA today approved Hibsago (bepirovirsen) injection, in combination with existin
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
 
 Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
 
@@ -676,7 +676,7 @@ Today, the U.S. Food and Drug Administration approved the first generic of Clima
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
 
 The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
 
@@ -692,7 +692,7 @@ The U.S. Food and Drug Administration today released final guidance establishing
 
 - Source: `fda_press` · published `2026-10-22` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
 
 FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
@@ -764,7 +764,7 @@ Professor Michael Yaffe and six MIT alumni are honored for their outstanding pro
 
 - Source: `fda_press` · published `2026-10-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
 
 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
 
@@ -820,7 +820,7 @@ Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized art
 
 - Source: `fda_press` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
 
 The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
@@ -908,7 +908,7 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 
 - Source: `fda_press` · published `2026-11-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
 
 The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
@@ -1020,7 +1020,7 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 
 - Source: `fda_press` · published `2026-11-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
 
 FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
@@ -1188,7 +1188,7 @@ Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, hon
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
 
 FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
 
@@ -1196,7 +1196,7 @@ FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help p
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
 
 FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
 
@@ -1236,7 +1236,7 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 - Source: `fda_press` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
 
 FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
@@ -1324,7 +1324,7 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
 
 The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
 
@@ -1332,7 +1332,7 @@ The FDA today approved Wilserdly (giredestrant), used alone after surgery in adu
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
 
 The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
@@ -2020,7 +2020,7 @@ HASTS doctoral student Thea Applebaum Licht researches the institutional, financ
 
 - Source: `fda_press` · published `2026-12-03` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
 
 FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
 
@@ -2244,7 +2244,7 @@ No summary supplied by the source.
 
 - Source: `fda_press` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
 
 The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
@@ -2564,7 +2564,7 @@ No summary supplied by the source.
 
 - Source: `fda_press` · published `2026-12-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
 
 FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
 
@@ -2572,7 +2572,7 @@ FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmu
 
 - Source: `fda_press` · published `2026-12-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
 
 The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
 
@@ -2804,7 +2804,7 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 
 - Source: `fda_press` · published `2026-12-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
 
 The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
 
@@ -2812,7 +2812,7 @@ The U.S. Food and Drug Administration today announced it has has finalized two g
 
 - Source: `fda_press` · published `2026-12-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
 
 FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
 
@@ -2820,7 +2820,7 @@ FDA granted the first FDA marketing authorizations for drugs of abuse tests inte
 
 - Source: `fda_press` · published `2026-12-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
 
 Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
@@ -3208,14 +3208,6 @@ Notice NOT-AR-27-002 from the NIH Guide for Grants and Contracts
 
 <figure><div><img src="https://imgproxy.divecdn.com/0Uw8nWjXdQSMxzCC8skf9sJbVq4d2o8ZvMiLtiAHSas/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy04MTkzMTMwNy5qcGc=.webp"/></div></figure><p>The agreement is separate from a consent decree Philips struck with the Food and Drug Administration that blocked the sale of certain respiratory devices in the U.S.</p>
 
-### [Podcast: TMS for depression treatment: ready for prime time?](https://www.medicaldevice-network.com/comment/podcast-tms-for-depression-treatment-ready-for-prime-time/)
-
-- Source: `medical_device_network` · published `2026-12-22` · freshness `fresh`
-- Reading value: `26` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/comment/podcast-tms-for-depression-treatment-ready-for-prime-time/`
-
-<p>Improvements to how transcranial magnetic stimulation (TMS) works and is delivered is giving it a rising position in the depression landscape.</p> <p>The post <a href="https://www.medicaldevice-network.com/comment/podcast-tms-for-depression-treatment-ready-for-prime-time/">Podcast: TMS for depression treatment: ready for prime time?</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
 ### [Quality, Understandability, Actionability, and Readability of Generative AI Patient Education for Comorbid Hypertension and Diabetes: Cross-Sectional Benchmarking Study](https://medinform.jmir.org/2026/1/e102327)
 
 - Source: `jmir_medinform` · published `2026-12-22` · freshness `fresh`
@@ -3223,14 +3215,6 @@ Notice NOT-AR-27-002 from the NIH Guide for Grants and Contracts
 - Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e102327`
 
 Background: Patients with comorbid hypertension and diabetes require sustained self-management support. Generative AI (GenAI) may support patient education, but the quality, readability, understandability, and actionability of its outputs remain insufficiently characterized. Objective: This study aimed to compare patient education materials generated by 16 GenAI platforms for patients with comorbid hypertension and diabetes. Methods: Eighty guideline-based English-language questions were submitted to 16 GenAI platforms (1280 responses). Two blinded raters assessed understandability, actionability, and quality using the Patient Education Materials Assessment Tool for Printable Materials (PEMAT-P), 36-Item Ensuring Quality Information for Patients (EQIP-36), and the Global Quality Score (GQS); 6 readability formulas and 1 modified weighted-word score assessed readability and lexical complexity. Analyses included question-matched Friedman and Holm-adjusted pairwise tests, correlations, a regularized network, and 7-indicator Gaussian mixture latent profile analysis. Results: Median understandability and actionability were 75.0 and 20.0, respectively. Platform differences were significant for Patient Education Materials Assessment Tool for Printable Materials—Understandability (PEMAT-P-U), Patient Education Materials Assessment Tool for Printable Materials—Actionability (PEMAT-P-A), and EQIP-36 (all Holm-adjusted <.001); 49 of 120 actionability and 80 of 120 EQIP-36 pairwise comparisons remained significant. The network showed positive conditional associations of EQIP-36 with word count (0.457) and actionability (0.435). The 4-class solution was dominated by GQS: profile 2 contained all 378 (29.5%) responses rated ≤3, profile 4 contained all 124 (9.7%) rated 5, and profiles 1 and 3 split the 778 responses rated 4 into 281 (22.0%) and 497 (38.8%) texts, respectively, with differing lengths and patient education scores. Conclusions: GenAI patient education responses showed greater understandability than actionability and varied substantially across platforms. Network associations were noncausal, and the 4 profiles were GQS-dominated descriptive groupings rather than independently established multidimensional latent types. Clinical accuracy and safety were not independently assessed. Patient-facing use should prioritize actionable, health-literacy-sensitive information and appropriate clinical oversight.
-
-### [Quantivly secures $7.5m to expand AI imaging platform](https://www.medicaldevice-network.com/news/quantivly-expand-ai-imaging-platform/)
-
-- Source: `medical_device_network` · published `2026-12-22` · freshness `fresh`
-- Reading value: `31` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/news/quantivly-expand-ai-imaging-platform/`
-
-<p>Quantivly has secured $7.5m in a Series A financing round led by HEP to expand its AI software platform for medical imaging operations.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/quantivly-expand-ai-imaging-platform/">Quantivly secures $7.5m to expand AI imaging platform</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
 ### [Reasoning, Image Input, and Prompt Language of Open-Weight Vision-Language Models on the Japanese Diagnostic Radiology Board Examination: Comparative Evaluation Study](https://ai.jmir.org/2026/1/e107182/)
 
@@ -3416,14 +3400,6 @@ Background: Bullying is a significant problem in the United States. The majority
 
 <strong>Background:</strong> Poor adherence to topical ocular medication is a major driver of uncontrolled glaucoma, and objective adherence monitoring remains an unmet need in mobile and connected health. Accelerometer-based smart eye drop bottles that use AI to classify bottle-motion waveforms can record instillation motions automatically. However, a bottle motion that resembles instillation does not establish that a drop reached the ocular surface, and this dose-delivery gap has rarely been tested. <strong>Objective:</strong> This study aimed to quantify the agreement between AI/sensor-classified instillation motions from a smart eye drop bottle and a fluorescein-based reference standard for ocular-surface delivery, primarily the proportion of sensor-positive events with delivery (positive predictive value [PPV]) and its complement, the false-assurance rate. <strong>Methods:</strong> In this prospective cross-sectional validation study, 100 consecutive ophthalmology outpatients each made 1 unaided instillation attempt with a sensor-equipped bottle containing 0.2% fluorescein. Bottle-motion waveforms were classified by previously developed bidirectional long short-term memory models. Blue-light slit-lamp photographs of the ocular surface obtained immediately before and within 30 seconds after instillation served as the reference standard; after an initial judgment by 1 ophthalmologist, they were graded again by that ophthalmologist and a second ophthalmologist, working independently and masked to the AI/sensor output and to each other’s grades. Each paired observation was classified as concordant, false negative (delivery without a sensor-positive event), or false assurance (a sensor-positive event without delivery). The primary outcome was the PPV. Exact 95% CIs were calculated. Reporting followed the Standards for Reporting of Diagnostic Accuracy Studies 2015 statement. <strong>Results:</strong> The 2 graders agreed on the delivery classification for all 100 participants (Cohen κ=1.00). There were 98 concordant positive observations, 1 false negative, 1 false-assurance event, and no concordant negative observation. The PPV was 99% (98/99; 95% CI 94.5%-99.97%). The false-assurance rate was 1% (1/99). Because it rested on a single event, its 95% CI was wide (0.03%-5.5%); the upper limit corresponds to approximately 20 credited but undelivered doses per year in a once-daily regimen. Sensitivity was 99% (98/99; 95% CI 94.5%-99.97%), and overall agreement was 98% (98/100; 95% CI 93%-99.8%). Both discordant events occurred with bilateral instillation. <strong>Conclusions:</strong> Under supervised clinic conditions, a sensor-positive event from this smart eye drop bottle corresponded to fluorescein-confirmed ocular-surface delivery in 98 of 99 cases. Because 99 of 100 attempts delivered the drop, this reflects concordance under high-delivery conditions and not the sensor’s ability to detect nondelivery. The false-assurance rate was low but imprecisely estimated, and a true rate several times higher than the observed 1% cannot be excluded. These findings support, but do not yet establish, the use of sensor records as evidence of delivered doses; longitudinal home-use studies in patients with glaucoma are needed before such records guide individual treatment decisions. <strong>Trial Registration:</strong> UMIN Clinical Trials Registry UMIN000061457; https://tinyurl.com/4z5etbcd
 
-### [How health insurance decides who deserves care and coverage](https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `39` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss`
-
-Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.
-
 ### [MedCity FemFwd: Analyzing Payment Gaps Between Female and Male Procedures](https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/)
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
@@ -3472,14 +3448,6 @@ H. pylori infection is the leading risk factor for gastric cancer. Scientists te
 
 Background: Intestinal stricture is a complication of ulcerative colitis (UC) that is associated with poor long-term outcomes. Assessment of stricture primarily relies on endoscopy, which increases patient burden and health care costs. Therefore, developing a noninvasive and cost-effective tool for early identification of existing strictures is of significant clinical importance and can help guide appropriate clinical management. Objective: This study aimed to develop and validate a noninvasive diagnostic model using explainable machine learning (ML) techniques to facilitate the early identification of intestinal stricture in patients with UC, thereby supporting treatment decisions, improving clinical outcomes, and reducing health care costs. Methods: We retrospectively included 648 adult patients diagnosed with UC at the First Affiliated Hospital of Guangxi Medical University between January 2015 and April 2025. Least absolute shrinkage and selection operator regression and the Boruta algorithm were used for feature selection, and 8 ML diagnostic models were constructed. Model performance was evaluated using the area under the receiver operating characteristic curve (AUC), calibration curves, and decision curve analysis, while the area under the precision-recall curve was used to assess the ability to identify positive cases. Shapley additive explanations (SHAP) analysis and nomogram construction were performed to enhance model interpretability. Results: Among the candidate variables, the partial Mayo score (pMayo), albumin, high-sensitivity C-reactive protein (hsCRP), and hematocrit were selected to construct the predictive models. Both logistic regression (LR) and categorical boosting (CatBoost) models showed good overall predictive performance, with AUCs of 0.858 and 0.852, respectively. The LR model showed better discrimination and precision-recall performance, whereas both models exhibited comparable calibration performance and clinical net benefits. Multivariable LR analysis showed that the LR model showed that pMayo (<.001) and hsCRP (=.03) were independently associated with intestinal stricture, and a nomogram was constructed. SHAP analysis identified pMayo, hsCRP, albumin, and hematocrit as the most influential predictors in the CatBoost model. Conclusions: This explainable and noninvasive model demonstrated robust predictive performance for intestinal stricture in UC. It may serve as an effective adjunct to clinical decision-making by facilitating early identification of intestinal stricture and supporting timely and targeted interventions.
 
-### [Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.](https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `35` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss`
-
-“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.
-
 ### [OpZira submits application for AdaptDx Pro’s CE mark](https://www.medicaldevice-network.com/news/opzira-adaptdx-pros-ce-mark/)
 
 - Source: `medical_device_network` · published `2026-12-23` · freshness `fresh`
@@ -3504,14 +3472,6 @@ Background: Intestinal stricture is a complication of ulcerative colitis (UC) th
 
 A small study suggests surgery to revise previous limb amputations could enhance the feeling of "embodiment" for above-the-knee prosthesis users.
 
-### [STAT+: AstraZeneca licenses RNA therapy for respiratory diseases](https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `50` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss`
-
-AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.
-
 ### [STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules](https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss)
 
 - Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
@@ -3519,14 +3479,6 @@ AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Is
 - Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss`
 
 Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.
-
-### [STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more](https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `34` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss`
-
-Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs
 
 ### [STEP-Risk: a multicenter risk prediction framework for cardiac surgery patients](https://www.nature.com/articles/s41746-026-03592-4)
 
@@ -3782,7 +3734,7 @@ From the largest IPO to the biggest funding round, investors, founders and start
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://iamtechartist.com/medical-imaging/`
 
-Hacker News community signal; score 134.
+Hacker News community signal; score 148.
 
 ### [Online Health Information Seeking Strategies Among Kidney Transplant Recipients in Southwest China: Qualitative Interview Study](https://www.jmir.org/article/view/jmir_v28i1e103463)
 
@@ -3844,9 +3796,9 @@ Overdoses are back to pre-pandemic levels. But addiction experts worry about tre
 
 - Source: `hn_ai_health_signals` · published `2026-12-29` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/`
+- Event: `updated` · identity: `url:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/`
 
-Hacker News community signal; score 75.
+Hacker News community signal; score 164.
 
 ### [AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis](https://www.jmir.org/article/view/jmir_v28i1e109329)
 
@@ -3862,15 +3814,15 @@ Background: Pulmonary hypertension (PH) requires invasive hemodynamic confirmati
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner`
 
-Hacker News community signal; score 626.
+Hacker News community signal; score 651.
 
 ### [Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172)
 
 - Source: `hn_ai_health_signals` · published `2026-12-29` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://news.ycombinator.com/item?id=51104172`
+- Event: `updated` · identity: `url:https://news.ycombinator.com/item?id=51104172`
 
-Hacker News community signal; score 68.
+Hacker News community signal; score 81.
 
 ### [Association Between Implementation of a Rule-Based Diagnosis and Coding Assistance System and Inpatient Medical Record Front-Page Quality: Single-Center Retrospective Interrupted Time-Series Study](https://medinform.jmir.org/2026/1/e109286)
 
@@ -3900,7 +3852,7 @@ Hacker News community signal; score 68.
 
 - Source: `annals_internal_abstracts` · published `2026-12-29` · freshness `fresh`
 - Reading value: `68` · status: `scored`
-- Event: `new` · identity: `pmid:43250284`
+- Event: `seen` · identity: `pmid:43250284`
 
 <h4>Background</h4>The 4.0-cm primary tumor threshold to consider adjuvant chemotherapy in early-stage non-small cell lung cancer (NSCLC) was based on exploratory analyses yet still guides clinical consideration of adjuvant therapy and informs adjuvant trial enrollment criteria.<h4>Objective</h4>To assess the 4.0-cm threshold for use and survival impact of adjuvant chemotherapy.<h4>Design</h4>Regression discontinuity design.<h4>Setting</h4>Data extracted from SEER-17 (Surveillance, Epidemiology, and End Results Program), 2009 to 2023.<h4>Participants</h4>Postsurgical patients aged 20 to 70 years with stage I to II NSCLC (N0M0 [American Joint Committee on Cancer 8th Edition Cancer Staging Manual]).<h4>Intervention</h4>Adjuvant chemotherapy.<h4>Measurements</h4>Overall and NSCLC-specific survival.<h4>Results</h4>Among 44 837 patients, documented use of adjuvant chemotherapy increased with tumor size, from 4.2% (<3 cm) to 12.7% (3 to <4 cm), 36.2% (4 to <5 cm), and 47.1% (5 to 7 cm). Despite clear discontinuity in adjuvant chemotherapy use around the 4.0-cm threshold, no corresponding discontinuity in survival was observed. For patients marginally crossing this threshold, the estimated increase in absolute 5-year overall survival ranged from 1 (95% CI, -3 to 6) to 4 (95% CI, -5 to 13) percentage points (diagnostic years 2009 to 2018) depending on the method. At 10-year follow-up (diagnostic years 2009 to 2013), the estimated absolute difference in overall survival ranged from -3 (95% CI, -9 to 3) to 1 (95% CI, -9 to 11) percentage point.<h4>Limitations</h4>The study only applies to node-negative tumors at the 4.0-cm threshold and lacks data for recently approved targeted therapies and immunotherapies. Causal interpretation assumes that confounders vary smoothly across the threshold; this was assessed for observed covariates but was not testable for smoking or performance status.<h4>Conclusion</h4>The findings suggest that the observed modest increase in use of adjuvant chemotherapy for node-negative, surgically resected NSCLC above the 4.0-cm tumor size threshold did not translate into a measurable survival difference immediately around this threshold.<h4>Primary funding source</h4>Stanford University (Translational Research and Applied Medicine pilot grant).
 
@@ -3960,6 +3912,14 @@ Access to drug prevention education often depends on where a young person goes t
 
 &lt;strong&gt;Background:&lt;/strong&gt; Focal liver lesions (FLLs) are common and heterogeneous, and accurate diagnosis is essential in routine clinical practice. Large language models (LLMs) can interpret text-based radiology reports, but their diagnostic performance in assessing FLLs remains uncertain. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to evaluate the diagnostic performance of LLMs for FLLs by using text-based radiology reports, including comparisons with human readers and assisted workflows. &lt;strong&gt;Methods:&lt;/strong&gt; A systematic search of the PubMed, Web of Science, Embase, Cochrane Library, Scopus, and Ovid MEDLINE databases (studies published from January 1, 2020, to December 29, 2025) was performed. Findings were synthesized narratively by diagnostic task, report source, reference standard, and model configuration, with human reader comparisons and assisted workflows summarized separately. Exploratory bivariate random-effects meta-analysis provided supplementary estimates for hepatocellular carcinoma (HCC), overall malignancy, and non-HCC malignancy. It was restricted to general-purpose LLMs evaluated using real clinical cases against histopathological or composite clinical reference standards. Sensitivity analyses included one-at-a-time configuration replacement, evaluation of all 36 eligible configuration combinations, and leave-one-out sensitivity analysis. &lt;strong&gt;Results:&lt;/strong&gt; A total of 7 studies were included. Narrative synthesis showed variable classification performance across expert-consensus and synthetic-report evaluations. Model and prompting changes did not produce uniform improvements. Relative performance against human readers varied by reader and performance measure, and LLM assistance did not consistently improve accuracy. Exploratory pooling of 4 clinical studies (1188 lesions) yielded an HCC sensitivity of 69.7% (95% CI 51.8%-83.2%) and a specificity of 88.4% (95% CI 75.5%-95%). Both secondary analyses pooled data from the same 2 studies (557 lesions), yielding a sensitivity and specificity of 77.7% (95% CI 69%-84.5%) and 92.7% (95% CI 36.9%-99.6%) for non-HCC malignancy and 96.4% (95% CI 77.1%-99.5%) and 54.5% (95% CI 31.5%-75.7%) for overall malignancy, respectively. Substantial heterogeneity and boundary covariance estimates limited the interpretation of pooled estimates. Configuration replacement affected HCC pooled sensitivity more than specificity. &lt;strong&gt;Conclusions:&lt;/strong&gt; LLMs show potential for FLL assessment using radiology report text, but performance varies across tasks and configurations. Current evidence remains insufficient to establish clinical reliability or consistent improvements with LLM assistance. &lt;strong&gt;Trial Registration:&lt;/strong&gt; PROSPERO International Prospective Register of Systematic Reviews CRD420251240878; https://www.crd.york.ac.uk/PROSPERO/view/CRD420251240878 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/b9747b8cbf6d375ae681037f61d13db8" />
 
+### [Podcast: Elixir Medical’s 2027 outlook](https://www.medicaldevice-network.com/comment/podcast-elixir-medicals-2027-outlook/)
+
+- Source: `medical_device_network` · published `2026-12-29` · freshness `fresh`
+- Reading value: `17` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/comment/podcast-elixir-medicals-2027-outlook/`
+
+<p>Elixir Medical develops vascular intervention devices for coronary and peripheral artery disease.</p> <p>The post <a href="https://www.medicaldevice-network.com/comment/podcast-elixir-medicals-2027-outlook/">Podcast: Elixir Medical&#8217;s 2027 outlook</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
 ### [Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning](https://medinform.jmir.org/2026/1/e107425)
 
 - Source: `jmir_medinform` · published `2026-12-29` · freshness `fresh`
@@ -4000,13 +3960,53 @@ STAT asked experts about the most important research in clinical AI published in
 
 Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.
 
+### [8 charts that show just how broken the U.S. health insurance system really is](https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-30` · freshness `fresh`
+- Reading value: `30` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss`
+
+STAT's “Out of Pocket, Out of Reach" series is investigating why America's employer-based health insurance is so costly.
+
+### [BIOTRONIK Neuro secures FDA approval for Prospera RM+ stimulator](https://www.medicaldevice-network.com/news/biotronik-neuro-fda-prospera-rm/)
+
+- Source: `medical_device_network` · published `2026-12-30` · freshness `fresh`
+- Reading value: `48` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/biotronik-neuro-fda-prospera-rm/`
+
+<p>The US FDA has approved BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator (SCS) featuring automated physical movement tracking.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/biotronik-neuro-fda-prospera-rm/">BIOTRONIK Neuro secures FDA approval for Prospera RM+ stimulator</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Opinion: How the U.S. medical school association thinks about AI](https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-30` · freshness `fresh`
+- Reading value: `26` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss`
+
+“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.
+
+### [Opinion: STAT readers’ hottest takes on medicine in 2026](https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-30` · freshness `fresh`
+- Reading value: `23` · status: `needs_review`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss`
+
+Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.
+
 ### [Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027](https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027)
 
 - Source: `samsung_newsroom` · published `2026-12-30` · freshness `fresh`
 - Reading value: `9` · status: `scored`
-- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027`
+- Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027`
 
 Samsung Electronics today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES® 2027. The lineup includes the 57-inch Odyssey Neo G9 and the 45-inch Odyssey OLED G9, as well as the 49-inch Odyssey OLED G9, 32-inch Odyssey OLED […]
+
+### [STAT+: 3 key issues to watch at the FDA in 2027](https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-30` · freshness `fresh`
+- Reading value: `41` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss`
+
+Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.
 
 ---
 
