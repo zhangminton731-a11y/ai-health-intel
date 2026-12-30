@@ -1,9 +1,146 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T20:47:29+00:00",
+  "generated_at": "2026-12-30T01:52:51+00:00",
   "as_of": "2026-12-30",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "pmid:43250283",
+      "t": "基线结肠镜检查结果中内窥镜医师表现与后续结直肠癌风险的关联。",
+      "te": "Association of Endoscopist Performance With Subsequent Colorectal Cancer Risk Across Baseline Colonoscopy Findings.",
+      "s": "背景 内镜医师腺瘤检出率 (ADR) 是一项结肠镜检查质量指标，与结肠镜检查后结直肠癌 (CRC) 风险呈负相关。这种关系是否因基线结肠镜检查结果而异尚不清楚。目的 评估基线结肠镜检查结果组（即无腺瘤和低、中、高风险腺瘤）内镜医师 ADR 与结肠镜检查后 CRC 发生率之间的关联。设计回顾性队列研究。设置 Kaiser Permanente 北加州。患者 2010 年至 2017 年年龄为 50 至 75 岁的平均风险患者，基线结肠镜检查结果正常或腺瘤已切除。测量 癌症登记用于确定 CRC 诊断。低检测器的 ADR 低于 25%，高检测器的 ADR 至少为 25%。",
+      "se": "Background Endoscopist adenoma detection rate (ADR) is a colonoscopy quality measure inversely associated with postcolonoscopy risk for colorectal cancer (CRC). Whether this relationship varies across baseline colonoscopy findings is unclear. Objective To evaluate the association between endoscopist ADR and postcolonoscopy CRC incidence across baseline colonoscopy finding groups (that is, no adenoma and low-, intermediate-, and high-risk adenomas). Design Retrospective cohort study. Setting Kaiser Permanente Northern California. Patients Average-risk patients aged 50 to 75 years in 2010 to 2017 with a baseline colonoscopy with either normal findings or adenoma removal. Measurements A cancer registry was used to ascertain CRC diagnoses. Low detectors had ADRs below 25%, and high detectors had ADRs of at least 25%.",
+      "u": "https://doi.org/10.7326/annals-26-01108",
+      "image": "",
+      "src": "Annals of Internal Medicine · 摘要索引",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "business"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers"
+        ]
+      },
+      "stages": [
+        "design",
+        "analysis"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "annals_internal_abstracts"
+        ],
+        "retrieved_via": "europe_pmc",
+        "source_id": "annals_internal_abstracts",
+        "summary_source": "https://europepmc.org/article/MED/43250283",
+        "upstream_id": "43250283"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 72,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-30T01:53:11+00:00",
+        "input_hash": "b63e589f34e143b0475fa435720057d404c69da181236affda04f733ba9175b4",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该队列按基线结肠镜所见分层，量化了内镜医师ADR与结肠镜后结直肠癌风险的关联，对质量指标如何用于不同风险人群的随访和质控有直接参考；但属观察性研究、未测混杂且高�危腺瘤组差异不显著，不能据此作因果表述。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 8,
+              "novelty": 6,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该回顾性队列研究按基线结肠镜发现分层，量化了内镜医师腺瘤检出率与结肠镜后结直肠癌发病的关联，可用于风险分层随访和内镜质量控制；但属观察性设计，存在未测量混杂，不能据此推断因果或改变单次筛查效果。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "7d346c5c-6eda-4ce8-883b-a052f9b6a64f",
+              "seconds": 1.47,
+              "usage": {
+                "completion_tokens": 132,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 768,
+                "prompt_cache_miss_tokens": 689,
+                "prompt_tokens": 1457,
+                "prompt_tokens_details": {
+                  "cached_tokens": 768
+                },
+                "total_tokens": 1589
+              }
+            },
+            "support": "Higher endoscopist ADR was strongly associated with lower postcolonoscopy CRC incidence across baseline colonoscopy findings.",
+            "total": 73
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该队列按基线结肠镜所见分层，量化了内镜医师ADR与结肠镜后结直肠癌风险的关联，对质量指标如何用于不同风险人群的随访和质控有直接参考；但属观察性研究、未测混杂且高�危腺瘤组差异不显著，不能据此作因果表述。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "e2f39501-018a-469a-b0f6-dd7da72763b4",
+              "seconds": 1.24,
+              "usage": {
+                "completion_tokens": 148,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1280,
+                "prompt_cache_miss_tokens": 177,
+                "prompt_tokens": 1457,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1280
+                },
+                "total_tokens": 1605
+              }
+            },
+            "support": "Among 137 289 eligible patients, median follow-up time was 8.9 years (IQR, 6.5 to 11.2 years).",
+            "total": 71
+          }
+        ],
+        "score": 72,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-29",
+      "reasons": {
+        "research": "该队列按基线结肠镜所见分层，量化了内镜医师ADR与结肠镜后结直肠癌风险的关联，对质量指标如何用于不同风险人群的随访和质控有直接参考；但属观察性研究、未测混杂且高�危腺瘤组差异不显著，不能据此作因果表述。"
+      },
+      "historical": true
+    },
     {
       "id": "url:https://www.jmir.org/article/view/jmir_v28i1e108791",
       "t": "大型语言模型的心理健康基准：系统范围综述",
@@ -174,7 +311,7 @@
         "data",
         "analysis"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
@@ -312,7 +449,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
@@ -447,7 +584,7 @@
       "stages": [
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "npj_digital_medicine"
@@ -583,7 +720,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_biomedical_engineering"
@@ -993,7 +1130,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "nature_biomedical_engineering"
@@ -4954,6 +5091,13 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-29",
+      "item_ids": [
+        "pmid:43250283"
+      ],
+      "minutes": 1
+    },
     {
       "date": "2026-12-24",
       "item_ids": [

@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2026-12-30
 
-> Daily status: **complete_with_warning** · sources 27/28 · items 477
+> Daily status: **complete_with_warning** · sources 28/28 · items 499
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -8,7 +8,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 No items.
 
-## Scan · 9
+## Scan · 10
 
 ### [Mental Health Benchmarks for Large Language Models: Systematic Scoping Review](https://www.jmir.org/article/view/jmir_v28i1e108791)
 
@@ -22,7 +22,7 @@ Background: Large language models (LLMs) are increasingly used for mental health
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `75` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03607-0`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03607-0`
 
 Reliable LI-RADS recategorization remains challenging because of complex rule dependencies and unstructured free-text reports. Conventional large language model (LLM) inference performs suboptimally on this sequential, hierarchical, rule-based reasoning task. We developed LiR-MAgent, a multistep agentic LLM pipeline comprising five prompt-defined agents for observation registry, tumor-in-vein assessment, LR-M classification, HCC-specific classification, and final interpretation. We evaluated LiR-MAgent using 1236 contrast-enhanced CT reports from four centers (2015–2024), comprising an internal test set (n = 618) and three external test sets (combined n = 618), with manual annotation as the reference standard. GPT-5 and DeepSeek-V3.2 were compared using conventional inference and LiR-MAgent. On the internal test set, category accuracy increased from 0.793 to 0.905 for GPT-5 and from 0.513 to 0.715 for DeepSeek-V3.2 (both P &lt; 0.001), with significant category-distribution shifts (P = 0.030 and P &lt; 0.001). Three-run reproducibility improved (κ = 0.893 vs 0.544 and 0.673 vs 0.437, respectively), while management concordance increased from 0.843 to 0.893 and from 0.653 to 0.832. In a crossover reader study, LiR-MAgent-first achieved 81.9% accuracy versus 75.5% for human-first and 68.7% for human-alone (P &lt; 0.001), reducing reading time by 38.1 seconds versus human-alone (P &lt; 0.001). LiR-MAgent improved LI-RADS recategorization from real-world free-text reports across centers, supporting clinically aligned task decomposition for rule-intensive radiologic decision-making.
 
@@ -30,7 +30,7 @@ Reliable LI-RADS recategorization remains challenging because of complex rule de
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `73` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03549-7`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03549-7`
 
 Computer-aided detection (CADe) has shown promise for improving lesion recognition during gastroscopy, but its effectiveness in routine clinical practice remains uncertain. Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise unchanged clinical workflow. The study included 8901 clinically eligible examinations and 8799 mucosa-evaluable examinations. The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups. Secondary analyses suggested a possible lower pathology-confirmed gastric polyp yield in the CADe-assisted group, together with less consistent signals of lower gastric body biopsy activity. These findings support further evaluation of the real-world clinical impact of CADe on gastric neoplasm detection and highlight the need to better understand the potentially complex ways in which AI may influence endoscopist behavior in routine practice.
 
@@ -46,15 +46,23 @@ Computer-aided detection (CADe) has shown promise for improving lesion recogniti
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `72` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03572-8`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03572-8`
 
 While large language models (LLMs) hold transformative potential for medicine, their reasoning robustness and safety in clinically oriented scenarios remain underexplored, particularly in dentistry. To address this gap, we introduce GlobalDentBench, a multicontinental benchmark comprising 8978 expert-validated questions spanning 14 dental specialties and 88 countries and regions across six continents. It integrates multiple-choice, short-answer and case-based questions across three reasoning levels: knowledge recall (L1), routine reasoning (L2) and individualized reasoning (L3). To ensure data quality, six experienced dentists reviewed all 1590 case-based questions. Using this benchmark, we evaluated 12 frontier LLMs and found that mean performance decreased from 81.34% on multiple-choice to 64.53% on short-answer and 22.34% on case-based questions. Furthermore, covariate-adjusted within-question-type analyses supported inverse associations between reasoning level and performance. More critically, risk analysis showed that 31.01% of case-based LLM-generated responses contained errors, omissions or inappropriate recommendations with potential to introduce additional clinical harm, including 4.51% with potential for irreversible or life-threatening harm. Together, these findings highlight limitations in current LLMs’ medical reasoning and safety. GlobalDentBench thus provides a scalable foundation for trustworthy clinical AI evaluation, underscoring the urgent need for rigorous validation before the safe deployment of these models in healthcare.
+
+### [Association of Endoscopist Performance With Subsequent Colorectal Cancer Risk Across Baseline Colonoscopy Findings.](https://doi.org/10.7326/annals-26-01108)
+
+- Source: `annals_internal_abstracts` · published `2026-12-29` · freshness `fresh`
+- Reading value: `72` · status: `scored`
+- Event: `new` · identity: `pmid:43250283`
+
+<h4>Background</h4>Endoscopist adenoma detection rate (ADR) is a colonoscopy quality measure inversely associated with postcolonoscopy risk for colorectal cancer (CRC). Whether this relationship varies across baseline colonoscopy findings is unclear.<h4>Objective</h4>To evaluate the association between endoscopist ADR and postcolonoscopy CRC incidence across baseline colonoscopy finding groups (that is, no adenoma and low-, intermediate-, and high-risk adenomas).<h4>Design</h4>Retrospective cohort study.<h4>Setting</h4>Kaiser Permanente Northern California.<h4>Patients</h4>Average-risk patients aged 50 to 75 years in 2010 to 2017 with a baseline colonoscopy with either normal findings or adenoma removal.<h4>Measurements</h4>A cancer registry was used to ascertain CRC diagnoses. Low detectors had ADRs below 25%, and high detectors had ADRs of at least 25%. Fine-Gray subdistribution hazards models were used to estimate adjusted CRC cumulative incidence functions and multivariable subdistribution hazard ratios comparing patients of low (referent) versus high detectors while accounting for clustering by endoscopist and adjusting for age, sex, race and ethnicity, body mass index, Charlson Comorbidity Index score, tobacco smoking history, alcohol use history, baseline colonoscopy indication, and procedure year.<h4>Results</h4>Among 137 289 eligible patients, median follow-up time was 8.9 years (IQR, 6.5 to 11.2 years). Adjusted 10-year estimates of CRC cumulative incidence for high versus low detectors were 0.2% versus 0.4% in the no adenoma group (difference, 0.2 percentage point [95% CI, 0.1 to 0.3 percentage point]), 0.3% versus 0.6% in the low-risk adenoma group (difference, 0.3 percentage point [CI, 0.1 to 0.5 percentage point]), 0.2% versus 1.1% in the intermediate-risk adenoma group (difference, 0.9 percentage point [CI, 0.1 to 1.8 percentage point]), and 0.9% versus 1.3% in the high-risk adenoma group (difference, 0.4 percentage point [CI, -0.1 to 1.0 percentage point]). Multivariable CRC subdistribution hazards were consistently lower among patients of high versus low detectors across baseline colonoscopy findings.<h4>Limitation</h4>Unmeasured confounding.<h4>Conclusion</h4>Higher endoscopist ADR was strongly associated with lower postcolonoscopy CRC incidence across baseline colonoscopy findings.<h4>Primary funding source</h4>National Cancer Institute and Permanente Medical Group.
 
 ### [Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound](https://www.nature.com/articles/s41551-026-01856-8)
 
 - Source: `nature_biomedical_engineering` · published `2026-12-22` · freshness `fresh`
 - Reading value: `71` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01856-8`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01856-8`
 
 Ultrasound screening is constrained by operator-dependent acquisition and interpretation, limiting scalability and consistency. Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. IS-MAN’s motion module combines adaptive force control with visual servoing for stable probe contact, while its cognitive module uses large language model agents for orchestration, scanning strategy generation, diagnostic reasoning and clinical reporting. Through this cognition–motion architecture, IS-MAN unifies patient triage, scan planning, robotic probe control, image interpretation, report generation and management recommendation. In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared with junior radiologists, and generated interpretable image sets supporting thyroid nodule risk stratification with an acquisition-dependent area under the curve of 0.849. Participant acceptance was high, with 98.7% perceiving the examination as safe. These findings provide prospective evidence that large language model-driven embodied intelligence can extend medical artificial intelligence from passive image interpretation to supervised autonomous examination, supporting more standardized and accessible ultrasound services. Intelligent Sono-Robotic Multi-Agent Nexus (IS-MAN) is an embodied multi-agent robotic ultrasound system enabling automated ultrasound from patient triage to diagnostics and management recommendation.
 
@@ -62,7 +70,7 @@ Ultrasound screening is constrained by operator-dependent acquisition and interp
 
 - Source: `nature_biomedical_engineering` · published `2026-12-23` · freshness `fresh`
 - Reading value: `70` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01859-5`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01859-5`
 
 Platelets are generally considered promoters of cancer progression. Here we identify a paradoxical tumour-suppressive function mediated by a population of activated platelet-derived small extracellular vesicles. Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins αIIb and β3 that selectively bound tumour cells and delivered tumour-suppressive microRNAs. Mechanistically, microRNA-127-3p induced cell-cycle arrest, whereas microRNA-145-5p suppressed epithelial–mesenchymal transition and metastatic traits. Across cell-based assays and animal models, these vesicles inhibited tumour growth and dissemination. In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural delivery vehicles. Analysis of patient samples showed that advanced bladder cancer was associated with increased platelet counts but reduced vesicle-to-platelet ratios and altered vesicle cargo, indicating stage-dependent remodelling of circulating vesicle profiles. Safety studies in mice, Bama pigs and cynomolgus macaques revealed no toxicities. These findings uncover a dual role for platelets in cancer and establish platelet-derived small extracellular vesicles as a candidate platform for targeted cancer therapy. Activated platelet-derived small extracellular vesicles selectively target tumour cells and deliver tumour-suppressive microRNAs, inhibiting cancer progression across tumour models.
 
@@ -86,7 +94,7 @@ Background: Although low back pain (LBP) is the leading cause of disability glob
 
 No items.
 
-## Archive · 468
+## Archive · 489
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -648,6 +656,30 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 <h4>Objective</h4>To evaluate whether providing authors with a manuscript template structured according to the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) 2025 reporting guideline for use during revision improves the completeness of reporting in randomised trial protocols.<h4>Design</h4>Randomised controlled trial.<h4>Setting</h4>BMJ Open.<h4>Population</h4>70 of 74 manuscripts screened between 29 April and 27 May 2025 that reported randomised controlled trial protocols with a decision of minor or major revision after the first round of peer review were randomly allocated (1:1) using an R generated sequence. Authors were not informed of the study.<h4>Interventions</h4>Handling editors asked the intervention group authors to use a SPIRIT based manuscript template when preparing their first revision. The template included structured subheadings corresponding to SPIRIT 2025 items, along with guidance on reporting. Editorial decisions were not conditional on use of the template. Control group manuscripts underwent standard peer review.<h4>Main outcome measures</h4>The primary outcome was completeness of reporting score in the revised manuscript (adjusted for baseline), calculated as the mean of 11 SPIRIT items that are frequently inadequately reported (each scored 0, 0.5, or 1) and linearly rescaled to a 0-10 score. After submission of their first revision, authors in the intervention group completed an online survey. The survey included both fixed response and open ended questions designed to capture the authors' perceptions of ease of use, helpfulness, and any challenges encountered when using the template. Secondary outcomes included mean completeness of reporting scores for each item, median time to submission of the revised manuscript, and authors' experiences of using the template. Outcome assessors, but not editors or investigators, were masked.<h4>Results</h4>Of the 70 manuscripts randomised (35 in each group), all were analysed, with no loss to follow-up. In the intervention group, completeness of reporting in randomised trial protocols improved by 0.61 points (95% confidence interval 0.20 to 1.01) compared with the control group, with mean (standard deviation) scores increasing from 5.42 (1.07) to 6.70 (1.23) and 5.77 (1.19) to 6.32 (0.94), respectively. The largest improvements were observed for recruitment, data collection methods, and access to data. Median time to submission of the first revision was similar between the intervention and control groups (27.10 <i>v</i> 29.86 days, respectively). Data on harms were not systematically collected. Among 14 of 35 survey respondents (40%), many (8/13, 62%) reported the template as time consuming and some (5/13, 39%) as burdensome. Most respondents, however, found it easy to use (10/13, 77%), helpful for improving the manuscript (9/13, 69%), and reassuring for adherence to SPIRIT (13/13, 100%).<h4>Conclusions</h4>Providing authors of randomised controlled trials with a SPIRIT based template during manuscript revision modestly improved the completeness of reporting in the trial protocols without extending revision times.<h4>Trial registration</h4>Open Science Framework 10.17605/OSF.IO/C4YQZ.
 
+### [FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment](http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+
+FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
+
+### [FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women](http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+
+Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
+
+### [FDA Issues Final Guidance on Prescription Drug Apps and Software](http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+
+The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
+
 ### [Acetic acid chromoendoscopy for detection of neoplastic Barrett's oesophagus: stepped wedge cluster randomised controlled trial (ACID-trial).](https://doi.org/10.1136/bmj-2026-100872)
 
 - Source: `bmj_abstracts` · published `2026-10-21` · freshness `stale`
@@ -655,6 +687,14 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 - Event: `seen` · identity: `pmid:42907095`
 
 <h4>Objective</h4>To assess the added value of acetic acid chromoendoscopy (AAC) for the detection of dysplasia and oesophageal adenocarcinoma during Barrett's oesophagus surveillance endoscopies.<h4>Design</h4>Prospective, open label, stepped wedge cluster, randomised trial.<h4>Setting</h4>18 Dutch community hospitals.<h4>Participants</h4>Patients undergoing surveillance for Barrett's oesophagus were eligible, excluding those with known or previously treated dysplasia.<h4>Interventions</h4>Hospitals randomly shifted from surveillance without AAC (control) to AAC (intervention), with endoscopists trained before implementation. Targeted biopsies were obtained if lesions were present; random four quadrant biopsies were conducted.<h4>Main outcome measures</h4>The primary endpoint was the neoplasia detection rate, defined as the percentage of participants with low grade dysplasia, high grade dysplasia, and oesophageal adenocarcinoma in any biopsy, confirmed by an experienced gastrointestinal pathologist. The secondary endpoint was the neoplasia detection rate in targeted biopsies.<h4>Results</h4>2267 participants were included, of whom 1438 (63%) were allocated to surveillance without AAC and 829 (37%) to surveillance with AAC; AAC was applied in 679 (82%) allocated participants. Overall, neoplasia was diagnosed in 163 (7.2%) participants (111 (4.9%) low grade dysplasia, 30 (1.3%) high grade dysplasia, and 22 (1.0%) oesophageal adenocarcinoma). AAC use did not increase the neoplasia detection rate (7.4% (50/679) with AAC versus 7.1% (113/1588) without AAC; odds ratio 0.97, 95% confidence interval 0.65 to 1.44; adjusted for calendar time and Barrett's oesophagus length). Suspected lesions were detected in 95 (14.0%) participants receiving AAC versus 101 (6.4%) without AAC (P<0.001), but the targeted neoplasia detection rate was not higher (2.1% (14/679) versus 1.8% (29/1588); odds ratio 1.05, 0.49 to 2.24).<h4>Conclusions</h4>Use of AAC did not improve detection of neoplasia in patients with Barrett's oesophagus undergoing endoscopic surveillance in routine clinical practice.<h4>Trial registration</h4>www.onderzoekmetmensen.nl; NL-OMON25059 (prospective registration; 4 Dec 2019).
+
+### [FDA Launches New Program to Advance Neuroscience Medical Product Development](http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development)
+
+- Source: `fda_press` · published `2026-10-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+
+FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
 ### [Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P)](https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p)
 
@@ -720,6 +760,14 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 
 Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.
 
+### [FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis](http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis)
+
+- Source: `fda_press` · published `2026-10-30` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+
+The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
+
 ### [Google Fitbit Edge: On shelves now](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/)
 
 - Source: `fitbit_google_blog` · published `2026-10-30` · freshness `stale`
@@ -768,6 +816,14 @@ Acute respiratory distress syndrome (ARDS) is a common cause of acute hypoxemic 
 
 Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized arteries that occurs almost exclusively in older adults. Suspected giant-cell arteritis warrants urgent diagnostic evaluation and, when ischemic risk is high, immediate treatment before diagnostic confirmation. Although glucocorticoids remain the cornerstone of therapy, treatment is frequently prolonged, associated with substantial toxic effects, and complicated by relapses. Advances in vascular imaging and insights into disease immunopathogenesis have expanded our understanding of disease heterogeneity and enabled the development of targeted therapies, particularly interleukin-6-receptor and Janus kinase inhibitors. Here, we review current concepts in the pathogenesis, clinical presentation, diagnosis, and management of giant-cell arteritis and highlight areas of uncertainty that warrant further investigation.
 
+### [FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality](http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality)
+
+- Source: `fda_press` · published `2026-11-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+
+The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
+
 ### [Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery](https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102)
 
 - Source: `mit_health` · published `2026-11-02` · freshness `stale`
@@ -799,22 +855,6 @@ The MIT professors collaborated to identify the first AI-discovered antibiotic, 
 - Event: `seen` · identity: `pmid:42970808`
 
 <h4>Clinical impact ratings</h4>GIM/FP/GP: [Formula: see text] Cardiology: [Formula: see text].
-
-### [In adults with diabetes and risk for HF, an NT-proBNP-based screening strategy vs. usual care increased diagnostic yield for HF at 6 mo.](https://doi.org/10.7326/annals-26-04073-jc)
-
-- Source: `annals_internal_abstracts` · published `2026-11-03` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42970806`
-
-<h4>Clinical impact ratings</h4>GIM/FP/GP: [Formula: see text] Cardiology: [Formula: see text] Endocrinology: [Formula: see text].
-
-### [In T2D, combined SGLT2i + GLP-1 RA vs. either alone does not reduce MACE or renal outcomes.](https://doi.org/10.7326/annals-26-04072-jc)
-
-- Source: `annals_internal_abstracts` · published `2026-11-03` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:42970805`
-
-<h4>Clinical impact ratings</h4>GIM/FP/GP: [Formula: see text] Endocrinology: [Formula: see text].
 
 ### [Calendar Year (CY) 2027 Home Health Prospective Payment System Final Rule - CMS-1844-F](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-home-health-prospective-payment-system-final-rule-cms-1844-f)
 
@@ -863,6 +903,14 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 - Event: `seen` · identity: `pmid:42982504`
 
 <h4>Objective</h4>To assess the effect of ventilation with a laryngeal mask airway (LMA) compared with endotracheal tube (ETT) on perioperative respiratory adverse events (PRAEs) in children undergoing adenotonsillectomy.<h4>Design</h4>Multicentre, randomised, parallel group trial.<h4>Setting</h4>Four tertiary hospitals in China, 2023-24.<h4>Participants</h4>400 children aged ≥2 years and <7 years who were scheduled for adenotonsillectomy under general anaesthesia.<h4>Interventions</h4>Participants were randomised 1:1 to receive ventilation with a laryngeal mask airway (n=200) or an endotracheal tube (n=200) during adenotonsillectomy.<h4>Main outcome measure</h4>The primary outcome was the proportion of participants who developed any perioperative respiratory adverse event (PRAE): laryngospasm, bronchospasm, desaturation, airway obstruction, severe cough, or stridor in the intention-to-treat population.<h4>Results</h4>400 children (mean age 4.7 (standard deviation 1.0) years; 155 (38.7%) girls) were enrolled between 24 May 2023 and 4 April 2024, with last follow-up on 4 May 2024. LMA was converted to ETT in three participants. Overall, 22.5% (45/200) participants in the LMA group experienced PRAEs versus 57.5% (115/200) in the ETT group (absolute risk difference -35.0 percentage points, 95% confidence interval -43.5 to -25.7; P<0.001). The LMA group had fewer PRAEs in both the intraoperative (9.0% (18/200) <i>v</i> 17.5% (35/200); -8.5, -15.2 to -1.8; P=0.01) and the postoperative period (16.5% (33/200) <i>v</i> 49.5% (99/200); -33.0, -41.2 to -24.0; P<0.001). The LMA group also had a lower proportion of participants with laryngospasm (0.0% <i>v</i> 3.0%; P=0.03), desaturation (15.0% <i>v</i> 28.0%; P=0.002), airway obstruction (3.5% <i>v</i> 12.5%; P<0.001), and severe cough (10.5% <i>v</i> 42.0%; P<0.001). Neither group experienced serious adverse events.<h4>Conclusion</h4>Ventilation with an LMA by experienced anaesthesiologists resulted in fewer perioperative respiratory adverse events than ventilation with an ETT in children undergoing adenotonsillectomy.<h4>Trial registration</h4>Chictr.org.cn ChiCTR2300071399.
+
+### [FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma](http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma)
+
+- Source: `fda_press` · published `2026-11-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+
+The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
 ### [Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care (CARE) (CMS-3484-P)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-cutting-administrative-requirements-excellence-patient-care-care-cms-3484)
 
@@ -967,6 +1015,14 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 - Event: `seen` · identity: `pmid:43002172`
 
 <h4>Background</h4>Angiopoietin-like protein 4 (ANGPTL4) inhibits lipoprotein lipase and regulates triglyceride-rich lipoprotein metabolism. MAR001 is a monoclonal antibody against ANGPTL4 that is being evaluated for lowering triglyceride levels.<h4>Methods</h4>We conducted a two-part, phase 2b, double-blind, randomized, placebo-controlled trial. In part A, the focus of this report, we enrolled adults who had a nonfasting triglyceride level of at least 175 mg per deciliter and a remnant cholesterol level of at least 35 mg per deciliter at initial screening, followed by a fasting triglyceride level of at least 150 mg per deciliter and a remnant cholesterol level of at least 30 mg per deciliter on confirmatory screening. Participants were randomly assigned in a 1:1:1:1 ratio to receive MAR001 at a dose of 300, 450, or 900 mg or matching placebo subcutaneously every 4 weeks for 24 weeks. The primary end point was the percent change from baseline in the fasting triglyceride level at week 12, reported as the difference between each MAR001 dose group and the placebo group (placebo-adjusted change).<h4>Results</h4>A total of 236 participants were enrolled in the trial, with 177 assigned to receive MAR001 and 59 to receive placebo; a total of 235 participants received at least one dose of MAR001 or placebo and were included in the primary efficacy analyses. The mean age of the participants was 60.4 years, and 39% were women. The median triglyceride level at baseline was 249.5 mg per deciliter (interquartile range, 210.0 to 313.0). At week 12, in an intention-to-treat analysis, the placebo-adjusted least-squares mean percent changes in the fasting triglyceride level were -39.1 percentage points, -40.5 percentage points, and -45.3 percentage points for the 300-mg, 450-mg, and 900-mg doses, respectively (P<0.001 for all comparisons). Adverse events occurred in 123 of 177 participants (69%) in the pooled MAR001 group and in 45 of 58 participants (78%) in the placebo group.<h4>Conclusions</h4>Inhibition of ANGPTL4 with MAR001 significantly reduced fasting triglyceride levels at 12 weeks. (Funded by Marea Therapeutics; TYDAL-TIMI 78 ClinicalTrials.gov number, NCT07028749.).
+
+### [FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk](http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk)
+
+- Source: `fda_press` · published `2026-11-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+
+FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
 ### [Rural Health Transformation Program: Year 2 Awards](https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards)
 
@@ -1128,6 +1184,22 @@ Fiscal Year 2026 Improper Payments The Centers for Medicare & Medicaid Services 
 
 Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.
 
+### [FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+
+FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
+
+### [FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide](http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+
+FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
+
 ### [Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend](https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/)
 
 - Source: `apple_newsroom` · published `2026-11-17` · freshness `stale`
@@ -1159,6 +1231,14 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 - Event: `seen` · identity: `pmid:43051685`
 
 <h4>Objective</h4>To determine whether intrapartum hyoscine butylbromide, sodium bicarbonate, and their combination increase the rate of spontaneous vaginal birth in nulliparous women undergoing induction of labour.<h4>Design</h4>Multicentre, randomised, double blind, placebo controlled, 2×2 factorial phase 3 trial (SAINT).<h4>Setting</h4>11 Norwegian hospitals providing comprehensive obstetric care.<h4>Participants</h4>Nulliparous women aged 18-50 years with a singleton live fetus in cephalic presentation at term with an indication for induction of labour.<h4>Interventions</h4>Participants were randomly assigned (1:1:1:1) to oral sodium bicarbonate (4×1 g per dose) plus intravenous hyoscine butylbromide (20 mg per dose), oral sodium bicarbonate plus intravenous placebo, oral placebo plus intravenous hyoscine butylbromide, or double placebo. The investigational medicinal product was administered at the onset of active labour and repeated every four hours to a maximum of three doses.<h4>Main outcome measure</h4>Spontaneous vaginal birth (no instrumental or caesarean delivery).<h4>Results</h4>Between 4 January 2023 and 29 January 2025, 3094 nulliparous women were randomised, and 2963 comprised the full analysis set. Spontaneous vaginal birth occurred in 57% (422/741) in the bicarbonate plus hyoscine butylbromide arm, 61% (445/734) in the bicarbonate arm, 61% (449/741) in the hyoscine butylbromide arm, and 56% (422/747) in the double placebo arm. Marginal risk differences for spontaneous vaginal birth compared with double placebo were -0.2 (95% confidence interval -5.1 to 4.7; P=0.93) percentage points for combined treatment, 3.1 (-1.7 to 8.0; P=0.21) percentage points for bicarbonate, and 4.0 (-0.8 to 8.9; P=0.10) percentage points for hyoscine butylbromide. Serious adverse events were similar between groups, and no treatment related serious morbidity or deaths were observed.<h4>Conclusions</h4>No clear evidence was found that intrapartum hyoscine butylbromide, sodium bicarbonate, or their combination increased spontaneous vaginal birth compared with placebo. Although small beneficial effects cannot be excluded, the findings do not support routine intrapartum use of either agent to facilitate spontaneous vaginal birth after induction of labour.<h4>Trial registration</h4>European Clinical Trials Database (EudraCT; 2021-000392-37); EU Clinical Trials Information System (CTIS; EU CT number 2024-511848-55-00); ClinicalTrials.gov (NCT05719467).
+
+### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
+
+- Source: `fda_press` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+
+FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
@@ -1240,6 +1320,22 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 
 <p>Americans are starting to take their health into their own hands—spending more time and money on longevity. But what does longevity really mean? Most people think of longevity as living longer, but there’s another aspect to consider: healthspan, the years you spend in good health, free from chronic disease and serious illness. Between 2009 and [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/longevity-and-healthy-aging/">Longevity and the Biomarkers of Healthy Aging</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
+### [FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years](http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+
+The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
+
+### [FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+
+The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
+
 ### [Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor](https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor)
 
 - Source: `samsung_newsroom` · published `2026-11-23` · freshness `stale`
@@ -1247,14 +1343,6 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor`
 
 Samsung Electronics today announced the launch of the 27-inch Odyssey G6 (G60H), the world’s first gaming monitor to support a refresh rate of up to 1,100Hz in HD. The monitor also features Dual Mode, which allows players to choose between HD at up to 1,100Hz and QHD at up to 600Hz to suit their game and […]
-
-### [The Technology Behind More Precise Finding With Galaxy SmartTag3 and SmartThings](https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings)
-
-- Source: `samsung_newsroom` · published `2026-11-23` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings`
-
-Samsung Electronics launched Galaxy SmartTag3, a compact tracker that helps locate personal belongings or pets. Weighing just 9.15 g — approximately 33% lighter and 35% smaller by volume than its predecessor — Galaxy SmartTag3 offers improved portability and battery life of up to 550 days under standard usage or 790 days in Power Saving Mode. […]
 
 ### [Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).](https://doi.org/10.1016/s0140-6736(26)01554-0)
 
@@ -1928,6 +2016,14 @@ Using data routinely gathered during doctor’s visits, MIT researchers looked a
 
 HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.
 
+### [FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer](http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer)
+
+- Source: `fda_press` · published `2026-12-03` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+
+FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
+
 ### [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.](https://doi.org/10.1016/s0140-6736(26)02024-6)
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `stale`
@@ -2116,7 +2212,7 @@ Samsung Electronics and Verizon today announced the successful launch of commerc
 
 - Source: `nature_medicine` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04840-6`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04840-6`
 
 No summary supplied by the source.
 
@@ -2124,7 +2220,7 @@ No summary supplied by the source.
 
 - Source: `nature_biomedical_engineering` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01883-5`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01883-5`
 
 No summary supplied by the source.
 
@@ -2132,7 +2228,7 @@ No summary supplied by the source.
 
 - Source: `nature_medicine` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04827-3`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04827-3`
 
 No summary supplied by the source.
 
@@ -2143,6 +2239,14 @@ No summary supplied by the source.
 - Event: `seen` · identity: `pmid:43172233`
 
 <h4>Background</h4>This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma.<h4>Methods</h4>CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 mg (intravenous) every 4 weeks or standard available therapy (carfilzomib plus dexamethasone; selinexor plus bortezomib and dexamethasone; or elotuzumab plus pomalidomide and dexamethasone) according to approved administration schedules and local practices. Randomisation was stratified by number of previous lines of therapy (two vs three or more); International Staging System stage at study entry (stage I or II vs stage III) as assessed by the investigator; and geographical region (North America vs Europe vs other). Within each of the 12 strata, patients were randomly assigned 1:1 using permuted blocks of size four. The dual primary endpoints were overall response and progression-free survival per independent review committee, assessed in all randomly assigned patients. Safety was assessed in all randomly assigned participants who received at least one dose of study drug. This study is registered with ClinicalTrials.gov, NCT06158841, and is ongoing.<h4>Findings</h4>Between June 2, 2024, and March 5, 2026, 498 patients were screened for eligibility, 393 of whom were randomly assigned to etentamig (n=196) or standard available therapy (n=197). 207 (53%) of 393 patients were male and 186 (47%) were female; 254 (65%) patients were White, 107 (27%) were Asian, 24 (6%) were Black or African American, and eight (2%) were other races. At 11·4 months (IQR 7·7-15·2) median follow-up, both primary endpoints were met. Overall response assessed by independent review committee was observed in 145 of 196 patients (74% [95% CI 67·25-79·97]) in the etentamig group versus 90 of 197 patients (46% [38·59-52·91]) in the standard available therapy group (rate difference 28·3 percentage points [95% CI 18·48-37·46]; p<0·0001). Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p<0·0001). Among treated patients, grade 3 or 4 adverse events occurred in 138 (71%) of 195 patients with etentamig and 115 (60%) of 193 patients with standard available therapy; the most haematological common grade 3 or 4 events were neutropenia (75 [38%] vs 29 [15%]) and anaemia (28 [14%] vs 35 [18%]), respectively. Grade 3 or 4 infections occurred in 54 (28%) of 195 patients in the etentamig group and 37 (19%) of 193 patients in the standard available therapy group. Serious treatment-emergent adverse events occurred in 101 (52%) of 195 patients with etentamig and 78 (40%) of 193 patients with standard available therapy; the most frequent serious adverse events were cytokine release syndrome (31 [16%] vs zero) and pneumonia (24 [12%] vs 17 [9%]), respectively. Five (3%) of 195 patients in the etentamig group and 11 (6%) of 193 in the standard available therapy group died from treatment-emergent adverse events. Among 113 patients who received a single etentamig step-up dose, 32 (28%) had cytokine release syndrome, without any grade 3 or worse events.<h4>Interpretation</h4>In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy. Robust efficacy was accompanied by clinically important toxic effects that were manageable with appropriate monitoring and supportive care. Data support etentamig as a potential treatment option in the relapsed or refractory multiple myeloma setting.<h4>Funding</h4>AbbVie.
+
+### [FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency)
+
+- Source: `fda_press` · published `2026-12-11` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
+
+The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
 ### [Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.23982)
 
@@ -2156,7 +2260,7 @@ No summary supplied by the source.
 
 - Source: `nature_medicine` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04841-5`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04841-5`
 
 No summary supplied by the source.
 
@@ -2188,7 +2292,7 @@ Samsung Electronics today announced that Smart Home Savings, a service developed
 
 - Source: `nature_medicine` · published `2026-12-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04848-y`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04848-y`
 
 No summary supplied by the source.
 
@@ -2196,7 +2300,7 @@ No summary supplied by the source.
 
 - Source: `nature_medicine` · published `2026-12-12` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04847-z`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04847-z`
 
 No summary supplied by the source.
 
@@ -2252,7 +2356,7 @@ With the 27.3 software updates available today, Siri AI becomes even more helpfu
 
 - Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01879-1`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01879-1`
 
 No summary supplied by the source.
 
@@ -2268,7 +2372,7 @@ A siren heightens suspense in a drama, while a dog’s bark adds energy to a var
 
 - Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01852-y`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01852-y`
 
 No summary supplied by the source.
 
@@ -2284,7 +2388,7 @@ Available today, the 27.3 software updates make Siri AI even more capable, allow
 
 - Source: `nature_biomedical_engineering` · published `2026-12-14` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01884-4`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01884-4`
 
 No summary supplied by the source.
 
@@ -2444,7 +2548,7 @@ European Medicines Agency pre-authorisation procedural advice for users of the c
 
 - Source: `nature_medicine` · published `2026-12-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04802-y`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04802-y`
 
 No summary supplied by the source.
 
@@ -2452,9 +2556,25 @@ No summary supplied by the source.
 
 - Source: `nature_medicine` · published `2026-12-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04801-z`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04801-z`
 
 No summary supplied by the source.
+
+### [FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition)
+
+- Source: `fda_press` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
+
+FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
+
+### [First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older)
+
+- Source: `fda_press` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+
+The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
 
 ### [Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal](https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/)
 
@@ -2532,7 +2652,7 @@ Select Apple Home Collection accessories designed in collaboration with LG Elect
 
 - Source: `nature_biomedical_engineering` · published `2026-12-16` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01841-1`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01841-1`
 
 No summary supplied by the source.
 
@@ -2680,6 +2800,30 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 
 <p>Over the past year, your Oura Ring stayed with you every step (and sleep!) along the way. On December 18, your 2026 Year in Review will be available to view in the Oura App. And this year, it&#8217;s less about a stack of stats and more about the story of the year you lived. How [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/2026-year-in-review/">Your 2026 Year In Review With Oura, Written in the Stars</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
+### [FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues](http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through)
+
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+
+The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
+
+### [FDA Grants First Authorizations for Xylazine Detection Tests for Human Use](http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use)
+
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+
+FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
+
+### [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
+
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+
+Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
+
 ### [Four MIT students named 2027 Marshall Scholars](https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218)
 
 - Source: `mit_health` · published `2026-12-18` · freshness `stale`
@@ -2820,7 +2964,7 @@ This is the last full week startups had to announce funding rounds before the ho
 
 - Source: `nature_medicine` · published `2026-12-21` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41591-026-04865-x`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41591-026-04865-x`
 
 No summary supplied by the source.
 
@@ -2828,7 +2972,7 @@ No summary supplied by the source.
 
 - Source: `nature_biomedical_engineering` · published `2026-12-21` · freshness `fresh`
 - Reading value: `68` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41551-026-01835-z`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01835-z`
 
 Myocardial infarction often progresses to heart failure even under tailored best-practice guidelines. Among mRNA therapeutic approaches, self-amplifying RNA (saRNA) can replicate intracellularly, and therefore yield high protein expression. Such an ability could overcome the dose barrier that limits conventional mRNA therapeutics. Here we report a base-optimized saRNA, featuring a 5-methylcytidine modification, which achieves expression levels comparable to those of conventional mRNA while requiring a 30-fold lower dose. We show that a single 0.5-μg intramyocardial injection of luciferase saRNA in mice yields 31.5-fold higher cardiac luciferase expression than dose-matched mRNA, with more durable expression and negligible off-target distribution. In post-myocardial infarction mice, VEGF saRNA restores regional perfusion, reduces fibrosis, improves left ventricular function and increases survival. By contrast, the same dose of conventional mRNA is ineffective. Robust, heart-restricted expression is reproduced in rabbits, confirming translational scalability. Our results foremost demonstrate that base-optimized, carrier-free saRNA can safely drive therapeutically relevant gene expression in the mechanically demanding myocardium. We have thus established saRNA as a promising platform for regenerative gene therapy in ischaemic heart disease. A base-optimized, carrier-free, self-amplifying RNA drives gene expression and exerts therapeutic value in post-myocardial infarction disease models, requiring minimal initial RNA dose.
 
@@ -3196,7 +3340,7 @@ Background: Prenatal ultrasound reports document fetal findings with varying deg
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03604-3`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03604-3`
 
 To develop and evaluate a dual-modality deep-learning model for differentiating testicular torsion from malignant testicular tumors in selected patients in whom infectious causes were considered unlikely. This retrospective multicenter study included 504 patients: 425 in the internal cohort and 79 in the external validation cohort. Each patient contributed paired grayscale and color Doppler ultrasound images. Dual-ASPP fused both modalities through cross-attention and was evaluated in a locked internal test cohort and an independent external cohort. A multi-reader study involving 12 junior and 4 senior physicians assessed performance with and without model assistance. In the internal cohort, Dual-ASPP achieved an accuracy of 0.940, sensitivity of 0.951, specificity of 0.929, AUC of 0.969 (95% CI, 0.929–0.997), and Brier score of 0.063. The corresponding external values were 0.810, 0.902, 0.711, 0.859 (95% CI, 0.770–0.936), and 0.183. AI-assisted reading was associated with improved diagnostic performance, particularly among junior physicians. Decision-curve analysis suggested potential net benefit, with a narrower favorable range externally. Dual-ASPP showed potential as an adjunctive tool in this selected two-class setting and may support junior physicians. Further studies in broader acute-scrotum populations and with counterbalanced reader designs may clarify its generalizability and clinical utility.
 
@@ -3204,7 +3348,7 @@ To develop and evaluate a dual-modality deep-learning model for differentiating 
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03669-0`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03669-0`
 
 Standard clinic-based uroflowmetry is central to evaluating male lower urinary tract symptoms, but conventional gravity- or weight-based devices are clinic-bound and poorly suited to repeated monitoring. We developed an artificial intelligence–based uroflowmetry device (AI-UFD) combining a transparent four-chamber serial collector, smartphone video capture, and deep learning–based liquid-level detection to reconstruct cumulative volume and urinary flow without load cells or dedicated sensing hardware. In this prospective clinical and experimental validation study, 50 consecutive men with lower urinary tract symptoms underwent standard gravity–based uroflowmetry device (SG-UFD) testing followed by same-day AI-UFD assessment after hydration and rest. During AI-UFD testing, two consumer smartphones simultaneously recorded the same void to assess cross-device reliability. Sequential same-day Qmax comparison and low-flow screening were evaluated against SG-UFD, and analytical accuracy was tested in 60 peristaltic-pump bench runs using gravimetric physical truth. The same-void cross-device reliability was excellent for the maximum flow rate (Qmax; Lin’s concordance correlation coefficient [CCC] = 0.990; 95% confidence interval [CI]: 0.981 to 0.995) and voided volume (VV; CCC = 0.999; 95% CI: 0.999 to 1.000). Across sequential clinical voids, the AI-UFD preserved screening-relevant Qmax information, with promising low-flow discrimination (area under the receiver operating characteristic curve = 0.926; 95% CI: 0.836 to 0.988; sensitivity = 94.1%; specificity = 87.5%; accuracy = 92.0%). Bench testing showed very high agreement with physical truth. These findings support the AI-UFD as an investigational, portable, smartphone-enabled supplementary platform for decentralized uroflowmetry monitoring, potentially home-oriented assessment, and low-flow screening.
 
@@ -3244,7 +3388,7 @@ The translation of medical artificial intelligence (AI) research into clinical p
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `54` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03536-y`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03536-y`
 
 Artificial intelligence (AI) systems are being deployed in health settings at scale, yet the vast majority lack mechanisms for quantifying uncertainty at the individual patient level. Conformal prediction (CP) offers a principled, distribution-free framework with finite-sample coverage guarantees. This review synthesizes CP for biomedical AI and offers a tutorial-oriented framework for it, using four illustrative studies spanning across the translational spectrum.
 
@@ -3388,7 +3532,7 @@ Roche will invest in Germany again after putting investment decisions in the cou
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03592-4`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03592-4`
 
 Early recognition of adverse events after cardiac surgery is critical for improving patient outcomes. The Society of Thoracic Surgeons risk model is widely used for preoperative risk stratification. However, clinicians lack validated tools to update risk estimates immediately after surgery. In this multicenter retrospective cohort study, we developed STEP-Risk (Sequential Timepoint Estimation of Patient Risk), an explainable machine learning–based multi-checkpoint prediction framework. STEP-Risk defines two clinically relevant checkpoints: a preoperative checkpoint for baseline risk assessment and a post-surgery checkpoint for early postoperative risk re-evaluation. The framework predicts eight major postoperative outcomes: mortality; stroke; renal failure; prolonged ventilation; reoperation; major morbidity or mortality; prolonged and short length of stays. STEP-Risk was developed using a retrospective cohort from Maine Medical Center (MMC) (N = 9841), validated in a temporal cohort from MMC (N = 2305), and an external cohort from Brigham and Women’s Hospital (N = 10,170). STEP-Risk demonstrated strong and generalizable performance across cohorts at the post-surgery and preoperative checkpoints across all eight outcomes. Incorporation of intraoperative variables at the post-surgery checkpoint improved performance, supported by feature importance analyses. STEP-Risk provides a novel tool for preoperative and postoperative risk assessment, enabling clinicians to update patient risk immediately after surgery and support timely clinical decision-making.
 
@@ -3588,7 +3732,7 @@ MIT neuroscientists shed new light on the features and function of the brain’s
 
 - Source: `npj_digital_medicine` · published `2026-12-24` · freshness `fresh`
 - Reading value: `55` · status: `scored`
-- Event: `new` · identity: `url:https://www.nature.com/articles/s41746-026-03625-y`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41746-026-03625-y`
 
 Advances in multi-omics and molecular profiling have increased the resolution at which diseases can be studied, yet this has not translated into better prediction or clinical benefit. We examine the scale-performance gap—the disconnect between biological granularity and predictive utility—and argue that macro-level phenotypic features often outperform micro-level data such as polygenic risk scores. We introduce marginal predictive efficiency as a framework to identify which biological scales offer the greatest clinical impact in personalized medicine.
 
@@ -3638,7 +3782,7 @@ From the largest IPO to the biggest funding round, investors, founders and start
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://iamtechartist.com/medical-imaging/`
 
-Hacker News community signal; score 125.
+Hacker News community signal; score 134.
 
 ### [Online Health Information Seeking Strategies Among Kidney Transplant Recipients in Southwest China: Qualitative Interview Study](https://www.jmir.org/article/view/jmir_v28i1e103463)
 
@@ -3696,11 +3840,19 @@ STAT staffers are sharing their favorite stories of 2026 — that they wish they
 
 Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.
 
+### [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
+
+- Source: `hn_ai_health_signals` · published `2026-12-29` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/`
+
+Hacker News community signal; score 75.
+
 ### [AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis](https://www.jmir.org/article/view/jmir_v28i1e109329)
 
 - Source: `jmir` · published `2026-12-29` · freshness `fresh`
 - Reading value: `62` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e109329`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e109329`
 
 Background: Pulmonary hypertension (PH) requires invasive hemodynamic confirmation. Noninvasive imaging supports probability assessment; however, the comparative accuracy of conventional and AI approaches remains uncertain. Validation methods, thresholds, and patient selection differ. Objective: This review compares the sensitivity and specificity of conventional and AI-enhanced imaging for PH using a Bayesian network meta-analysis (NMA). Methods: PubMed, Embase, Web of Science Core Collection, and the Cochrane Library were searched from inception to September 12, 2026. Eligible studies included adults who underwent right heart catheterization (RHC) and provided extractable patient-based diagnostic data for at least two network nodes. Eight nodes covered conventional and AI-enhanced echocardiography, computed tomography (CT), including CT pulmonary angiography, and cardiovascular magnetic resonance (CMR), as well as AI-based chest x-ray (CXR) and multimodal fusion. A Bayesian NMA jointly estimated sensitivity and specificity, accounted for study effects, and derived diagnostic odds ratios (DORs) and rankings. Posterior prediction intervals were calculated. Sensitivity analyses examined study influence, validation methods, risk of bias, and assumed cross-test sampling dependence. PROBAST+AI (Prediction Model Risk of Bias Assessment Tool plus Artificial Intelligence) and GRADE (Grading of Recommendations Assessment, Development, and Evaluation) were used to assess study limitations and certainty in absolute accuracy. The PROSPERO protocol registration was CRD420261431299. One result per study node prioritized shared patient cohorts. Results: Twenty-two studies contributed 46 diagnostic datasets, with 3171 participants across selected study cohorts. Of these datasets, 22 reported apparent performance, 18 reported internal validation, and 6 reported external validation. CMR-AI had the highest pooled sensitivity (0.92, 95% credible interval [CrI] 0.86-0.97; 3 studies; low certainty). CT-AI had the highest pooled specificity (0.85, 95% CrI 0.75-0.92), whereas multimodal fusion had the highest pooled DOR (28.88, 95% CrI 12.70-58.08). Compared with conventional CT, CT-AI had higher network sensitivity (difference 0.09; 95% CrI 0.02-0.15) and DOR (relative DOR 2.26; 95% CrI 1.22-4.24). These contrasts retained their direction across the tested dependence assumptions. The direct-only sensitivity difference was 0.05 (95% CrI –0.09 to 0.19). Prediction intervals were wide, ranging from 0.53 to 0.99 for CMR-AI sensitivity and from 0.15 to 1.00 for CT-AI specificity. Excluding high-risk studies gave conventional echocardiography the highest specificity. CXR-AI relied on a single study with 46 participants. Certainty in absolute sensitivity and specificity ranged from moderate to very low. Comparative effects and rankings were not graded. Sparse direct evidence and differences between study populations limited confidence in indirect comparisons. Conclusions: CT-AI had higher estimated sensitivity and DOR than conventional CT in this network, whereas CMR-AI had the highest pooled sensitivity. By comparing threshold-specific accuracy across 8 conventional and AI-based imaging nodes, this review extends earlier broad AI and area under the curve–based syntheses. Direct comparative evidence remained imprecise. Clinical implementation requires external validation and clinical impact assessment, and RHC remains the reference standard. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/68d05becac091354ab9217419323404c" />
 
@@ -3710,13 +3862,21 @@ Background: Pulmonary hypertension (PH) requires invasive hemodynamic confirmati
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner`
 
-Hacker News community signal; score 587.
+Hacker News community signal; score 626.
+
+### [Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172)
+
+- Source: `hn_ai_health_signals` · published `2026-12-29` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://news.ycombinator.com/item?id=51104172`
+
+Hacker News community signal; score 68.
 
 ### [Association Between Implementation of a Rule-Based Diagnosis and Coding Assistance System and Inpatient Medical Record Front-Page Quality: Single-Center Retrospective Interrupted Time-Series Study](https://medinform.jmir.org/2026/1/e109286)
 
 - Source: `jmir_medinform` · published `2026-12-29` · freshness `fresh`
 - Reading value: `50` · status: `scored`
-- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e109286`
+- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e109286`
 
 <strong>Background:</strong> Accurate documentation and coding on inpatient medical record front pages are important for hospital quality assessment, reporting, and reimbursement. Evidence on how rule-based coding assistance relates to front-page quality in routine practice remains limited. <strong>Objective:</strong> This study aimed to assess the association between implementation of a rule-based diagnosis and coding assistance system and the quality of inpatient medical record front pages. <strong>Methods:</strong> This single-center retrospective quasi-experimental study included 10,262 inpatient medical record front pages sampled through routine quality control (QC) from January 2022 to June 2024 (4922 before and 5340 after implementation). The primary outcome was at least one quality issue identified during routine QC. Modified Poisson regression with robust variance and marginal standardization were used to estimate adjusted risk ratios and risk differences. A monthly interrupted time-series analysis assessed level and slope changes at implementation in April 2023. A blinded reabstraction substudy of 400 records assessed interrater agreement and agreement between routine QC and an independently adjudicated reference classification. <strong>Results:</strong> The proportion of records with quality issues decreased from 12.70% before implementation to 8.43% afterward (<i>P</i>&lt;.001). The adjusted risk ratio was 0.663 (95% CI 0.591-0.743), and the adjusted risk difference was −4.28 percentage points (95% CI −5.47 to −3.09). Monthly rates had already declined before implementation. The main interrupted time-series model estimated a level difference of −4.112 percentage points (95% CI −7.336 to −0.889; <i>P</i>=.01) at the April 2023 interruption. An alternative interruption date of January 2023 yielded a larger estimated level difference, and models assuming a 1- or 3-month delay in the intervention effect yielded nonsignificant level differences. In the reabstraction substudy, overall interrater agreement was 85.5% (Cohen κ=0.493, 95% CI 0.376-0.600). Routine QC agreed with the adjudicated reference in 99.5% of records in each period. <strong>Conclusions:</strong> System implementation was temporally associated with a lower rate of identified quality issues in routinely sampled inpatient medical records. The decline before implementation and the sensitivity of estimates to intervention timing limit causal attribution.
 
@@ -3724,7 +3884,7 @@ Hacker News community signal; score 587.
 
 - Source: `jmir_ai` · published `2026-12-29` · freshness `fresh`
 - Reading value: `61` · status: `scored`
-- Event: `new` · identity: `url:https://ai.jmir.org/2026/1/e111392/`
+- Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e111392/`
 
 &lt;strong&gt;Background:&lt;/strong&gt; There is growing interest in using generative AI for public health communication, yet little is known about how audiences respond to AI-generated message sources in video messaging compared to real humans. AI can now produce synthetic video speakers, enabling public health organizations to rapidly create, tailor, and scale health messages without filming human communicators. The World Health Organization has identified AI as a potentially valuable tool for tailoring health information. As AI shifts from generating health information to generating the communicators who deliver it, an important question is whether audiences respond differently to AI-generated versus human message sources. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to test whether differences in message source, specifically AI-generated realistic human avatars, AI-generated animated-style avatars, and real human speakers, affect audience evaluations of the speaker and messages. &lt;strong&gt;Methods:&lt;/strong&gt; In a randomized controlled design, a national online sample of US adults (N=903) was randomly assigned to view 2 video messages promoting COVID-19 vaccine uptake delivered by one of the three message source conditions. After exposure, participants rated each video on quantitative outcomes including speaker evaluation, video likeability, perceived credibility, and perceived effectiveness. Participants were also asked to provide their thoughts on each video in an open-ended comment. Differences across conditions were examined using ANOVAs and linear regression analyses. Additionally, a thematic analysis was conducted of participants’ open-ended responses. &lt;strong&gt;Results:&lt;/strong&gt; Results indicated that animated-style AI avatars were associated with significantly lower speaker evaluation and video likeability scores compared to the human actors’ condition in the regression analyses, whereas AI-generated realistic human avatars elicited responses similar to those of real human speakers. No significant differences emerged for perceived credibility or perceived effectiveness across conditions. Qualitative analysis of 1806 open-ended responses (1715 nonblank responses) revealed four main themes including: (1) speaker authenticity, (2) skepticism toward vaccine messaging, (3) neutral or ambivalent responses, and (4) perceptions of message effectiveness and credibility. This indicates that animated AI avatars were viewed less favorably, with participants describing them as unprofessional, unrelatable, and distracting. In contrast, realistic AI avatars elicited responses similar to those for human actors, although participants were more likely to question their authenticity. Mentions of AI and “hoax”-related comments were more frequent in the AI-generated realistic human avatars, suggesting that perceived AI use may heighten skepticism. &lt;strong&gt;Conclusions:&lt;/strong&gt; These findings extend prior research that has focused primarily on AI-generated voices and text-based messages by providing evidence that realistic generative AI speakers may be a possible alternative to human speakers in public health communication. Future research should examine longitudinal effects and repeated exposure to AI-generated video sources. &lt;strong&gt;Trial Registration:&lt;/strong&gt; <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/0d76b325230ec2ed9e13e040439c5130" />
 
@@ -3732,15 +3892,23 @@ Hacker News community signal; score 587.
 
 - Source: `jmir` · published `2026-12-29` · freshness `fresh`
 - Reading value: `47` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e99052`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e99052`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Older patients with cardiometabolic diseases and anxiety and/or depression need substantial emotional support for the combined burden of chronic illness and negative emotions. Limited access to professional psychological services warrants integrating emotional support into routine disease management, but current interventions remain insufficient. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to explore these patients’ emotional experiences, emotion regulation strategies, and support needs; develop a digital emotional support platform based on these needs and informed by patients’ and significant others’ perspectives; and evaluate usability and user experiences over 2 weeks. &lt;strong&gt;Methods:&lt;/strong&gt; This study was conducted from October 2025 to February 2026 at a tertiary grade A hospital and 2 urban residential communities in eastern China (1 in Suzhou and 1 in Xuzhou). This exploratory sequential mixed methods study comprised needs identification through semistructured interviews (Phase I), platform development (Phase II), and 2-week testing (Phase III). An interdisciplinary team developed the platform using qualitative findings, literature, socioemotional selectivity theory (SST), technology acceptance model 2 (TAM2), and design thinking. Testing combined the System Usability Scale (SUS) and semistructured interviews. Phase I analysis combined inductive coding and category development with subsequent SST-informed deductive interpretation. Phase III interview data were analyzed through open coding and category development. Quantitative analysis was descriptive and exploratory. &lt;strong&gt;Results:&lt;/strong&gt; The study included 37 unique participants: 16 in Phase I and 24 in Phase III, with 3 patients participating in both phases. Needs identification yielded 3 categories: major triggers of negative emotions, emotion regulation strategies, and difficulties in emotional management. Qualitative findings and theory informed a platform with patient and significant-other interfaces. Mean SUS scores were 76.07 (SD 7.58) and 92.50 (SD 2.64), respectively. &lt;strong&gt;Conclusions:&lt;/strong&gt; The platform showed good perceived usability in this sample. Patients and significant others provided feedback on emotional expression, family support, and social interaction. Longitudinal studies and randomized controlled trials should evaluate clinical effectiveness and sustained use. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/ab4b40494110ae8d0409a62adb78ad05" />
+
+### [Evaluation of Adjuvant Chemotherapy in Early-Stage Node-Negative Non-Small Cell Lung Cancer : A Quasi-experimental Study.](https://doi.org/10.7326/annals-26-01115)
+
+- Source: `annals_internal_abstracts` · published `2026-12-29` · freshness `fresh`
+- Reading value: `68` · status: `scored`
+- Event: `new` · identity: `pmid:43250284`
+
+<h4>Background</h4>The 4.0-cm primary tumor threshold to consider adjuvant chemotherapy in early-stage non-small cell lung cancer (NSCLC) was based on exploratory analyses yet still guides clinical consideration of adjuvant therapy and informs adjuvant trial enrollment criteria.<h4>Objective</h4>To assess the 4.0-cm threshold for use and survival impact of adjuvant chemotherapy.<h4>Design</h4>Regression discontinuity design.<h4>Setting</h4>Data extracted from SEER-17 (Surveillance, Epidemiology, and End Results Program), 2009 to 2023.<h4>Participants</h4>Postsurgical patients aged 20 to 70 years with stage I to II NSCLC (N0M0 [American Joint Committee on Cancer 8th Edition Cancer Staging Manual]).<h4>Intervention</h4>Adjuvant chemotherapy.<h4>Measurements</h4>Overall and NSCLC-specific survival.<h4>Results</h4>Among 44 837 patients, documented use of adjuvant chemotherapy increased with tumor size, from 4.2% (<3 cm) to 12.7% (3 to <4 cm), 36.2% (4 to <5 cm), and 47.1% (5 to 7 cm). Despite clear discontinuity in adjuvant chemotherapy use around the 4.0-cm threshold, no corresponding discontinuity in survival was observed. For patients marginally crossing this threshold, the estimated increase in absolute 5-year overall survival ranged from 1 (95% CI, -3 to 6) to 4 (95% CI, -5 to 13) percentage points (diagnostic years 2009 to 2018) depending on the method. At 10-year follow-up (diagnostic years 2009 to 2013), the estimated absolute difference in overall survival ranged from -3 (95% CI, -9 to 3) to 1 (95% CI, -9 to 11) percentage point.<h4>Limitations</h4>The study only applies to node-negative tumors at the 4.0-cm threshold and lacks data for recently approved targeted therapies and immunotherapies. Causal interpretation assumes that confounders vary smoothly across the threshold; this was assessed for observed covariates but was not testable for smoking or performance status.<h4>Conclusion</h4>The findings suggest that the observed modest increase in use of adjuvant chemotherapy for node-negative, surgically resected NSCLC above the 4.0-cm tumor size threshold did not translate into a measurable survival difference immediately around this threshold.<h4>Primary funding source</h4>Stanford University (Translational Research and Applied Medicine pilot grant).
 
 ### [Exploring Frailty in Cancer Care Contexts in Korean Online Community Posts Retrieved Using Older Adulthood– and Cancer-Related Keywords: Social Network Analysis Study](https://www.jmir.org/article/view/jmir_v28i1e93534)
 
 - Source: `jmir` · published `2026-12-29` · freshness `fresh`
 - Reading value: `46` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e93534`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e93534`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Global cancer incidence is rising as populations age, and frailty, highly prevalent among older adults with cancer, can affect treatment tolerance and clinical outcomes. Treatment decisions for older adults with cancer increasingly emphasize individualized assessment over chronological age. However, clinicians typically assess frailty using clinician-defined criteria, and little is known about how patients describe it in their own words or how it relates to treatments and symptom experiences in real-world settings. Online community posts may offer a window into these everyday expressions. &lt;strong&gt;Objective:&lt;/strong&gt; Our study aimed to identify structural relationships among frailty, cancer treatment modalities, and symptom experiences using social network analysis of online community posts retrieved with Korean keywords associated with older adulthood and cancer. &lt;strong&gt;Methods:&lt;/strong&gt; A retrospective, multimethod analysis of publicly available online community posts from Naver and Daum platforms between January 2010 and July 2025 was conducted. Posts were extracted using Python-based web scraping and rule-based filtering with Korean keywords associated with older adulthood and cancer. Per-keyword pagination limited retrieval, and the corpus concentrated on recent years; thus, findings reflect aggregated cross-sectional patterns rather than longitudinal trends. Corpus-based glossary mapping was used to translate lay Korean expressions into standardized frailty and symptom domains. Frailty was operationally defined as an independent domain representing sustained-decline narratives, coded separately from the 16 discrete symptom domains; in the treatment network, however, the frailty node was broadly defined and also included 16 symptom-domain expressions. Interrater reliability for manual annotation of 500 posts was κ=0.87, and automated extraction achieved an &lt;i&gt;F&lt;/i&gt;&lt;sub&gt;1&lt;/sub&gt;-score of 0.88 against these expert annotations. Co-occurrence was compared with base frequencies (conditional probabilities and lift; Bonferroni-adjusted Fisher exact tests), and degree and eigenvector centrality were calculated for both networks. &lt;strong&gt;Results:&lt;/strong&gt; Of 11,382 posts analyzed, frailty-domain expressions appeared in only 3.3% (373/11,382) versus 57% (6488/11,382) for frailty- or symptom-related expressions. In the treatment network, the broadly defined frailty node had the highest centrality. Frailty- or symptom-related expressions appeared in 57.9% (1412/2437) of surgery and 57.5% (1558/2710) of chemotherapy posts, close to the corpus-wide rate (6488/11,382, 57%); however, radiotherapy was the only modality with a significantly lower proportion (382/777, 49.2%). In the nearly complete symptom network, gastrointestinal dysfunction, skin integrity problems, immunosuppression, and loss of appetite showed stronger-than-expected co-occurrence with frailty (lift 3.09-5.59). &lt;strong&gt;Conclusions:&lt;/strong&gt; Under a conservative coding rule, frailty-coded narratives were uncommon but co-occurred disproportionately with symptoms commonly associated with treatment toxicity. These findings suggest the potential value of exploring frailty-related concerns through symptom experiences and everyday language. Online community data may complement clinical frailty assessment in geriatric oncology. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/a21fb0ec727c6132ef828e643d3eee80" />
 
@@ -3756,7 +3924,7 @@ Hacker News community signal; score 587.
 
 - Source: `jmir` · published `2026-12-29` · freshness `fresh`
 - Reading value: `49` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e93979`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e93979`
 
 Background: Patients awaiting kidney transplantation from a deceased donor face substantial physical, psychological, and social challenges. The unpredictable waiting period, often combined with dialysis, contributes to emotional strain, fatigue, and reduced participation in work, family, and social life. Uncertainty, feelings of powerlessness, and social isolation may affect patients’ ability to engage with medical information and prepare for transplantation. Although patients receive information and support during pretransplant care, their educational and psychosocial needs may not be fully addressed throughout the waiting period. To address these needs, a 9-week internet-based program was developed, combining education with guided psychosocial support based on cognitive behavioral therapy and acceptance and commitment therapy, aiming to strengthen self-efficacy and the ability to manage waiting-related challenges and prepare for transplantation. Objective: This study aimed to evaluate the feasibility of a 9-week internet-based support and education program for patients awaiting kidney transplantation from deceased donors, including recruitment, retention, acceptability, and fidelity, and to explore limited efficacy in patient-reported outcomes such as well-being, self-efficacy, illness acceptance, and transplantation knowledge. Methods: This feasibility study used a randomized controlled design. Adults on the Swedish waiting list for deceased-donor kidney transplantation were recruited nationally and randomized 1:1 to immediate access to the program or a waitlist control group. The program combined educational modules on kidney disease, transplantation, and self-care with guided psychosocial support based on cognitive behavioral therapy and acceptance and commitment therapy. Feasibility outcomes included recruitment, retention, fidelity, adherence, engagement, resource use, and missing data, interpreted using predefined stop–amend–go criteria to evaluate whether each indicator warranted continuation, modification, or cessation in a future trial. Limited efficacy was explored through patient-reported outcomes, including psychological well-being, self-care, self-efficacy, transplantation knowledge, and self-rated health, assessed digitally at baseline and after 9 weeks. Results: Of 359 invited patients, 30 were enrolled (intervention n=15; control n=15), and 24 completed the study, including postwaitlist intervention. Groups were comparable at baseline. Feasibility outcomes largely met predefined go criteria: retention, fidelity, adherence, engagement, resource use, and missing data were satisfactory, whereas recruitment was rated amend, reflecting challenges in enrolling participants. Limited efficacy analyses showed moderate-to-large effect size estimates favoring the intervention for self-efficacy (=0.67), acceptance of chronic conditions (=0.79), and self-rated health (=1.09). Moderate effect size estimates were observed for stress (=0.68) and self-care monitoring (=0.50), while other psychological distress, self-care, and knowledge outcomes showed small effect sizes. Conclusions: Guided internet-based education and psychosocial support appear feasible and acceptable for patients awaiting transplantation. Recruitment was the main feasibility challenge, highlighting the need for optimized strategies in future trials evaluating clinical outcomes and implementation feasibility. Trial Registration: ClinicalTrials.gov NCT06332469; https://clinicaltrials.gov/study/NCT06332469 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/217e4901b922fb322aa63b16eaa8fd57" />
 
@@ -3764,7 +3932,7 @@ Background: Patients awaiting kidney transplantation from a deceased donor face 
 
 - Source: `jmir` · published `2026-12-29` · freshness `fresh`
 - Reading value: `47` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e102790`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e102790`
 
 &lt;strong&gt;Background:&lt;/strong&gt; General-purpose large language models (LLMs), such as ChatGPT (OpenAI), are being used for mental health support, although they were not specifically designed or clinically validated for this purpose. Much of the existing evidence on AI in mental health comes from surveys or studies of purpose-built mental health chatbots. Less is known about how individuals describe using general-purpose LLMs for mental health support in naturalistic settings. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to examine how individuals describe their use of general-purpose LLMs for mental health support in online communities and identify implications for the responsible integration of generative AI into mental health care. &lt;strong&gt;Methods:&lt;/strong&gt; We used a sequential mixed methods text-analysis design using 3142 post-comment records retrieved from publicly accessible, English-language discussions in r/mentalhealth, r/mentalillness, and r/MentalHealthSupport between November 2022 and November 2024. Threads were identified using AI and LLM-related keywords. Latent dirichlet allocation models with 2-30 topics were evaluated across 5 random seeds using coherence value (Cv) and normalized pointwise mutual information (NPMI) coherence measures and qualitative interpretability criteria, resulting in the selection of a 12-topic solution. Two researchers (TM and PE) conducted hybrid deductive-inductive thematic analysis informed by the Social Determinants of Mental Disorders framework. Theme frequencies were estimated using multilabel dictionary-based classification evaluated against a 150-record human-coded hold-out sample. &lt;strong&gt;Results:&lt;/strong&gt; The selected 12-topic solution was qualitatively interpreted and refined into 12 themes organized into four domains: individual factors; social and community networks; living and working conditions; and digital and self-directed interventions. The most frequently represented theme was Therapy and Professional Support Seeking, followed by Peer Support and Community Engagement, Emotional Wellbeing and Expression, and Digital and AI-Driven Mental Health Tools. Dictionary-based classification showed moderate to almost perfect agreement with human coding (median κ=0.72), although frequency estimates were less reliable for some themes, particularly Self-Help Practices and Techniques. Some accounts described LLMs as supplements to professional care, while others presented them as alternatives when formal support was perceived as inaccessible, unaffordable, or stigmatizing. Reported benefits included continuous availability, perceived anonymity, and nonjudgmental interaction, while concerns involved accuracy, limited personalization, and inadequate support for complex or co-occurring conditions. Some accounts also associated greater comfort disclosing sensitive information to AI with previous negative experiences involving confidentiality in professional care. &lt;strong&gt;Conclusions:&lt;/strong&gt; Discussions within online mental health communities situated general-purpose LLMs within broader experiences of formal care, peer support, and self-directed coping. However, the findings reflect self-reported experiences from self-selected Reddit discussions rather than verified LLM use or clinical outcomes and cannot establish clinical effectiveness or safety. These findings highlight the importance of transparent communication of tool limitations, appropriate pathways to human care, and rigorous clinical evaluation before formal integration into mental health services. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/36715df07b5fb21988b212d27c3f8e3f" />
 
@@ -3788,7 +3956,7 @@ Access to drug prevention education often depends on where a young person goes t
 
 - Source: `jmir` · published `2026-12-29` · freshness `fresh`
 - Reading value: `60` · status: `scored`
-- Event: `new` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e104270`
+- Event: `seen` · identity: `url:https://www.jmir.org/article/view/jmir_v28i1e104270`
 
 &lt;strong&gt;Background:&lt;/strong&gt; Focal liver lesions (FLLs) are common and heterogeneous, and accurate diagnosis is essential in routine clinical practice. Large language models (LLMs) can interpret text-based radiology reports, but their diagnostic performance in assessing FLLs remains uncertain. &lt;strong&gt;Objective:&lt;/strong&gt; This study aimed to evaluate the diagnostic performance of LLMs for FLLs by using text-based radiology reports, including comparisons with human readers and assisted workflows. &lt;strong&gt;Methods:&lt;/strong&gt; A systematic search of the PubMed, Web of Science, Embase, Cochrane Library, Scopus, and Ovid MEDLINE databases (studies published from January 1, 2020, to December 29, 2025) was performed. Findings were synthesized narratively by diagnostic task, report source, reference standard, and model configuration, with human reader comparisons and assisted workflows summarized separately. Exploratory bivariate random-effects meta-analysis provided supplementary estimates for hepatocellular carcinoma (HCC), overall malignancy, and non-HCC malignancy. It was restricted to general-purpose LLMs evaluated using real clinical cases against histopathological or composite clinical reference standards. Sensitivity analyses included one-at-a-time configuration replacement, evaluation of all 36 eligible configuration combinations, and leave-one-out sensitivity analysis. &lt;strong&gt;Results:&lt;/strong&gt; A total of 7 studies were included. Narrative synthesis showed variable classification performance across expert-consensus and synthetic-report evaluations. Model and prompting changes did not produce uniform improvements. Relative performance against human readers varied by reader and performance measure, and LLM assistance did not consistently improve accuracy. Exploratory pooling of 4 clinical studies (1188 lesions) yielded an HCC sensitivity of 69.7% (95% CI 51.8%-83.2%) and a specificity of 88.4% (95% CI 75.5%-95%). Both secondary analyses pooled data from the same 2 studies (557 lesions), yielding a sensitivity and specificity of 77.7% (95% CI 69%-84.5%) and 92.7% (95% CI 36.9%-99.6%) for non-HCC malignancy and 96.4% (95% CI 77.1%-99.5%) and 54.5% (95% CI 31.5%-75.7%) for overall malignancy, respectively. Substantial heterogeneity and boundary covariance estimates limited the interpretation of pooled estimates. Configuration replacement affected HCC pooled sensitivity more than specificity. &lt;strong&gt;Conclusions:&lt;/strong&gt; LLMs show potential for FLL assessment using radiology report text, but performance varies across tasks and configurations. Current evidence remains insufficient to establish clinical reliability or consistent improvements with LLM assistance. &lt;strong&gt;Trial Registration:&lt;/strong&gt; PROSPERO International Prospective Register of Systematic Reviews CRD420251240878; https://www.crd.york.ac.uk/PROSPERO/view/CRD420251240878 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/b9747b8cbf6d375ae681037f61d13db8" />
 
@@ -3796,7 +3964,7 @@ Access to drug prevention education often depends on where a young person goes t
 
 - Source: `jmir_medinform` · published `2026-12-29` · freshness `fresh`
 - Reading value: `52` · status: `scored`
-- Event: `new` · identity: `url:https://medinform.jmir.org/2026/1/e107425`
+- Event: `seen` · identity: `url:https://medinform.jmir.org/2026/1/e107425`
 
 Background: AI applications in chest X-rays focus predominantly on qualitative diagnostic tasks such as detecting pneumothorax or pneumonia, while quantitative extraction of physiological parameters from these images remains underexplored. Tracking oxygenation status from serial chest X-rays could support ventilator management and early detection of respiratory deterioration in mechanically ventilated patients, but existing deep learning approaches lack the interpretability needed for bedside adoption. Objective: We aimed to determine whether radiomics features extracted from sequences of supine chest X-rays could predict clinically meaningful transitions in oxygenation category among mechanically ventilated intensive care unit (ICU) patients and to identify which features and lung regions contributed most to the predictions. Methods: This retrospective single-center study included mechanically ventilated patients with ICU stays exceeding 48 hours at Seoul National University Hospital (January 2009 to December 2022). Supine anteroposterior chest X-rays were paired with partial pressure of oxygen/fraction of inspired oxygen (PF) ratio values obtained within 24 hours before image acquisition. Lung fields were segmented using a rib segmentation pipeline based on UNet++ and subdivided using 3 anatomical partitioning strategies (radiographic assessment of lung edema [RALE], Brixia score, and equitripartition). Radiomics texture features were extracted from each zone. Temporal delta features were computed as pairwise differences between the earlier and later X-rays of within-patient image pairs. An extra-trees classifier was trained to predict 2-category PF ratio transitions based on the Berlin definition of acute respiratory distress syndrome. Data were split at the patient level into training (80%) and test (20%) sets, with internal 10-fold cross-validation applied within the training set for hyperparameter optimization. LightGBM and random forest classifiers served as comparators. Results: Overall, 475 patients were included, contributing 3671 X-rays; after excluding pairs without available radiomics features, 3200 image pairs (215 patients) were analyzed. Under the RALE partitioning scheme, the extra-trees model with the combined feature set (initial, follow-up, and delta features) achieved an area under the receiver operating characteristic curve (AUC) of 0.768 (95% CI 0.606‐0.866), higher than LightGBM (AUC 0.728) or random forest (AUC 0.759). Delta features used in isolation performed comparably to static features from individual X-rays (AUC 0.740 vs 0.749). RALE and Brixia score partitioning achieved nearly identical AUCs (0.768 and 0.767), while equitripartition yielded near-chance performance. Shapley additive explanations analysis identified the change in upper lung zone entropy as the strongest predictor of oxygenation transitions. Conclusions: Radiomics features from sequences of chest X-rays predicted 2-category PF ratio transitions with moderate discrimination. Temporal delta features carried predictive weight comparable to static image features, and anatomically informed lung partitioning showed higher discrimination than arbitrary spatial division. The transparent nature of the radiomics features, particularly upper-zone entropy, provides a clinically interpretable basis for predictions that prior deep learning approaches have not offered. External validation is needed before clinical application.
 
@@ -3831,6 +3999,14 @@ STAT asked experts about the most important research in clinical AI published in
 - Event: `seen` · identity: `url:https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/`
 
 Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.
+
+### [Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027](https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027)
+
+- Source: `samsung_newsroom` · published `2026-12-30` · freshness `fresh`
+- Reading value: `9` · status: `scored`
+- Event: `new` · identity: `url:https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027`
+
+Samsung Electronics today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES® 2027. The lineup includes the 57-inch Odyssey Neo G9 and the 45-inch Odyssey OLED G9, as well as the 49-inch Odyssey OLED G9, 32-inch Odyssey OLED […]
 
 ---
 

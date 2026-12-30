@@ -2,26 +2,112 @@
   "checks": [
     {
       "attempt": 1,
-      "content_type": "text/html",
-      "elapsed_ms": 56,
-      "error_code": "http_error",
+      "bytes_read": 15581,
+      "content_type": "application/rss+xml",
+      "elapsed_ms": 221,
+      "error_code": null,
       "final_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "http_status": 401,
-      "kind": "rss_fetch"
+      "http_status": 200,
+      "kind": "rss_fetch",
+      "response_kind": "feed"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "kind": "fda_release",
+      "status": "unavailable"
+    },
+    {
+      "count": 20,
+      "kind": "rss_atom"
     }
   ],
-  "consecutive_failures": 1,
-  "elapsed_ms": 56,
+  "consecutive_failures": 0,
+  "elapsed_ms": 6876,
   "enabled": true,
-  "error": "RSS http_error after 1 attempt(s)",
-  "generated_at": "2026-12-29T20:47:29+00:00",
-  "item_count": 0,
-  "last_checked_at": "2026-12-29T20:47:29+00:00",
-  "last_success_at": "2026-12-29T12:33:53+00:00",
-  "recovered": false,
+  "error": "",
+  "generated_at": "2026-12-30T01:52:51+00:00",
+  "item_count": 20,
+  "last_checked_at": "2026-12-30T01:52:51+00:00",
+  "last_success_at": "2026-12-30T01:52:51+00:00",
+  "recovered": true,
   "required": false,
   "role": "supplemental",
   "source_id": "fda_press",
   "source_kind": "rss",
-  "status": "failed"
+  "status": "ok"
 }
