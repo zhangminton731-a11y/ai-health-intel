@@ -784,22 +784,6 @@ Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for C
 
 Plan Year 2027 Marketplace Plans and Prices Fact Sheet The Open Enrollment Period to choose Healthcare.gov coverage for 2027 begins on November 1, 2026, and runs through January 15, 2027. In the upcoming year, Americans using HealthCare.gov will have robust access to low-cost plans. President Trump has delivered the largest decrease in Americans’ prescription drug prices in nearly 70 years; made historic investments to expand healthcare access in rural communities; and maximized price transparency. The Trump Administration continues to fight to lower insurance premiums and send money directly to the American people—not big insurance companies. Robust Access to Low-Cost Plans: More than 75% of Americans who purchase coverage through HealthCare.gov will continue to have access to premiums at or below $50 in 2027. The millions of Americans eligible for tax credits will have access to a plan with nearly 90% of the lowest-cost premium paid for by the federal government, compared to 85% in 2020—the last year not impacted by temporary COVID-19 policies. Building off the Historic Health Savings Account (HSA) Eligibility Expansion: Thanks to President Trump’s Working Families Tax Cuts, every American purchasing healthcare through HealthCare.gov has access to HSA-eligible plans. HSAs allow American families to put more money back into their pockets by cutting taxes on healthcare while giving people, not insurance companies, greater control over their health spending. In 2027, eligible enrollees will have access to 35 different health plans on average that are HSA-eligible, a more than 1,000% increase over the status quo prior to President Trump’s historic Working Families Tax Cuts. Robust Choice: In 2027, families using HealthCare.gov will have access to a broad selection of plans to choose from. On average, Americans have access to 100 different plans and five to six different insurance companies. Low-Cost Catastrophic Plans: Catastrophic plans offer access to co-pay-free preventive care and protections for individuals with pre-existing conditions at lower costs. The average premium of the lowest-cost catastrophic plan is nearly 10% cheaper than the next lowest-cost plan at other coverage levels. The Trump Administration will continue to fight to lower drug prices and insurance premiums, hold big insurance companies accountable, and maximize price transparency. To learn more, visit whitehouse.gov/greathealthcare . CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
 
-### [Acute Respiratory Distress Syndrome.](https://doi.org/10.1056/nejmra2601172)
-
-- Source: `nejm_abstracts` · published `2026-11-01` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43050661`
-
-Acute respiratory distress syndrome (ARDS) is a common cause of acute hypoxemic respiratory failure in patients with pneumonia, sepsis, aspiration of gastric contents, severe trauma, or other inciting triggers. Although the definition of the syndrome has evolved over the past several decades, the core elements (acute onset, hypoxemia, and bilateral radiographic opacities) remain consistent. Critical components of management include identification and treatment of the underlying cause of ARDS as well as avoidance of ventilator-induced lung injury and volume overload. Ongoing areas of controversy include the best strategy for supporting nonintubated patients, personalization of positive end-expiratory pressure, the role of innovative ventilatory strategies, and the use of glucocorticoids. New research suggests that precision medicine approaches to ARDS management that focus on discrete biologic, radiographic, or physiological subphenotypes may improve outcomes, and prospective trials of these approaches are ongoing.
-
-### [Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.](https://doi.org/10.1056/nejmoa2607848)
-
-- Source: `nejm_abstracts` · published `2026-11-01` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43084787`
-
-<h4>Background</h4>Treatment for lowering blood pressure reduces the risk of cardiovascular events among persons at high risk. Whether this benefit extends to those at lower risk remains unclear.<h4>Methods</h4>We performed a meta-analysis of individual participant data from randomized trials comparing antihypertensive treatment (intervention) with placebo, an active comparator, or usual care (comparator). The primary outcome was the first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization; composite outcome). Safety was assessed in trials that compared antihypertensive treatment with placebo or usual care, according to three prespecified composite outcomes: cardiovascular or hemodynamic events (palpitations, bradycardia, or hypotension), adverse renal events, and neurovestibular or fall-associated events. Participants were grouped into deciles according to predicted 5-year risk of a major cardiovascular event (median, 12.3%; lowest decile, <4%; highest decile, >27%).<h4>Results</h4>We included data from 51 trials and 357,440 participants - 169,042 in the intervention group and 188,398 in the comparator group. Over a median follow-up of 4.2 years, a major cardiovascular event occurred in 19,202 participants (11.4%) in the intervention group and in 24,398 (13.0%) in the comparator group. The overall estimated hazard ratio for a major cardiovascular event per 5-mm Hg reduction in systolic blood pressure was 0.90 (95% confidence interval, 0.88 to 0.92), with no evidence of variation across deciles. The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255). The incidence of a cardiovascular or hemodynamic event was 12.0 per 1000 person-years in the intervention group and 6.5 per 1000 person-years in the comparator group; the incidence of an adverse renal event was 3.3 and 2.2 per 1000 person-years, respectively; and the incidence of a neurovestibular or fall-associated event was 19.1 and 16.6 per 1000 person-years. The relative increase in the risk of each safety-outcome event with antihypertensive treatment as compared with placebo or usual care did not appear to vary across deciles.<h4>Conclusions</h4>Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).
-
 ### [Giant-Cell Arteritis.](https://doi.org/10.1056/nejmra2605238)
 
 - Source: `nejm_abstracts` · published `2026-11-01` · freshness `stale`
@@ -1832,6 +1816,14 @@ Samsung Electronics today announced that FläktGroup, a Samsung company, receive
 
 <h4>Importance</h4>Refusal of newborn prophylactic vitamin K has been increasing in the US, placing more infants at risk for vitamin K deficiency bleeding.<h4>Objective</h4>To describe US trends in nonreceipt of newborn vitamin K and infant bleeding, and to compare risks of bleeding and mortality with concurrent bleeding among infants who did and did not receive newborn intramuscular (IM) vitamin K.<h4>Design, setting, and participants</h4>This retrospective cohort study included infants born at 35 to 43 weeks' gestation between January 1, 2017, and December 31, 2025, at hospitals and health systems from 50 states contributing to the Epic Cosmos dataset.<h4>Exposure</h4>Nonreceipt of newborn IM vitamin K.<h4>Main outcomes and measures</h4>The primary outcome was bleeding within the first 6 months of life based on International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes. Secondary outcomes were bleeding during the birth hospitalization and after discharge, intracranial bleeding, and mortality with concurrent bleeding during the birth hospitalization. Robust Poisson regression was used to estimate relative risks while adjusting for covariates.<h4>Results</h4>Among 5 240 780 infants, the rate of vitamin K nonreceipt increased from 3.1% in 2017 to 6.8% in 2025. Between 2017 and 2025, the incidence of bleeding by 6 months increased from 225.3 to 394.0 per 10 000 births in infants who did not receive newborn IM vitamin K, compared with 136.6 to 221.8 per 10 000 in infants who received vitamin K. Infants who did not receive vitamin K had significantly higher risk of bleeding by 6 months than infants who did receive vitamin K (288.0 vs 185.9 per 10 000; adjusted risk ratio [ARR], 1.47; 95% CI, 1.43-1.51). They also had higher risk of intracranial bleeding (33.0 vs 13.2 per 10 000; ARR, 2.43; 95% CI, 2.26-2.62) and mortality with concurrent bleeding during the birth hospitalization (2.9 vs 1.1 per 10 000; ARR, 2.69; 95% CI, 2.09-3.47).<h4>Conclusions and relevance</h4>Nonreceipt of vitamin K and infant bleeding incidence have increased in the US, and newborns who did not receive vitamin K were at significantly higher risk of bleeding during their first 6 months.
 
+### [Pericarditis.](https://doi.org/10.1056/nejmra2604654)
+
+- Source: `nejm_abstracts` · published `2026-12-01` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `pmid:43258103`
+
+Renewed clinical interest in pericarditis has been spurred by its rising prevalence, advances in diagnostics (especially multimodality imaging), and the rapidly evolving landscape of therapeutic options targeting the underlying pathophysiology of the disease. New guidelines-based diagnostic criteria have been developed to improve diagnosis and earlier treatment for this heterogeneous condition. Multimodality cardiac imaging, including echocardiography, cardiac magnetic resonance imaging, and computed tomography, plays an important and complementary role in the diagnosis, risk stratification, and surveillance of pericarditis. Although colchicine with nonsteroidal antiinflammatory drugs, glucocorticoids, and pericardiectomy surgery remain first, intermediate, and last-line treatment options, respectively, recent concise clinical guidance and guidelines documents have shifted toward anti-interleukin-1 agents as second-line therapy (in the United States) or third-line therapy (in Europe) in the management of pericarditis. Pericardial disease centers serve a critical role in treating patients who have complicating factors, educating patients and clinicians, and advancing research.
+
 ### [Polyendocrine Metabolic Ovarian Syndrome.](https://doi.org/10.1056/nejmcp2609888)
 
 - Source: `nejm_abstracts` · published `2026-12-01` · freshness `stale`
@@ -1887,6 +1879,14 @@ Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ov
 - Event: `seen` · identity: `pmid:43018963`
 
 <h4>Importance</h4>Acute ischemic stroke, caused by thrombotic or embolic occlusion of a cervical or cerebral artery, leads to neurologic injury due to sudden disruption of blood flow to the brain. Ischemic stroke is a leading cause of disability and death and accounts for about 85% of strokes in the US.<h4>Observations</h4>Symptoms of acute ischemic stroke vary based on the area of the affected brain. Common presentations include sudden arm or leg weakness, aphasia or slurred speech, sudden loss of balance or coordination, sudden visual difficulties, and/or facial drooping. Patients with suspected stroke should be transported to the nearest emergency department for urgent brain imaging, typically noncontrast computed tomography (CT). Based on 2026 American Heart Association/American Stroke Association (AHA/ASA) guidelines, first-line therapy for patients with acute ischemic stroke presenting within 4.5 hours from symptom onset with disabling symptoms (eg, affecting the ability to perform activities of daily living) is intravenous thrombolysis (tenecteplase or alteplase) in those without intracranial hemorrhage or other contraindications to thrombolysis. The treatment window can be extended to 9 hours-and up to 24 hours in patients with large vessel occlusion (eg, involving the internal carotid artery or proximal middle cerebral artery [M1 segment]) who are unable to receive thrombectomy-based on identification of salvageable tissue using perfusion imaging with CT perfusion or magnetic resonance imaging. In appropriately selected patients with acute ischemic stroke, pooled randomized trial data show an approximately 10% absolute increase in the probability of a better functional outcome with intravenous thrombolysis. Based on 2026 AHA/ASA guidelines, endovascular thrombectomy, which involves clot removal with an intra-arterial mechanical device, is recommended for patients with large vessel occlusion within 6 hours of stroke onset (class 1 recommendation) and is recommended in selected patients with large vessel occlusion within 24 hours of last known well (class 1 recommendation). Endovascular therapy should be performed after intravenous thrombolysis unless patients have contraindications to thrombolytic therapy. Compared with medical management, which includes intravenous thrombolysis when indicated, endovascular thrombectomy produces an approximately 20% absolute increase in functional independence.<h4>Conclusions and relevance</h4>Acute ischemic stroke causes substantial disability and mortality. First-line therapy for patients with disabling acute stroke symptoms is intravenous thrombolysis (if no contraindications) within 4.5 hours of stroke onset and up to 24 hours in carefully selected patients not receiving mechanical thrombectomy; for large vessel occlusions, mechanical thrombectomy may be performed up to 24 hours after stroke onset in eligible patients.
+
+### [Zidesamtinib in Previously Treated <i>ROS1</i> Fusion-Positive Non-Small-Cell Lung Cancer.](https://doi.org/10.1056/nejmoa2511031)
+
+- Source: `nejm_abstracts` · published `2026-12-01` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `pmid:43258102`
+
+Zidesamtinib is a ROS1 tyrosine kinase inhibitor (TKI) with preclinical activity against diverse ROS1 fusions and drug-resistance mutations (including ROS1 G2032R), brain penetrance, and high selectivity for ROS1 over tropomyosin receptor kinase. In this registrational, international, phase 1-2 study, we evaluated zidesamtinib in patients with advanced ROS1 fusion-positive solid tumors. Study end points in patients with non-small-cell lung cancer (NSCLC) receiving the phase 2 dose (100 mg daily) were objective response (primary end point in the phase 2 portion of the study), duration of response, intracranial response, progression-free survival, and safety. The median follow-up was 16.8 months. Among 118 patients who had previously received at least one ROS1 TKI (range, one to four) and could be evaluated for efficacy (49% of whom had received lorlatinib, repotrectinib, or taletrectinib, and 53% of whom had received chemotherapy), 47% (95% confidence interval [CI], 37 to 56) had a response. Among 56 patients previously treated with crizotinib or entrectinib (46% of whom had received chemotherapy), 54% (95% CI, 40 to 67) had a response, an estimated 83% (95% CI, 64 to 92) had a continued response at 18 months, and the median progression-free survival was 23.8 months (95% CI, 11.1 to could not be estimated). Among patients previously treated with crizotinib or entrectinib, 59% (95% CI, 39 to 76) had an intracranial response (complete response in 34%), and 5 of 6 patients with a ROS1 G2032R mutation had a response. Among 481 patients with NSCLC treated with zidesamtinib at a daily dose of 100 mg, the most common adverse events were peripheral edema (in 40% of the patients, with grade ≥3 events in 1%) and an increased creatine kinase level (in 21%, with grade ≥3 events in 4%); 2% of the patients discontinued zidesamtinib owing to adverse events. Zidesamtinib had antitumor activity in TKI-pretreated ROS1 fusion-positive NSCLC, including activity against central nervous system metastases and disease with a ROS1 G2032R mutation. Adverse events were mainly low-grade. (Funded by Nuvalent; ARROS-1 ClinicalTrials.gov number, NCT05118789.).
 
 ### [5 Fertility Myths, Debunked](https://ouraring.wpengine.com/fertility-myths-debunked/)
 
@@ -3272,14 +3272,6 @@ Samsung Electronics helped pioneer the smart TV category, transforming the telev
 
 Background: Prenatal ultrasound reports document fetal findings with varying degrees of certainty. Converting clinician-selected excerpts into standardized labels could facilitate cohort analysis and secondary data use; however, the accuracy of open-weight language models without task-specific fine-tuning requires evaluation. Objective: The study aims to evaluate open-weight large language models (LLMs) for anatomical-category and category-certainty classification of prenatal ultrasound abnormality excerpts and to determine the incremental benefit of retrieval-augmented generation (RAG). Methods: This 2-center methodological study included 504 clinician-extracted, deidentified Chinese abnormality excerpts: 254 internal and 250 external cases. Two physicians independently annotated 12 anatomical categories and 3 certainty labels (present, suspected, and uncertain), with disagreements adjudicated by a senior physician. DeepSeek-V4-Flash, Qwen3.6-35B-A3B (Alibaba Cloud), Qwen3-14B, and Qwen3.5-9B were evaluated in fast and thinking modes using fixed English instructions and structured JSON output. Four frameworks were compared: zero-shot prompting, nearest-neighbor label transfer, random-case RAG, and similarity-based RAG. Internal evaluation used 5-fold cross-validation; external evaluation used only internal cases as retrieval references. The primary end point was microaveraged joint -scores; supplementary outcomes included macroaveraged category -scores and strict case-level joint exact-match accuracy, requiring all category-certainty pairs to match. Case-level bootstrap intervals and multiplicity-adjusted paired tests were used to assess comparative performance. Results: Experts annotated 673 findings; preadjudication joint-set agreement was 437 out of 504 (86.7%), with a category-assignment κ of 0.934 and a category-certainty κ of 0.907. The highest internal joint -score was 0.957 for DeepSeek-V4-Flash fast with similarity-based RAG; the highest external score was 0.981 for Qwen3.6-35B-A3B fast with similarity-based RAG. The best LLM configurations across frameworks had overlapping 95% CIs. Nearest-neighbor scores were 0.714 and 0.541, respectively. Qwen3.5-9B fast zero-shot achieved internal/external microcategory -scores of 0.985/0.971, macrocategory -scores of 0.948/0.978, and joint -scores of 0.899/0.923. Similarity-based RAG increased its internal joint -score to 0.939 (difference 0.040, 95% CI 0.019‐0.063; Holm-adjusted =.002) and external joint -score to 0.934 (difference 0.011, 95% CI −0.008 to 0.034; adjusted >.99). Random-case RAG also improved the internal joint -score to 0.932 (adjusted =.02). Similarity-based RAG was not statistically superior to random-case RAG in either cohort. Thinking mode scored numerically higher in 4 of 24 (16.7%) paired comparisons. Format failures occurred in 0 of 6048 (0%) fast-mode outputs, compared with 628 of 1512 (41.5%) Qwen3.5-9B thinking-mode outputs and 308 of 1512 (20.4%) Qwen3.6-35B-A3B thinking-mode outputs. Certainty-only disagreements accounted for 38 of 57 (66.7%) Qwen3.5-9B fast zero-shot joint exact-match errors, whereas present-to-suspected accounted for 26 of 42 (61.9%) certainty-confusion events. Conclusions: Open-weight models achieved high anatomical classification accuracy without fine-tuning on clinician-prepared prenatal ultrasound abnormality excerpts. Qwen3.5-9B fast provided a strong zero-shot baseline. RAG improved its internal joint-label performance, whereas external gains were modest and not statistically established. Fast mode produced more consistently valid structured outputs under the tested settings.
 
-### [AI is transforming patient outreach. Can patients trust who’s calling?](https://www.medicaldevice-network.com/comment/ai-is-transforming-patient-outreach-can-patients-trust-who-calling/)
-
-- Source: `medical_device_network` · published `2026-12-23` · freshness `fresh`
-- Reading value: `17` · status: `scored`
-- Event: `seen` · identity: `url:https://www.medicaldevice-network.com/comment/ai-is-transforming-patient-outreach-can-patients-trust-who-calling/`
-
-<p>As the use of AI for patient outreach continues, Tony Ferguson, enterprise sales director, healthcare at First Orion reflects on the steps healthcare organisations should take to build patient trust.</p> <p>The post <a href="https://www.medicaldevice-network.com/comment/ai-is-transforming-patient-outreach-can-patients-trust-who-calling/">AI is transforming patient outreach. Can patients trust who’s calling?</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
-
 ### [AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare](https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/)
 
 - Source: `medcity_news` · published `2026-12-23` · freshness `fresh`
@@ -3400,14 +3392,6 @@ Background: Rich, standardized metadata are essential for improving the findabil
 
 <strong>Background:</strong> Harnessing longitudinal data for time-to-event analysis can provide valuable insights into disease progression and help plan clinical interventions for individual patients, with the goal of improving clinical outcomes and quality of life. However, real-world clinical data are characterized by missingness, inconsistencies, and heterogeneity, especially when datasets are aggregated from different sources. <strong>Objective:</strong> To address the challenges of missingness, inconsistency, and heterogeneity in multisource data of degenerative disease, we propose a framework for explaining time-to-event predictions using multivariate longitudinal trajectories and apply it to time to gastrostomy in patients with amyotrophic lateral sclerosis (ALS). <strong>Methods:</strong> We analyzed data from 8586 patients with ALS using a 2-stage analytical approach. Joint latent class growth–discrete-time survival analysis was used to identify data-driven reference trajectories of functional decline. New patient markers were mapped to these clusters using Fréchet distances. Two survival models (Cox-PH and Cox XGBoost) and a regression model (XGBoost MAE-margin), using baseline demographics and functional decline features, were used to predict time to gastrostomy. <strong>Results:</strong> Distinct classes of functional decline revealed that rapid deterioration in bulbar and swallowing functions is the most critical indicator for intervention, reaching a 50% probability of gastrostomy within 16 to 18 months. Bulbar, swallow, and ALSFRS-R (Revised ALS Functional Rating Scale) onset slopes were the primary predictors of time to gastrostomy. First, we fitted models using only 1 feature, determining that bulbar and swallow early “onset slopes” outperformed any model trained on baseline demographics alone, increasing the concordance index by 0.116 to 0.133 and decreasing the median absolute error by 38 to 73 days. The XGBoost MAE-margin regression model using onset slope was the best overall classifier, achieving a concordance index of 0.847 (IQR 0.835-0.860) and a median absolute error of 381 (IQR 361-401) days, which outperformed the clinical standard of identifying patients with more than 10% weight loss from baseline. <strong>Conclusions:</strong> Our framework addresses clinical data heterogeneity through principled feature extraction and unsupervised trajectory mapping, translating individual predictions into interpretable clinical narratives that support timely gastrostomy decisions and, more generally, time to intervention in degenerative diseases.
 
-### [New vaccine tested in mice may prevent stomach cancer](https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `45` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss`
-
-H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.
-
 ### [Noninvasive Interpretable Machine Learning Model and Nomogram for Early Identification of Intestinal Stricture in Ulcerative Colitis: Model Development and Validation Study](https://medinform.jmir.org/2026/1/e93474)
 
 - Source: `jmir_medinform` · published `2026-12-23` · freshness `fresh`
@@ -3431,22 +3415,6 @@ Background: Intestinal stricture is a complication of ulcerative colitis (UC) th
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/`
 
 <p><a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2021/08/GettyImages-1215416571.jpg 683w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. </p> <p>The post <a href="https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/">Robotic Procedures On the Rise, But OR Infrastructure Still Lags</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
-
-### [Scientists show a surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `44` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss`
-
-A small study suggests surgery to revise previous limb amputations could enhance the feeling of "embodiment" for above-the-knee prosthesis users.
-
-### [STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules](https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-23` · freshness `fresh`
-- Reading value: `61` · status: `scored`
-- Event: `seen` · identity: `url:https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss`
-
-Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.
 
 ### [STEP-Risk: a multicenter risk prediction framework for cardiac surgery patients](https://www.nature.com/articles/s41746-026-03592-4)
 
@@ -3615,14 +3583,6 @@ The realities of legislating are likely to complicate Democrats' bold health car
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss`
 
 Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.
-
-### [STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’](https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss)
-
-- Source: `stat_news_feed` · published `2026-12-24` · freshness `fresh`
-- Reading value: `45` · status: `needs_review`
-- Event: `seen` · identity: `url:https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss`
-
-Wyden is teaming up with Sanders to push for a much larger government role in health care.
 
 ### [Surfacing the hidden architecture of synapses](https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224)
 
@@ -3926,7 +3886,7 @@ Through mid-December, 73 venture-backed private companies worldwide had agreed t
 - Reading value: `pending` · status: `insufficient_material`
 - Event: `updated` · identity: `url:https://www.jonathanlhuang.com/llms/`
 
-Hacker News community signal; score 738.
+Hacker News community signal; score 1056.
 
 ### [Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review](https://www.jmir.org/article/view/jmir_v28i1e103232)
 
@@ -3983,6 +3943,46 @@ Samsung Electronics today announced that it will showcase its 2027 Odyssey gamin
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss`
 
 Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.
+
+### [3 trends to watch in trust in science](https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-31` · freshness `fresh`
+- Reading value: `20` · status: `scored`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss`
+
+The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off
+
+### [Cleveland Clinic completes first SetPoint System procedure in Ohio](https://www.medicaldevice-network.com/news/cleveland-clinic-first-setpoint-system-procedure/)
+
+- Source: `medical_device_network` · published `2026-12-31` · freshness `fresh`
+- Reading value: `30` · status: `scored`
+- Event: `new` · identity: `url:https://www.medicaldevice-network.com/news/cleveland-clinic-first-setpoint-system-procedure/`
+
+<p>SetPoint Medical has announced the treatment of the first patient in Ohio with its SetPoint System at Cleveland Clinic.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/cleveland-clinic-first-setpoint-system-procedure/">Cleveland Clinic completes first SetPoint System procedure in Ohio</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
+
+### [Opinion: The most-read First Opinions of 2026](https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-31` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss`
+
+STAT’s most read First Opinion essay of 2026 was no surprise.
+
+### [STAT+: Inside one doctor’s efforts to preserve the lost art of breech births](https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-31` · freshness `fresh`
+- Reading value: `pending` · status: `failed`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss`
+
+One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?
+
+### [STAT+: The top medical advances of 2026](https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss)
+
+- Source: `stat_news_feed` · published `2026-12-31` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss`
+
+By any measure, 2026 was a banner year for medical innovation.
 
 ---
 
