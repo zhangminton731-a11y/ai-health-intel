@@ -1,9 +1,147 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T12:20:28+00:00",
-  "as_of": "2026-12-31",
+  "generated_at": "2026-12-31T20:32:31+00:00",
+  "as_of": "2027-01-01",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
+    {
+      "id": "url:https://medinform.jmir.org/2026/1/e99797",
+      "t": "使用大型语言和文本到语音模型微调合成医学语音的自动语音识别模型：框架开发和评估研究",
+      "te": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study",
+      "s": "结论：MumbleMED 表明，基于术语的合成临床语音可以有效提高 ASR 性能，而无需敏感的患者录音。其可扩展、可定制的框架能够针对特定领域适应不同的临床文档要求，同时保护数据隐私。结果：微调大大减少了所有模型大小的转录错误。在组合 TTS 测试数据集上，基于 Whisper Large v2 的组合 MumbleMED 将误词率 (WER) 从 36.71% 降低到 6.78%。在临床语音基准数据集上，Clinical MumbleMED Large 将 WER 从 68.22% 降低至 27.74%。不同文件类型的表现各不相同，放射学报告 (19.18%) 和手术报告 (20.04%) 的 WER 低于出院信 (52.35%)。",
+      "se": "Conclusions: MumbleMED demonstrates that synthetic, terminology-grounded clinical speech can effectively improve ASR performance without requiring sensitive patient recordings. Its scalable, customizable framework enables domain-specific adaptation to diverse clinical documentation requirements while preserving data privacy. Results: Fine-tuning substantially reduced transcription errors across all model sizes. On the Combined TTS test dataset, Combined MumbleMED based on Whisper Large v2 reduced the word error rate (WER) from 36.71% to 6.78%. On the Clinical Speech Benchmarking Dataset, Clinical MumbleMED Large reduced WER from 68.22% to 27.74%. Performance varied across document types, with lower WERs for radiology (19.18%) and surgical reports (20.04%) than discharge letters (52.35%).",
+      "u": "https://medinform.jmir.org/2026/1/e99797",
+      "image": "",
+      "src": "JMIR Medical Informatics",
+      "role": "期刊论文",
+      "cat": "期刊论文",
+      "trust": 3,
+      "sourceType": "期刊论文",
+      "topics": [
+        "hospital",
+        "research",
+        "regulation"
+      ],
+      "sections": [
+        "research"
+      ],
+      "categories": {
+        "research": [
+          "papers",
+          "methods"
+        ]
+      },
+      "stages": [
+        "data",
+        "analysis",
+        "validation"
+      ],
+      "event": "new",
+      "provenance": {
+        "observed_in_sources": [
+          "jmir_medinform"
+        ],
+        "retrieved_via": "rss",
+        "source_id": "jmir_medinform",
+        "upstream_id": "https://medinform.jmir.org/2026/1/e99797"
+      },
+      "tier": "skim",
+      "freshness": "fresh",
+      "rel": 70,
+      "editorial": {
+        "audiences": [
+          "research"
+        ],
+        "evaluated_at": "2026-12-31T20:32:47+00:00",
+        "input_hash": "f7e0a2c13aa1698b26f04aa0136caa4feb37ffd332b563609330b6cbda2e716f",
+        "input_scope": "source_summary",
+        "policy_version": "79c20b05dbd582fa",
+        "reason": "该研究展示了用LLM生成术语加权的合成临床语音来微调ASR，可在不使用患者录音的情况下降低词错误率，对受隐私法规限制的临床语音数据构建有参考价值。但真实录音基准上的WER仍较高、跨文书类型差异大，且2.0倍速下出现退化，外部泛化与安全性仍需验证。",
+        "reviews": [
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 7,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 8
+            },
+            "kind": "research",
+            "reason": "该研究给出一个可复用的隐私保护框架：用术语锚定的LLM合成临床语音微调ASR，并在真实临床基准和有限多说话人、变速条件下报告WER变化，尤其显示2.0倍速时性能反而恶化。对临床语音研究者的价值在于方法设计与失败边界；但结论主要限于合成数据微调和单一德语语境，尚需更大规模真实录音外部验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "6429fe5d-670e-493a-ae71-b8f4e6cf703d",
+              "seconds": 1.42,
+              "usage": {
+                "completion_tokens": 158,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 896,
+                "prompt_cache_miss_tokens": 673,
+                "prompt_tokens": 1569,
+                "prompt_tokens_details": {
+                  "cached_tokens": 896
+                },
+                "total_tokens": 1727
+              }
+            },
+            "support": "MumbleMED demonstrates that synthetic, terminology-grounded clinical speech can effectively improve ASR performance without requiring sensitive patient recordings.",
+            "total": 72
+          },
+          {
+            "audiences": [
+              "research"
+            ],
+            "axes": {
+              "evidence": 6,
+              "novelty": 7,
+              "relevance": 8,
+              "significance": 7,
+              "usefulness": 7
+            },
+            "kind": "research",
+            "reason": "该研究展示了用LLM生成术语加权的合成临床语音来微调ASR，可在不使用患者录音的情况下降低词错误率，对受隐私法规限制的临床语音数据构建有参考价值。但真实录音基准上的WER仍较高、跨文书类型差异大，且2.0倍速下出现退化，外部泛化与安全性仍需验证。",
+            "receipt": {
+              "model": "deepseek-flash",
+              "request_id": "5543f858-eefa-4df5-836e-71599dac0150",
+              "seconds": 1.24,
+              "usage": {
+                "completion_tokens": 204,
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0,
+                  "safety_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 1408,
+                "prompt_cache_miss_tokens": 161,
+                "prompt_tokens": 1569,
+                "prompt_tokens_details": {
+                  "cached_tokens": 1408
+                },
+                "total_tokens": 1773
+              }
+            },
+            "support": "Fine-tuning substantially reduced transcription errors across all model sizes. On the Combined TTS test dataset, Combined MumbleMED based on Whisper Large v2 reduced the word error rate (WER) from 36.",
+            "total": 68
+          }
+        ],
+        "score": 70,
+        "selected": true,
+        "source_tier": "T1",
+        "status": "scored",
+        "threshold": 70
+      },
+      "when": "昨天",
+      "date": "2026-12-31",
+      "reasons": {
+        "research": "该研究展示了用LLM生成术语加权的合成临床语音来微调ASR，可在不使用患者录音的情况下降低词错误率，对受隐私法规限制的临床语音数据构建有参考价值。但真实录音基准上的WER仍较高、跨文书类型差异大，且2.0倍速下出现退化，外部泛化与安全性仍需验证。"
+      },
+      "historical": true
+    },
     {
       "id": "pmid:43250283",
       "t": "基线结肠镜检查结果中内窥镜医师表现与后续结直肠癌风险的关联。",
@@ -134,7 +272,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "2 天前",
+      "when": "3 天前",
       "date": "2026-12-29",
       "reasons": {
         "research": "该队列按基线结肠镜所见分层，量化了内镜医师ADR与结肠镜后结直肠癌风险的关联，对质量指标如何用于不同风险人群的随访和质控有直接参考；但属观察性研究、未测混杂且高�危腺瘤组差异不显著，不能据此作因果表述。"
@@ -274,7 +412,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "7 天前",
+      "when": "8 天前",
       "date": "2026-12-24",
       "reasons": {
         "research": "系统绘制173个心理健康LLM基准的内容、构建与评分方法，量化了临床数据稀少、伦理审查与隐藏测试集记录不足等结构性缺陷，对评估研究设计、采购与监管沟通具有直接参考价值；但为范围综述而非基准性能比较，无法据此判断任何具体模型的临床安全性。"
@@ -411,7 +549,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该 multicenter 研究显示任务分解式 agentic LLM 流程能在四中心真实自由文本 CT 报告上提升 LI-RADS 再分类准确率、跨运行一致性，并在交叉阅片研究中减少阅片时间，为规则密集影像决策提供可复用的设计思路。主要限制是未报告样本代表性细节、错误类型分析及前瞻性临床结局，摘要级证据不能等同于临床获益。"
@@ -549,7 +687,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "提供覆盖14个口腔专科、多层推理难度的专家验证基准，并量化前沿模型在病例题上的严重错误与潜在伤害，可用于模型选型与安全评估。限制是摘要仅展示基准构建设计和总体结果，未呈现具体错误类型、模型间差异或独立验证细节。"
@@ -684,7 +822,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究以近9000例常规胃镜的前瞻性实用性比较设计评估CADe，主要终点病理确诊胃肿瘤检出率未见显著差异，并提示可能影响息肉检出和活检行为，对AI内镜研究者设计真实世界评价、避免把试验环境效能外推至临床具有直接价值；但材料仅提供摘要级结果，具体效应量、分组随机化细节和局限性仍需查原文。"
@@ -820,7 +958,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。"
@@ -957,7 +1095,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。"
@@ -1092,7 +1230,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "这是304人、随访12个月的随机对照试验，核心为阴性结果：整体复合终点反而偏向对照组，仅久坐、医疗利用和感知恢复有短期获益且未持续。对数字健康与行为干预研究者有较高方法学价值，尤其是层级复合终点与组成分析结果不一致的解读，以及短信干预的边界条件；但未提供成本与服务端实施细节。"
@@ -1230,7 +1368,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。"
@@ -1367,7 +1505,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "该研究基于6个网络站点、8个州、两个季节共逾18万次急诊和住院就诊，提供RSV疫苗在接种超过一年后仍有一定保护力但随时间衰减的结局数据，对加强免疫间隔和真实世界效果评估有直接参考价值；但属观察性测试阴性设计，受残余混杂、数据缺失和就医人群外推性限制。"
@@ -1498,7 +1636,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "14 天前",
+      "when": "15 天前",
       "date": "2026-12-17",
       "reasons": {
         "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
@@ -1631,7 +1769,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
@@ -1758,7 +1896,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
@@ -1886,7 +2024,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
@@ -2014,7 +2152,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
@@ -2140,7 +2278,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
@@ -2269,7 +2407,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
@@ -2398,7 +2536,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
@@ -2527,7 +2665,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
@@ -2657,7 +2795,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -2786,7 +2924,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -2909,7 +3047,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -3037,7 +3175,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
@@ -3166,7 +3304,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
@@ -3293,7 +3431,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -3421,7 +3559,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -3549,7 +3687,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -3677,7 +3815,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -3806,7 +3944,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -3933,7 +4071,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -4061,7 +4199,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
@@ -4191,7 +4329,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
@@ -4316,7 +4454,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
@@ -4444,7 +4582,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
@@ -4569,7 +4707,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
@@ -4698,399 +4836,22 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-12",
       "reasons": {
         "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
       },
       "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41591-026-04766-z",
-      "t": "近点护理血液检测用于预测高负担环境中暴露接触者结核病发病率的准确性和临床效用",
-      "te": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings",
-      "s": "结核病 (TB) 预防性治疗是全球的优先事项。在这里，我们在一项前瞻性多国队列（ClinicalTrials.gov 标识符：NCT04825327）观察性研究中展示了对细菌学确诊结核病患者的家庭接触者进行的三项基于血液的近点护理测试的准确性和临床实用性。在世界卫生组织 (WHO) 6 个月内预测的最低特异性阈值 75% 下，Xpert MTB 宿主响应的敏感性为 61%（95% 置信区间 48-74），血红蛋白的敏感性为 37%（25-51）。 C 反应蛋白达到 52% (38-65)，特异性为 71% (69-72)。",
-      "se": "Tuberculosis (TB) preventive treatment is a global priority. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction within 6 months, sensitivity was 61% (95% confidence interval 48–74) for Xpert MTB Host Response, 37% (25–51) for hemoglobin. C-reactive protein achieved 52% (38–65) at 71% specificity (69–72).",
-      "u": "https://www.nature.com/articles/s41591-026-04766-z",
-      "image": "",
-      "src": "Nature Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "design",
-        "analysis"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nature_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "nature_medicine",
-        "summary_source": "https://www.nature.com/articles/s41591-026-04766-z",
-        "upstream_id": "https://www.nature.com/articles/s41591-026-04766-z"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-12T00:31:58+00:00",
-        "input_hash": "26a0632a8fb108f73292a8a3b2796f60b609f0d0b9054a1f5ee4a48b3cdbaadd",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "多国前瞻性队列以3031名家庭接触者、66例发病验证三种近即时血液检测，明确显示单标志物未达WHO TPP阈值，而Xpert MTB Host Response联合CRP可提升敏感性，为结核风险预测研究者和预防策略设计者提供可复用的设计与阴性结论。限制是事件数少、置信区间宽，组合策略仍需外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "987fbbcb-9afb-4892-b1c3-c1459f2d8a8d",
-              "seconds": 1.5,
-              "usage": {
-                "completion_tokens": 188,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 402,
-                "prompt_tokens": 1298,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1486
-              }
-            },
-            "support": "No individual test met the WHO target product profile (TPP) criteria. However, combining the Xpert MTB Host Response and C-reactive protein in parallel increased sensitivity to 76% (62–87), with 59% s",
-            "total": 72
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "9857cdad-0220-45ef-9218-5dc8b4778f6b",
-              "seconds": 1.29,
-              "usage": {
-                "completion_tokens": 185,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 146,
-                "prompt_tokens": 1298,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1483
-              }
-            },
-            "support": "No individual test met the WHO target product profile (TPP) criteria. However, combining the Xpert MTB Host Response and C-reactive protein in parallel increased sensitivity to 76% (62–87), with 59% s",
-            "total": 71
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-11",
-      "reasons": {
-        "research": "在多国前瞻队列3031名家庭接触者中直接检验三种近即时血液检测对6个月内发病的预测效能，并给出未达WHO TPP的阴性结果及联合检测提升敏感度的数据，为结核预防靶向策略和生物标志物研究设计提供可复用的实证依据；限制在于事件数仅66例、观察性设计且未做外部验证。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43172233",
-      "t": "依替米格与复发性或难治性多发性骨髓瘤 (CERVINO) 患者的标准可用疗法相比：来自开放标签、随机、3 期试验的中期分析结果。",
-      "te": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
-      "s": "背景 这项研究解决了多发性骨髓瘤患者对有效、可耐受和可及的治疗方案日益增长的需求，因为一线抗 CD38 四联体使得三级暴露或难治性早在首次复发时就很常见。依替米格未达到中位无进展生存期（95% CI 14·55 个月至不可估计），而标准可用治疗则为 6·2 个月（95% CI 4·63 至 7·26）（风险比 0·40 [95% CI 0·29-0·54]；p < 0·0001）。解释 在这项中期分析中，与标准可用疗法相比，etentamig 显着改善了总体反应和无进展生存期。",
-      "se": "Background This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p < 0·0001). Interpretation In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy.",
-      "u": "https://doi.org/10.1016/s0140-6736(26)02365-2",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43172233",
-        "upstream_id": "43172233"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 79,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-13T09:07:39+00:00",
-        "input_hash": "87a0dc2a544065714c0f4c9181b2b90e33a34d8d0d977804566d0988541a8108",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "7f99076b-d6fa-4dab-8e84-8e2606d07931",
-              "seconds": 1.24,
-              "usage": {
-                "completion_tokens": 157,
-                "prompt_cache_hit_tokens": 768,
-                "prompt_cache_miss_tokens": 824,
-                "prompt_tokens": 1592,
-                "prompt_tokens_details": {
-                  "cached_tokens": 768
-                },
-                "total_tokens": 1749
-              }
-            },
-            "support": "In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy.",
-            "total": 79
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "CERVINO是开放标签随机III期试验的中期分析，报告了etentamig在既往三药暴露的复发难治多发性骨髓瘤中，与标准治疗相比的总缓解率和无进展生存期均获得改善，为后线治疗选择提供了随机对照证据；但开放标签设计、仅约11.4个月随访的中期结果及临床重要毒性限制了对其长期获益与安全性的判断。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c5041e66-baf5-4b2e-befb-18ad88cecf0c",
-              "seconds": 1.57,
-              "usage": {
-                "completion_tokens": 157,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 184,
-                "prompt_tokens": 1592,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1749
-              }
-            },
-            "support": "In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy.",
-            "total": 79
-          }
-        ],
-        "score": 79,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-11",
-      "reasons": {
-        "research": "CERVINO 是一项随机 III 期中期分析，报告在既往三药暴露的复发/难治多发性骨髓瘤中，etentamig 相比标准方案的 ORR 与 PFS 均达到主要终点；研究者可据此评估新机制的疗效与毒性平衡，但需注意这是开放标签、随访约 11 个月的中期结果，PFS 成熟度和 OS 尚不明确。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43170720",
-      "t": "急性缺血性中风血管内血栓切除术期间的动脉内冷却盐水：一项随机临床试验。",
-      "te": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
-      "s": "重要性 血管内血栓切除术 (EVT) 是符合条件的大血管闭塞性中风患者的标准治疗方法，但近一半患者仍存在功能依赖性，并且尚未证明辅助神经保护治疗。选择性动脉内冷却可以提供局灶性神经保护，而无需全身低温。目的 确定 EVT 期间动脉内冷却生理盐水是否可以改善前循环大血管闭塞性卒中的 90 天功能结果。设计、设置和参与者 多中心、随机、开放标签试验，在中国 26 个卒中中心进行盲法结果评估。发病 24 小时内出现颈内动脉或 M1 大脑中动脉闭塞且美国国立卫生研究院卒中量表评分为 6 分或更高的 18 至 85 岁成年人符合资格。",
-      "se": "Importance Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia. Objective To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke. Design, setting, and participants Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of 6 or higher were eligible.",
-      "u": "https://doi.org/10.1001/jama.2026.23982",
-      "image": "",
-      "src": "JAMA · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "jama_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "jama_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43170720",
-        "upstream_id": "43170720"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 76,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-12T15:37:48+00:00",
-        "input_hash": "a165f4d5cdf2da97190781e367a12d9015000f3c70ec48fdf73749a241210157",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "8f762d1d-e54c-46ba-8c0c-9de34276e0db",
-              "seconds": 1.5,
-              "usage": {
-                "completion_tokens": 194,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 662,
-                "prompt_tokens": 1558,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1752
-              }
-            },
-            "support": "Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI",
-            "total": 76
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该随机对照试验首次为血管内取栓辅助动脉内低温盐水提供了90天功能独立改善的阳性结果，补足了神经保护辅助治疗缺证据的空白；但为单国、开放标签、样本量262、随访期短，且作者自述需独立验证，研究者可据此设计多中心外部确认试验并关注安全性终点。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "d08cbad3-d6c0-4cb4-90ee-04194e95d1fa",
-              "seconds": 1.5,
-              "usage": {
-                "completion_tokens": 204,
-                "prompt_cache_hit_tokens": 1408,
-                "prompt_cache_miss_tokens": 150,
-                "prompt_tokens": 1558,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1408
-                },
-                "total_tokens": 1762
-              }
-            },
-            "support": "Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI",
-            "total": 76
-          }
-        ],
-        "score": 76,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-11",
-      "reasons": {
-        "research": "该随机对照试验为取栓辅助动脉内低温生理盐水提供了首个明确的功能预后阳性信号，研究者和介入中心可据此评估设计要点（盲法终点、灌注液温度与剂量、安全性事件），但单中心国家、开放标签、样本量有限且需独立重复后才能改变临床实践。"
-      },
-      "historical": true
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-31",
+      "item_ids": [
+        "url:https://medinform.jmir.org/2026/1/e99797"
+      ],
+      "minutes": 1
+    },
     {
       "date": "2026-12-29",
       "item_ids": [
@@ -5180,15 +4941,6 @@
         "url:https://www.nature.com/articles/s41746-026-03516-2"
       ],
       "minutes": 4
-    },
-    {
-      "date": "2026-12-11",
-      "item_ids": [
-        "pmid:43172233",
-        "pmid:43170720",
-        "url:https://www.nature.com/articles/s41591-026-04766-z"
-      ],
-      "minutes": 3
     }
   ]
 }
