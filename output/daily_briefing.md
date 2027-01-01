@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2027-01-01
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 497
+> Daily status: **complete_with_warning** · sources 28/28 · items 495
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -94,7 +94,7 @@ Background: Medical speech is integral to modern health care workflows, includin
 
 No items.
 
-## Archive · 487
+## Archive · 485
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -1892,7 +1892,7 @@ Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ov
 
 - Source: `nejm_abstracts` · published `2026-12-01` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `updated` · identity: `pmid:43258102`
+- Event: `seen` · identity: `pmid:43258102`
 
 <h4>Background</h4>Zidesamtinib is a ROS1 tyrosine kinase inhibitor (TKI) with preclinical activity against diverse ROS1 fusions and drug-resistance mutations (including <i>ROS1</i> G2032R), brain penetrance, and high selectivity for ROS1 over tropomyosin receptor kinase.<h4>Methods</h4>In this registrational, international, phase 1-2 study, we evaluated zidesamtinib in patients with advanced <i>ROS1</i> fusion-positive solid tumors. Study end points in patients with non-small-cell lung cancer (NSCLC) receiving the phase 2 dose (100 mg daily) were objective response (primary end point in the phase 2 portion of the study), duration of response, intracranial response, progression-free survival, and safety.<h4>Results</h4>The median follow-up was 16.8 months. Among 118 patients who had previously received at least one ROS1 TKI (range, one to four) and could be evaluated for efficacy (49% of whom had received lorlatinib, repotrectinib, or taletrectinib, and 53% of whom had received chemotherapy), 47% (95% confidence interval [CI], 37 to 56) had a response. Among 56 patients previously treated with crizotinib or entrectinib (46% of whom had received chemotherapy), 54% (95% CI, 40 to 67) had a response, an estimated 83% (95% CI, 64 to 92) had a continued response at 18 months, and the median progression-free survival was 23.8 months (95% CI, 11.1 to could not be estimated). Among patients previously treated with crizotinib or entrectinib, 59% (95% CI, 39 to 76) had an intracranial response (complete response in 34%), and 5 of 6 patients with a <i>ROS1</i> G2032R mutation had a response. Among 481 patients with NSCLC treated with zidesamtinib at a daily dose of 100 mg, the most common adverse events were peripheral edema (in 40% of the patients, with grade ≥3 events in 1%) and an increased creatine kinase level (in 21%, with grade ≥3 events in 4%); 2% of the patients discontinued zidesamtinib owing to adverse events.<h4>Conclusions</h4>Zidesamtinib had antitumor activity in TKI-pretreated <i>ROS1</i> fusion-positive NSCLC, including activity against central nervous system metastases and disease with a <i>ROS1</i> G2032R mutation. Adverse events were mainly low-grade. (Funded by Nuvalent; ARROS-1 ClinicalTrials.gov number, NCT05118789.).
 
@@ -3824,14 +3824,6 @@ Through mid-December, 73 venture-backed private companies worldwide had agreed t
 
 <p>The US FDA has approved BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator (SCS) featuring automated physical movement tracking.</p> <p>The post <a href="https://www.medicaldevice-network.com/news/biotronik-neuro-fda-prospera-rm/">BIOTRONIK Neuro secures FDA approval for Prospera RM+ stimulator</a> appeared first on <a href="https://www.medicaldevice-network.com">Medical Device Network</a>.</p>
 
-### [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
-
-- Source: `hn_ai_health_signals` · published `2026-12-30` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `updated` · identity: `url:https://www.jonathanlhuang.com/llms/`
-
-Hacker News community signal; score 1126.
-
 ### [Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review](https://www.jmir.org/article/view/jmir_v28i1e103232)
 
 - Source: `jmir` · published `2026-12-30` · freshness `fresh`
@@ -3983,14 +3975,6 @@ One of the last doctors in the U.S. to offer women with breech babies an alterna
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss`
 
 By any measure, 2026 was a banner year for medical innovation.
-
-### [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
-
-- Source: `hn_ai_health_signals` · published `2027-01-01` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling`
-
-Hacker News community signal; score 3.
 
 ---
 
