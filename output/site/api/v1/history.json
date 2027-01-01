@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T12:50:01+00:00",
-  "as_of": "2027-01-01",
+  "generated_at": "2027-01-01T20:52:21+00:00",
+  "as_of": "2027-01-02",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
     {
@@ -135,7 +135,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "昨天",
+      "when": "2 天前",
       "date": "2026-12-31",
       "reasons": {
         "research": "该研究展示了用LLM生成术语加权的合成临床语音来微调ASR，可在不使用患者录音的情况下降低词错误率，对受隐私法规限制的临床语音数据构建有参考价值。但真实录音基准上的WER仍较高、跨文书类型差异大，且2.0倍速下出现退化，外部泛化与安全性仍需验证。"
@@ -272,7 +272,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "3 天前",
+      "when": "4 天前",
       "date": "2026-12-29",
       "reasons": {
         "research": "该队列按基线结肠镜所见分层，量化了内镜医师ADR与结肠镜后结直肠癌风险的关联，对质量指标如何用于不同风险人群的随访和质控有直接参考；但属观察性研究、未测混杂且高�危腺瘤组差异不显著，不能据此作因果表述。"
@@ -412,7 +412,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "8 天前",
+      "when": "9 天前",
       "date": "2026-12-24",
       "reasons": {
         "research": "系统绘制173个心理健康LLM基准的内容、构建与评分方法，量化了临床数据稀少、伦理审查与隐藏测试集记录不足等结构性缺陷，对评估研究设计、采购与监管沟通具有直接参考价值；但为范围综述而非基准性能比较，无法据此判断任何具体模型的临床安全性。"
@@ -549,7 +549,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该 multicenter 研究显示任务分解式 agentic LLM 流程能在四中心真实自由文本 CT 报告上提升 LI-RADS 再分类准确率、跨运行一致性，并在交叉阅片研究中减少阅片时间，为规则密集影像决策提供可复用的设计思路。主要限制是未报告样本代表性细节、错误类型分析及前瞻性临床结局，摘要级证据不能等同于临床获益。"
@@ -687,7 +687,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "提供覆盖14个口腔专科、多层推理难度的专家验证基准，并量化前沿模型在病例题上的严重错误与潜在伤害，可用于模型选型与安全评估。限制是摘要仅展示基准构建设计和总体结果，未呈现具体错误类型、模型间差异或独立验证细节。"
@@ -822,7 +822,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究以近9000例常规胃镜的前瞻性实用性比较设计评估CADe，主要终点病理确诊胃肿瘤检出率未见显著差异，并提示可能影响息肉检出和活检行为，对AI内镜研究者设计真实世界评价、避免把试验环境效能外推至临床具有直接价值；但材料仅提供摘要级结果，具体效应量、分组随机化细节和局限性仍需查原文。"
@@ -958,7 +958,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该研究提出活化血小板来源小细胞外囊泡可选择性靶向肿瘤并递送抑制性miRNA，并在多种模型中与化疗、免疫检查点抑制联合增效，且跨物种安全性结果可为递送平台研究提供参考。主要是细胞、动物及PDX模型的临床前证据，尚不能推断临床获益，人体样本分析也仅为相关性观察。"
@@ -1095,7 +1095,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "该系统综述纳入29项RCT、25,441名患者，量化了手机App对HbA1c的总体效应及高异质性（I²=90%、预测区间跨零），并揭示药物依从性测量与报告高度不一致，对数字健康试验设计和结局报告规范有直接参考价值；但证据确定性为低，且无法区分具体App特征或长期获益。"
@@ -1230,7 +1230,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "9 天前",
+      "when": "10 天前",
       "date": "2026-12-23",
       "reasons": {
         "research": "这是304人、随访12个月的随机对照试验，核心为阴性结果：整体复合终点反而偏向对照组，仅久坐、医疗利用和感知恢复有短期获益且未持续。对数字健康与行为干预研究者有较高方法学价值，尤其是层级复合终点与组成分析结果不一致的解读，以及短信干预的边界条件；但未提供成本与服务端实施细节。"
@@ -1368,7 +1368,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "双中心前瞻性随机交叉诊断研究覆盖301名参与者，提供了机器人超声从扫描采集到诊断报告的全流程自主化证据，对研究界评估具身智能系统的临床试验设计、人机对照及过程指标具有直接参考价值；但摘要仅给出扫描成功率、图像质量与0.849的AUC等概括性结果，缺少结节诊断敏感性/特异性、盲法设置、失败案例和安全事件等关键验证细节。"
@@ -1505,7 +1505,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "10 天前",
+      "when": "11 天前",
       "date": "2026-12-22",
       "reasons": {
         "research": "该研究基于6个网络站点、8个州、两个季节共逾18万次急诊和住院就诊，提供RSV疫苗在接种超过一年后仍有一定保护力但随时间衰减的结局数据，对加强免疫间隔和真实世界效果评估有直接参考价值；但属观察性测试阴性设计，受残余混杂、数据缺失和就医人群外推性限制。"
@@ -1636,7 +1636,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "15 天前",
+      "when": "16 天前",
       "date": "2026-12-17",
       "reasons": {
         "industry": "CMS首次明确2028年Part B选中药物的MFP执行流程，包括MTF数据模块、14天付款窗口和MA网络提供者注册要求，药企、MA组织与医院采购需据此调整返款与合同安排；材料为官方指引摘要，具体操作细节仍需查阅完整指引与拟议规则。"
@@ -1769,7 +1769,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "材料基于92位国际专家的多轮德尔菲共识，系统梳理手术视频AI验证中的时间与层级结构陷阱，并以文献综述和数据集实验显示其会低估不确定性、掩盖失败模式并改变算法排名；对从事手术AI研究、基准测试、报告与审评的人群有直接的方法学参考价值，但摘要未给出各陷阱的具体清单、实验规模和外部验证细节，需阅读全文核实。"
@@ -1896,7 +1896,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "Galleri 获得 FDA 预上市批准，是美国首款面向约100种癌症的多癌种血液检测获批，并同步将自付价降至799美元，产业读者可据此评估监管路径、筛查市场准入与定价策略。需要注意，摘要未提供敏感性、阳性预测值或临床获益数据，效果与放行证据仍需查核审批文件。"
@@ -2024,7 +2024,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该综述用系统检索、CAREMED 特征框架和 PROBAST-RS 偏倚评估显示，纳入的 32 项用药推荐系统研究全部存在高偏倚风险，且仅半数涉及临床可用性关切，对研究者设计、审稿和判断临床转化成熟度有直接参考价值；但纳入研究均为回顾性数据为主，偏倚评估工具本身为新构建，结论受限于现有证据质量。"
@@ -2152,7 +2152,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该验证研究以多医院、双盲人工复核对急诊电子病历37个变量做六维度质量评估，明确识别出一项未忠实源数据、三项缺失率过高和两项可靠性存疑的变量，可为基于EHR的监测与服务研究提供可复用的数据清洗与纳入标准。限制是仅覆盖不列颠哥伦比亚12家医院的急诊场景，结论外推需考虑当地工作流与文档习惯。"
@@ -2278,7 +2278,7 @@
         "status": "scored",
         "threshold": 76
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "industry": "这是一笔明确的大额并购布局，核心事实清晰：阿斯利康借已有FDA获批的罕见肥胖症多肽药物及在研管线切入该适应症，并以此对冲Ultomiris专利到期风险。产业读者可据此判断罕见病肥胖赛道的竞争格局与并购逻辑，但材料未披露交易对价结构、管线阶段细节和患者规模，深度评估受限。"
@@ -2407,7 +2407,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这项多中心、双盲、安慰剂对照随机试验为乳房重建术中局部三联抗生素冲洗降低180天内假体取出提供了直接证据，且设计可复用于同类围术期感染干预研究；但仅报告摘要，尚不能评估长期结局、菌群耐药风险及具体适用人群。"
@@ -2536,7 +2536,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "该研究提出以全国人群为队列、覆盖全部ICD-10疾病的系统分析框架，并基于近5700万人的关联数据给出罕见病负担、共病、地理不平等及与COVID-19死亡关联的证据，对疾病全景式研究和数据基础设施建设有直接参考。其关联分析属观察性发现，不能据此推断因果，且摘要未呈现全部方法细节与外部验证。"
@@ -2665,7 +2665,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "16 天前",
+      "when": "17 天前",
       "date": "2026-12-16",
       "reasons": {
         "research": "这是针对重症流感患者奥司他韦疗程（5天/10天 vs 不用抗病毒）的随机对照平台试验，结局为90天死亡率，直接挑战当前广泛用药实践，可迁移到临床决策、抗病毒试验设计与重症肺炎链管理。主要限制是摘要正文在关键数值处截断，未给出死亡率具体估计和伤害信号幅度，且为开放标签设计，需读全文核实。"
@@ -2795,7 +2795,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "提供了严重镰状细胞病CRISPR基因编辑一次性疗法的III期最终结果及最长7年随访，含12个月无VOC主要终点、等位基因编辑稳定性、溶血与器官功能指标和清髓预处理不良事件，可用于比较基因编辑疗法与移植的证据强度；但样本仅46例、无同期对照，且18%患者在达到VF12后仍有VOC，长期获益与安全性仍需更大队列验证。"
@@ -2924,7 +2924,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该材料报告CRISPR基因编辑治疗输血依赖型β-地中海贫血的3期最终结果及最长7.4年随访，98.2%的患者达到输血独立且编辑稳定性持续，为研究者评估基因治疗的持久疗效、铁代谢获益和髓清预处理相关安全性提供关键证据；但缺乏随机对照，部分长期数据来自延伸研究。"
@@ -3047,7 +3047,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "industry": "FDA首次批准多癌种血液检测，直接改变早筛市场的准入格局与支付、渠道谈判逻辑，产业读者可据此判断商业化路径；但摘要仅涉及获批事实，未提供敏感性、阳性预测值等关键性能数据，不能据此推断临床获益或卫生经济学价值。"
@@ -3175,7 +3175,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "全球III期随机对照试验首次以无进展生存为主要终点头对头比较双特异性抗体联合来那度胺与利妥昔单抗联合来那度胺，为复发/难治滤泡性淋巴瘤的二线方案选择提供III期证据；但开放标签设计、3级及以上不良事件和感染发生率升高，且36个月绝对差异的置信区间跨零，临床与安全性权衡仍需谨慎解读。"
@@ -3304,7 +3304,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "首次人体剂量递增报告了BTK降解剂在重度经治B细胞恶性肿瘤中的安全性、BTK完全降解及CLL/SLL与WM的客观缓解率，为克服激酶抑制剂耐药提供机制验证；但为开放标签、无对照的1期单臂数据，ORR为研究者评估，尚不能确立临床获益。"
@@ -3431,7 +3431,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "该Ⅲ期随机对照试验在罕见病中同时报告了光耐受主终点和生化终点的显著改善，为研究者评估机制干预与终点设计提供依据；摘要未给出安全性细节、亚组及长期数据，且结局为24周短期结果，不能推断长期获益。"
@@ -3559,7 +3559,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "17 天前",
+      "when": "18 天前",
       "date": "2026-12-15",
       "reasons": {
         "research": "这项III期试验报告BCMA-CD3双抗在抗CD38治疗后的复发难治多发性骨髓瘤中显著延长无进展生存，并采用预设的第二次期中分析，可用于判断双抗在早期治疗线数的证据地位；但中位随访仅9.6个月，OS数据与具体PFS数值、安全性细节未在材料中呈现，需核对全文。"
@@ -3687,7 +3687,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "PEITHO-3是国际多中心随机双盲安慰剂对照试验，直接检验中危肺栓塞减量溶栓是否优于单纯抗凝：主要复合终点未获益，且出血事件数值上更多，对临床研究者理解溶栓获益风险平衡、样本事件率假设和安全性监测设计有直接价值；但事件数低于预期，部分安全性置信区间宽，结论仍受样本量限制。"
@@ -3815,7 +3815,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "18 天前",
+      "when": "19 天前",
       "date": "2026-12-14",
       "reasons": {
         "research": "这项1000例、中位随访4.6年的III期随机试验为BCG菌株替代提供了非劣效证据，并明确否定皮内预免疫的附加获益，同时暴露Tokyo菌株3–4级不良事件更高这一安全信号，对NMIBC临床研究与供应短缺下的方案决策有直接价值；限制是开放标签、仅美国70中心，且非劣效结果不能直接等同于安全性或长期疗效全面等效。"
@@ -3944,7 +3944,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "该研究基于9.2万人加速计数据构建全疾病行为时钟模型，并公开资源，研究者可借鉴其24小时活动节律建模与跨区域、跨队列验证思路；但因果与反事实风险下降仍属模型推断，需前瞻验证，阅读时应以方法学参考为主。"
@@ -4071,7 +4071,7 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项3期、双盲、安慰剂对照试验在适合强化化疗的新诊断IDH1突变AML或MDS-EB2患者中显示，伊沃西尼布联合强化化疗较安慰剂显著改善无事件生存和总生存，HR为0.32，对分层治疗和研究设计有直接参考价值。摘要未给出两组具体生存率、不良反应及移植/巩固治疗细节，临床解读需结合全文和风险获益评估。"
@@ -4199,647 +4199,10 @@
         "status": "scored",
         "threshold": 70
       },
-      "when": "19 天前",
+      "when": "20 天前",
       "date": "2026-12-13",
       "reasons": {
         "research": "这项多中心3期随机试验为镰状细胞贫血儿童疟疾化学预防提供了直接比较证据，显示每周双氢青蒿素-哌喹较磺胺类方案显著降低疟疾相关住院且未发现心脏安全信号；但为开放标签设计，摘要未提供完整安全性及亚组细节，外部适用性仍需结合区域耐药背景判断。"
-      },
-      "historical": true
-    },
-    {
-      "id": "url:https://www.nature.com/articles/s41746-026-03516-2",
-      "t": "结构性脑 MRI 中的深度无监督异常检测：大规模基准测试和偏差分析",
-      "te": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis",
-      "s": "我们提出了一个用于结构性脑 MRI 的深度无监督异常检测的大规模、多中心基准，其数据集比之前基准研究中使用的数据集大五倍。基于重建的方法，特别是受扩散启发的方法，实现了最强的病变分割性能，而基于特征的方法，使用预训练网络在嵌入空间中进行定位，在分布变化下表现出更大的鲁棒性。",
-      "se": "We present a large-scale, multi-center benchmark of deep unsupervised anomaly detection for structural brain MRI, drawing on a dataset five times larger than those used in previous benchmark studies. Reconstruction-based methods, particularly diffusion-inspired approaches, achieved the strongest lesion segmentation performance, while feature-based methods, using pretrained networks for localization in embedding spaces, showed greater robustness under distributional shifts.",
-      "u": "https://www.nature.com/articles/s41746-026-03516-2",
-      "image": "",
-      "src": "npj Digital Medicine",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers",
-          "methods"
-        ]
-      },
-      "stages": [
-        "data",
-        "analysis",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "npj_digital_medicine"
-        ],
-        "retrieved_via": "rss",
-        "source_id": "npj_digital_medicine",
-        "summary_source": "https://www.nature.com/articles/s41746-026-03516-2",
-        "upstream_id": "https://www.nature.com/articles/s41746-026-03516-2"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 71,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-12T15:37:45+00:00",
-        "input_hash": "568b455fa19dbacb3114d3f0b1c5f3f1cc047fa2d5ad5803220e1db85e72b343",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 7,
-              "usefulness": 8
-            },
-            "kind": "research",
-            "reason": "这是大规模多中心无监督脑部MRI异常检测基准，直接比较重建式与特征式方法并纳入监督UNet和微调基础模型，对研究者在方法选型、跨分布泛化评估和偏倚分析上有可复用价值；但仅为摘要，缺少数据集规模、指标和统计细节，无法据此判断临床可用性。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "7768e0a7-dc65-41e4-91bf-33d4d29c6994",
-              "seconds": 1.28,
-              "usage": {
-                "completion_tokens": 154,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 212,
-                "prompt_tokens": 1108,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1262
-              }
-            },
-            "support": "We present a large-scale, multi-center benchmark of deep unsupervised anomaly detection for structural brain MRI, drawing on a dataset five times larger than those used in previous benchmark studies.",
-            "total": 75
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 6,
-              "relevance": 7,
-              "significance": 7,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "c81c45f2-ddee-4f56-9745-e2e28f12714d",
-              "seconds": 1.22,
-              "usage": {
-                "completion_tokens": 145,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 212,
-                "prompt_tokens": 1108,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1253
-              }
-            },
-            "support": "Reconstruction-based methods, particularly diffusion-inspired approaches, achieved the strongest lesion segmentation performance, while feature-based methods, using pretrained networks for localizatio",
-            "total": 68
-          }
-        ],
-        "score": 71,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-12",
-      "reasons": {
-        "research": "大规模多中心无监督脑MRI异常检测基准，含监督UNet与基础模型对照及分布偏移下的泛化与偏倚分析，可帮助研究者选择方法、设计评测与认识局限；但仅为摘要，缺少具体数据集、指标数值与偏倚分析细节。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43183201",
-      "t": "镰状细胞病高危成人的长期红细胞交换。",
-      "te": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease.",
-      "s": "背景 患有镰状细胞病和肺动脉高压或慢性肾脏病的成年人住院、器官功能障碍和死亡的风险增加。换血组主要结局事件的年发生率为 2.09，标准护理组为 3.45（比率为 0.66；95% 置信区间 [CI]，0.44 至 1.00；P = 0.049）。",
-      "se": "Background Adults with sickle cell disease and pulmonary hypertension or chronic kidney disease are at increased risk for hospitalization, organ dysfunction, and death. The annualized rate of a primary-outcome event was 2.09 in the exchange-transfusion group and 3.45 in the standard-care group (rate ratio, 0.66; 95% confidence interval [CI], 0.44 to 1.00; P = 0.049).",
-      "u": "https://doi.org/10.1056/nejmoa2606549",
-      "image": "",
-      "src": "NEJM · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nejm_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "nejm_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43183201",
-        "upstream_id": "43183201"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 75,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-16T09:31:02+00:00",
-        "input_hash": "5a1476c662af7f6f05a4a1c22d44636e4b29d857d5a3c330a4ad604d9b47a76e",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "91a6db2e-7ce3-4ab4-a6ef-ba7973986921",
-              "seconds": 1.45,
-              "usage": {
-                "completion_tokens": 141,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 407,
-                "prompt_tokens": 1303,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1444
-              }
-            },
-            "support": "Among high-risk adults with sickle cell disease, long-term exchange transfusion resulted in a lower rate of emergency clinical visits or death than standard care.",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 8,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "针对高危镰状细胞病成人，随机对照试验显示13个月红细胞置换可降低急诊就诊或死亡年化发生率，并改善DOOR结局，为长期换血策略提供了直接证据。主要局限是样本仅173例、主要终点P值接近0.05且摘要未提供不良事件与成本信息，结论需谨慎外推。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "a1087674-56a4-4887-8694-e947e21d4c2d",
-              "seconds": 1.63,
-              "usage": {
-                "completion_tokens": 148,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 151,
-                "prompt_tokens": 1303,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1451
-              }
-            },
-            "support": "Among high-risk adults with sickle cell disease, long-term exchange transfusion resulted in a lower rate of emergency clinical visits or death than standard care.",
-            "total": 76
-          }
-        ],
-        "score": 75,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-12",
-      "reasons": {
-        "research": "随机对照试验首次为高危镰状细胞病成人长期交换输血提供急诊就诊或死亡复合终点的效应估计，可指导这类患者的治疗决策与研究设计；但样本仅173例、随访13个月、主终点95%CI上限恰为1.00，需结合安全性、贫血与铁负荷管理解读。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43183195",
-      "t": "Zanubrutinib 和 Rituximab 用于治疗未经治疗的套细胞淋巴瘤。",
-      "te": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma.",
-      "s": "背景 套细胞淋巴瘤目前不太可能通过现有的治疗方法治愈，并且该疾病影响老年人，他们面临标准化学免疫疗法的巨大风险。中位随访时间为 44.1 个月，估计 zanubrutinib 组的 48 个月无进展生存率为 62.4%，苯达莫司汀组为 46.2%（疾病进展或死亡的风险比为 0.57；95% 置信区间 [CI]，0.43 至 0.76；P < 0.001）。",
-      "se": "Background Mantle-cell lymphoma is currently unlikely to be cured with available treatments, and the disease affects older adults, who face substantial risks from standard chemoimmunotherapy. At a median follow-up of 44.1 months, the estimated 48-month progression-free survival was 62.4% with zanubrutinib and 46.2% with bendamustine (hazard ratio for disease progression or death, 0.57; 95% confidence interval [CI], 0.43 to 0.76; P < 0.001).",
-      "u": "https://doi.org/10.1056/nejmoa2610754",
-      "image": "",
-      "src": "NEJM · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nejm_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "nejm_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43183195",
-        "upstream_id": "43183195"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 77,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-16T09:31:03+00:00",
-        "input_hash": "a6e65da97d45dfe3718ddcc383fd0929b5ba1ab72da783849c4a6353539333fc",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "ef73f7b3-edbd-45d2-88c0-0a8f626052bd",
-              "seconds": 1.5,
-              "usage": {
-                "completion_tokens": 184,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 412,
-                "prompt_tokens": 1308,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1492
-              }
-            },
-            "support": "Treatment with zanubrutinib plus rituximab led to significantly longer progression-free survival than treatment with bendamustine plus rituximab among older patients with previously untreated mantle-c",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "这是一项针对不适合移植的老年初治套细胞淋巴瘤患者的三期随机对照试验，报告了无进展生存期优效且不良反应谱相近，可为一线治疗选择和后续研究设计提供依据；但这是摘要，总生存关键次要终点的具体数据和长期毒性等细节需查阅全文。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "ae042b49-cd14-4bc9-a444-d8a33377ae4c",
-              "seconds": 1.23,
-              "usage": {
-                "completion_tokens": 158,
-                "prompt_cache_hit_tokens": 1152,
-                "prompt_cache_miss_tokens": 156,
-                "prompt_tokens": 1308,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1152
-                },
-                "total_tokens": 1466
-              }
-            },
-            "support": "Treatment with zanubrutinib plus rituximab led to significantly longer progression-free survival than treatment with bendamustine plus rituximab among older patients with previously untreated mantle-c",
-            "total": 77
-          }
-        ],
-        "score": 77,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-12",
-      "reasons": {
-        "research": "这项3期随机对照试验在510例初治套细胞淋巴瘤老年或不适合移植患者中显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗显著延长无进展生存期，为脆弱人群的一线治疗方案选择提供了直接证据；但摘要在总生存P值处被截断，长期生存获益、具体不良反应差异和停药情况仍需查看全文。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43183165",
-      "t": "Anitocabtagene Autoleucel 用于治疗复发性或难治性多发性骨髓瘤患者。",
-      "te": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma.",
-      "s": "背景 Anitocabtagene autoleucel (anito-cel) 是一种自体 B 细胞成熟抗原靶向嵌合抗原受体 (CAR) T 细胞疗法，具有 d 结构域结合物，可以优化 T 细胞信号传导并减少毒性作用。经独立审查委员会评估，获得缓解的患者比例为 96%（97.5% 置信区间 [CI]，89 至 99），其中完全或严格完全缓解的患者比例为 76%（97.5% CI，66 至 84）。",
-      "se": "Background Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. The percentage of patients who had a response as assessed by the independent review committee was 96% (97.5% confidence interval [CI], 89 to 99), with a complete or stringent complete response in 76% (97.5% CI, 66 to 84).",
-      "u": "https://doi.org/10.1056/nejmoa2610130",
-      "image": "",
-      "src": "NEJM · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "nejm_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "nejm_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43183165",
-        "upstream_id": "43183165"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 73,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-16T09:31:03+00:00",
-        "input_hash": "28ffd6b7bf459496714b6c83629fbcdc832787b4c296d8fbdeea15fbc5f3adb2",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "该2期单臂研究在117例重度经治复发/难治多发性骨髓瘤患者中报告高缓解率，并显示CAR-T相关神经毒性与免疫效应细胞相关帕金森综合征等特定神经事件罕见，可帮助研究者判断BCMA CAR-T的结构改良方向与毒性监测重点；但缺乏随机对照和长期生存数据，疗效与安全性强度仍需外部验证。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "e21cc78b-d426-40ea-9aac-6ec0f9a89de4",
-              "seconds": 1.42,
-              "usage": {
-                "completion_tokens": 156,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 602,
-                "prompt_tokens": 1498,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 1654
-              }
-            },
-            "support": "A total of 117 patients received anito-cel at the recommended phase 2 dose and were able to be evaluated for efficacy.",
-            "total": 74
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 7,
-              "novelty": 6,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "731d957c-d55a-429c-a059-fb498ca2c587",
-              "seconds": 1.22,
-              "usage": {
-                "completion_tokens": 157,
-                "prompt_cache_hit_tokens": 1280,
-                "prompt_cache_miss_tokens": 218,
-                "prompt_tokens": 1498,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1280
-                },
-                "total_tokens": 1655
-              }
-            },
-            "support": "A total of 117 patients received anito-cel at the recommended phase 2 dose and were able to be evaluated for efficacy.",
-            "total": 72
-          }
-        ],
-        "score": 73,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-12",
-      "reasons": {
-        "research": "单臂2期研究在117例重度经治复发/难治多发性骨髓瘤中报告96%总缓解率与76%完全/严格完全缓解，并提示3级及以上CRS和ICANS罕见，为BCMA CAR-T的疗效与毒性权衡提供新证据；但无对照、随访中位23.5个月，尚不能确立相对获益或长期持久性。"
-      },
-      "historical": true
-    },
-    {
-      "id": "pmid:43179928",
-      "t": "伊贝多胺、达雷妥尤单抗和地塞米松与达雷妥尤单抗、硼替佐米和地塞米松治疗复发或难治性多发性骨髓瘤 (EXCALIBER-RRMM)：来自开放标签、随机、对照 3 期试验的无进展生存期和更新的微小残留病结果。",
-      "te": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
-      "s": "背景 EXCALIBER-RRMM 试验旨在比较伊伯多胺、达雷妥尤单抗和地塞米松与达雷妥尤单抗、硼替佐米和地塞米松在复发或难治性多发性骨髓瘤患者中的疗效和安全性。第一个双重主要终点得到满足：与达雷妥尤单抗、硼替佐米和地塞米松相比，伊贝多胺、达雷妥尤单抗和地塞米松显着改善了任何时间的微小残留病（MRD）阴性完全缓解率。中位随访时间为 23·0 个月 (IQR 19·5-28·3)，与达雷妥尤单抗、硼替佐米和地塞米松相比，伊伯多胺、达雷妥尤单抗和地塞米松显着改善了无进展生存期（中位 42·1 个月 [95% CI 39·5-未达到] vs 19·7 个月 [16·6-23·1]；风险比0·49 [95% CI 0·39-0·61]；p < 0·0001)。",
-      "se": "Background The EXCALIBER-RRMM trial was designed to compare the efficacy and safety of iberdomide, daratumumab, and dexamethasone with daratumumab, bortezomib, and dexamethasone in individuals with relapsed or refractory multiple myeloma. The first dual primary endpoint was met: iberdomide, daratumumab, and dexamethasone significantly improved the minimal residual disease (MRD)-negative complete response rate at any time versus daratumumab, bortezomib, and dexamethasone. At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 months [16·6-23·1]; hazard ratio 0·49 [95% CI 0·39-0·61]; p < 0·0001).",
-      "u": "https://doi.org/10.1016/s0140-6736(26)02411-6",
-      "image": "",
-      "src": "The Lancet · 摘要索引",
-      "role": "期刊论文",
-      "cat": "期刊论文",
-      "trust": 3,
-      "sourceType": "期刊论文",
-      "topics": [
-        "hospital",
-        "research",
-        "business"
-      ],
-      "sections": [
-        "research"
-      ],
-      "categories": {
-        "research": [
-          "papers"
-        ]
-      },
-      "stages": [
-        "data",
-        "validation"
-      ],
-      "event": "seen",
-      "provenance": {
-        "observed_in_sources": [
-          "lancet_abstracts"
-        ],
-        "retrieved_via": "europe_pmc",
-        "source_id": "lancet_abstracts",
-        "summary_source": "https://europepmc.org/article/MED/43179928",
-        "upstream_id": "43179928"
-      },
-      "tier": "skim",
-      "freshness": "fresh",
-      "rel": 78,
-      "editorial": {
-        "audiences": [
-          "research"
-        ],
-        "evaluated_at": "2026-12-14T20:55:19+00:00",
-        "input_hash": "c8012f2cf178216281f2fd9d7b62f0244cd6a33154bad9da0fcba66578f00d2c",
-        "input_scope": "source_summary",
-        "policy_version": "79c20b05dbd582fa",
-        "reason": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。",
-        "reviews": [
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 8,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "496caa47-3fb0-41df-b260-ef4e0e75d789",
-              "seconds": 1.24,
-              "usage": {
-                "completion_tokens": 242,
-                "prompt_cache_hit_tokens": 896,
-                "prompt_cache_miss_tokens": 1133,
-                "prompt_tokens": 2029,
-                "prompt_tokens_details": {
-                  "cached_tokens": 896
-                },
-                "total_tokens": 2271
-              }
-            },
-            "support": "iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 mont",
-            "total": 77
-          },
-          {
-            "audiences": [
-              "research"
-            ],
-            "axes": {
-              "evidence": 9,
-              "novelty": 7,
-              "relevance": 8,
-              "significance": 8,
-              "usefulness": 7
-            },
-            "kind": "research",
-            "reason": "EXCALIBER-RRMM 三期随机对照试验显示，iberdomide 联合方案在复发/难治多发性骨髓瘤中较标准 daratumumab-bortezomib-dexamethasone 显著延长无进展生存期，并报告了更新的 MRD 与安全性数据，为早期复发患者的治疗选择和试验解读提供依据。需注意这是预设期中分析、受试者随访中位 23 个月且摘要未披露总生存和完整安全性细节，结论仍受成熟度限制。",
-            "receipt": {
-              "model": "deepseek-flash",
-              "request_id": "f99b6737-fa53-4e9d-9fae-7ddc663c19cf",
-              "seconds": 1.31,
-              "usage": {
-                "completion_tokens": 209,
-                "prompt_cache_hit_tokens": 1792,
-                "prompt_cache_miss_tokens": 237,
-                "prompt_tokens": 2029,
-                "prompt_tokens_details": {
-                  "cached_tokens": 1792
-                },
-                "total_tokens": 2238
-              }
-            },
-            "support": "At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone",
-            "total": 80
-          }
-        ],
-        "score": 78,
-        "selected": true,
-        "source_tier": "T1",
-        "status": "scored",
-        "threshold": 70
-      },
-      "when": "20 天前",
-      "date": "2026-12-12",
-      "reasons": {
-        "research": "III期随机对照试验在复发/难治多发性骨髓瘤中证实iberdomide联合达雷妥尤单抗、地塞米松较达雷妥尤单抗+硼替佐米+地塞米松显著延长无进展生存期（42.1 vs 19.7个月，HR 0.49），并更新了MRD与安全性数据，为早期复发阶段的新方案选择提供直接证据。限制在于为开放标签设计的预设中期分析，需关注后续随访、OS成熟度及安全性细节。"
       },
       "historical": true
     }
@@ -4930,17 +4293,6 @@
         "url:https://www.nature.com/articles/s41746-026-03630-1"
       ],
       "minutes": 3
-    },
-    {
-      "date": "2026-12-12",
-      "item_ids": [
-        "pmid:43179928",
-        "pmid:43183195",
-        "pmid:43183201",
-        "pmid:43183165",
-        "url:https://www.nature.com/articles/s41746-026-03516-2"
-      ],
-      "minutes": 4
     }
   ]
 }

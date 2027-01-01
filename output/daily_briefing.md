@@ -1,6 +1,6 @@
-# Scientific Information Brief · 2027-01-01
+# Scientific Information Brief · 2027-01-02
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 495
+> Daily status: **complete_with_warning** · sources 27/28 · items 474
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -8,7 +8,7 @@ Reading tiers are configurable attention hints, not scientific-quality grades.
 
 No items.
 
-## Scan · 10
+## Scan · 8
 
 ### [A task-decomposed multistep agentic LLM pipeline for LI-RADS recategorization from free-text CT reports: a multicenter study](https://www.nature.com/articles/s41746-026-03607-0)
 
@@ -26,14 +26,6 @@ Reliable LI-RADS recategorization remains challenging because of complex rule de
 
 Computer-aided detection (CADe) has shown promise for improving lesion recognition during gastroscopy, but its effectiveness in routine clinical practice remains uncertain. Here, we conducted a prospective, pragmatic comparative-effectiveness study over a 14-month period on 2 designated endoscopy platforms, with CADe assigned at the platform-day level within an otherwise unchanged clinical workflow. The study included 8901 clinically eligible examinations and 8799 mucosa-evaluable examinations. The primary endpoint, pathology-confirmed gastric neoplasm yield, did not differ significantly between groups. Secondary analyses suggested a possible lower pathology-confirmed gastric polyp yield in the CADe-assisted group, together with less consistent signals of lower gastric body biopsy activity. These findings support further evaluation of the real-world clinical impact of CADe on gastric neoplasm detection and highlight the need to better understand the potentially complex ways in which AI may influence endoscopist behavior in routine practice.
 
-### [Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.](https://doi.org/10.7326/annals-26-02683)
-
-- Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `fresh`
-- Reading value: `72` · status: `scored`
-- Event: `seen` · identity: `pmid:43222711`
-
-<h4>Background</h4>Respiratory syncytial virus (RSV) vaccines are available to adults aged 60 years and older in the United States. Although clinical efficacy and real-world effectiveness have been shown in the first season after receipt, duration of protection and the effect of updated vaccine recommendations before the 2024-2025 RSV season have not yet been established.<h4>Objective</h4>To evaluate durability of RSV vaccine effectiveness (VE) against emergency department (ED) encounters, hospitalization, and critical illness during 2 consecutive seasons and effectiveness under updated recommendations.<h4>Design</h4>Test-negative case-control study design.<h4>Setting</h4>Electronic health record data from 6 Virtual SARS-CoV-2, Influenza, and Other respiratory viruses Network sites in 8 states across 4 U.S. Department of Health and Human Services regions.<h4>Patients</h4>Patients with RSV-like illness (RLI).<h4>Measurements</h4>RSV VE against RSV-associated ED visits, hospitalization, and critical illness.<h4>Results</h4>Among 101 671 ED encounters and 83 760 hospitalized encounters with RLI from October 2023 to March 2024 or October 2024 to March 2025, VE was 60% (95% CI, 55% to 64%; median time since vaccination, 300 days [IQR, 84 to 415 days]) against RSV-associated ED encounters, 61% (CI, 56% to 66%; 299 days [IQR, 88 to 416 days]) against RSV-associated hospitalization, and 70% (CI, 58% to 79%; 297 days [IQR, 87 to 415 days]) against RSV-associated critical illness. Estimates of VE seemed to decline with increasing time since vaccination. Vaccine effectiveness against RSV-associated ED encounters was 38% (CI, 28% to 46%; median time since vaccination, 433 days [IQR, 401 to 470 days], maximum 596 days) and 42% (CI, 31% to 52%; median time since vaccination, 437 days [IQR, 401 to 475 days], maximum 602 days) against RSV-associated hospitalization among patients vaccinated more than 365 days prior. During the 2024-2025 season, VE was 81% (CI, 69% to 88%; median time since vaccination, 84 days [IQR, 50 to 125 days]) against RSV-associated hospitalization.<h4>Limitations</h4>Misclassification based on incomplete or missing data and residual confounding are possible. Analyses of a medical care-seeking population may limit generalizability.<h4>Conclusion</h4>Despite observed waning effectiveness with more time since vaccination, RSV vaccination continued to provide protection against RSV-associated ED encounters, hospitalization, and critical illness across 2 RSV seasons. Continued monitoring of VE is warranted to inform considerations around optimal RSV revaccination intervals.<h4>Primary funding source</h4>Centers for Disease Control and Prevention.
-
 ### [GlobalDentBench: a multicontinental benchmark for evaluating LLM clinical reasoning in dentistry](https://www.nature.com/articles/s41746-026-03572-8)
 
 - Source: `npj_digital_medicine` · published `2026-12-23` · freshness `fresh`
@@ -49,14 +41,6 @@ While large language models (LLMs) hold transformative potential for medicine, t
 - Event: `seen` · identity: `pmid:43250283`
 
 <h4>Background</h4>Endoscopist adenoma detection rate (ADR) is a colonoscopy quality measure inversely associated with postcolonoscopy risk for colorectal cancer (CRC). Whether this relationship varies across baseline colonoscopy findings is unclear.<h4>Objective</h4>To evaluate the association between endoscopist ADR and postcolonoscopy CRC incidence across baseline colonoscopy finding groups (that is, no adenoma and low-, intermediate-, and high-risk adenomas).<h4>Design</h4>Retrospective cohort study.<h4>Setting</h4>Kaiser Permanente Northern California.<h4>Patients</h4>Average-risk patients aged 50 to 75 years in 2010 to 2017 with a baseline colonoscopy with either normal findings or adenoma removal.<h4>Measurements</h4>A cancer registry was used to ascertain CRC diagnoses. Low detectors had ADRs below 25%, and high detectors had ADRs of at least 25%. Fine-Gray subdistribution hazards models were used to estimate adjusted CRC cumulative incidence functions and multivariable subdistribution hazard ratios comparing patients of low (referent) versus high detectors while accounting for clustering by endoscopist and adjusting for age, sex, race and ethnicity, body mass index, Charlson Comorbidity Index score, tobacco smoking history, alcohol use history, baseline colonoscopy indication, and procedure year.<h4>Results</h4>Among 137 289 eligible patients, median follow-up time was 8.9 years (IQR, 6.5 to 11.2 years). Adjusted 10-year estimates of CRC cumulative incidence for high versus low detectors were 0.2% versus 0.4% in the no adenoma group (difference, 0.2 percentage point [95% CI, 0.1 to 0.3 percentage point]), 0.3% versus 0.6% in the low-risk adenoma group (difference, 0.3 percentage point [CI, 0.1 to 0.5 percentage point]), 0.2% versus 1.1% in the intermediate-risk adenoma group (difference, 0.9 percentage point [CI, 0.1 to 1.8 percentage point]), and 0.9% versus 1.3% in the high-risk adenoma group (difference, 0.4 percentage point [CI, -0.1 to 1.0 percentage point]). Multivariable CRC subdistribution hazards were consistently lower among patients of high versus low detectors across baseline colonoscopy findings.<h4>Limitation</h4>Unmeasured confounding.<h4>Conclusion</h4>Higher endoscopist ADR was strongly associated with lower postcolonoscopy CRC incidence across baseline colonoscopy findings.<h4>Primary funding source</h4>National Cancer Institute and Permanente Medical Group.
-
-### [Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound](https://www.nature.com/articles/s41551-026-01856-8)
-
-- Source: `nature_biomedical_engineering` · published `2026-12-22` · freshness `fresh`
-- Reading value: `71` · status: `scored`
-- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01856-8`
-
-Ultrasound screening is constrained by operator-dependent acquisition and interpretation, limiting scalability and consistency. Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. IS-MAN’s motion module combines adaptive force control with visual servoing for stable probe contact, while its cognitive module uses large language model agents for orchestration, scanning strategy generation, diagnostic reasoning and clinical reporting. Through this cognition–motion architecture, IS-MAN unifies patient triage, scan planning, robotic probe control, image interpretation, report generation and management recommendation. In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared with junior radiologists, and generated interpretable image sets supporting thyroid nodule risk stratification with an acquisition-dependent area under the curve of 0.849. Participant acceptance was high, with 98.7% perceiving the examination as safe. These findings provide prospective evidence that large language model-driven embodied intelligence can extend medical artificial intelligence from passive image interpretation to supervised autonomous examination, supporting more standardized and accessible ultrasound services. Intelligent Sono-Robotic Multi-Agent Nexus (IS-MAN) is an embodied multi-agent robotic ultrasound system enabling automated ultrasound from patient triage to diagnostics and management recommendation.
 
 ### [A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery](https://www.nature.com/articles/s41551-026-01859-5)
 
@@ -94,7 +78,7 @@ Background: Medical speech is integral to modern health care workflows, includin
 
 No items.
 
-## Archive · 485
+## Archive · 466
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -520,14 +504,6 @@ Patricia and James Poitras ’63 provide fellowships for graduate students and p
 
 The PKG Center for Social Impact expands Code.Tulsa experiential learning program.
 
-### [Medicare Improvement Fund Premium Rebate Frequently Asked Questions](https://www.cms.gov/newsroom/fact-sheets/medicare-improvement-fund-premium-rebate-frequently-asked-questions)
-
-- Source: `cms_fact_sheets` · published `2026-10-03` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.cms.gov/newsroom/fact-sheets/medicare-improvement-fund-premium-rebate-frequently-asked-questions`
-
-Medicare Improvement Fund Premium Rebate Frequently Asked Questions Q: What will the Medicare Improvement Fund do for Medicare beneficiaries? A: The Administration is making a $90 Premium Rebate available for Part B premiums to certain Medicare beneficiaries because the best way to improve Medicare is to put healthcare dollars back where they belong – in the hands of our Medicare beneficiaries – and make coverage more affordable. Q: How much is the Medicare Improvement Fund Premium Rebate and when will beneficiaries receive it? A: Eligible beneficiaries will receive one $90 rebate in October 2026. Most beneficiaries will receive a direct deposit for $90 on or around October 8 th followed by an email or a letter from the President in mid-October. Some beneficiaries will receive a paper check for $90 from the U.S. Department of the Treasury later in October with the following accompanying message “Medicare Improvement Fund Payment; $90 Payment to Offset October Premium.” Q: Who will receive the Medicare Improvement Fund Premium Rebate? A: The 20.8 million Americans in Original Medicare Part B who are: (1) Living in the United States, are (2) not receiving premium assistance from Medicaid; or, (3) not paying an Income-Related Monthly Adjustment Amount. Beneficiaries enrolled in Medicare Advantage are not eligible. Q: How will eligible Medicare beneficiaries receive the Medicare Improvement Fund Premium Rebate? A: The vast majority of eligible Medicare beneficiaries will receive the Medicare Improvement Fund Premium Rebate via direct deposit from the Social Security Administration. Those without direct deposit will receive a check to the mailing address they have registered with Medicare. Q: How can I check if I am eligible for the Medicare Improvement Fund Premium Rebate or if the Premium Rebate has been delivered? A: Beneficiaries enrolled in Medicare Part B who are not receiving premium assistance through Medicaid or do not pay an Income-Related Monthly Adjustment Amount can call 1-800-MEDICARE (1-800-633-4227) to check on their eligibility for the premium rebate. Beneficiaries who want to check on the status of their payment should call the Social Security Administration at 1-800-772-1213 beginning on October 15, 2026. Q: What is the Medicare Improvement Fund? A: The Medicare Improvement Fund was created by Sec. 7002 of the Supplemental Appropriations Act of 2008 “to make improvements under the original fee-for-service program under parts A and B for individuals entitled to, or enrolled for, benefits under part A or enrolled under part B.”[1] Q: How has the Medicare Improvement Fund been used in the past? A: President Trump is the first president to actually use the Medicare Improvement Fund to improve Medicare by making the program more affordable for enrollees. In the past, Congress has repeatedly withdrawn from the fund to “offset” new spending around 20 times.[2] For instance, President Obama worked with Congress to take $20.7 billion from the Medicare Improvement Fund to help pay for Obamacare in 2010.[3] ### ^ https://www.cbo.gov/publication/59115#footnote-005 ^ https://www.cbo.gov/publication/59115#footnote-005 ^ https://www.cbo.gov/sites/default/files/111th-congress-2009-2010/costestimate/amendreconprop.pdf CMS News and Media Group Catherine Howden, Director Media Inquiries Form 202-690-6145
-
 ### [Transparency in Coverage Final Rules (CMS 9882-F)](https://www.cms.gov/newsroom/fact-sheets/transparency-coverage-final-rules-cms-9882-f)
 
 - Source: `cms_fact_sheets` · published `2026-10-05` · freshness `stale`
@@ -656,30 +632,6 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 <h4>Objective</h4>To evaluate whether providing authors with a manuscript template structured according to the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) 2025 reporting guideline for use during revision improves the completeness of reporting in randomised trial protocols.<h4>Design</h4>Randomised controlled trial.<h4>Setting</h4>BMJ Open.<h4>Population</h4>70 of 74 manuscripts screened between 29 April and 27 May 2025 that reported randomised controlled trial protocols with a decision of minor or major revision after the first round of peer review were randomly allocated (1:1) using an R generated sequence. Authors were not informed of the study.<h4>Interventions</h4>Handling editors asked the intervention group authors to use a SPIRIT based manuscript template when preparing their first revision. The template included structured subheadings corresponding to SPIRIT 2025 items, along with guidance on reporting. Editorial decisions were not conditional on use of the template. Control group manuscripts underwent standard peer review.<h4>Main outcome measures</h4>The primary outcome was completeness of reporting score in the revised manuscript (adjusted for baseline), calculated as the mean of 11 SPIRIT items that are frequently inadequately reported (each scored 0, 0.5, or 1) and linearly rescaled to a 0-10 score. After submission of their first revision, authors in the intervention group completed an online survey. The survey included both fixed response and open ended questions designed to capture the authors' perceptions of ease of use, helpfulness, and any challenges encountered when using the template. Secondary outcomes included mean completeness of reporting scores for each item, median time to submission of the revised manuscript, and authors' experiences of using the template. Outcome assessors, but not editors or investigators, were masked.<h4>Results</h4>Of the 70 manuscripts randomised (35 in each group), all were analysed, with no loss to follow-up. In the intervention group, completeness of reporting in randomised trial protocols improved by 0.61 points (95% confidence interval 0.20 to 1.01) compared with the control group, with mean (standard deviation) scores increasing from 5.42 (1.07) to 6.70 (1.23) and 5.77 (1.19) to 6.32 (0.94), respectively. The largest improvements were observed for recruitment, data collection methods, and access to data. Median time to submission of the first revision was similar between the intervention and control groups (27.10 <i>v</i> 29.86 days, respectively). Data on harms were not systematically collected. Among 14 of 35 survey respondents (40%), many (8/13, 62%) reported the template as time consuming and some (5/13, 39%) as burdensome. Most respondents, however, found it easy to use (10/13, 77%), helpful for improving the manuscript (9/13, 69%), and reassuring for adherence to SPIRIT (13/13, 100%).<h4>Conclusions</h4>Providing authors of randomised controlled trials with a SPIRIT based template during manuscript revision modestly improved the completeness of reporting in the trial protocols without extending revision times.<h4>Trial registration</h4>Open Science Framework 10.17605/OSF.IO/C4YQZ.
 
-### [FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment](http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment)
-
-- Source: `fda_press` · published `2026-10-20` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
-
-FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
-
-### [FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women](http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women)
-
-- Source: `fda_press` · published `2026-10-20` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
-
-Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
-
-### [FDA Issues Final Guidance on Prescription Drug Apps and Software](http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software)
-
-- Source: `fda_press` · published `2026-10-20` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
-
-The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
-
 ### [Acetic acid chromoendoscopy for detection of neoplastic Barrett's oesophagus: stepped wedge cluster randomised controlled trial (ACID-trial).](https://doi.org/10.1136/bmj-2026-100872)
 
 - Source: `bmj_abstracts` · published `2026-10-21` · freshness `stale`
@@ -687,14 +639,6 @@ The U.S. Food and Drug Administration today released final guidance establishing
 - Event: `seen` · identity: `pmid:42907095`
 
 <h4>Objective</h4>To assess the added value of acetic acid chromoendoscopy (AAC) for the detection of dysplasia and oesophageal adenocarcinoma during Barrett's oesophagus surveillance endoscopies.<h4>Design</h4>Prospective, open label, stepped wedge cluster, randomised trial.<h4>Setting</h4>18 Dutch community hospitals.<h4>Participants</h4>Patients undergoing surveillance for Barrett's oesophagus were eligible, excluding those with known or previously treated dysplasia.<h4>Interventions</h4>Hospitals randomly shifted from surveillance without AAC (control) to AAC (intervention), with endoscopists trained before implementation. Targeted biopsies were obtained if lesions were present; random four quadrant biopsies were conducted.<h4>Main outcome measures</h4>The primary endpoint was the neoplasia detection rate, defined as the percentage of participants with low grade dysplasia, high grade dysplasia, and oesophageal adenocarcinoma in any biopsy, confirmed by an experienced gastrointestinal pathologist. The secondary endpoint was the neoplasia detection rate in targeted biopsies.<h4>Results</h4>2267 participants were included, of whom 1438 (63%) were allocated to surveillance without AAC and 829 (37%) to surveillance with AAC; AAC was applied in 679 (82%) allocated participants. Overall, neoplasia was diagnosed in 163 (7.2%) participants (111 (4.9%) low grade dysplasia, 30 (1.3%) high grade dysplasia, and 22 (1.0%) oesophageal adenocarcinoma). AAC use did not increase the neoplasia detection rate (7.4% (50/679) with AAC versus 7.1% (113/1588) without AAC; odds ratio 0.97, 95% confidence interval 0.65 to 1.44; adjusted for calendar time and Barrett's oesophagus length). Suspected lesions were detected in 95 (14.0%) participants receiving AAC versus 101 (6.4%) without AAC (P<0.001), but the targeted neoplasia detection rate was not higher (2.1% (14/679) versus 1.8% (29/1588); odds ratio 1.05, 0.49 to 2.24).<h4>Conclusions</h4>Use of AAC did not improve detection of neoplasia in patients with Barrett's oesophagus undergoing endoscopic surveillance in routine clinical practice.<h4>Trial registration</h4>www.onderzoekmetmensen.nl; NL-OMON25059 (prospective registration; 4 Dec 2019).
-
-### [FDA Launches New Program to Advance Neuroscience Medical Product Development](http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development)
-
-- Source: `fda_press` · published `2026-10-22` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
-
-FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
 ### [Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P)](https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p)
 
@@ -760,14 +704,6 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 
 Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.
 
-### [FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis](http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis)
-
-- Source: `fda_press` · published `2026-10-30` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
-
-The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
-
 ### [Google Fitbit Edge: On shelves now](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/)
 
 - Source: `fitbit_google_blog` · published `2026-10-30` · freshness `stale`
@@ -799,14 +735,6 @@ Plan Year 2027 Marketplace Plans and Prices Fact Sheet The Open Enrollment Perio
 - Event: `seen` · identity: `pmid:43084788`
 
 Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized arteries that occurs almost exclusively in older adults. Suspected giant-cell arteritis warrants urgent diagnostic evaluation and, when ischemic risk is high, immediate treatment before diagnostic confirmation. Although glucocorticoids remain the cornerstone of therapy, treatment is frequently prolonged, associated with substantial toxic effects, and complicated by relapses. Advances in vascular imaging and insights into disease immunopathogenesis have expanded our understanding of disease heterogeneity and enabled the development of targeted therapies, particularly interleukin-6-receptor and Janus kinase inhibitors. Here, we review current concepts in the pathogenesis, clinical presentation, diagnosis, and management of giant-cell arteritis and highlight areas of uncertainty that warrant further investigation.
-
-### [FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality](http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality)
-
-- Source: `fda_press` · published `2026-11-02` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
-
-The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
 ### [Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery](https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102)
 
@@ -887,14 +815,6 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 - Event: `seen` · identity: `pmid:42982504`
 
 <h4>Objective</h4>To assess the effect of ventilation with a laryngeal mask airway (LMA) compared with endotracheal tube (ETT) on perioperative respiratory adverse events (PRAEs) in children undergoing adenotonsillectomy.<h4>Design</h4>Multicentre, randomised, parallel group trial.<h4>Setting</h4>Four tertiary hospitals in China, 2023-24.<h4>Participants</h4>400 children aged ≥2 years and <7 years who were scheduled for adenotonsillectomy under general anaesthesia.<h4>Interventions</h4>Participants were randomised 1:1 to receive ventilation with a laryngeal mask airway (n=200) or an endotracheal tube (n=200) during adenotonsillectomy.<h4>Main outcome measure</h4>The primary outcome was the proportion of participants who developed any perioperative respiratory adverse event (PRAE): laryngospasm, bronchospasm, desaturation, airway obstruction, severe cough, or stridor in the intention-to-treat population.<h4>Results</h4>400 children (mean age 4.7 (standard deviation 1.0) years; 155 (38.7%) girls) were enrolled between 24 May 2023 and 4 April 2024, with last follow-up on 4 May 2024. LMA was converted to ETT in three participants. Overall, 22.5% (45/200) participants in the LMA group experienced PRAEs versus 57.5% (115/200) in the ETT group (absolute risk difference -35.0 percentage points, 95% confidence interval -43.5 to -25.7; P<0.001). The LMA group had fewer PRAEs in both the intraoperative (9.0% (18/200) <i>v</i> 17.5% (35/200); -8.5, -15.2 to -1.8; P=0.01) and the postoperative period (16.5% (33/200) <i>v</i> 49.5% (99/200); -33.0, -41.2 to -24.0; P<0.001). The LMA group also had a lower proportion of participants with laryngospasm (0.0% <i>v</i> 3.0%; P=0.03), desaturation (15.0% <i>v</i> 28.0%; P=0.002), airway obstruction (3.5% <i>v</i> 12.5%; P<0.001), and severe cough (10.5% <i>v</i> 42.0%; P<0.001). Neither group experienced serious adverse events.<h4>Conclusion</h4>Ventilation with an LMA by experienced anaesthesiologists resulted in fewer perioperative respiratory adverse events than ventilation with an ETT in children undergoing adenotonsillectomy.<h4>Trial registration</h4>Chictr.org.cn ChiCTR2300071399.
-
-### [FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma](http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma)
-
-- Source: `fda_press` · published `2026-11-05` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
-
-The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
 ### [Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care (CARE) (CMS-3484-P)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-cutting-administrative-requirements-excellence-patient-care-care-cms-3484)
 
@@ -999,14 +919,6 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 - Event: `seen` · identity: `pmid:43002172`
 
 <h4>Background</h4>Angiopoietin-like protein 4 (ANGPTL4) inhibits lipoprotein lipase and regulates triglyceride-rich lipoprotein metabolism. MAR001 is a monoclonal antibody against ANGPTL4 that is being evaluated for lowering triglyceride levels.<h4>Methods</h4>We conducted a two-part, phase 2b, double-blind, randomized, placebo-controlled trial. In part A, the focus of this report, we enrolled adults who had a nonfasting triglyceride level of at least 175 mg per deciliter and a remnant cholesterol level of at least 35 mg per deciliter at initial screening, followed by a fasting triglyceride level of at least 150 mg per deciliter and a remnant cholesterol level of at least 30 mg per deciliter on confirmatory screening. Participants were randomly assigned in a 1:1:1:1 ratio to receive MAR001 at a dose of 300, 450, or 900 mg or matching placebo subcutaneously every 4 weeks for 24 weeks. The primary end point was the percent change from baseline in the fasting triglyceride level at week 12, reported as the difference between each MAR001 dose group and the placebo group (placebo-adjusted change).<h4>Results</h4>A total of 236 participants were enrolled in the trial, with 177 assigned to receive MAR001 and 59 to receive placebo; a total of 235 participants received at least one dose of MAR001 or placebo and were included in the primary efficacy analyses. The mean age of the participants was 60.4 years, and 39% were women. The median triglyceride level at baseline was 249.5 mg per deciliter (interquartile range, 210.0 to 313.0). At week 12, in an intention-to-treat analysis, the placebo-adjusted least-squares mean percent changes in the fasting triglyceride level were -39.1 percentage points, -40.5 percentage points, and -45.3 percentage points for the 300-mg, 450-mg, and 900-mg doses, respectively (P<0.001 for all comparisons). Adverse events occurred in 123 of 177 participants (69%) in the pooled MAR001 group and in 45 of 58 participants (78%) in the placebo group.<h4>Conclusions</h4>Inhibition of ANGPTL4 with MAR001 significantly reduced fasting triglyceride levels at 12 weeks. (Funded by Marea Therapeutics; TYDAL-TIMI 78 ClinicalTrials.gov number, NCT07028749.).
-
-### [FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk](http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk)
-
-- Source: `fda_press` · published `2026-11-09` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
-
-FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
 ### [Rural Health Transformation Program: Year 2 Awards](https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards)
 
@@ -1168,22 +1080,6 @@ Fiscal Year 2026 Improper Payments The Centers for Medicare & Medicaid Services 
 
 Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.
 
-### [FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer)
-
-- Source: `fda_press` · published `2026-11-17` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
-
-FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
-
-### [FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide](http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide)
-
-- Source: `fda_press` · published `2026-11-17` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
-
-FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
-
 ### [Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend](https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/)
 
 - Source: `apple_newsroom` · published `2026-11-17` · freshness `stale`
@@ -1215,14 +1111,6 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 - Event: `seen` · identity: `pmid:43051685`
 
 <h4>Objective</h4>To determine whether intrapartum hyoscine butylbromide, sodium bicarbonate, and their combination increase the rate of spontaneous vaginal birth in nulliparous women undergoing induction of labour.<h4>Design</h4>Multicentre, randomised, double blind, placebo controlled, 2×2 factorial phase 3 trial (SAINT).<h4>Setting</h4>11 Norwegian hospitals providing comprehensive obstetric care.<h4>Participants</h4>Nulliparous women aged 18-50 years with a singleton live fetus in cephalic presentation at term with an indication for induction of labour.<h4>Interventions</h4>Participants were randomly assigned (1:1:1:1) to oral sodium bicarbonate (4×1 g per dose) plus intravenous hyoscine butylbromide (20 mg per dose), oral sodium bicarbonate plus intravenous placebo, oral placebo plus intravenous hyoscine butylbromide, or double placebo. The investigational medicinal product was administered at the onset of active labour and repeated every four hours to a maximum of three doses.<h4>Main outcome measure</h4>Spontaneous vaginal birth (no instrumental or caesarean delivery).<h4>Results</h4>Between 4 January 2023 and 29 January 2025, 3094 nulliparous women were randomised, and 2963 comprised the full analysis set. Spontaneous vaginal birth occurred in 57% (422/741) in the bicarbonate plus hyoscine butylbromide arm, 61% (445/734) in the bicarbonate arm, 61% (449/741) in the hyoscine butylbromide arm, and 56% (422/747) in the double placebo arm. Marginal risk differences for spontaneous vaginal birth compared with double placebo were -0.2 (95% confidence interval -5.1 to 4.7; P=0.93) percentage points for combined treatment, 3.1 (-1.7 to 8.0; P=0.21) percentage points for bicarbonate, and 4.0 (-0.8 to 8.9; P=0.10) percentage points for hyoscine butylbromide. Serious adverse events were similar between groups, and no treatment related serious morbidity or deaths were observed.<h4>Conclusions</h4>No clear evidence was found that intrapartum hyoscine butylbromide, sodium bicarbonate, or their combination increased spontaneous vaginal birth compared with placebo. Although small beneficial effects cannot be excluded, the findings do not support routine intrapartum use of either agent to facilitate spontaneous vaginal birth after induction of labour.<h4>Trial registration</h4>European Clinical Trials Database (EudraCT; 2021-000392-37); EU Clinical Trials Information System (CTIS; EU CT number 2024-511848-55-00); ClinicalTrials.gov (NCT05719467).
-
-### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
-
-- Source: `fda_press` · published `2026-11-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
-
-FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
@@ -1303,22 +1191,6 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/longevity-and-healthy-aging/`
 
 <p>Americans are starting to take their health into their own hands—spending more time and money on longevity. But what does longevity really mean? Most people think of longevity as living longer, but there’s another aspect to consider: healthspan, the years you spend in good health, free from chronic disease and serious illness. Between 2009 and [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/longevity-and-healthy-aging/">Longevity and the Biomarkers of Healthy Aging</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
-
-### [FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years](http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)
-
-- Source: `fda_press` · published `2026-11-23` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
-
-The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
-
-### [FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9)
-
-- Source: `fda_press` · published `2026-11-23` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
-
-The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
 ### [Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor](https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor)
 
@@ -2016,14 +1888,6 @@ Using data routinely gathered during doctor’s visits, MIT researchers looked a
 
 HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.
 
-### [FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer](http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer)
-
-- Source: `fda_press` · published `2026-12-03` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
-
-FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
-
 ### [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.](https://doi.org/10.1016/s0140-6736(26)02024-6)
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `stale`
@@ -2239,14 +2103,6 @@ No summary supplied by the source.
 - Event: `seen` · identity: `pmid:43172233`
 
 <h4>Background</h4>This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma.<h4>Methods</h4>CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 mg (intravenous) every 4 weeks or standard available therapy (carfilzomib plus dexamethasone; selinexor plus bortezomib and dexamethasone; or elotuzumab plus pomalidomide and dexamethasone) according to approved administration schedules and local practices. Randomisation was stratified by number of previous lines of therapy (two vs three or more); International Staging System stage at study entry (stage I or II vs stage III) as assessed by the investigator; and geographical region (North America vs Europe vs other). Within each of the 12 strata, patients were randomly assigned 1:1 using permuted blocks of size four. The dual primary endpoints were overall response and progression-free survival per independent review committee, assessed in all randomly assigned patients. Safety was assessed in all randomly assigned participants who received at least one dose of study drug. This study is registered with ClinicalTrials.gov, NCT06158841, and is ongoing.<h4>Findings</h4>Between June 2, 2024, and March 5, 2026, 498 patients were screened for eligibility, 393 of whom were randomly assigned to etentamig (n=196) or standard available therapy (n=197). 207 (53%) of 393 patients were male and 186 (47%) were female; 254 (65%) patients were White, 107 (27%) were Asian, 24 (6%) were Black or African American, and eight (2%) were other races. At 11·4 months (IQR 7·7-15·2) median follow-up, both primary endpoints were met. Overall response assessed by independent review committee was observed in 145 of 196 patients (74% [95% CI 67·25-79·97]) in the etentamig group versus 90 of 197 patients (46% [38·59-52·91]) in the standard available therapy group (rate difference 28·3 percentage points [95% CI 18·48-37·46]; p<0·0001). Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p<0·0001). Among treated patients, grade 3 or 4 adverse events occurred in 138 (71%) of 195 patients with etentamig and 115 (60%) of 193 patients with standard available therapy; the most haematological common grade 3 or 4 events were neutropenia (75 [38%] vs 29 [15%]) and anaemia (28 [14%] vs 35 [18%]), respectively. Grade 3 or 4 infections occurred in 54 (28%) of 195 patients in the etentamig group and 37 (19%) of 193 patients in the standard available therapy group. Serious treatment-emergent adverse events occurred in 101 (52%) of 195 patients with etentamig and 78 (40%) of 193 patients with standard available therapy; the most frequent serious adverse events were cytokine release syndrome (31 [16%] vs zero) and pneumonia (24 [12%] vs 17 [9%]), respectively. Five (3%) of 195 patients in the etentamig group and 11 (6%) of 193 in the standard available therapy group died from treatment-emergent adverse events. Among 113 patients who received a single etentamig step-up dose, 32 (28%) had cytokine release syndrome, without any grade 3 or worse events.<h4>Interpretation</h4>In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy. Robust efficacy was accompanied by clinically important toxic effects that were manageable with appropriate monitoring and supportive care. Data support etentamig as a potential treatment option in the relapsed or refractory multiple myeloma setting.<h4>Funding</h4>AbbVie.
-
-### [FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency)
-
-- Source: `fda_press` · published `2026-12-11` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
-
-The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
 ### [Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.23982)
 
@@ -2552,22 +2408,6 @@ No summary supplied by the source.
 
 No summary supplied by the source.
 
-### [FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition)
-
-- Source: `fda_press` · published `2026-12-15` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
-
-FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
-
-### [First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older)
-
-- Source: `fda_press` · published `2026-12-15` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
-
-The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
-
 ### [How to Use Oura to Support Weight Management](https://ouraring.wpengine.com/how-to-use-oura-to-support-weight-management/)
 
 - Source: `oura_blog` · published `2026-12-15` · freshness `stale`
@@ -2783,30 +2623,6 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/2026-year-in-review/`
 
 <p>Over the past year, your Oura Ring stayed with you every step (and sleep!) along the way. On December 18, your 2026 Year in Review will be available to view in the Oura App. And this year, it&#8217;s less about a stack of stats and more about the story of the year you lived. How [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/2026-year-in-review/">Your 2026 Year In Review With Oura, Written in the Stars</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
-
-### [FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues](http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through)
-
-- Source: `fda_press` · published `2026-12-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
-
-The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
-
-### [FDA Grants First Authorizations for Xylazine Detection Tests for Human Use](http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use)
-
-- Source: `fda_press` · published `2026-12-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
-
-FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
-
-### [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
-
-- Source: `fda_press` · published `2026-12-18` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
-
-Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
 ### [Four MIT students named 2027 Marshall Scholars](https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218)
 
@@ -3058,200 +2874,216 @@ Samsung Electronics today released a teaser video offering a glimpse of its upco
 
 ### [5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection](https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/)
 
-- Source: `crunchbase_news_feed` · published `2026-12-22` · freshness `fresh`
-- Reading value: `7` · status: `scored`
+- Source: `crunchbase_news_feed` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/`
 
 What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past month.
 
 ### [6 Questions Biotech Leadership Teams Should Address](https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/)
 
-- Source: `medcity_news` · published `2026-12-22` · freshness `fresh`
-- Reading value: `23` · status: `needs_review`
+- Source: `medcity_news` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/`
 
 <p><a href="https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/"><img width="1024" height="583" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-21-at-7.28.30-AM-1024x583.png" class="attachment-large size-large wp-post-image" alt="VCLS 6 questions for biotech leaders to help them succeed" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-21-at-7.28.30-AM-1024x583.png 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-21-at-7.28.30-AM-300x171.png 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-21-at-7.28.30-AM-768x437.png 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-21-at-7.28.30-AM-1536x874.png 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/12/Screenshot-2026-12-21-at-7.28.30-AM.png 1726w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>[Sponsored] A white paper from VCLS offers an executive framework for how biotechnology companies can reap the benefits of a clearly articulated strategy for how their science leads to a product that regulators approve, health systems will pay for, helps physicians and will benefit their patients.</p> <p>The post <a href="https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/">6 Questions Biotech Leadership Teams Should Address</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory](https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory)
 
-- Source: `samsung_newsroom` · published `2026-12-22` · freshness `fresh`
-- Reading value: `17` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory`
 
 In our previous CES Innovation Awards® interview, we explored the potential of edge AI devices with the team behind UFS 5.0. This time, we turn our attention to LPDDR5X SOCAMM2, an honoree in the Computer Hardware & Components category that brings high performance and power efficiency to large-scale AI servers. LPDDR5X SOCAMM2 is a next-generation […]
 
 ### [[Editorial] Trust: The Foundation of a True AI Companion](https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion)
 
-- Source: `samsung_newsroom` · published `2026-12-22` · freshness `fresh`
-- Reading value: `11` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion`
 
 With agentic AI playing an increasingly prominent role in our daily lives, I find myself reflecting on what makes AI truly meaningful. I believe AI should not be an overbearing force that makes decisions on our behalf; instead, it should seamlessly blend into the background, acting as a quiet, supportive presence that steps forward only […]
 
 ### [[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027](https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027)
 
-- Source: `samsung_newsroom` · published `2026-12-22` · freshness `fresh`
-- Reading value: `7` · status: `needs_review`
+- Source: `samsung_newsroom` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027`
 
 Advances in home appliances have made everyday life more comfortable. Devices once designed simply to help with household chores have evolved into home companions that cater to individual needs. Yet inconveniences remain, and many tasks still require users’ attention. In 2027, Samsung Bespoke AI is taking a bold step forward. With a deeper understanding of […]
 
 ### [Boston Scientific wins conditional EU approval for Penumbra buy](https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/)
 
-- Source: `medtech_dive_primary` · published `2026-12-22` · freshness `fresh`
-- Reading value: `74` · status: `scored`
+- Source: `medtech_dive_primary` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/`
 
 The European Commission has approved Boston Scientific’s planned $14.5 billion acquisition of Penumbra, subject to conditions. The approval, which the Commission disclosed last week, is conditional on Boston Scientific divesting its entire global peripheral vascular embolization coil business. Earlier this month, Boston Scientific agreed to sell its peripheral embolization coils to Merit Medical Systems for $750 million in cash.
 
 ### [Cardiovascular Risk Prediction in Patients With Breast Cancer: Performance of the PREVENT Equations.](https://doi.org/10.7326/annals-26-00297)
 
-- Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `fresh`
-- Reading value: `66` · status: `scored`
+- Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43222713`
 
 <h4>Background</h4>Breast cancer survivors have elevated cardiovascular disease (CVD) risk, and prediction of this risk is understudied.<h4>Objective</h4>To evaluate whether the Predicting Risk of Cardiovascular Disease EVENTs (PREVENT) equations, which predict CVD risk for the general population, accurately predict CVD risk for breast cancer survivors.<h4>Design</h4>Application of the PREVENT equations and modifications of the PREVENT equations to breast cancer survivors.<h4>Setting</h4>National Cancer Institute (NCI)-Kaiser Permanente Breast Cancer Survivors Cohort.<h4>Participants</h4>12 408 women with breast cancer diagnosed at age 30 to 79 years who survived at least 1 year without a second cancer or CVD.<h4>Measurements</h4>Total CVD, heart failure, coronary heart disease, and stroke.<h4>Results</h4>During a median follow-up of 4.3 years, 1237 women developed CVD. PREVENT underestimated risk for 1-year survivors with estimated/observed risk of 0.50 (95% CI, 0.47 to 0.54) for total CVD, 0.71 (CI, 0.65 to 0.79) for heart failure, 0.33 (CI, 0.30 to 0.36) for coronary heart disease, and 0.34 (CI, 0.31 to 0.38) for stroke. A modified PREVENT model that included recalibration and added age at breast cancer diagnosis and treatment with anthracyclines and/or trastuzumab improved calibration (estimated/observed events for total CVD, 0.96 [CI, 0.92 to 1.01]) and net benefit across a range of risk thresholds. Results for 5-year survivors were similar.<h4>Limitation</h4>Generalization to other patients with breast cancer is limited by Kaiser Permanente membership and restriction to 1-year survivors.<h4>Conclusion</h4>PREVENT equations underestimated CVD risk among breast cancer survivors, particularly for younger women and those treated with anthracyclines and/or trastuzumab. Recalibration and inclusion of age and the type of cancer treatment improved prediction. These results suggest that larger studies with independent replication across more diverse populations and clinical settings could lead to modified PREVENT equations for clinical use in women with breast cancer.<h4>Primary funding source</h4>National Institutes of Health.
 
 ### [Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.](https://doi.org/10.7326/annals-26-00190)
 
-- Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `fresh`
-- Reading value: `58` · status: `scored`
+- Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `pmid:43222715`
 
 <h4>Background</h4>Evidence is limited on the effectiveness and safety of statins for primary atherosclerotic cardiovascular disease (ASCVD) prevention in young adults relative to older adult populations.<h4>Objective</h4>To evaluate the effects of statin therapy on all-cause mortality and ASCVD in high-risk adults aged 18 to 39 years.<h4>Design</h4>Sequential target trial emulation with a per protocol approach.<h4>Setting</h4>Electronic medical records in Hong Kong.<h4>Participants</h4>Adults aged 18 to 39 years with high ASCVD risk.<h4>Intervention</h4>Sustained statin use.<h4>Measurements</h4>All-cause mortality, ASCVD (stroke, myocardial infarction, or heart failure), and adverse events (myopathy or liver dysfunction).<h4>Results</h4>Among 351 994 eligible person-trials, 7383 statin initiators and 344 611 noninitiators were identified. Under the per protocol approach, the 5-year absolute risk reduction for ASCVD was 0.52 percentage point (95% CI, 0.05 to 1.00 percentage point) among continuous statin users compared with continuous nonusers (risk ratio [RR], 0.74 [CI, 0.51 to 0.97]). The estimated 5-year risk difference for all-cause mortality was -0.48 percentage point (CI, -0.98 to 0.21 percentage point) (RR, 0.75 [CI, 0.49 to 1.11]). For myopathy, the estimated risk difference was 0.44 percentage point (CI, -0.13 to 1.46 percentage point) among continuous statin users compared with continuous nonusers (RR, 1.34 [CI, 0.90 to 2.14]).<h4>Limitation</h4>Potential residual confounding.<h4>Conclusion</h4>Among young adults with high cardiovascular risk, sustained statin use was associated with lower estimated 5-year risk for ASCVD despite a modest increase in risk for myopathy, emphasizing the value of continuous adherence for primary ASCVD prevention.<h4>Primary funding source</h4>National Natural Science Foundation of China; Health Bureau of the Government of the Hong Kong Special Administrative Region.
 
 ### [Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition](https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/)
 
-- Source: `medcity_news` · published `2026-12-22` · freshness `fresh`
-- Reading value: `69` · status: `scored`
+- Source: `medcity_news` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/`
 
 <p><a href="https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/"><img width="1024" height="683" src="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/GileadSciences_Kite_cell_therapy.jpg" class="attachment-large size-large wp-post-image" alt="Gilead Sciences Kite cell therapy" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2025/08/GileadSciences_Kite_cell_therapy.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/GileadSciences_Kite_cell_therapy-300x200.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2025/08/GileadSciences_Kite_cell_therapy-768x512.jpg 768w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>Gilead Sciences’ Zenddmya received accelerated FDA approval as a fourth-line multiple myeloma treatment. Zenddmya comes from a platform technology intended to improve safety and efficacy of cell therapies, giving the new Gilead drug potential advantages that could position it to take market share from Carvykti, a cell therapy in the same class from partners Legend Biotech and Johnson &amp; Johnson. </p> <p>The post <a href="https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/">Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [How AI Could Help Independent Medical Practices Streamline Front and Back Office Work](https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/)
 
-- Source: `medcity_news` · published `2026-12-22` · freshness `fresh`
-- Reading value: `23` · status: `scored`
+- Source: `medcity_news` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/`
 
 <p><a href="https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/"><img width="1024" height="668" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-1024x668.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-1024x668.jpg 1024w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-300x196.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-768x501.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-1536x1002.jpg 1536w, https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478-2048x1335.jpg 2048w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></a></p><p>Patients expect faster answers and more convenience than ever before, and smaller practices often struggle to keep up. This month, EverHealth announced the launch of FrontOffice+, an EHR integrated AI tool to help small practices juggle phone calls, messages, and more. </p> <p>The post <a href="https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/">How AI Could Help Independent Medical Practices Streamline Front and Back Office Work</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
+### [Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound](https://www.nature.com/articles/s41551-026-01856-8)
+
+- Source: `nature_biomedical_engineering` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01856-8`
+
+No summary supplied by the source.
+
 ### [Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review](https://ai.jmir.org/2026/1/e104972/)
 
-- Source: `jmir_ai` · published `2026-12-22` · freshness `fresh`
-- Reading value: `55` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e104972/`
 
 Background: With the widespread use of clinical text data in digital forms such as electronic health records, a large volume of textual information about patients’ psychological states has been accumulated. Natural language processing (NLP) and machine learning (ML) can efficiently extract key information to assist in identifying mental health issues such as depression and anxiety, thereby improving the accuracy and efficiency of early screening and intervention, and advancing the development of precision mental health care. Objective: This study aimed to systematically map the current status of ML-based clinical text analysis in the field of mental health detection, comprehensively analyzing algorithmic architectures, diagnostic performance, data representation, and methodological limitations to provide a scientific basis for future research and practical applications. Methods: This study adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and adopted the Population-Concept-Context framework. A comprehensive search was conducted across 5 databases (Web of Science Core Collection, Scopus, PubMed, American Psychological Association PsycInfo, and Institute of Electrical and Electronics Engineers Xplore) through April 7, 2026. A total of 18 studies were included. Results: The field has shown emerging interest since 2021 and is directly driven by the structural maturity of deep learning and NLP. The analysis revealed significant linguistic homogeneity across 18 studies, with English-language texts accounting for 72.2% (13/18) of all studies. Clinically, research has explored various mental health disorders. However, the majority of this research focused on mood disorders, specifically depressive disorders, which accounted for 44.4% (8/18) of all cases, while mapping the boundaries of complex, multilabel psychiatric conditions remains a substantial challenge. Conclusions: Architecturally, the field has been revolutionized by hierarchical attention mechanisms and contextual transformers designed to handle clinical sequence complexities. Nevertheless, the stable performance and explainability of traditional ensemble models such as random forest and extreme gradient boosting make them indispensable. Recent literature has also marked a paradigm shift toward zero-shot large language models. Despite strong internal predictive metrics, the current landscape is hindered by a lack of external validation and a high risk of institutional overfitting. Future work should focus on developing localized, multilingual NLP pipelines, mandating robust external validation frameworks, and integrating rigorous explainable AI to ensure the transparency, generalizability, and global equity required to translate these predictive tools into standard clinical practice. Trial Registration: INPLASY INPLASY202690118; https://inplasy.com/inplasy-2026-9-0118/ International Registered Report Identifier (IRRID): RR2-10.37766/inplasy2026.5.0010 <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/2fcdd8eb7328e4c6f9a1cc9583bc0cea" />
 
 ### [Notice of Early Expiration of PAR-25-059 "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"](http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html)
 
-- Source: `nih_funding` · published `2026-12-22` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
+- Source: `nih_funding` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html`
 
 Notice NOT-NS-27-005 from the NIH Guide for Grants and Contracts
 
 ### [Notice of Early Expiration of PAR-25-225 "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)"](http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-006.html)
 
-- Source: `nih_funding` · published `2026-12-22` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
+- Source: `nih_funding` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-006.html`
 
 Notice NOT-NS-27-006 from the NIH Guide for Grants and Contracts
 
 ### [Notice of Pre-Application Webinar for RFA-AI-28-014 Systems Biology of Infection and Inflammation in Chronic Diseases (U19 Clinical Trial Not Allowed) on behalf of NIAMS](http://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-003.html)
 
-- Source: `nih_funding` · published `2026-12-22` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
+- Source: `nih_funding` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-003.html`
 
 Notice NOT-AR-27-003 from the NIH Guide for Grants and Contracts
 
 ### [Notice of Pre-Application Webinar for the Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)](http://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-002.html)
 
-- Source: `nih_funding` · published `2026-12-22` · freshness `fresh`
-- Reading value: `pending` · status: `insufficient_material`
+- Source: `nih_funding` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:http://grants.nih.gov/grants/guide/notice-files/NOT-AR-27-002.html`
 
 Notice NOT-AR-27-002 from the NIH Guide for Grants and Contracts
 
 ### [Philips finalizes $335M DOJ settlement over recall of sleep apnea, respiratory devices](https://www.medtechdive.com/news/philips-finalizes-335m-doj-settlement-over-recall-of-sleep-apnea-respirat/886580/)
 
-- Source: `medtech_dive_primary` · published `2026-12-22` · freshness `fresh`
-- Reading value: `67` · status: `scored`
+- Source: `medtech_dive_primary` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/philips-finalizes-335m-doj-settlement-over-recall-of-sleep-apnea-respirat/886580/`
 
 <figure><div><img src="https://imgproxy.divecdn.com/0Uw8nWjXdQSMxzCC8skf9sJbVq4d2o8ZvMiLtiAHSas/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy04MTkzMTMwNy5qcGc=.webp"/></div></figure><p>The agreement is separate from a consent decree Philips struck with the Food and Drug Administration that blocked the sale of certain respiratory devices in the U.S.</p>
 
 ### [Reasoning, Image Input, and Prompt Language of Open-Weight Vision-Language Models on the Japanese Diagnostic Radiology Board Examination: Comparative Evaluation Study](https://ai.jmir.org/2026/1/e107182/)
 
-- Source: `jmir_ai` · published `2026-12-22` · freshness `fresh`
-- Reading value: `69` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e107182/`
 
 Background: Open-weight vision-language models (VLMs) can be run entirely on local infrastructure and freely adapted, making them attractive for handling sensitive medical data. Proprietary models have recently reached the level of board-certified radiologists on radiology board examinations, but whether open-weight VLMs interpret medical images at a comparable level remains unknown. Objective: This study aimed to evaluate the accuracy of current open-weight VLMs on image-bearing questions from the Japanese Diagnostic Radiology Board Examination (JDRBE), with the published accuracy of newly board-certified radiologists as a reference. Methods: In this retrospective study, 29 open-weight VLMs from 13 developers released in or after January 2025 were evaluated on 327 image-bearing questions from the 2021, 2023, 2024, and 2025 versions of the JDRBE, a nonpublic examination. Each model answered each question with and without the images under 3 language conditions (Japanese prompt with Japanese questions, English prompt with translated questions, and English prompt with Japanese questions) and, where supported, with reasoning enabled and disabled. Accuracy was the primary outcome; within-model differences were tested using paired bootstrap CIs and sign-flip permutation tests with Benjamini-Hochberg correction. Results: In the Japanese prompt with Japanese questions condition with image input and reasoning, the leading models reached 73.7% (Gemma-4-31B-it), 73.1% (Qwen3.5-397B-A17B), and 72.1% (Kimi K2.6) accuracy. On the 94 questions on the 2025 examination, the point estimates of these 3 models (74%-76%) lay within the range of 5 newly board-certified radiologists who had passed that examination (mean 72%, SD 7%; range 65%-83%); no formal statistical test was performed. Accuracy broadly scaled with model size. Enabling reasoning improved accuracy in nearly all models (mean within-model gain +4.5, SD 3.7 to +8.0, SD 4.2 percentage points), and significant contributions of image input were more frequent with reasoning enabled (22 of 56 vs 11 of 61 instances). English prompts generally outperformed Japanese prompts. Notably, the highest accuracy in the entire study (76.9%) was achieved by Qwen3.5-397B-A17B when only the prompt was switched to English while the question remained in Japanese; this condition significantly outperformed the fully Japanese condition (+3.8 percentage points; adjusted =.04). Conclusions: On the 2025 JDRBE subset, the leading open-weight VLMs, without any medical adaptation, reached accuracies within the range of a small group of newly board-certified radiologists. Even the highest-scoring model, Qwen3.5-397B-A17B, gained significantly from switching only the prompt language to English (adjusted =.04), indicating that prompt design remains consequential. The highest Japanese-language accuracy was achieved by Gemma-4-31B-it, a compact model that can be served on a single graphics processing unit and fine-tuned with parameter-efficient methods, suggesting that institutions can locally host models with this level of examination performance on modest hardware. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/faba417555a4aacd1f004e581dd2352b" />
 
+### [Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.](https://doi.org/10.7326/annals-26-02683)
+
+- Source: `annals_internal_abstracts` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `seen` · identity: `pmid:43222711`
+
+<h4>Background</h4>Respiratory syncytial virus (RSV) vaccines are available to adults aged 60 years and older in the United States. Although clinical efficacy and real-world effectiveness have been shown in the first season after receipt, duration of protection and the effect of updated vaccine recommendations before the 2024-2025 RSV season have not yet been established.<h4>Objective</h4>To evaluate durability of RSV vaccine effectiveness (VE) against emergency department (ED) encounters, hospitalization, and critical illness during 2 consecutive seasons and effectiveness under updated recommendations.<h4>Design</h4>Test-negative case-control study design.<h4>Setting</h4>Electronic health record data from 6 Virtual SARS-CoV-2, Influenza, and Other respiratory viruses Network sites in 8 states across 4 U.S. Department of Health and Human Services regions.<h4>Patients</h4>Patients with RSV-like illness (RLI).<h4>Measurements</h4>RSV VE against RSV-associated ED visits, hospitalization, and critical illness.<h4>Results</h4>Among 101 671 ED encounters and 83 760 hospitalized encounters with RLI from October 2023 to March 2024 or October 2024 to March 2025, VE was 60% (95% CI, 55% to 64%; median time since vaccination, 300 days [IQR, 84 to 415 days]) against RSV-associated ED encounters, 61% (CI, 56% to 66%; 299 days [IQR, 88 to 416 days]) against RSV-associated hospitalization, and 70% (CI, 58% to 79%; 297 days [IQR, 87 to 415 days]) against RSV-associated critical illness. Estimates of VE seemed to decline with increasing time since vaccination. Vaccine effectiveness against RSV-associated ED encounters was 38% (CI, 28% to 46%; median time since vaccination, 433 days [IQR, 401 to 470 days], maximum 596 days) and 42% (CI, 31% to 52%; median time since vaccination, 437 days [IQR, 401 to 475 days], maximum 602 days) against RSV-associated hospitalization among patients vaccinated more than 365 days prior. During the 2024-2025 season, VE was 81% (CI, 69% to 88%; median time since vaccination, 84 days [IQR, 50 to 125 days]) against RSV-associated hospitalization.<h4>Limitations</h4>Misclassification based on incomplete or missing data and residual confounding are possible. Analyses of a medical care-seeking population may limit generalizability.<h4>Conclusion</h4>Despite observed waning effectiveness with more time since vaccination, RSV vaccination continued to provide protection against RSV-associated ED encounters, hospitalization, and critical illness across 2 RSV seasons. Continued monitoring of VE is warranted to inform considerations around optimal RSV revaccination intervals.<h4>Primary funding source</h4>Centers for Disease Control and Prevention.
+
 ### [Retrieval, Not Hallucinations, Will Be the Limiting Factor for Large Language Model–Based Clinical AI Tools](https://ai.jmir.org/2026/1/e106207/)
 
-- Source: `jmir_ai` · published `2026-12-22` · freshness `fresh`
-- Reading value: `62` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e106207/`
 
 Discussions of large language model (LLM) errors in clinical AI generally center on precision errors, such as hallucinations. This viewpoint, targeting both clinicians and AI researchers, seeks to shift the discussion to recall errors, particularly those encountered in the retrieval of patient-level data needed for many clinical AI tools. Specifically, this viewpoint outlines types of errors and mitigation strategies, describes research directions for LLMs and retrieval, and provides an overview of retrieval evaluation. We derive two primary conclusions: (1) there should be greater awareness of the degree to which recall errors affect generative AI output and, therefore, clinical safety; and (2) there should be increased research focus on retrieval in clinical AI, including methodological improvements in retrieval and rigorous evaluation of the impact of retrieval errors on downstream LLM-based outputs. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/749af28701cd391a12636e4f0f35c014" />
 
 ### [Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027](https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027)
 
-- Source: `samsung_newsroom` · published `2026-12-22` · freshness `fresh`
-- Reading value: `9` · status: `needs_review`
+- Source: `samsung_newsroom` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027`
 
 Samsung Electronics today announced that it will showcase its latest Bespoke AI appliances at CES® 2027, introducing innovations designed to help users make better use of space and time at home. The new lineup will be on display from Jan. 5–7 in the Exhibition Zone of “The First Look,” Samsung’s dedicated space at CES in […]
 
 ### [Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J](https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j)
 
-- Source: `samsung_newsroom` · published `2026-12-22` · freshness `fresh`
-- Reading value: `9` · status: `scored`
+- Source: `samsung_newsroom` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j`
 
 Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new models ahead of CES® 2027. The lineup is led by the HW-Q1000J, which introduces dedicated bottom audio channels that complement surround and overhead sound to create a three-layer listening experience. The new 13.2.4-channel system also features dual subwoofers that deliver powerful bass, adding depth and […]
 
 ### [Smartphone-Based Digital Emotion Regulation Program for Adolescents With Adjustment Disorder: Nonrandomized Prospective Controlled Pilot Study](https://mhealth.jmir.org/2026/1/e101546)
 
-- Source: `jmir_mhealth` · published `2026-12-22` · freshness `fresh`
-- Reading value: `51` · status: `scored`
+- Source: `jmir_mhealth` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://mhealth.jmir.org/2026/1/e101546`
 
 <strong>Background:</strong> Adjustment disorder in adolescents develops after school, peer, or family stressors and presents with depressed mood, anxiety, or both. In our program, counseling took place once a week, and a smartphone app could add brief emotion regulation exercises on the other days. Few pilot studies in psychiatrist-diagnosed adolescents have logged app use together with repeated self-report and salivary measures. <strong>Objective:</strong> This 4-week pilot in adolescents with adjustment disorder, diagnosed according to the <i>Diagnostic and Statistical Manual of Mental Disorders</i> (<i>Fifth Edition</i>), aimed to assess the feasibility of a smartphone-based emotion regulation program and obtain preliminary estimates of between-group differences in state anxiety (the principal psychological outcome), depressive symptoms, and salivary oxytocin. <strong>Methods:</strong> The study ran inside a counseling-based health-management program as a nonrandomized prospective controlled pilot. A psychiatrist diagnosed adjustment disorder in 66 middle-school students and decided the allocation; 33 went to the app group, mostly students with greater need who agreed to use the app, and 33 to the control group, with sex and age balanced. Both groups attended 4 weekly face-to-face counseling sessions. App users had 4 official sessions and could also practice on their own with 4 preconfigured modules. We measured the State-Trait Anxiety Inventory-State (STAI-S), the Patient Health Questionnaire-9 (PHQ-9), and salivary oxytocin at baseline, week 1, and week 4. All assigned participants entered baseline-adjusted mixed models for repeated measures, and multiple imputation and the original complete-case set (n=56) served as sensitivity analyses. <strong>Results:</strong> All 66 participants gave baseline data, and 56 (84.8%; intervention: 26/33, control: 30/33) had every measure at every visit. A total of 26 (78.8%) of the 33 app users completed at least 3 of 4 official sessions, and these 26 rated satisfaction at 4.1 (SD 0.6) of 5. At week 4, adjusted differences (intervention minus control) were –6.20 (95% CI –9.06 to –3.34; <i>P</i>&lt;.001) STAI-S points, –2.56 (95% CI –3.58 to –1.55; <i>P</i>&lt;.001) PHQ-9 points, and 9.80 (95% CI 4.52 to 15.08; <i>P</i>&lt;.001) pg/mL oxytocin. PHQ-9 at week 1 differed by 0.10 (95% CI –0.96 to 1.17; <i>P</i>=.85) points. Complete cases gave –6.54, –2.68, and 10.42 at week 4, and imputation gave –6.20, –2.51, and 9.46; no estimate moved more than 0.34 points (STAI-S), 0.12 points (PHQ-9), or 0.62 pg/mL (oxytocin) from the primary result. <strong>Conclusions:</strong> In the intervention group, adjusted state anxiety at week 4 was 6.20 points lower than in the control group, and 7 of 33 intervention participants used the program below the adherence threshold. Clinical judgment determined allocation and baseline STAI-S differed by a standardized mean difference of 0.61, so these estimates are exploratory; the oxytocin difference does not establish a biological mechanism. An adequately powered randomized trial with an attention-matched control should follow.
 
 ### [Startup Raises $2M To Help Patients Navigate Healthcare with AI](https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/)
 
-- Source: `medcity_news` · published `2026-12-22` · freshness `fresh`
-- Reading value: `25` · status: `scored`
+- Source: `medcity_news` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/`
 
 <p><a href="https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/"><img width="724" height="483" src="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1.jpg 724w, https://medcitynews.com/wp-content/uploads/sites/7/2026/07/GettyImages-1932337063-1-300x200.jpg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" /></a></p><p>Arul Health&#8217;s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors.</p> <p>The post <a href="https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/">Startup Raises $2M To Help Patients Navigate Healthcare with AI</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
 
 ### [Targeting Early Maladaptive Schemas With AI-Generated Personalized Peak Experiences: Randomized, Blinded Study of State-Level Negativity Reduction in a General-Population Sample](https://ai.jmir.org/2026/1/e57317/)
 
-- Source: `jmir_ai` · published `2026-12-22` · freshness `fresh`
-- Reading value: `52` · status: `scored`
+- Source: `jmir_ai` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://ai.jmir.org/2026/1/e57317/`
 
 Background: Early maladaptive schemas (EMS) are persistent, dysfunctional belief patterns acquired during critical periods of brain development. These hyperstable cognitive structures predispose individuals to negative interpretations of life events and resist conventional therapeutic interventions. Recent evidence suggests peak emotional experiences, particularly those inducing aesthetic chills, may transiently reduce the activation of these entrenched schemas through intense positive affect. Objective: This study evaluated whether AI-generated personalized clones of peak emotional stimuli could selectively reduce state-level activation of a targeted negativity schema. We hypothesized that schema-specific stimuli would reduce the targeted schema more than nontargeted positive emotional exposures. Methods: In this randomized, blinded study, 182 general-population participants (mean age 36.6, SD 13.3 years) heard 1 of 3 variants of a peak emotional stimulus: the original (Chaplin’s speech), a schema-neutral clone (active control), or a schema-specific clone targeting the negativity or pessimism schema. Valence and arousal were rated before and after exposure on analog scales. Schemas were assessed with the Young Schema Questionnaire (YSQ) for negativity, mistrust, and alienation. Group differences were tested with Kruskal-Wallis tests and Dunn post hoc comparisons, and within-condition changes with paired Wilcoxon signed rank tests. Because baseline negativity differed across conditions, the primary schema analysis was repeated as an analysis of covariance (ANCOVA) with baseline negativity as a covariate. Chills were examined with mixed-effects models and bootstrapped mediation analyses. Results: All stimuli significantly increased in arousal (all &lt;.001, comparable across conditions), indicating that the AI-generated clones preserved the original stimulus’ affective potency. Only the schema-specific clone significantly increased valence (change=+0.56, =.004; original, =.38; neutral clone, =.44). The schema-specific clone produced a distinct reduction in negativity (=11.42; =.003) that remained significant after adjusting for baseline negativity (ANCOVA =5.25; =.006). This reduction was roughly double that of the neutral clone and concentrated on the targeted schema, with the 2 clones producing comparable changes in mistrust and alienation. Pairwise comparisons showed greater negativity reduction for the schema-specific clone than for the original (Dunn =3.26; =.003) and the neutral clone (=2.40; =.03). Chills were associated with reduced negativity in all conditions (=0.57), and mediation analyses indicated that chills did not carry the schema-specific clone’s advantage. Among participants who experienced chills, greater chill intensity was associated with larger negativity reduction (=0.08; =.007). Conclusions: AI-generated, schema-specific peak emotional exposures produced a targeted, content-specific reduction in state-level negativity, robust to baseline differences and accompanied by increased positive valence. The effect was driven by schema-relevant content, whereas chills conferred a general, intensity-graded benefit shared across stimuli. The clones reproduced the original’s arousal-inducing potency, which supports AI cloning as a means of preserving a stimulus’ affective impact while retargeting its content. Results are preliminary and limited to immediate effects in a general-population sample. <img src="https://jmir-production.s3.us-east-2.amazonaws.com/thumbs/69417d8bc0eb52bc16ba295768b5d745" />
 
 ### [Top diabetes tech stories of 2026](https://www.medtechdive.com/news/top-diabetes-tech-stories-of-2026/886585/)
 
-- Source: `medtech_dive_primary` · published `2026-12-22` · freshness `fresh`
-- Reading value: `18` · status: `scored`
+- Source: `medtech_dive_primary` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://www.medtechdive.com/news/top-diabetes-tech-stories-of-2026/886585/`
 
 <p>New technologies, recalls and leadership changes made for a busy year across the diabetes technology sector.</p>
 
 ### [What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence](https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/)
 
-- Source: `medcity_news` · published `2026-12-22` · freshness `fresh`
-- Reading value: `38` · status: `scored`
+- Source: `medcity_news` · published `2026-12-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
 - Event: `seen` · identity: `url:https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/`
 
 <p><a href="https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/"><img width="600" height="450" src="https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-600x450.jpg" class="attachment-large size-large wp-post-image" alt="" style="max-width: 100%; height: auto!important;" decoding="async" loading="lazy" srcset="https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-600x450.jpg 600w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-300x225.jpg 300w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-768x576.jpg 768w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-632x474.jpg 632w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c-536x402.jpg 536w, https://medcitynews.com/wp-content/uploads/sites/7/2022/02/51630111330_c9ab8e1376_c.jpg 800w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></p><p>FDA’s guidance highlights five areas where sponsors can coordinate those decisions from the start.</p> <p>The post <a href="https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/">What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence</a> appeared first on <a href="https://medcitynews.com">MedCity News</a>.</p>
