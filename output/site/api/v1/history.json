@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T20:32:31+00:00",
+  "generated_at": "2027-01-01T01:54:38+00:00",
   "as_of": "2027-01-01",
   "description": "近20天历史阅读，不属于当前推荐",
   "items": [
@@ -36,7 +36,7 @@
         "analysis",
         "validation"
       ],
-      "event": "new",
+      "event": "seen",
       "provenance": {
         "observed_in_sources": [
           "jmir_medinform"

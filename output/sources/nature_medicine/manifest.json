@@ -2,19 +2,9 @@
   "checks": [
     {
       "attempt": 1,
-      "content_type": "text/plain",
-      "elapsed_ms": 1293,
-      "error_code": "http_error",
-      "final_url": "https://www.nature.com/nm.rss",
-      "http_status": 304,
-      "kind": "rss_fetch",
-      "retry_delay_seconds": 5.018
-    },
-    {
-      "attempt": 2,
       "bytes_read": 21647,
       "content_type": "application/rss+xml",
-      "elapsed_ms": 965,
+      "elapsed_ms": 108,
       "error_code": null,
       "final_url": "https://www.nature.com/nm.rss",
       "http_status": 200,
@@ -27,13 +17,13 @@
     }
   ],
   "consecutive_failures": 0,
-  "elapsed_ms": 7277,
+  "elapsed_ms": 110,
   "enabled": true,
   "error": "",
-  "generated_at": "2026-12-31T20:32:31+00:00",
+  "generated_at": "2027-01-01T01:54:38+00:00",
   "item_count": 8,
-  "last_checked_at": "2026-12-31T20:32:31+00:00",
-  "last_success_at": "2026-12-31T20:32:31+00:00",
+  "last_checked_at": "2027-01-01T01:54:38+00:00",
+  "last_success_at": "2027-01-01T01:54:38+00:00",
   "recovered": false,
   "required": false,
   "role": "supplemental",
