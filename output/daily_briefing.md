@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2027-01-02
 
-> Daily status: **complete_with_warning** · sources 27/28 · items 474
+> Daily status: **complete_with_warning** · sources 28/28 · items 495
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -78,7 +78,7 @@ Background: Medical speech is integral to modern health care workflows, includin
 
 No items.
 
-## Archive · 466
+## Archive · 487
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -632,6 +632,30 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 <h4>Objective</h4>To evaluate whether providing authors with a manuscript template structured according to the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) 2025 reporting guideline for use during revision improves the completeness of reporting in randomised trial protocols.<h4>Design</h4>Randomised controlled trial.<h4>Setting</h4>BMJ Open.<h4>Population</h4>70 of 74 manuscripts screened between 29 April and 27 May 2025 that reported randomised controlled trial protocols with a decision of minor or major revision after the first round of peer review were randomly allocated (1:1) using an R generated sequence. Authors were not informed of the study.<h4>Interventions</h4>Handling editors asked the intervention group authors to use a SPIRIT based manuscript template when preparing their first revision. The template included structured subheadings corresponding to SPIRIT 2025 items, along with guidance on reporting. Editorial decisions were not conditional on use of the template. Control group manuscripts underwent standard peer review.<h4>Main outcome measures</h4>The primary outcome was completeness of reporting score in the revised manuscript (adjusted for baseline), calculated as the mean of 11 SPIRIT items that are frequently inadequately reported (each scored 0, 0.5, or 1) and linearly rescaled to a 0-10 score. After submission of their first revision, authors in the intervention group completed an online survey. The survey included both fixed response and open ended questions designed to capture the authors' perceptions of ease of use, helpfulness, and any challenges encountered when using the template. Secondary outcomes included mean completeness of reporting scores for each item, median time to submission of the revised manuscript, and authors' experiences of using the template. Outcome assessors, but not editors or investigators, were masked.<h4>Results</h4>Of the 70 manuscripts randomised (35 in each group), all were analysed, with no loss to follow-up. In the intervention group, completeness of reporting in randomised trial protocols improved by 0.61 points (95% confidence interval 0.20 to 1.01) compared with the control group, with mean (standard deviation) scores increasing from 5.42 (1.07) to 6.70 (1.23) and 5.77 (1.19) to 6.32 (0.94), respectively. The largest improvements were observed for recruitment, data collection methods, and access to data. Median time to submission of the first revision was similar between the intervention and control groups (27.10 <i>v</i> 29.86 days, respectively). Data on harms were not systematically collected. Among 14 of 35 survey respondents (40%), many (8/13, 62%) reported the template as time consuming and some (5/13, 39%) as burdensome. Most respondents, however, found it easy to use (10/13, 77%), helpful for improving the manuscript (9/13, 69%), and reassuring for adherence to SPIRIT (13/13, 100%).<h4>Conclusions</h4>Providing authors of randomised controlled trials with a SPIRIT based template during manuscript revision modestly improved the completeness of reporting in the trial protocols without extending revision times.<h4>Trial registration</h4>Open Science Framework 10.17605/OSF.IO/C4YQZ.
 
+### [FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment](http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+
+FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
+
+### [FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women](http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+
+Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
+
+### [FDA Issues Final Guidance on Prescription Drug Apps and Software](http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software)
+
+- Source: `fda_press` · published `2026-10-20` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+
+The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
+
 ### [Acetic acid chromoendoscopy for detection of neoplastic Barrett's oesophagus: stepped wedge cluster randomised controlled trial (ACID-trial).](https://doi.org/10.1136/bmj-2026-100872)
 
 - Source: `bmj_abstracts` · published `2026-10-21` · freshness `stale`
@@ -639,6 +663,14 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 - Event: `seen` · identity: `pmid:42907095`
 
 <h4>Objective</h4>To assess the added value of acetic acid chromoendoscopy (AAC) for the detection of dysplasia and oesophageal adenocarcinoma during Barrett's oesophagus surveillance endoscopies.<h4>Design</h4>Prospective, open label, stepped wedge cluster, randomised trial.<h4>Setting</h4>18 Dutch community hospitals.<h4>Participants</h4>Patients undergoing surveillance for Barrett's oesophagus were eligible, excluding those with known or previously treated dysplasia.<h4>Interventions</h4>Hospitals randomly shifted from surveillance without AAC (control) to AAC (intervention), with endoscopists trained before implementation. Targeted biopsies were obtained if lesions were present; random four quadrant biopsies were conducted.<h4>Main outcome measures</h4>The primary endpoint was the neoplasia detection rate, defined as the percentage of participants with low grade dysplasia, high grade dysplasia, and oesophageal adenocarcinoma in any biopsy, confirmed by an experienced gastrointestinal pathologist. The secondary endpoint was the neoplasia detection rate in targeted biopsies.<h4>Results</h4>2267 participants were included, of whom 1438 (63%) were allocated to surveillance without AAC and 829 (37%) to surveillance with AAC; AAC was applied in 679 (82%) allocated participants. Overall, neoplasia was diagnosed in 163 (7.2%) participants (111 (4.9%) low grade dysplasia, 30 (1.3%) high grade dysplasia, and 22 (1.0%) oesophageal adenocarcinoma). AAC use did not increase the neoplasia detection rate (7.4% (50/679) with AAC versus 7.1% (113/1588) without AAC; odds ratio 0.97, 95% confidence interval 0.65 to 1.44; adjusted for calendar time and Barrett's oesophagus length). Suspected lesions were detected in 95 (14.0%) participants receiving AAC versus 101 (6.4%) without AAC (P<0.001), but the targeted neoplasia detection rate was not higher (2.1% (14/679) versus 1.8% (29/1588); odds ratio 1.05, 0.49 to 2.24).<h4>Conclusions</h4>Use of AAC did not improve detection of neoplasia in patients with Barrett's oesophagus undergoing endoscopic surveillance in routine clinical practice.<h4>Trial registration</h4>www.onderzoekmetmensen.nl; NL-OMON25059 (prospective registration; 4 Dec 2019).
+
+### [FDA Launches New Program to Advance Neuroscience Medical Product Development](http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development)
+
+- Source: `fda_press` · published `2026-10-22` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+
+FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
 ### [Exchange Pre-Eligibility Verification Proposed Rule (CMS 9873-P)](https://www.cms.gov/newsroom/fact-sheets/exchange-pre-eligibility-verification-proposed-rule-cms-9873-p)
 
@@ -704,6 +736,14 @@ Calendar Year (CY) 2027 End-Stage Renal Disease (ESRD) Prospective Payment Syste
 
 Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.
 
+### [FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis](http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis)
+
+- Source: `fda_press` · published `2026-10-30` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+
+The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
+
 ### [Google Fitbit Edge: On shelves now](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/)
 
 - Source: `fitbit_google_blog` · published `2026-10-30` · freshness `stale`
@@ -735,6 +775,14 @@ Plan Year 2027 Marketplace Plans and Prices Fact Sheet The Open Enrollment Perio
 - Event: `seen` · identity: `pmid:43084788`
 
 Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized arteries that occurs almost exclusively in older adults. Suspected giant-cell arteritis warrants urgent diagnostic evaluation and, when ischemic risk is high, immediate treatment before diagnostic confirmation. Although glucocorticoids remain the cornerstone of therapy, treatment is frequently prolonged, associated with substantial toxic effects, and complicated by relapses. Advances in vascular imaging and insights into disease immunopathogenesis have expanded our understanding of disease heterogeneity and enabled the development of targeted therapies, particularly interleukin-6-receptor and Janus kinase inhibitors. Here, we review current concepts in the pathogenesis, clinical presentation, diagnosis, and management of giant-cell arteritis and highlight areas of uncertainty that warrant further investigation.
+
+### [FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality](http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality)
+
+- Source: `fda_press` · published `2026-11-02` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+
+The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
 ### [Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery](https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102)
 
@@ -815,6 +863,14 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 - Event: `seen` · identity: `pmid:42982504`
 
 <h4>Objective</h4>To assess the effect of ventilation with a laryngeal mask airway (LMA) compared with endotracheal tube (ETT) on perioperative respiratory adverse events (PRAEs) in children undergoing adenotonsillectomy.<h4>Design</h4>Multicentre, randomised, parallel group trial.<h4>Setting</h4>Four tertiary hospitals in China, 2023-24.<h4>Participants</h4>400 children aged ≥2 years and <7 years who were scheduled for adenotonsillectomy under general anaesthesia.<h4>Interventions</h4>Participants were randomised 1:1 to receive ventilation with a laryngeal mask airway (n=200) or an endotracheal tube (n=200) during adenotonsillectomy.<h4>Main outcome measure</h4>The primary outcome was the proportion of participants who developed any perioperative respiratory adverse event (PRAE): laryngospasm, bronchospasm, desaturation, airway obstruction, severe cough, or stridor in the intention-to-treat population.<h4>Results</h4>400 children (mean age 4.7 (standard deviation 1.0) years; 155 (38.7%) girls) were enrolled between 24 May 2023 and 4 April 2024, with last follow-up on 4 May 2024. LMA was converted to ETT in three participants. Overall, 22.5% (45/200) participants in the LMA group experienced PRAEs versus 57.5% (115/200) in the ETT group (absolute risk difference -35.0 percentage points, 95% confidence interval -43.5 to -25.7; P<0.001). The LMA group had fewer PRAEs in both the intraoperative (9.0% (18/200) <i>v</i> 17.5% (35/200); -8.5, -15.2 to -1.8; P=0.01) and the postoperative period (16.5% (33/200) <i>v</i> 49.5% (99/200); -33.0, -41.2 to -24.0; P<0.001). The LMA group also had a lower proportion of participants with laryngospasm (0.0% <i>v</i> 3.0%; P=0.03), desaturation (15.0% <i>v</i> 28.0%; P=0.002), airway obstruction (3.5% <i>v</i> 12.5%; P<0.001), and severe cough (10.5% <i>v</i> 42.0%; P<0.001). Neither group experienced serious adverse events.<h4>Conclusion</h4>Ventilation with an LMA by experienced anaesthesiologists resulted in fewer perioperative respiratory adverse events than ventilation with an ETT in children undergoing adenotonsillectomy.<h4>Trial registration</h4>Chictr.org.cn ChiCTR2300071399.
+
+### [FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma](http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma)
+
+- Source: `fda_press` · published `2026-11-05` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+
+The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
 ### [Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care (CARE) (CMS-3484-P)](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-cutting-administrative-requirements-excellence-patient-care-care-cms-3484)
 
@@ -920,6 +976,14 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 
 <h4>Background</h4>Angiopoietin-like protein 4 (ANGPTL4) inhibits lipoprotein lipase and regulates triglyceride-rich lipoprotein metabolism. MAR001 is a monoclonal antibody against ANGPTL4 that is being evaluated for lowering triglyceride levels.<h4>Methods</h4>We conducted a two-part, phase 2b, double-blind, randomized, placebo-controlled trial. In part A, the focus of this report, we enrolled adults who had a nonfasting triglyceride level of at least 175 mg per deciliter and a remnant cholesterol level of at least 35 mg per deciliter at initial screening, followed by a fasting triglyceride level of at least 150 mg per deciliter and a remnant cholesterol level of at least 30 mg per deciliter on confirmatory screening. Participants were randomly assigned in a 1:1:1:1 ratio to receive MAR001 at a dose of 300, 450, or 900 mg or matching placebo subcutaneously every 4 weeks for 24 weeks. The primary end point was the percent change from baseline in the fasting triglyceride level at week 12, reported as the difference between each MAR001 dose group and the placebo group (placebo-adjusted change).<h4>Results</h4>A total of 236 participants were enrolled in the trial, with 177 assigned to receive MAR001 and 59 to receive placebo; a total of 235 participants received at least one dose of MAR001 or placebo and were included in the primary efficacy analyses. The mean age of the participants was 60.4 years, and 39% were women. The median triglyceride level at baseline was 249.5 mg per deciliter (interquartile range, 210.0 to 313.0). At week 12, in an intention-to-treat analysis, the placebo-adjusted least-squares mean percent changes in the fasting triglyceride level were -39.1 percentage points, -40.5 percentage points, and -45.3 percentage points for the 300-mg, 450-mg, and 900-mg doses, respectively (P<0.001 for all comparisons). Adverse events occurred in 123 of 177 participants (69%) in the pooled MAR001 group and in 45 of 58 participants (78%) in the placebo group.<h4>Conclusions</h4>Inhibition of ANGPTL4 with MAR001 significantly reduced fasting triglyceride levels at 12 weeks. (Funded by Marea Therapeutics; TYDAL-TIMI 78 ClinicalTrials.gov number, NCT07028749.).
 
+### [FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk](http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk)
+
+- Source: `fda_press` · published `2026-11-09` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+
+FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
+
 ### [Rural Health Transformation Program: Year 2 Awards](https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards)
 
 - Source: `cms_fact_sheets` · published `2026-11-09` · freshness `stale`
@@ -975,14 +1039,6 @@ Optimizing health and management of medical conditions before conception can imp
 - Event: `seen` · identity: `pmid:43013837`
 
 <h4>Background</h4>Intismeran autogene (intismeran) is an individualized neoantigen therapy that is designed to induce new T-cell responses and expand preexisting T-cell responses against patient-specific tumor neoantigens, which may potentially improve the efficacy of adjuvant therapy in patients with melanoma.<h4>Methods</h4>In this phase 3, double-blind trial, we randomly assigned patients with completely resected stage IIB to IV cutaneous melanoma in a 2:1 ratio to receive intramuscular intismeran (at a dose of 1 mg) or placebo every 3 weeks for nine doses; all the patients received intravenous pembrolizumab (at a dose of 400 mg) every 6 weeks for nine cycles. The primary end point was investigator-determined recurrence-free survival, assessed in a time-to-event analysis. Key secondary end points included investigator-determined distant-metastasis-free survival (assessed in a time-to-event analysis) and safety.<h4>Results</h4>A total of 1137 patients underwent randomization: 757 to the intismeran-pembrolizumab group and 380 to the placebo-pembrolizumab group. The median follow-up was 24.6 months. Recurrence-free survival at 24 months was 82.2% in the intismeran-pembrolizumab group and 70.0% in the placebo-pembrolizumab group (two-sided P<0.001); the piecewise hazard ratio was 0.99 (95% confidence interval [CI], 0.66 to 1.49) before 6 months and 0.42 (95% CI, 0.30 to 0.58) after 6 months. Distant-metastasis-free survival at 24 months was 88.5% with intismeran-pembrolizumab and 80.2% with placebo-pembrolizumab (two-sided P = 0.002); the piecewise hazard ratio was 1.01 (95% CI, 0.58 to 1.79) before 6 months and 0.50 (95% CI, 0.34 to 0.73) after 6 months. Adverse events of grade 3 or higher occurred in 23.6% of the patients in the intismeran-pembrolizumab group and 20.3% of the patients in the placebo-pembrolizumab group. Eight patients (1.1%) in the intismeran-pembrolizumab group died from an adverse event; five of the deaths occurred before intismeran was administered.<h4>Conclusions</h4>Adjuvant therapy with intismeran plus pembrolizumab significantly prolonged recurrence-free survival and distant-metastasis-free survival as compared with pembrolizumab alone in patients with completely resected, high-risk cutaneous melanoma. (Funded by Merck Sharp and Dohme and Moderna; ClinicalTrials.gov number, NCT05933577.).
-
-### [Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.](https://doi.org/10.1016/s0140-6736(26)01953-7)
-
-- Source: `lancet_abstracts` · published `2026-11-11` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `pmid:43014326`
-
-<h4>Background</h4>Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss.<h4>Methods</h4>COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m<sup>2</sup>). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trevogrumab 400 mg, or trevogrumab 400 mg and garetosmab 10 mg/kg. Trevogrumab was administered subcutaneously weekly and garetosmab was administered intravenously every 4 weeks. Part A also included a subsequent semaglutide withdrawal period, at which point participants (randomly assigned at baseline 1:1 within each group) received either trevogrumab 400 mg or placebo for an additional 26 weeks. In part B, participants were treated with semaglutide for 52 weeks and randomly assigned (1:2:2) to concomitant treatment with placebo, trevogrumab 25 mg, or trevogrumab 75 mg. Groups were stratified according to sex, BMI (<35 kg/m<sup>2</sup>vs ≥35 kg/m<sup>2</sup>), and participation in an exploratory MRI substudy assessing thigh muscle volume. Study participants, the principal investigators, and study site personnel were masked to all randomisation assignments throughout the study. Primary endpoints were percent change in lean mass, fat mass, and bodyweight from baseline to week 26 (part A) or week 52 (part B). Efficacy and safety analyses were done in all randomly assigned participants who received at least one dose of a study drug (efficacy, as randomly assigned; safety, as treated). COURAGE is registered with ClinicalTrials.gov, NCT06299098, and is currently active, not recruiting.<h4>Findings</h4>975 participants were enrolled between June 21, 2024, and April 14, 2025. Mean age was 49·0 years (SD 13·2) and mean BMI was 36·7 kg/m<sup>2</sup> (SD 5·0); 627 (64%) of 975 participants were female and 348 (36%) were male. In part A (n=605, of whom n=599 received at least one dose of study drug), a substantial decrease in lean mass was observed in the semaglutide plus placebo group at week 26 (-6·6% [95% CI -7·4 to -5·7]); the estimated treatment difference (ETD) versus semaglutide plus placebo was +3·1% (95% CI 1·9 to 4·3) with semaglutide plus trevogrumab 200 mg, +2·7% (1·5 to 4·0) with semaglutide plus trevogrumab 400 mg, and +4·5% (3·1 to 5·9) with semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg. In part B (n=376), lean mass percent change from baseline to week 52 for semaglutide plus placebo was -7·3% (-8·8 to -5·8); the ETD versus semaglutide plus placebo was +1·5% (-0·3 to 3·3) for semaglutide plus trevogrumab 25 mg, and +3·1% (1·3 to 4·9) for semaglutide plus trevogrumab 75 mg. Change from baseline in fat mass in part A was -15·6% (-17·4 to -13·9) in the semaglutide plus placebo group; the ETD was significant in the semaglutide plus trevogrumab 400 mg group (-3·4% [-5·9 to -0·9]) and the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-11·7% [-14·4 to -9·0]) in part A. No other groups in part A nor any in part B had significantly different changes in fat mass compared with semaglutide plus placebo. Percent change in bodyweight in part A was -10·6 (-11·6 to -9·7) in the semaglutide plus placebo group; the ETD was significant for the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-2·7 [-4·1 to -1·2]). No other groups in part A nor any in part B had significantly different changes in bodyweight compared with semaglutide plus placebo. Semaglutide plus trevogrumab (25 mg, 75 mg, 200 mg, or 400 mg) was generally well tolerated with a safety profile similar to semaglutide plus placebo; however, semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg had a high incidence of serious adverse events (14 [9%] of 149) and treatment discontinuations (48 [32%] of 149). Gastrointestinal adverse events were the most commonly reported, and they occurred with similar incidence across treatment groups. Muscle spasms occurred more frequently in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (61 [41%] of 149) compared with the semaglutide plus trevogrumab 200 mg or 400 mg groups (23 [8%] of 299) and semaglutide plus placebo groups (seven [5%] of 151). Most adverse events were mild to moderate in severity. Two deaths occurred during the study, both in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group; a causal association between treatment and these events was not identified.<h4>Interpretation</h4>This study establishes proof of concept for GDF8 inhibition by trevogrumab alone as a generally well tolerated strategy to preserve lean mass during GLP-1 receptor agonist-induced weight loss. Although the addition of ActA inhibition by garetosmab further improved body composition and weight loss, the combination did not have favourable safety and tolerability. Further study is required to understand whether improved body composition during weight loss might preserve physical function and overall metabolic health.<h4>Funding</h4>Regeneron Pharmaceuticals, Inc.
 
 ### [Effect of intensive blood pressure control on cognitive outcomes and brain structures in adults with type 2 diabetes: prespecified analysis of secondary outcomes of BPROAD randomised controlled trial.](https://doi.org/10.1136/bmj-2026-101209)
 
@@ -1080,6 +1136,22 @@ Fiscal Year 2026 Improper Payments The Centers for Medicare & Medicaid Services 
 
 Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.
 
+### [FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+
+FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
+
+### [FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide](http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide)
+
+- Source: `fda_press` · published `2026-11-17` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+
+FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
+
 ### [Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend](https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/)
 
 - Source: `apple_newsroom` · published `2026-11-17` · freshness `stale`
@@ -1111,6 +1183,14 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 - Event: `seen` · identity: `pmid:43051685`
 
 <h4>Objective</h4>To determine whether intrapartum hyoscine butylbromide, sodium bicarbonate, and their combination increase the rate of spontaneous vaginal birth in nulliparous women undergoing induction of labour.<h4>Design</h4>Multicentre, randomised, double blind, placebo controlled, 2×2 factorial phase 3 trial (SAINT).<h4>Setting</h4>11 Norwegian hospitals providing comprehensive obstetric care.<h4>Participants</h4>Nulliparous women aged 18-50 years with a singleton live fetus in cephalic presentation at term with an indication for induction of labour.<h4>Interventions</h4>Participants were randomly assigned (1:1:1:1) to oral sodium bicarbonate (4×1 g per dose) plus intravenous hyoscine butylbromide (20 mg per dose), oral sodium bicarbonate plus intravenous placebo, oral placebo plus intravenous hyoscine butylbromide, or double placebo. The investigational medicinal product was administered at the onset of active labour and repeated every four hours to a maximum of three doses.<h4>Main outcome measure</h4>Spontaneous vaginal birth (no instrumental or caesarean delivery).<h4>Results</h4>Between 4 January 2023 and 29 January 2025, 3094 nulliparous women were randomised, and 2963 comprised the full analysis set. Spontaneous vaginal birth occurred in 57% (422/741) in the bicarbonate plus hyoscine butylbromide arm, 61% (445/734) in the bicarbonate arm, 61% (449/741) in the hyoscine butylbromide arm, and 56% (422/747) in the double placebo arm. Marginal risk differences for spontaneous vaginal birth compared with double placebo were -0.2 (95% confidence interval -5.1 to 4.7; P=0.93) percentage points for combined treatment, 3.1 (-1.7 to 8.0; P=0.21) percentage points for bicarbonate, and 4.0 (-0.8 to 8.9; P=0.10) percentage points for hyoscine butylbromide. Serious adverse events were similar between groups, and no treatment related serious morbidity or deaths were observed.<h4>Conclusions</h4>No clear evidence was found that intrapartum hyoscine butylbromide, sodium bicarbonate, or their combination increased spontaneous vaginal birth compared with placebo. Although small beneficial effects cannot be excluded, the findings do not support routine intrapartum use of either agent to facilitate spontaneous vaginal birth after induction of labour.<h4>Trial registration</h4>European Clinical Trials Database (EudraCT; 2021-000392-37); EU Clinical Trials Information System (CTIS; EU CT number 2024-511848-55-00); ClinicalTrials.gov (NCT05719467).
+
+### [FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease](http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease)
+
+- Source: `fda_press` · published `2026-11-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+
+FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
 ### [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/)
 
@@ -1191,6 +1271,22 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/longevity-and-healthy-aging/`
 
 <p>Americans are starting to take their health into their own hands—spending more time and money on longevity. But what does longevity really mean? Most people think of longevity as living longer, but there’s another aspect to consider: healthspan, the years you spend in good health, free from chronic disease and serious illness. Between 2009 and [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/longevity-and-healthy-aging/">Longevity and the Biomarkers of Healthy Aging</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
+
+### [FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years](http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+
+The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
+
+### [FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9)
+
+- Source: `fda_press` · published `2026-11-23` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+
+The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
 ### [Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor](https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor)
 
@@ -1888,6 +1984,14 @@ Using data routinely gathered during doctor’s visits, MIT researchers looked a
 
 HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.
 
+### [FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer](http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer)
+
+- Source: `fda_press` · published `2026-12-03` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+
+FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
+
 ### [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.](https://doi.org/10.1016/s0140-6736(26)02024-6)
 
 - Source: `lancet_abstracts` · published `2026-12-03` · freshness `stale`
@@ -2103,6 +2207,14 @@ No summary supplied by the source.
 - Event: `seen` · identity: `pmid:43172233`
 
 <h4>Background</h4>This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma.<h4>Methods</h4>CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 mg (intravenous) every 4 weeks or standard available therapy (carfilzomib plus dexamethasone; selinexor plus bortezomib and dexamethasone; or elotuzumab plus pomalidomide and dexamethasone) according to approved administration schedules and local practices. Randomisation was stratified by number of previous lines of therapy (two vs three or more); International Staging System stage at study entry (stage I or II vs stage III) as assessed by the investigator; and geographical region (North America vs Europe vs other). Within each of the 12 strata, patients were randomly assigned 1:1 using permuted blocks of size four. The dual primary endpoints were overall response and progression-free survival per independent review committee, assessed in all randomly assigned patients. Safety was assessed in all randomly assigned participants who received at least one dose of study drug. This study is registered with ClinicalTrials.gov, NCT06158841, and is ongoing.<h4>Findings</h4>Between June 2, 2024, and March 5, 2026, 498 patients were screened for eligibility, 393 of whom were randomly assigned to etentamig (n=196) or standard available therapy (n=197). 207 (53%) of 393 patients were male and 186 (47%) were female; 254 (65%) patients were White, 107 (27%) were Asian, 24 (6%) were Black or African American, and eight (2%) were other races. At 11·4 months (IQR 7·7-15·2) median follow-up, both primary endpoints were met. Overall response assessed by independent review committee was observed in 145 of 196 patients (74% [95% CI 67·25-79·97]) in the etentamig group versus 90 of 197 patients (46% [38·59-52·91]) in the standard available therapy group (rate difference 28·3 percentage points [95% CI 18·48-37·46]; p<0·0001). Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p<0·0001). Among treated patients, grade 3 or 4 adverse events occurred in 138 (71%) of 195 patients with etentamig and 115 (60%) of 193 patients with standard available therapy; the most haematological common grade 3 or 4 events were neutropenia (75 [38%] vs 29 [15%]) and anaemia (28 [14%] vs 35 [18%]), respectively. Grade 3 or 4 infections occurred in 54 (28%) of 195 patients in the etentamig group and 37 (19%) of 193 patients in the standard available therapy group. Serious treatment-emergent adverse events occurred in 101 (52%) of 195 patients with etentamig and 78 (40%) of 193 patients with standard available therapy; the most frequent serious adverse events were cytokine release syndrome (31 [16%] vs zero) and pneumonia (24 [12%] vs 17 [9%]), respectively. Five (3%) of 195 patients in the etentamig group and 11 (6%) of 193 in the standard available therapy group died from treatment-emergent adverse events. Among 113 patients who received a single etentamig step-up dose, 32 (28%) had cytokine release syndrome, without any grade 3 or worse events.<h4>Interpretation</h4>In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy. Robust efficacy was accompanied by clinically important toxic effects that were manageable with appropriate monitoring and supportive care. Data support etentamig as a potential treatment option in the relapsed or refractory multiple myeloma setting.<h4>Funding</h4>AbbVie.
+
+### [FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency)
+
+- Source: `fda_press` · published `2026-12-11` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
+
+The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
 ### [Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.](https://doi.org/10.1001/jama.2026.23982)
 
@@ -2408,6 +2520,22 @@ No summary supplied by the source.
 
 No summary supplied by the source.
 
+### [FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition)
+
+- Source: `fda_press` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
+
+FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
+
+### [First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older)
+
+- Source: `fda_press` · published `2026-12-15` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+
+The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
+
 ### [How to Use Oura to Support Weight Management](https://ouraring.wpengine.com/how-to-use-oura-to-support-weight-management/)
 
 - Source: `oura_blog` · published `2026-12-15` · freshness `stale`
@@ -2623,6 +2751,30 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 - Event: `seen` · identity: `url:https://ouraring.wpengine.com/2026-year-in-review/`
 
 <p>Over the past year, your Oura Ring stayed with you every step (and sleep!) along the way. On December 18, your 2026 Year in Review will be available to view in the Oura App. And this year, it&#8217;s less about a stack of stats and more about the story of the year you lived. How [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/2026-year-in-review/">Your 2026 Year In Review With Oura, Written in the Stars</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
+
+### [FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues](http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through)
+
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+
+The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
+
+### [FDA Grants First Authorizations for Xylazine Detection Tests for Human Use](http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use)
+
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+
+FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
+
+### [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
+
+- Source: `fda_press` · published `2026-12-18` · freshness `stale`
+- Reading value: `pending` · status: `ineligible`
+- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+
+Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
 ### [Four MIT students named 2027 Marshall Scholars](https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218)
 
@@ -2956,7 +3108,7 @@ The European Commission has approved Boston Scientific’s planned $14.5 billion
 
 - Source: `nature_biomedical_engineering` · published `2026-12-22` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `updated` · identity: `url:https://www.nature.com/articles/s41551-026-01856-8`
+- Event: `seen` · identity: `url:https://www.nature.com/articles/s41551-026-01856-8`
 
 No summary supplied by the source.
 
@@ -3807,6 +3959,22 @@ One of the last doctors in the U.S. to offer women with breech babies an alterna
 - Event: `seen` · identity: `url:https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss`
 
 By any measure, 2026 was a banner year for medical innovation.
+
+### [Management of lipid disorders.](https://doi.org/10.1016/s0140-6736(26)01670-3)
+
+- Source: `lancet_abstracts` · published `2027-01-01` · freshness `fresh`
+- Reading value: `32` · status: `scored`
+- Event: `new` · identity: `pmid:43263183`
+
+Extensive clinical evidence supports lowering LDL cholesterol and other atherogenic apolipoprotein B-containing lipoproteins to reduce the risk of heart attack (myocardial infarction) and stroke. Guidelines worldwide recommend lipid-lowering therapy as a key component of cardiovascular prevention. However, implementation of evidence-based lipid management remains suboptimal, and guideline recommendations can be complex and difficult to navigate. Heart attack and stroke continue to impose a substantial burden on individuals and health systems despite the availability of effective lipid-lowering therapies. With this Review, we hope to provide an accessible overview of the diagnosis and management of lipid disorders for the prevention of heart attack and stroke. We also address treatment gaps; patient acceptability, tolerability, and adherence; the particular needs of individuals with familial lipid disorders; and approaches to improving implementation of lipid guidelines. This Review is intended for clinicians, other health-care professionals, patients, health-care administrators, and policy makers involved in decisions about lipid-lowering therapy. The principles discussed are intended to be relevant across countries and health-care settings, with consideration of differences in resources and country income level.
+
+### [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+
+- Source: `hn_ai_health_signals` · published `2027-01-02` · freshness `fresh`
+- Reading value: `pending` · status: `insufficient_material`
+- Event: `new` · identity: `url:https://simonwillison.net/2027/Jan/1/2026-in-llms/`
+
+Hacker News community signal; score 4.
 
 ---
 
