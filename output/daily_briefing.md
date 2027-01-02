@@ -1,6 +1,6 @@
 # Scientific Information Brief · 2027-01-02
 
-> Daily status: **complete_with_warning** · sources 28/28 · items 495
+> Daily status: **complete_with_warning** · sources 28/28 · items 494
 
 Reading tiers are configurable attention hints, not scientific-quality grades.
 
@@ -78,7 +78,7 @@ Background: Medical speech is integral to modern health care workflows, includin
 
 No items.
 
-## Archive · 487
+## Archive · 486
 
 ### [Houston Methodist and BioIntelliSense Announce Strategic Collaboration](https://www.biointellisense.com/houston-methodist-and-biointellisense-announce-strategic-collaboration/)
 
@@ -636,7 +636,7 @@ A model developed by researchers at MIT and Boston Children's Hospital adjusts s
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment`
 
 FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.
 
@@ -644,7 +644,7 @@ FDA today approved Hibsago (bepirovirsen) injection, in combination with existin
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women`
 
 Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.
 
@@ -652,7 +652,7 @@ Today, the U.S. Food and Drug Administration approved the first generic of Clima
 
 - Source: `fda_press` · published `2026-10-20` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software`
 
 The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.
 
@@ -668,7 +668,7 @@ The U.S. Food and Drug Administration today released final guidance establishing
 
 - Source: `fda_press` · published `2026-10-22` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development`
 
 FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.
 
@@ -740,7 +740,7 @@ Professor Michael Yaffe and six MIT alumni are honored for their outstanding pro
 
 - Source: `fda_press` · published `2026-10-30` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis`
 
 The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).
 
@@ -780,7 +780,7 @@ Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized art
 
 - Source: `fda_press` · published `2026-11-02` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality`
 
 The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.
 
@@ -868,7 +868,7 @@ Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Amb
 
 - Source: `fda_press` · published `2026-11-05` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma`
 
 The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap
 
@@ -980,7 +980,7 @@ Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit P
 
 - Source: `fda_press` · published `2026-11-09` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk`
 
 FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.
 
@@ -1140,7 +1140,7 @@ Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, hon
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer`
 
 FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.
 
@@ -1148,7 +1148,7 @@ FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help p
 
 - Source: `fda_press` · published `2026-11-17` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide`
 
 FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.
 
@@ -1188,7 +1188,7 @@ Medicare Shared Savings Program Accountable Care Organizations Performance Year 
 
 - Source: `fda_press` · published `2026-11-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease`
 
 FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).
 
@@ -1276,7 +1276,7 @@ IDR Gateway Now Available The new Independent Dispute Resolution (IDR) Gateway i
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years`
 
 The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.
 
@@ -1284,7 +1284,7 @@ The FDA today approved Wilserdly (giredestrant), used alone after surgery in adu
 
 - Source: `fda_press` · published `2026-11-23` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9`
 
 The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.
 
@@ -1920,14 +1920,6 @@ Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ov
 
 <p>When you start trying to conceive, the advice is endless. Whether it’s from friends, family, or online forums, everything sounds important, so it&#8217;s hard to tell what actually matters. That leaves most people with two questions: What should I focus on? Am I doing enough? For most people in their first six months of trying, [&#8230;]</p> <p>The post <a href="https://ouraring.wpengine.com/trying-to-conceive-experience/">Introducing Oura&#8217;s New Trying to Conceive Experience</a> appeared first on <a href="https://ouraring.wpengine.com">The Pulse Blog</a>.</p>
 
-### [List of centrally authorised products with safety-related changes to the product information](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx)
-
-- Source: `ema_guidance` · published `2026-12-02` · freshness `stale`
-- Reading value: `pending` · status: `ineligible`
-- Event: `seen` · identity: `url:https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx`
-
-List of centrally authorised products with safety-related changes to the product information
-
 ### [Samsung Electronics Launches Newsrooms in Denmark and Finland](https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland)
 
 - Source: `samsung_newsroom` · published `2026-12-02` · freshness `stale`
@@ -1988,7 +1980,7 @@ HASTS doctoral student Thea Applebaum Licht researches the institutional, financ
 
 - Source: `fda_press` · published `2026-12-03` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer`
 
 FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.
 
@@ -2212,7 +2204,7 @@ No summary supplied by the source.
 
 - Source: `fda_press` · published `2026-12-11` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency`
 
 The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.
 
@@ -2524,7 +2516,7 @@ No summary supplied by the source.
 
 - Source: `fda_press` · published `2026-12-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition`
 
 FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition
 
@@ -2532,7 +2524,7 @@ FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmu
 
 - Source: `fda_press` · published `2026-12-15` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older`
 
 The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.
 
@@ -2756,7 +2748,7 @@ Here's why Navigate Ventures typically invests $1 million to $2 million in enter
 
 - Source: `fda_press` · published `2026-12-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through`
 
 The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.
 
@@ -2764,7 +2756,7 @@ The U.S. Food and Drug Administration today announced it has has finalized two g
 
 - Source: `fda_press` · published `2026-12-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use`
 
 FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.
 
@@ -2772,7 +2764,7 @@ FDA granted the first FDA marketing authorizations for drugs of abuse tests inte
 
 - Source: `fda_press` · published `2026-12-18` · freshness `stale`
 - Reading value: `pending` · status: `ineligible`
-- Event: `new` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
+- Event: `seen` · identity: `url:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer`
 
 Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen
 
@@ -3964,7 +3956,7 @@ By any measure, 2026 was a banner year for medical innovation.
 
 - Source: `lancet_abstracts` · published `2027-01-01` · freshness `fresh`
 - Reading value: `32` · status: `scored`
-- Event: `new` · identity: `pmid:43263183`
+- Event: `seen` · identity: `pmid:43263183`
 
 Extensive clinical evidence supports lowering LDL cholesterol and other atherogenic apolipoprotein B-containing lipoproteins to reduce the risk of heart attack (myocardial infarction) and stroke. Guidelines worldwide recommend lipid-lowering therapy as a key component of cardiovascular prevention. However, implementation of evidence-based lipid management remains suboptimal, and guideline recommendations can be complex and difficult to navigate. Heart attack and stroke continue to impose a substantial burden on individuals and health systems despite the availability of effective lipid-lowering therapies. With this Review, we hope to provide an accessible overview of the diagnosis and management of lipid disorders for the prevention of heart attack and stroke. We also address treatment gaps; patient acceptability, tolerability, and adherence; the particular needs of individuals with familial lipid disorders; and approaches to improving implementation of lipid guidelines. This Review is intended for clinicians, other health-care professionals, patients, health-care administrators, and policy makers involved in decisions about lipid-lowering therapy. The principles discussed are intended to be relevant across countries and health-care settings, with consideration of differences in resources and country income level.
 
@@ -3972,9 +3964,9 @@ Extensive clinical evidence supports lowering LDL cholesterol and other atheroge
 
 - Source: `hn_ai_health_signals` · published `2027-01-02` · freshness `fresh`
 - Reading value: `pending` · status: `insufficient_material`
-- Event: `new` · identity: `url:https://simonwillison.net/2027/Jan/1/2026-in-llms/`
+- Event: `updated` · identity: `url:https://simonwillison.net/2027/Jan/1/2026-in-llms/`
 
-Hacker News community signal; score 4.
+Hacker News community signal; score 285.
 
 ---
 
